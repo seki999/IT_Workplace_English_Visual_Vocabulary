@@ -1,0 +1,150 @@
+Speaker 1: /ˈæp.lɪ.kə.bəl/
+Speaker 1: "applicable"
+Speaker 2: adj.，适用的；符合当前条件的。构词拆解：ap-（朝向（来自拉丁语 ad-））、plic（折叠、贴合（拉丁语 plicare））、-able（形容词后缀，表示“能够……的”）。源自拉丁语 applicare（贴靠、应用），加形容词后缀 -able。相关词有 apply、application、inapplicable，常见词形 applicable、inapplicable、applicability。常用搭配：where applicable（在适用情况下）。可以联想：ap-（朝向）+ plic（折叠贴合，同 apply）+ -able → 能够贴合应用到当前环境里的。
+Speaker 1: /kənˈsɪs.tənt/
+Speaker 1: "consistent"
+Speaker 2: adj.，一致的；稳定连贯的。构词拆解：con-（共同、一起）、sist（站立、稳固（拉丁语 sistere））、-ent（形容词后缀）。源自拉丁语 consistere（稳固站在一起、保持一致）。相关词有 consistency、inconsistent、persist，常见词形 consistent、consistently、consistency。常用搭配：consistent with（与……保持一致）。可以联想：con-（共同）+ sist（站立，同 persist/insist）+ -ent → 所有节点和文档都稳稳站在同一条基准线上。
+Speaker 1: /ɪkˈsplɪs.ɪt/
+Speaker 1: "explicit"
+Speaker 2: adj.，明确的；显式声明的。构词拆解：ex-（向外、展开）、plic（折叠（拉丁语 plicare））、-it（形容词后缀）。源自拉丁语 explicitus（展开的、清晰的），来自 explicare（展开、解释）。相关词有 explicitly、implicit、explain，常见词形 explicit、explicitly、explicitness。常用搭配：explicit IAM deny（显式 IAM 拒绝策略）。可以联想：ex-（向外展开）+ plic（折叠）+ -it → 把折叠起来的东西完全摊开给人看，一目了然。
+Speaker 1: /ɪmˈplɪs.ɪt/
+Speaker 1: "implicit"
+Speaker 2: adj.，隐式的；未明言的；默认的。构词拆解：im-（向内、在内（in- 的变体））、plic（折叠、卷入（拉丁语 plicare））、-it（形容词后缀）。源自拉丁语 implicitus（卷在里面的、暗含的），与 explicit 构成同源反义词对。相关词有 imply、implication、explicit，常见词形 implicit、implicitly。常用搭配：implicit dependency（隐式依赖）。可以联想：im-（向里）+ plic（折叠）+ -it → 折叠藏在里面没明写出来的默认规则。
+Speaker 1: /ˈdep.rə.keɪ.t̬ɪd/
+Speaker 1: "deprecated"
+Speaker 2: adj.，已弃用的；即将下线不推荐使用的。构词拆解：de-（移走、反对）、prec（祈求、呼吁（拉丁语 precari））、-ated（形容词化过去分词后缀）。源自拉丁语 deprecari（祈求避免、表示反对），现代计算机领域专指“声明某特性已弃用”。相关词有 deprecate、deprecation、precarious，常见词形 deprecated、deprecate、deprecates。常用搭配：deprecated API endpoint（已弃用的 API 端点）。可以联想：de-（去掉）+ prec（祈祷/请求）+ -ated → 原意祈求移走，IT 中专指挂上黄牌警告“别再用了，下版删”。
+Speaker 1: /ˌmɑː.dʒəˈler.ə.t̬i/
+Speaker 1: "modularity"
+Speaker 2: n.，模块化；模块化程度。构词拆解：modul（标准单元、尺度（拉丁语 modulus））、-arity（名词后缀，表示性质）。源自拉丁语 modulus（小尺度、标准构件），现代软件与建筑工程中指模块化特性。相关词有 module、modular、modulate，常见词形 modularity、modular、module。常用搭配：improve modularity（提升模块化程度）。可以联想：modul（模块，同 module）+ -arity（性质）→ 像乐高积木一样可自由拆装复用的架构特性。
+Speaker 1: /ˈkʌp.lɪŋ/
+Speaker 1: "coupling"
+Speaker 2: n.，耦合；模块间依赖紧密度。构词拆解：coupl（连接、成对（拉丁语 copulare））、-ing（名词后缀，表示状态或程度）。源自拉丁语 copula（连接纽带），在机械工程中指联轴器，在软件工程中指模块间依赖程度。相关词有 couple、decouple、loosely coupled，常见词形 coupling、coupled、decouple。常用搭配：tight coupling（紧耦合）。可以联想：couple（一对、挂钩连接）+ -ing → 两个车厢挂钩锁得越死，一节出轨另一节就跟着翻车。
+Speaker 1: /koʊˈhiː.ʒən/
+Speaker 1: "cohesion"
+Speaker 2: n.，内聚性；模块职责聚焦度。构词拆解：co-（共同、一起）、hes（黏着、紧密结合（拉丁语 haerere））、-ion（名词后缀）。源自拉丁语 cohaerere（紧密粘在一起），由 co-（一起）+ haerere（附着）构成。相关词有 cohesive、coherent、adhere，常见词形 cohesion、cohesive。常用搭配：high cohesion（高内聚）。可以联想：co-（一起）+ hes（黏附，同 adhere/coherent）+ -ion → 志同道合的功能紧紧凝聚在一个模块里。
+Speaker 1: /ˌskeɪ.ləˈbɪl.ə.t̬i/
+Speaker 1: "scalability"
+Speaker 2: n.，可扩展性；随负载增长的伸缩能力。构词拆解：scal（阶梯、比例规模（拉丁语 scala））、-ability（名词后缀，表示能力）。源自拉丁语 scala（阶梯、尺度），派生出 scale（按比例缩放）与 scalability（可扩展性）。相关词有 scale、scalable、scaling，常见词形 scalability、scalable、scale。常用搭配：horizontal scalability（水平扩展能力）。可以联想：scal（梯子/刻度规模）+ -ability（能力）→ 业务量爬楼梯一样往上涨时，系统也能稳稳跟着放大。
+Speaker 1: /rɪˈzɪl.jəns/
+Speaker 1: "resilience"
+Speaker 2: n.，韧性；抗故障与快速自愈能力。构词拆解：re-（向回、反弹）、sil（跳跃（拉丁语 salire））、-ience（名词后缀，表示性质）。源自拉丁语 resilire（弹回、反弹），由 re-（回）+ salire（跳）构成。相关词有 resilient、result、salient，常见词形 resilience、resilient、resiliency。常用搭配：fault resilience（容错韧性）。可以联想：re-（回）+ sil（跳，拉丁语 salire）+ -ience → 像弹簧一样被故障压下去后迅速弹回原状。
+Speaker 1: /rɪˈdʌn.dən.si/
+Speaker 1: "redundancy"
+Speaker 2: n.，冗余备份（高可用架构关键机制）。构词拆解：red-（再次、向回（re- 在元音前形式））、und（波浪、溢出（拉丁语 unda））、-ancy（名词后缀）。源自拉丁语 redundare（波浪溢出、富余），由 red-（反复）+ unda（波浪）构成。相关词有 redundant、inundate、abundant，常见词形 redundancy、redundancies、redundant。常用搭配：network redundancy（网络冗余）。可以联想：red-（回/反复）+ und（波浪溢出，同 inundate）+ -ancy → 留出富余备份，坏一条还有备用顶上。
+Speaker 1: /meɪnˌteɪ.nəˈbɪl.ə.t̬i/
+Speaker 1: "maintainability"
+Speaker 2: n.，可维护性。构词拆解：main（手（来自拉丁语 manus））、tain（握住、保持（来自拉丁语 tenere））、-ability（名词后缀，表示能力）。源自拉丁语 manu tenere（用手握持维护），经古法语 maintenir 构成 maintain，派生 maintainability。相关词有 maintain、maintenance、retain，常见词形 maintainability、maintainable、maintain。常用搭配：long-term maintainability（长期可维护性）。可以联想：main（手，拉丁语 manus）+ tain（握住，同 contain/retain）+ -ability → 长期稳稳拿捏住系统的能力。
+Speaker 1: /kəmˌpæt̬.əˈbɪl.ə.t̬i/
+Speaker 1: "compatibility"
+Speaker 2: n.，兼容性。构词拆解：com-（共同）、pat（承受、共处（拉丁语 pati））、-ibility（名词后缀，表示能力）。源自中世纪拉丁语 compatibilis（能够共存协调的），由 com-（共同）+ pati（承受、感受）构成。相关词有 compatible、incompatible、compassion，常见词形 compatibility、compatible、incompatible。常用搭配：backward compatibility（向后兼容性）。可以联想：com-（共同）+ pat（承受/共存）+ -ibility → 新旧版本能和平共处、互不破坏。
+Speaker 1: /ˌɪn.t̬ɚˌɑː.pɚ.əˈbɪl.ə.t̬i/
+Speaker 1: "interoperability"
+Speaker 2: n.，互操作性；跨系统互通能力。构词拆解：inter-（在……之间、互相）、oper（运作、操作（拉丁语 operari））、-ability（名词后缀，表示能力）。由 inter-（互相）+ operate（运行操作）+ -ability 构成的现代工程核心术语。相关词有 operate、operation、interoperable，常见词形 interoperability、interoperable、interoperate。常用搭配：cross-cloud interoperability（跨云互操作性）。可以联想：inter-（在……之间）+ oper（运作，同 operate）+ -ability → 不同云厂商系统之间能顺畅联合运作的能力。
+Speaker 1: /ɪkˌsten.səˈbɪl.ə.t̬i/
+Speaker 1: "extensibility"
+Speaker 2: n.，可扩展性（功能/插件延展能力）。构词拆解：ex-（向外）、tens（伸展、拉长（拉丁语 tendere））、-ibility（名词后缀，表示能力）。源自拉丁语 extendere（向外伸展），过去分词 extensus 派生出 extensible 与 extensibility。相关词有 extend、extension、extensible，常见词形 extensibility、extensible、extend。常用搭配：plugin extensibility（插件扩展能力）。可以联想：ex-（向外）+ tens（伸展，同 extend/tension）+ -ibility → 在不拆主楼的前提下向外顺滑扩建新房间。
+Speaker 1: /ˈθruː.pʊt/
+Speaker 1: "throughput"
+Speaker 2: n.，吞吐量；单位时间处理能力。整词与语义组合：through（贯穿、通过）、put（输出、投入量（类比 input/output））。20世纪工业与计算机工程合成词，类比 input 与 output 构成，指单位时间通过系统的总量。相关词有 input、output、bandwidth，常见词形 throughput。常用搭配：peak throughput（峰值吞吐量）。可以联想：through（穿过管道）+ put（送出量）→ 每秒钟真正穿过系统的总流量。
+Speaker 1: /ˈleɪ.tən.si/
+Speaker 1: "latency"
+Speaker 2: n.，延迟；端到端响应耗时。构词拆解：lat（潜伏、隐藏（拉丁语 latere））、-ency（名词后缀，表示状态或时长）。源自拉丁语 latere（潜伏、隐匿），原指刺激与反应之间的潜伏期，在计算机与网络中指传输响应延迟。相关词有 latent、round-trip time、tail latency，常见词形 latency、latencies、latent。常用搭配：p99 latency（P99 尾延迟）。可以联想：lat（潜伏等待，同 latent）+ -ency → 请求发出去后在路上潜伏等待返回的时间。
+Speaker 1: /ˈbɑː.t̬əl.nek/
+Speaker 1: "bottleneck"
+Speaker 2: n.，瓶颈；拖慢全局的狭窄环节。整词与语义组合：bottle（瓶子）、neck（狭窄的颈部）。形象比喻瓶口狭窄限制液体倒出速度，广泛用于交通、网络、计算与项目管理。相关词有 bottleneck analysis、chokepoint、congestion，常见词形 bottleneck、bottlenecks。常用搭配：identify a bottleneck（定位性能瓶颈）。可以联想：bottle（瓶子）+ neck（细瓶颈）→ 瓶身再宽，水流出去的速度也只取决于最细的瓶口。
+Speaker 1: /ˈtreɪd.ɑːf/
+Speaker 1: "trade-off"
+Speaker 2: n.，权衡取舍；利弊折中。整词与语义组合：trade（交换、交易）、off（让出、抵消）。现代经济学与工程复合词，指以放弃一项收益换取另一项收益的理性平衡。相关词有 trade off、balance、compromise，常见词形 trade-off、trade-offs、tradeoff。常用搭配：weigh the trade-offs（权衡利弊）。可以联想：trade（拿一个去换）+ off（舍掉另一个）→ 架构没有银弹，永远在成本、速度、复杂度之间做交换。
+Speaker 1: /ˌluːs.li ˈkʌp.əld/
+Speaker 1: "loosely coupled"
+Speaker 2: adj. phr.，松耦合的。整词与语义组合：loosely（松散地（副词））、coupled（耦合的、连接的）。软件架构标准复合形容词短语，与 tightly coupled 相对。相关词有 coupling、decouple、tightly coupled，常见词形 loosely coupled、loosely-coupled。常用搭配：loosely coupled microservices（松耦合微服务）。可以联想：loosely（松松地）+ coupled（连接在一起）→ 靠标准消息总线轻柔衔接，各自独立升级互不拖累。
+Speaker 1: /dɪˈstrɪb.jə.t̬ɪd ˈsɪs.təm/
+Speaker 1: "distributed system"
+Speaker 2: n. phr.，分布式系统。整词与语义组合：distributed（分布式的（dis- 分散 + tribuere 分配））、system（系统（希腊语 systēma 整体组合））。distribute 源自拉丁语 distribuere（分发、分配），与 system 构成现代计算机科学核心术语。相关词有 distribute、distributed tracing、decentralized，常见词形 distributed system、distributed systems。常用搭配：design a distributed system（设计分布式系统）。可以联想：dis-（分散）+ tribut（分配）+ system → 把计算与数据分散到多台联网机器上协同作战的系统。
+Speaker 1: /ˌhɔːr.əˈzɑːn.t̬əl ˈskeɪ.lɪŋ/
+Speaker 1: "horizontal scaling"
+Speaker 2: n. phr.，水平扩展（横向加节点 / Scale Out）。整词与语义组合：horizontal（水平的、横向的（来自 horizon 地平线））、scaling（扩缩容）。云计算核心复合术语，与 vertical scaling 相对，又称 scale out / scale in。相关词有 scale out、vertical scaling、scalability，常见词形 horizontal scaling、scale horizontally、scale out。常用搭配：enable horizontal scaling（支持水平扩展）。可以联想：horizontal（水平地平线方向）+ scaling（扩展）→ 横向一排排往旁边加机器。
+Speaker 1: /prəˈvɪʒ.ən/
+Speaker 1: "provision"
+Speaker 2: v.，开通配置；自动化制备（云资源）。构词拆解：pro-（向前、预先）、vis（看见、预见（拉丁语 videre））、-ion（名词/动词化词干）。源自拉丁语 providere（预见并预先供给），在 IT 与电信领域演变为“开通并配置资源”。相关词有 provisioning、provide、provider，常见词形 provision、provisions、provisioned。常用搭配：provision infrastructure with Terraform（用 Terraform 制备基础设施）。可以联想：pro-（提前）+ vis（看见准备）+ -ion → 像给远征队提前备好粮草营地一样，为应用开通好云资源。
+Speaker 1: /ˈwɝːk.loʊd/
+Speaker 1: "workload"
+Speaker 2: n.，工作负载（运行在云/集群上的应用及任务）。整词与语义组合：work（工作、计算任务）、load（负载、负荷）。英语合成词，由工作压力引申到云计算中表示部署运行的应用与计算任务集合。相关词有 load balancer、offload、overload，常见词形 workload、workloads。常用搭配：production workload（生产工作负载）。可以联想：work（计算任务）+ load（承载的负荷）→ 跑在云服务器和 Kubernetes 集群上的真实业务负荷。
+Speaker 1: /ˈriː.sɔːrs ˌæl.əˈkeɪ.ʃən/
+Speaker 1: "resource allocation"
+Speaker 2: n. phr.，资源分配（算力/内存/人力配额）。整词与语义组合：resource（资源（算力、预算、人力））、allocation（分配（拉丁语 ad- + locare 放置））。allocate 源自中世纪拉丁语 allocare（分派到指定位置，词根 locus 地点），与 resource 组成工程与管理高频短语。相关词有 allocate、location、resource constraint，常见词形 resource allocation、allocate resources。常用搭配：optimize resource allocation（优化资源分配）。可以联想：resource（算力/人力）+ al-（去）+ loc（位置，同 location）+ -ation → 把资源精准放到最需要的位置。
+Speaker 1: /ˈmæn.ɪdʒd ˈsɝː.vɪs/
+Speaker 1: "managed service"
+Speaker 2: n. phr.，云托管服务。整词与语义组合：managed（被托管运维的）、service（云服务）。云计算架构标准复合名词，指由云提供商承担底层基础设施维护的服务模式。相关词有 manage、serverless、SaaS，常见词形 managed service、managed services。常用搭配：adopt a managed service（采用云托管服务）。可以联想：managed（由云厂商代管的）+ service（服务）→ 底层补丁、高可用、备份全交给云厂商兜底。
+Speaker 1: /ˌjuː.t̬əl.əˈzeɪ.ʃən/
+Speaker 1: "utilization"
+Speaker 2: n.，利用率；资源使用率。构词拆解：util（有用的、使用（拉丁语 utilis））、-ization（名词后缀，表示程度或过程）。源自拉丁语 utilis（有用的），经由 utilize 派生出 utilization。相关词有 utilize、utility、underutilized，常见词形 utilization、utilize、underutilized。常用搭配：CPU utilization（CPU 利用率）。可以联想：util（使用，同 utility）+ -ization → 资源到底被实际用上了多少比例。
+Speaker 1: /ˌɪ.læsˈtɪs.ə.t̬i/
+Speaker 1: "elasticity"
+Speaker 2: n.，弹性伸缩能力（能扩也能自动缩）。构词拆解：elastic（有弹性的（源自希腊语 elastikos 可驱动伸展的））、-ity（名词后缀，表示性质）。源自希腊语 elastikos（可推动伸展的），物理学指弹性形变恢复能力，云计算借指资源自动扩缩。相关词有 elastic、inelastic、auto-scaling，常见词形 elasticity、elastic。常用搭配：cloud elasticity（云弹性）。可以联想：elastic（橡皮筋有弹性的，如 AWS EC2 = Elastic Compute Cloud）+ -ity → 拉得开也能自动缩回去省钱。
+Speaker 1: /ˈfeɪlˌoʊ.vɚ/
+Speaker 1: "failover"
+Speaker 2: n.，故障切换；主备自动倒换。整词与语义组合：fail（发生故障）、over（切换到另一侧）。高可用计算与电信工程复合词，指系统故障时向冗余备份系统的无缝转移。相关词有 fail over、failback、fallback，常见词形 failover、failovers、fail over。常用搭配：automatic failover（自动故障切换）。可以联想：fail（主节点故障）+ over（立刻翻切过去）→ 主路一断，流量秒切备路。
+Speaker 1: /ˌrep.ləˈkeɪ.ʃən/
+Speaker 1: "replication"
+Speaker 2: n.，数据复制；多节点副本同步。构词拆解：re-（再次、重复）、plic（折叠、复制（拉丁语 plicare））、-ation（名词后缀，表示过程）。源自拉丁语 replicare（折回、复写），派生出 replica（副本）与 replication（复制）。相关词有 replica、replicate、duplicate，常见词形 replication、replicate、replicated。常用搭配：cross-region replication（跨区域复制）。可以联想：re-（再一次）+ plic（折叠复写）+ -ation → 把同一份数据实时复写到多个副本节点。
+Speaker 1: /ˈbæk.ʌp rɪˈten.ʃən/
+Speaker 1: "backup retention"
+Speaker 2: n. phr.，备份保留策略/周期。整词与语义组合：backup（数据备份）、retention（保留、留存（来自 retain））。retention 源自拉丁语 retinere（留住、保持，re- + tenere），与 backup 构成云运维标准术语。相关词有 retain、retention、maintain，常见词形 backup retention、retention period、retention policy。常用搭配：backup retention period（备份保留周期）。可以联想：backup（备份）+ re-（回）+ tent（握住，同 retain）+ -ion → 把历史备份稳稳留住规定天数。
+Speaker 1: /kɑːst ˌɑːp.tə.məˈzeɪ.ʃən/
+Speaker 1: "cost optimization"
+Speaker 2: n. phr.，成本优化（云 FinOps 核心支柱）。整词与语义组合：cost（成本、开销）、optimization（最优化（拉丁语 optimus 最好的））。optimize 源自拉丁语 optimus（最好的），与 cost 组成云架构治理核心术语。相关词有 optimal、optimize、FinOps，常见词形 cost optimization、optimize costs、cost-effective。常用搭配：cloud cost optimization（云成本优化）。可以联想：cost（费用）+ optim（最佳，同 optimal）+ -ization → 把每一分云账单花在刀刃上。
+Speaker 1: /ˌdiː.kəˈmɪʃ.ən/
+Speaker 1: "decommission"
+Speaker 2: v.，正式下线退役；拆除停用（旧系统/资源）。构词拆解：de-（撤除、取消）、com-（共同、托付）、miss（派遣、交付任务（拉丁语 mittere））、-ion（名词/动词化词干）。源自军事与船舶术语“解除服役（de- + commission）”，后引入 IT 基础设施生命周期管理。相关词有 commission、mission、retire，常见词形 decommission、decommissions、decommissioned。常用搭配：decommission legacy servers（下线退役老旧服务器）。可以联想：de-（撤除）+ commission（服役/投入使用）→ 像军舰光荣退役一样，让老系统体面安全退网。
+Speaker 1: /ˈhænd.ʃeɪk/
+Speaker 1: "handshake"
+Speaker 2: n.，协议握手（TCP 三次握手 / TLS 握手）。整词与语义组合：hand（手）、shake（握动）。借用人类见面握手的礼节，在电信与 TCP/IP 协议中形象指代通信双方的建连确认交换。相关词有 three-way handshake、TLS handshake、SYN-ACK，常见词形 handshake、handshakes、handshaking。常用搭配：TCP three-way handshake（TCP 三次握手）。可以联想：hand（手）+ shake（握一下）→ 两台机器通信前先像人一样互相握手报家门（SYN → SYN-ACK → ACK）。
+Speaker 1: /ˈbænd.wɪdθ/
+Speaker 1: "bandwidth"
+Speaker 2: n.，网络带宽；（职场引申）个人/团队精力与时间余量。整词与语义组合：band（频带、通道）、width（宽度）。源自无线电通信中的“频带宽度”，后扩展至数字网络传输容量及现代职场的个人时间精力。相关词有 broadband、throughput、capacity，常见词形 bandwidth。常用搭配：dedicated bandwidth（专用带宽）。可以联想：band（频段/管道带）+ width（宽度）→ 技术上指网络管道宽度，职场里指你日程表上还能塞进任务的“带宽”。
+Speaker 1: /ˈdʒɪt̬.ɚ/
+Speaker 1: "jitter"
+Speaker 2: n.，网络抖动；（重试策略中的）随机退避抖动。整词与语义组合：jitter（微颤、不规则抖动）。20世纪初美式英语词汇，原指紧张颤抖，后进入电子学、网络通信与分布式系统工程。相关词有 backoff、latency、packet loss，常见词形 jitter、jittery。常用搭配：network jitter（网络延迟抖动）。可以联想：jitter 原意“紧张发抖”→ 网络信号发抖就是延迟忽长忽短，重试加抖动就是故意错峰别同时冲锋。
+Speaker 1: /raʊt ˌprɑː.pəˈɡeɪ.ʃən/
+Speaker 1: "route propagation"
+Speaker 2: n. phr.，路由传播（VPC 路由表自动学习动态路由）。整词与语义组合：route（网络路由路径）、propagation（传播、扩散（拉丁语 propagare 繁殖蔓延））。propagate 源自拉丁语 propagare（压条繁殖、向外扩散），网络工程借指路由信息在网络设备间的自动扩散。相关词有 propagate、route table、route advertisement，常见词形 route propagation、propagate routes。常用搭配：enable route propagation（开启路由传播）。可以联想：route（路由）+ pro-（向前）+ pag（扎根蔓延）+ -ation → 学来的路由自动蔓延填进各个子网路由表。
+Speaker 1: /raʊt ˌæd.vɚˈtaɪz.mənt/
+Speaker 1: "route advertisement"
+Speaker 2: n. phr.，路由宣告（BGP 对等体向外通告网段）。整词与语义组合：route（路由）、advertisement（宣告、通告（拉丁语 ad- + vertere 转向引起注意））。advertise 源自拉丁语 advertere（使注意、通告），在 BGP 等路由协议中专指通告可达网络前缀。相关词有 advertise、route propagation、BGP prefix，常见词形 route advertisement、route advertisements、advertise routes。常用搭配：BGP route advertisement（BGP 路由宣告）。可以联想：route（网段路由）+ advertisement（广播通告）→ 路由器大喊“10.20.0.0/16 在我这儿，找它发给我！”。
+Speaker 1: /ɪnˌkæp.səˈleɪ.ʃən/
+Speaker 1: "encapsulation"
+Speaker 2: n.，封装（网络报文封装 / 面向对象封装）。构词拆解：en-（装入、包进）、capsul（小盒、胶囊（拉丁语 capsula））、-ation（名词后缀，表示过程）。源自拉丁语 capsula（小盒子、胶囊），加前缀 en- 与后缀 -ation 表示装入封装。相关词有 encapsulate、capsule、decapsulation，常见词形 encapsulation、encapsulate、encapsulated。常用搭配：packet encapsulation（数据包封装）。可以联想：en-（装入）+ capsul（胶囊，同 capsule）+ -ation → 把内部数据像药粉一样严密装进外层协议胶囊里。
+Speaker 1: /ˌrez.əˈluː.ʃən/
+Speaker 1: "resolution"
+Speaker 2: n.，域名解析（DNS）；故障解决闭环。构词拆解：re-（再次、彻底）、solut（松开、解开（拉丁语 solvere））、-ion（名词后缀）。源自拉丁语 resolvere（解开、分解清楚），引申出“解析”“解决”和“分辨率”等含义。相关词有 resolve、unresolved、solution，常见词形 resolution、resolutions、resolve。常用搭配：DNS resolution（DNS 域名解析）。可以联想：re-（彻底）+ solut（解开，同 solve）+ -ion → 既能“解开”域名拿到 IP，也能把线上故障彻底“解开”闭环。
+Speaker 1: /ˈtræf.ɪk floʊ/
+Speaker 1: "traffic flow"
+Speaker 2: n. phr.，网络流量路径；数据流向。整词与语义组合：traffic（网络流量）、flow（流动路径）。网络工程标准复合术语，描述数据包穿过各级网络设备的完整路径。相关词有 VPC Flow Logs、data flow、ingress，常见词形 traffic flow、traffic flows。常用搭配：trace the traffic flow（追踪网络流量路径）。可以联想：traffic（网络数据包车流）+ flow（流向轨迹）→ 像城市交通航拍一样看清每个包从哪来、经哪走、回哪去。
+Speaker 1: /ˌbaɪ.dəˈrek.ʃən.əl/
+Speaker 1: "bidirectional"
+Speaker 2: adj.，双向的（双工通信/双向同步）。构词拆解：bi-（二、双（拉丁语 bi-））、direction（方向）、-al（形容词后缀）。由拉丁前缀 bi-（双）+ direction（方向）+ -al 构成。相关词有 unidirectional、binary、BFD，常见词形 bidirectional、bidirectionally。常用搭配：bidirectional connectivity（双向连通性）。可以联想：bi-（双，同 bicycle/binary）+ direction（方向）+ -al → 双向车道，来去都畅通。
+Speaker 1: /ˌɔːr.kəˈstreɪ.ʃən/
+Speaker 1: "orchestration"
+Speaker 2: n.，容器编排；自动化协同调度。构词拆解：orchestr（交响乐团（源自希腊语 orkhēstra））、-ation（名词后缀，表示编排协同的过程）。源自音乐中“为管弦乐队编曲指挥”，IT 工程借指统一调度大量容器与分布式任务。相关词有 orchestrate、orchestrator、choreography，常见词形 orchestration、orchestrate、orchestrator。常用搭配：container orchestration（容器编排）。可以联想：orchestra（交响乐团）+ -tion → 像乐团指挥棒一样，让成百上千个容器按节拍调度、自愈、扩缩。
+Speaker 1: /ˈrep.lə.kə/
+Speaker 1: "replica"
+Speaker 2: n.，副本（Pod 副本 / 数据库只读副本）。构词拆解：re-（再次）、plic（折叠、复制（拉丁语 plicare））、-a（名词词尾（经意大利语））。经由意大利语 replica 源自拉丁语 replicare（复制），原指艺术品精确复制件，IT 中指 Pod 或数据库副本。相关词有 replication、replicate、ReplicaSet，常见词形 replica、replicas、ReplicaSet。常用搭配：pod replica（Pod 副本）。可以联想：re-（再）+ plic（折叠复写）+ -a → 按同一份镜像模板精确复刻出来的多胞胎节点。
+Speaker 1: /noʊd əˈfɪn.ə.t̬i/
+Speaker 1: "node affinity"
+Speaker 2: n. phr.，节点亲和性（K8s 调度约束规则）。整词与语义组合：node（集群工作节点）、affinity（亲和力、倾向性（拉丁语 affinitas 相邻关系））。affinity 源自拉丁语 affinitas（毗邻、亲近，ad- + finis 边界），Kubernetes 借指 Pod 与节点的调度匹配偏好。相关词有 anti-affinity、nodeSelector、taint，常见词形 node affinity、anti-affinity、pod anti-affinity。常用搭配：configure node affinity（配置节点亲和性）。可以联想：node（宿主机节点）+ af-（向）+ fin（边界相近）+ -ity → Pod 对带特定标签的节点产生“磁铁般的亲近吸引力”。
+Speaker 1: /ˈred.i.nəs proʊb/
+Speaker 1: "readiness probe"
+Speaker 2: n. phr.，就绪探针（K8s 流量接入健康检查）。整词与语义组合：readiness（就绪状态）、probe（探针、探测检查（拉丁语 probare 检验））。Kubernetes 核心健康检查术语，probe 源自拉丁语 probare（测试、检验）。相关词有 liveness probe、startup probe、health check，常见词形 readiness probe、readiness probes。常用搭配：fail a readiness probe（就绪探针检查失败）。可以联想：readiness（准备就绪度）+ probe（探测器）→ 就像餐厅门口问“厨房备好菜了吗？备好再放客人进来”。
+Speaker 1: /ˈlaɪv.nəs proʊb/
+Speaker 1: "liveness probe"
+Speaker 2: n. phr.，存活探针（K8s 进程僵死自愈检测）。整词与语义组合：liveness（存活状态）、probe（探针检查）。Kubernetes 官方健康检查术语，与 readiness probe、startup probe 构成完整容器探活体系。相关词有 readiness probe、startup probe、CrashLoopBackOff，常见词形 liveness probe、liveness probes。常用搭配：liveness probe failure（存活探针失败）。可以联想：liveness（是否还活着）+ probe（探针）→ 像医生测脉搏，没脉搏了立刻电击重启。
+Speaker 1: /ɪˈvɪk.ʃən/
+Speaker 1: "eviction"
+Speaker 2: n.，Pod 驱逐（节点资源告急或排空时踢出容器）。构词拆解：e-（向外（来自 ex-））、vict（征服、驱逐（拉丁语 vincere））、-ion（名词后缀）。源自拉丁语 evincere（驱逐、逐出），原为法律“驱逐租户”，Kubernetes 借指清理节点上的 Pod。相关词有 evict、PodDisruptionBudget、drain，常见词形 eviction、evictions、evict。常用搭配：pod eviction（Pod 驱逐）。可以联想：e-（向外）+ vict（征服赶走，同 victory）+ -ion → 房东（节点）空间不够了，把租客（Pod）强制清退搬走。
+Speaker 1: /dɪˈzaɪɚd steɪt/
+Speaker 1: "desired state"
+Speaker 2: n. phr.，期望状态（声明式系统与 IaC 核心概念）。整词与语义组合：desired（期望的、目标的）、state（状态）。控制论与声明式云原生系统核心术语，与 actual/observed state 构成闭环对比。相关词有 reconciliation、declarative、state drift，常见词形 desired state。常用搭配：declare the desired state（声明期望状态）。可以联想：desired（蓝图里期望达成的）+ state（系统状态）→ Git 里的 YAML/HCL 就是期望状态蓝图。
+Speaker 1: /ˌrek.ənˌsɪl.iˈeɪ.ʃən/
+Speaker 1: "reconciliation"
+Speaker 2: n.，状态调谐；对账对齐（K8s 控制循环核心）。构词拆解：re-（重新、拉回）、concil（召集、调和（拉丁语 conciliare））、-iation（名词后缀）。源自拉丁语 reconciliare（重新调和一致），在会计中指对账，在 Kubernetes 中指控制器调谐循环。相关词有 reconcile、desired state、drift，常见词形 reconciliation、reconcile、reconciles。常用搭配：reconciliation loop（状态调谐循环）。可以联想：re-（重新）+ concil（拉到一起议和）+ -iation → 不断把跑偏的现状拉回和期望蓝图握手言和。

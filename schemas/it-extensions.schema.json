@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IT Workplace English Word Extensions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "total", "items"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "total": { "const": 135 },
+    "items": {
+      "type": "array",
+      "minItems": 135,
+      "maxItems": 135,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "wordId",
+          "word",
+          "categoryId",
+          "categoryName",
+          "listId",
+          "englishDefinition",
+          "priority",
+          "scenarios",
+          "inflections",
+          "collocations",
+          "examples",
+          "similarWords",
+          "commonMistakes",
+          "mnemonic",
+          "techBackground",
+          "relatedWordIds",
+          "imagePrompt",
+          "dialogueIds",
+          "scenarioIds",
+          "interviewIds",
+          "meetingIds",
+          "studyPlanDay",
+          "studyPlanWeek"
+        ],
+        "properties": {
+          "wordId": { "type": "string", "pattern": "^v[0-9]{6}$" },
+          "word": { "type": "string", "minLength": 1 },
+          "categoryId": { "type": "string", "pattern": "^cat(0[1-9]|1[0-2])$" },
+          "categoryName": { "type": "string", "minLength": 1 },
+          "listId": { "enum": ["list01", "list02", "list03"] },
+          "englishDefinition": { "type": "string", "minLength": 8 },
+          "priority": { "enum": ["P0", "P1", "P2"] },
+          "scenarios": { "type": "array", "minItems": 2, "items": { "type": "string", "minLength": 1 } },
+          "inflections": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+          "collocations": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["en", "zh"],
+              "properties": {
+                "en": { "type": "string", "minLength": 2 },
+                "zh": { "type": "string", "minLength": 2 }
+              }
+            }
+          },
+          "examples": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["en", "zh"],
+              "properties": {
+                "en": { "type": "string", "minLength": 10 },
+                "zh": { "type": "string", "minLength": 5 },
+                "context": { "type": "string" }
+              }
+            }
+          },
+          "similarWords": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["word", "difference"],
+              "properties": {
+                "word": { "type": "string", "minLength": 1 },
+                "difference": { "type": "string", "minLength": 5 }
+              }
+            }
+          },
+          "commonMistakes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["wrong", "correct", "explanation"],
+              "properties": {
+                "wrong": { "type": "string", "minLength": 3 },
+                "correct": { "type": "string", "minLength": 3 },
+                "explanation": { "type": "string", "minLength": 5 }
+              }
+            }
+          },
+          "mnemonic": { "type": "string", "minLength": 5 },
+          "techBackground": { "type": "string", "minLength": 10 },
+          "relatedWordIds": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^v[0-9]{6}$" } },
+          "imagePrompt": { "type": "string", "minLength": 20 },
+          "dialogueIds": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+          "scenarioIds": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+          "interviewIds": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+          "meetingIds": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+          "studyPlanDay": { "type": "integer", "minimum": 1, "maximum": 28 },
+          "studyPlanWeek": { "type": "integer", "minimum": 1, "maximum": 4 }
+        }
+      }
+    }
+  }
+}

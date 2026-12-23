@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IT Meeting Training Tasks",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "total", "items"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "total": { "type": "integer", "minimum": 50 },
+    "items": {
+      "type": "array",
+      "minItems": 50,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "taskType",
+          "taskTypeZh",
+          "titleEn",
+          "titleZh",
+          "context",
+          "yourRole",
+          "partnerRole",
+          "partnerPromptEn",
+          "partnerPromptZh",
+          "referenceResponseEn",
+          "referenceResponseZh",
+          "targetWordIds",
+          "keyExpressions",
+          "checklist"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^mtg-[0-9]{3}$" },
+          "taskType": {
+            "enum": [
+              "yesterday_report",
+              "today_plan",
+              "report_blocker",
+              "clarify_requirements",
+              "polite_disagreement",
+              "technical_risk",
+              "network_incident",
+              "cross_team_coordination",
+              "change_request",
+              "meeting_summary"
+            ]
+          },
+          "taskTypeZh": { "type": "string", "minLength": 2 },
+          "titleEn": { "type": "string", "minLength": 4 },
+          "titleZh": { "type": "string", "minLength": 2 },
+          "context": { "type": "string", "minLength": 8 },
+          "yourRole": { "type": "string", "minLength": 2 },
+          "partnerRole": { "type": "string", "minLength": 2 },
+          "partnerPromptEn": { "type": "string", "minLength": 10 },
+          "partnerPromptZh": { "type": "string", "minLength": 5 },
+          "referenceResponseEn": { "type": "string", "minLength": 15 },
+          "referenceResponseZh": { "type": "string", "minLength": 8 },
+          "targetWordIds": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^v[0-9]{6}$" } },
+          "keyExpressions": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["en", "zh"],
+              "properties": { "en": { "type": "string", "minLength": 2 }, "zh": { "type": "string", "minLength": 2 } }
+            }
+          },
+          "checklist": { "type": "array", "minItems": 2, "items": { "type": "string", "minLength": 4 } }
+        }
+      }
+    }
+  }
+}

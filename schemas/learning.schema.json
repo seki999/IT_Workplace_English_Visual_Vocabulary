@@ -1,0 +1,433 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CET-4 six-mode learning content",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "listId": {
+      "type": "string",
+      "pattern": "^list[0-9]{2,}$"
+    },
+    "reviewed": {
+      "type": "boolean"
+    },
+    "pendingParts": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "const": 1 }
+    },
+    "roots": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/root"
+      }
+    },
+    "dialogues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dialogue"
+      }
+    },
+    "scenarios": {
+      "type": "array",
+      "minItems": 7,
+      "items": {
+        "$ref": "#/$defs/scenario"
+      }
+    },
+    "toeic": {
+      "type": "array",
+      "minItems": 7,
+      "items": {
+        "$ref": "#/$defs/question"
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "listId",
+    "reviewed",
+    "roots",
+    "dialogues",
+    "scenarios",
+    "toeic",
+    "notes"
+  ],
+  "$defs": {
+    "wordId": {
+      "type": "string",
+      "pattern": "^v[0-9]{6,}$"
+    },
+    "line": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "speaker": {
+          "enum": ["1", "2"]
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zh": {
+          "type": "string"
+        },
+        "wordIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/wordId"
+          },
+          "uniqueItems": true
+        },
+        "scene": {
+          "type": "string"
+        }
+      },
+      "required": ["id", "speaker", "en", "zh", "wordIds"]
+    },
+    "comprehension": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "options": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 4,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "answer": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "explanation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": ["prompt", "options", "answer", "explanation"]
+    },
+    "root": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "wordId": {
+          "$ref": "#/$defs/wordId"
+        },
+        "reviewed": {
+          "type": "boolean"
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "enum": ["prefix", "root", "suffix", "whole"]
+              },
+              "meaning": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["text", "kind", "meaning"]
+          }
+        },
+        "etymology": {
+          "type": "string"
+        },
+        "mnemonic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relatives": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "synonyms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "antonyms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https://"
+              }
+            },
+            "required": ["title", "url"]
+          }
+        }
+      },
+      "required": [
+        "wordId",
+        "reviewed",
+        "parts",
+        "etymology",
+        "mnemonic",
+        "relatives",
+        "synonyms",
+        "antonyms",
+        "sources"
+      ]
+    },
+    "dialogue": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "setting": {
+          "type": "string",
+          "minLength": 1
+        },
+        "characters": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "speaker": {
+                "enum": ["1", "2"]
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["speaker", "name", "role"]
+          }
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/line"
+          }
+        }
+      },
+      "required": ["id", "title", "setting", "characters", "lines"]
+    },
+    "scenario": {
+      "type": "object",
+      "additionalProperties": false,
+      "oneOf": [
+        { "required": ["image"], "not": { "required": ["imagePending"] } },
+        { "required": ["imagePending"], "not": { "required": ["image"] } }
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "imagePending": { "const": true },
+        "image": {
+          "type": "string",
+          "pattern": "^images/"
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/line"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "wordId": {
+                "$ref": "#/$defs/wordId"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["wordId", "text"]
+          }
+        },
+        "questions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/comprehension"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "kind",
+        "lines",
+        "notes",
+        "questions"
+      ]
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "part": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 7
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "transcript": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/line"
+          }
+        },
+        "passage": {
+          "type": "string"
+        },
+        "image": {
+          "type": "string",
+          "pattern": "^images/"
+        },
+        "options": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 4,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "answer": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "translation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "explanation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "wordIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/wordId"
+          },
+          "uniqueItems": true
+        },
+        "testedWordIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/wordId"
+          },
+          "uniqueItems": true
+        },
+        "difficulty": {
+          "enum": ["A2", "B1", "B2"]
+        },
+        "application": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "part",
+        "prompt",
+        "transcript",
+        "passage",
+        "options",
+        "answer",
+        "translation",
+        "explanation",
+        "wordIds",
+        "testedWordIds",
+        "difficulty",
+        "application",
+        "reviewed"
+      ]
+    }
+  }
+}

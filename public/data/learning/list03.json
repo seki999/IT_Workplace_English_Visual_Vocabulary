@@ -1,0 +1,5737 @@
+{
+  "schemaVersion": 1,
+  "listId": "list03",
+  "reviewed": true,
+  "pendingParts": [
+    1
+  ],
+  "roots": [
+    {
+      "wordId": "v000101",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "side",
+          "kind": "whole",
+          "meaning": "侧边、并行"
+        },
+        {
+          "text": "car",
+          "kind": "whole",
+          "meaning": "车厢（原指摩托边车）"
+        }
+      ],
+      "etymology": "借用摩托车旁挂边车（sidecar）的形象，在容器编排中专指伴随主应用容器运行的辅助容器。",
+      "mnemonic": "side（旁边）+ car（摩托车边斗）→ 像挂在摩托车旁边的边斗一样，主容器专注业务，边斗负责日志、加密和监控。",
+      "relatives": [
+        "sidecar pattern",
+        "service mesh",
+        "init container"
+      ],
+      "synonyms": [
+        "companion container",
+        "helper proxy"
+      ],
+      "antonyms": [
+        "standalone service"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000102",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "mani",
+          "kind": "root",
+          "meaning": "手（拉丁语 manus）"
+        },
+        {
+          "text": "fest",
+          "kind": "root",
+          "meaning": "触及、明显（拉丁语 manifestus）"
+        }
+      ],
+      "etymology": "源自拉丁语 manifestus（一目了然的），后在航运业指“载货清单”，容器技术直接沿用此海运隐喻。",
+      "mnemonic": "mani（手，拉丁语 manus）+ fest（抓住/清晰可见）→ 原指轮船货单清单，现在指装进集装箱（Docker/K8s）的声明清单。",
+      "relatives": [
+        "manifestation",
+        "manual",
+        "container"
+      ],
+      "synonyms": [
+        "resource spec",
+        "deployment YAML",
+        "descriptor"
+      ],
+      "antonyms": [
+        "ad-hoc CLI command"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000103",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "graceful",
+          "kind": "whole",
+          "meaning": "优雅从容的、平滑的"
+        },
+        {
+          "text": "shutdown",
+          "kind": "whole",
+          "meaning": "停机、关闭"
+        }
+      ],
+      "etymology": "软件工程与操作系统标准复合术语，对应优雅降级（graceful degradation）与优雅停机。",
+      "mnemonic": "graceful（从容优雅的）+ shutdown（关机停服）→ 餐厅打烊前先挂“停止迎客”牌，等桌上的客人都吃完结账再关灯。",
+      "relatives": [
+        "graceful degradation",
+        "SIGTERM",
+        "drain"
+      ],
+      "synonyms": [
+        "clean termination",
+        "controlled draining"
+      ],
+      "antonyms": [
+        "abrupt kill",
+        "crash",
+        "SIGKILL"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000104",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "idem",
+          "kind": "root",
+          "meaning": "相同的（拉丁语 idem）"
+        },
+        {
+          "text": "potent",
+          "kind": "root",
+          "meaning": "有力量的、产生效果的（拉丁语 potens）"
+        }
+      ],
+      "etymology": "19世纪数学家本杰明·皮尔斯造词（idem 相同 + potent 幂/效力），意为运算多次结果不变，后成为分布式系统核心词。",
+      "mnemonic": "idem（拉丁语“相同”）+ potent（力量/效果）→ 执行一次和执行十次，效果完全相同。",
+      "relatives": [
+        "idempotency",
+        "identical",
+        "potential"
+      ],
+      "synonyms": [
+        "retry-safe",
+        "repeat-invariant"
+      ],
+      "antonyms": [
+        "non-idempotent",
+        "side-effecting"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000105",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "im-",
+          "kind": "prefix",
+          "meaning": "否定、不（in- 在 m 前同化）"
+        },
+        {
+          "text": "mut",
+          "kind": "root",
+          "meaning": "变化、改变（拉丁语 mutare）"
+        },
+        {
+          "text": "-able",
+          "kind": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "etymology": "源自拉丁语 immutabilis（不可改变的），由 in-（不）+ mutare（改变）构成。",
+      "mnemonic": "im-（不）+ mut（改变，同 mutate/mutation）+ -able → 烧录封装好就绝不原地改动，想改就发新版替换。",
+      "relatives": [
+        "immutability",
+        "mutable",
+        "mutate",
+        "commute"
+      ],
+      "synonyms": [
+        "unchangeable",
+        "tamper-proof",
+        "fixed"
+      ],
+      "antonyms": [
+        "mutable",
+        "in-place patched"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000106",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "re-",
+          "kind": "prefix",
+          "meaning": "再次"
+        },
+        {
+          "text": "pro-",
+          "kind": "prefix",
+          "meaning": "向前"
+        },
+        {
+          "text": "duc",
+          "kind": "root",
+          "meaning": "引导、产生（拉丁语 ducere）"
+        },
+        {
+          "text": "-ible",
+          "kind": "suffix",
+          "meaning": "形容词后缀，表示能够"
+        }
+      ],
+      "etymology": "源自 re-（再）+ produce（产生，拉丁语 producere）+ -ible。",
+      "mnemonic": "re-（再次）+ produc（产出，同 produce）+ -ible → 不管谁在什么机器上跑，都能再次产出分毫不差的结果。",
+      "relatives": [
+        "reproduce",
+        "reproducible steps",
+        "produce",
+        "product"
+      ],
+      "synonyms": [
+        "repeatable",
+        "replicable",
+        "deterministic"
+      ],
+      "antonyms": [
+        "flaky",
+        "non-deterministic"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000107",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "re-",
+          "kind": "prefix",
+          "meaning": "向回"
+        },
+        {
+          "text": "vert",
+          "kind": "root",
+          "meaning": "转、扭转（拉丁语 vertere）"
+        }
+      ],
+      "etymology": "源自拉丁语 revertere（转回、恢复原状），由 re-（回）+ vertere（转）构成。",
+      "mnemonic": "re-（向回）+ vert（转，同 convert/invert）→ 发现线上异常立刻掉头转回上一个安全版本。",
+      "relatives": [
+        "reversion",
+        "convert",
+        "invert",
+        "divert"
+      ],
+      "synonyms": [
+        "roll back",
+        "undo",
+        "restore"
+      ],
+      "antonyms": [
+        "roll forward",
+        "commit"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000108",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "re-",
+          "kind": "prefix",
+          "meaning": "向后、倒退"
+        },
+        {
+          "text": "gress",
+          "kind": "root",
+          "meaning": "行走、迈步（拉丁语 gradi）"
+        },
+        {
+          "text": "-ion",
+          "kind": "suffix",
+          "meaning": "名词后缀"
+        },
+        {
+          "text": "testing",
+          "kind": "whole",
+          "meaning": "测试"
+        }
+      ],
+      "etymology": "regression 源自拉丁语 regredi（向后退行），软件工程中指“原有正常功能发生倒退故障”。",
+      "mnemonic": "re-（向后）+ gress（走，同 progress）→ 防止系统改完新功能反而“往回倒退”的防护网测试。",
+      "relatives": [
+        "regress",
+        "progress",
+        "ingress",
+        "egress"
+      ],
+      "synonyms": [
+        "non-regression verification"
+      ],
+      "antonyms": [
+        "untested release"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000109",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "test",
+          "kind": "whole",
+          "meaning": "测试"
+        },
+        {
+          "text": "fixture",
+          "kind": "whole",
+          "meaning": "固定装置、基准夹具（源自拉丁语 figere 固定）"
+        }
+      ],
+      "etymology": "借用制造业“检验夹具（holding fixture）”的概念，指保证软件测试可重复运行的固定初始状态。",
+      "mnemonic": "test（测试）+ fixture（固定夹具）→ 像工厂质检台上的精密夹具一样，把测试输入和环境牢牢固定住。",
+      "relatives": [
+        "fix",
+        "mock",
+        "stub",
+        "harness"
+      ],
+      "synonyms": [
+        "test baseline",
+        "test setup",
+        "seed dataset"
+      ],
+      "antonyms": [
+        "live production data"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000110",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "re-",
+          "kind": "prefix",
+          "meaning": "再次"
+        },
+        {
+          "text": "produce",
+          "kind": "root",
+          "meaning": "产生、制造"
+        }
+      ],
+      "etymology": "由 re-（再次）+ produce（产生，来自拉丁语 producere）构成。",
+      "mnemonic": "re-（再次）+ produce（产生出来）→ 把线上冒出来的 bug 在测试环境再精确“生”出来一次。",
+      "relatives": [
+        "reproducible",
+        "reproducible steps",
+        "reproduction"
+      ],
+      "synonyms": [
+        "recreate",
+        "replicate",
+        "trigger again"
+      ],
+      "antonyms": [
+        "cannot reproduce"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000111",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "dis-",
+          "kind": "prefix",
+          "meaning": "分开、不一致"
+        },
+        {
+          "text": "crep",
+          "kind": "root",
+          "meaning": "作响、发声（拉丁语 crepare）"
+        },
+        {
+          "text": "-ancy",
+          "kind": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "etymology": "源自拉丁语 discrepare（发声不合拍、意见或数据不一致）。",
+      "mnemonic": "dis-（分开不合拍）+ crep（发出响声）+ -ancy → 两个本该齐奏的乐器发出不和谐的杂音，即对不上的差异。",
+      "relatives": [
+        "discrepant",
+        "reconcile",
+        "mismatch"
+      ],
+      "synonyms": [
+        "inconsistency",
+        "mismatch",
+        "variance"
+      ],
+      "antonyms": [
+        "consistency",
+        "parity",
+        "exact match"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000112",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "sever",
+          "kind": "root",
+          "meaning": "严峻的、严重的（拉丁语 severus）"
+        },
+        {
+          "text": "-ity",
+          "kind": "suffix",
+          "meaning": "名词后缀，表示程度"
+        }
+      ],
+      "etymology": "源自拉丁语 severitas（严峻程度），来自 severus（严厉、严重）。",
+      "mnemonic": "sever（严厉严峻，同 severe）+ -ity → 决定半夜要不要叫醒全员拉起作战室的定级标尺。",
+      "relatives": [
+        "severe",
+        "severely",
+        "SEV-1"
+      ],
+      "synonyms": [
+        "criticality",
+        "impact level"
+      ],
+      "antonyms": [
+        "triviality",
+        "low impact"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000113",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "reproducible",
+          "kind": "whole",
+          "meaning": "可复现的"
+        },
+        {
+          "text": "steps",
+          "kind": "whole",
+          "meaning": "操作步骤"
+        }
+      ],
+      "etymology": "软件测试与缺陷管理标准复合短语，日常口语常简称 repro steps。",
+      "mnemonic": "reproducible（可稳定重现的）+ steps（1-2-3 清晰步骤）→ 让接手排查的同事照着点就能立刻复现。",
+      "relatives": [
+        "reproduce",
+        "repro",
+        "bug report"
+      ],
+      "synonyms": [
+        "steps to reproduce",
+        "repro steps"
+      ],
+      "antonyms": [
+        "vague bug report"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000114",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "sym-",
+          "kind": "prefix",
+          "meaning": "共同、伴随（希腊语 syn-）"
+        },
+        {
+          "text": "ptom",
+          "kind": "root",
+          "meaning": "发生、落下（希腊语 piptein）"
+        }
+      ],
+      "etymology": "源自希腊语 symptōma（伴随发生的现象、病征），由 syn-（共同）+ piptein（发生）构成。",
+      "mnemonic": "sym-（一起）+ ptom（落下发生）→ 借用医学“症状”，线上报错和告警就是系统发烧流鼻涕的症状。",
+      "relatives": [
+        "symptomatic",
+        "root cause",
+        "triage"
+      ],
+      "synonyms": [
+        "manifestation",
+        "indicator",
+        "warning sign"
+      ],
+      "antonyms": [
+        "root cause",
+        "underlying cause"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000115",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "inter-",
+          "kind": "prefix",
+          "meaning": "在……之间、间隔"
+        },
+        {
+          "text": "mitt",
+          "kind": "root",
+          "meaning": "发送、暂停放出（拉丁语 mittere）"
+        },
+        {
+          "text": "-ent",
+          "kind": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "etymology": "源自拉丁语 intermittere（中断片刻、间歇发生），由 inter-（间隔）+ mittere（释放）构成。",
+      "mnemonic": "inter-（间隔）+ mitt（放出，同 transmit）+ -ent → 隔一会儿冒出来一次，断断续续。",
+      "relatives": [
+        "intermittently",
+        "transmit",
+        "emit",
+        "commit"
+      ],
+      "synonyms": [
+        "sporadic",
+        "periodic",
+        "flaky"
+      ],
+      "antonyms": [
+        "continuous",
+        "persistent",
+        "constant"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000116",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "an-",
+          "kind": "prefix",
+          "meaning": "不、非（希腊语否定前缀）"
+        },
+        {
+          "text": "omal",
+          "kind": "root",
+          "meaning": "均匀的、平齐的（希腊语 homalos）"
+        },
+        {
+          "text": "-y",
+          "kind": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "etymology": "源自希腊语 anōmalia（不均匀、偏离常规），由 an-（不）+ homalos（平坦一致）构成。",
+      "mnemonic": "an-（不）+ omal（平坦均匀，希腊语 homalos）+ -y → 原本平缓的监控基线突然冒出不正常的尖峰。",
+      "relatives": [
+        "anomalous",
+        "anomaly detection",
+        "baseline"
+      ],
+      "synonyms": [
+        "deviation",
+        "irregularity",
+        "outlier"
+      ],
+      "antonyms": [
+        "baseline",
+        "normality"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000117",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "threshold",
+          "kind": "whole",
+          "meaning": "门槛、临界值（源自古英语 þrescold）"
+        }
+      ],
+      "etymology": "源自古英语 þrescold（门口的门槛），现代科学与工程中借指触发状态变化或告警的临界数值。",
+      "mnemonic": "原意是“门槛（thresh + hold）”→ 跨过这道门槛线，监控告警或自动扩容就会立刻触发。",
+      "relatives": [
+        "alert threshold",
+        "breach",
+        "baseline"
+      ],
+      "synonyms": [
+        "cutoff",
+        "trigger level",
+        "boundary"
+      ],
+      "antonyms": [
+        "unbounded range"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000118",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "metr",
+          "kind": "root",
+          "meaning": "测量、计量（希腊语 metron）"
+        },
+        {
+          "text": "-ic",
+          "kind": "suffix",
+          "meaning": "名词/形容词后缀"
+        }
+      ],
+      "etymology": "源自希腊语 metron（尺度、测量），现代工程与数据分析中指量化指标。",
+      "mnemonic": "metr（测量，同 meter/telemetry）+ -ic → 可观测性仪表盘上跳动的数字标尺。",
+      "relatives": [
+        "telemetry",
+        "parameter",
+        "meter",
+        "symmetry"
+      ],
+      "synonyms": [
+        "measurement",
+        "indicator",
+        "telemetry data"
+      ],
+      "antonyms": [
+        "guesswork",
+        "anecdote"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000119",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "trace",
+          "kind": "root",
+          "meaning": "足迹、拉出轨迹（源自拉丁语 trahere 拉、拖）"
+        }
+      ],
+      "etymology": "经由古法语 tracier（循迹追寻）源自拉丁语 tractus（轨迹、拉动）。",
+      "mnemonic": "trace（顺着足迹一路追踪）→ 给每个请求挂上 Trace ID，跨十个微服务也能秒查慢在哪一跳。",
+      "relatives": [
+        "tracing",
+        "stack trace",
+        "traceroute",
+        "track"
+      ],
+      "synonyms": [
+        "call chain",
+        "track down",
+        "follow"
+      ],
+      "antonyms": [
+        "blind spot"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000120",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "cor-",
+          "kind": "prefix",
+          "meaning": "共同、互相（com- 同化形式）"
+        },
+        {
+          "text": "relate",
+          "kind": "root",
+          "meaning": "关联、联系"
+        }
+      ],
+      "etymology": "由前缀 cor-（相互）+ relate（关联，拉丁语 referre）构成。",
+      "mnemonic": "cor-（共同，com- 在 r 前同化）+ relate（关联）→ 把分散在 AWS、OCI 和 K8s 里的线索拼成同一张时间线真相图。",
+      "relatives": [
+        "correlation",
+        "relate",
+        "relative",
+        "relationship"
+      ],
+      "synonyms": [
+        "cross-reference",
+        "connect",
+        "map together"
+      ],
+      "antonyms": [
+        "isolate",
+        "view in silos"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000121",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "re-",
+          "kind": "prefix",
+          "meaning": "再次、恢复"
+        },
+        {
+          "text": "med",
+          "kind": "root",
+          "meaning": "医治、疗愈（拉丁语 mederi，同 medicine）"
+        },
+        {
+          "text": "-iate",
+          "kind": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "etymology": "源自拉丁语 remedium（药方、补救措施），词根来自 mederi（治疗）。",
+      "mnemonic": "remed（药方、补救，同 remedy）+ -iate → 对症下药把安全漏洞或线上故障彻底治愈。",
+      "relatives": [
+        "remediation",
+        "remedy",
+        "medicine",
+        "medical"
+      ],
+      "synonyms": [
+        "rectify",
+        "resolve",
+        "heal",
+        "patch"
+      ],
+      "antonyms": [
+        "leave exposed",
+        "neglect"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000122",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "escal",
+          "kind": "root",
+          "meaning": "阶梯、攀升（来自拉丁语 scala 梯子）"
+        },
+        {
+          "text": "-ate",
+          "kind": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "etymology": "由 escalator（自动扶梯，词根源自拉丁语 scala 梯子）逆向派生出的动词，意为逐级升级。",
+      "mnemonic": "escal（扶梯，同 escalator）+ -ate → 问题解决不了时，乘自动扶梯迅速送往更高层级专家或管理层处理。",
+      "relatives": [
+        "escalation",
+        "escalator",
+        "scale"
+      ],
+      "synonyms": [
+        "elevate",
+        "raise to higher tier"
+      ],
+      "antonyms": [
+        "de-escalate",
+        "resolve at L1"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000123",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "post-",
+          "kind": "prefix",
+          "meaning": "在……之后（拉丁语 post）"
+        },
+        {
+          "text": "mortem",
+          "kind": "root",
+          "meaning": "死亡、终止（拉丁语 mors / mortis）"
+        }
+      ],
+      "etymology": "源自拉丁语 post mortem（死后检查），软件工程与 SRE 借指事故发生后的深度复盘分析。",
+      "mnemonic": "post-（在……之后）+ mort（死亡，拉丁语 mors）→ 原意“尸检”，IT 借指对挂掉的生产故障做科学解剖复盘。",
+      "relatives": [
+        "post-mortem",
+        "mortal",
+        "immortal",
+        "retrospective"
+      ],
+      "synonyms": [
+        "incident review",
+        "after-action report",
+        "COE"
+      ],
+      "antonyms": [
+        "premortem"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000124",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "prevent",
+          "kind": "whole",
+          "meaning": "预防、阻止（pre- + venire 先行拦住）"
+        },
+        {
+          "text": "recurrence",
+          "kind": "whole",
+          "meaning": "再次发生（re- + currere 再次出现）"
+        }
+      ],
+      "etymology": "recurrence 源自拉丁语 recurrere（跑回、重现），与 prevent 组成工程复盘标准动宾搭配。",
+      "mnemonic": "prevent（阻挡防止）+ re-（再次）+ cur（跑回来，同 occur/current）+ -ence → 装上护栏，不让同一个坑再跑回来。",
+      "relatives": [
+        "recur",
+        "occur",
+        "preventive",
+        "guardrail"
+      ],
+      "synonyms": [
+        "stop from recurring",
+        "eliminate repeat incidents"
+      ],
+      "antonyms": [
+        "repeat failure",
+        "recurring outage"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000125",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "resource",
+          "kind": "whole",
+          "meaning": "资源（人力、算力、预算）"
+        },
+        {
+          "text": "constraint",
+          "kind": "whole",
+          "meaning": "约束、限制"
+        }
+      ],
+      "etymology": "项目管理与云计算复合术语，指项目或系统运行面临的资源上限。",
+      "mnemonic": "resource（人力/算力/预算）+ constraint（硬框约束）→ 巧妇难为无米之炊时，如何做优先级取舍。",
+      "relatives": [
+        "resource allocation",
+        "constraint",
+        "quota"
+      ],
+      "synonyms": [
+        "capacity limitation",
+        "staffing shortage"
+      ],
+      "antonyms": [
+        "abundant capacity"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000126",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "con-",
+          "kind": "prefix",
+          "meaning": "共同、伴随"
+        },
+        {
+          "text": "ting",
+          "kind": "root",
+          "meaning": "触及、偶发（拉丁语 tangere）"
+        },
+        {
+          "text": "-ency",
+          "kind": "suffix",
+          "meaning": "名词后缀，表示可能发生的意外"
+        },
+        {
+          "text": "plan",
+          "kind": "whole",
+          "meaning": "预案、计划"
+        }
+      ],
+      "etymology": "contingency 源自拉丁语 contingere（触及、偶然发生），与 plan 组成标准风险管理短语。",
+      "mnemonic": "con-（共同）+ ting（触碰发生，同 contact）+ -ency + plan → 万一“突发状况碰上了”，马上掏出的 Plan B。",
+      "relatives": [
+        "contingent",
+        "contact",
+        "tangible",
+        "Plan B"
+      ],
+      "synonyms": [
+        "fallback plan",
+        "Plan B",
+        "backup strategy"
+      ],
+      "antonyms": [
+        "single-path bet"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000127",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "technical",
+          "kind": "whole",
+          "meaning": "技术层面的"
+        },
+        {
+          "text": "debt",
+          "kind": "whole",
+          "meaning": "债务、欠账（拉丁语 debitum，b 不发音）"
+        }
+      ],
+      "etymology": "软件工程经典金融隐喻，借用借债付息形象说明短期工程妥协带来的长期复利维护成本。",
+      "mnemonic": "technical（技术上的）+ debt（欠债，b 不发音）→ 借了今天赶工期的快钱，将来要连本带利还维护时间。",
+      "relatives": [
+        "debt",
+        "refactor",
+        "maintainability"
+      ],
+      "synonyms": [
+        "tech debt",
+        "code debt",
+        "design debt"
+      ],
+      "antonyms": [
+        "clean architecture"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000128",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "back",
+          "kind": "whole",
+          "meaning": "后备、积存"
+        },
+        {
+          "text": "log",
+          "kind": "whole",
+          "meaning": "大木柴（原指壁炉后部备用大木）"
+        }
+      ],
+      "etymology": "17世纪原指壁炉深处留作火种储备的大木柴，19世纪引申为积压待办订单，敏捷开发沿用为需求待办池。",
+      "mnemonic": "back（背后储备）+ log（备用的原木，非日志）→ 排好优先级、随时等下个 Sprint 拉进来做的需求池。",
+      "relatives": [
+        "product backlog",
+        "sprint backlog",
+        "refinement"
+      ],
+      "synonyms": [
+        "work queue",
+        "task reserve",
+        "pending stories"
+      ],
+      "antonyms": [
+        "completed archive"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000129",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "bottleneck",
+          "kind": "whole",
+          "meaning": "瓶颈环节"
+        },
+        {
+          "text": "analysis",
+          "kind": "whole",
+          "meaning": "分析剖析（希腊语 ana- + lyein 拆解）"
+        }
+      ],
+      "etymology": "工程优化与项目管理复合术语，结合瓶颈隐喻与希腊语来源的 analysis（分解剖析）。",
+      "mnemonic": "bottleneck（瓶颈）+ analysis（系统剖析）→ 用数据而非拍脑袋，精准揪出拖慢全局的那一环。",
+      "relatives": [
+        "bottleneck",
+        "analyze",
+        "profiling"
+      ],
+      "synonyms": [
+        "constraint analysis",
+        "throughput diagnostics"
+      ],
+      "antonyms": [
+        "guesswork tuning"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000130",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "scope",
+          "kind": "whole",
+          "meaning": "项目范围（希腊语 skopos 目标视野）"
+        },
+        {
+          "text": "creep",
+          "kind": "whole",
+          "meaning": "悄然蔓延、缓慢爬行"
+        }
+      ],
+      "etymology": "项目管理经典术语，形象比喻未受控的新需求像蔓草一样悄然突破既定项目边界。",
+      "mnemonic": "scope（项目范围边界）+ creep（像藤蔓一样悄悄爬行蔓延）→ 需求不知不觉爬出围栏，把工期拖垮。",
+      "relatives": [
+        "scope",
+        "out of scope",
+        "change request"
+      ],
+      "synonyms": [
+        "requirement creep",
+        "uncontrolled expansion"
+      ],
+      "antonyms": [
+        "strict scope control"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000131",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "sign",
+          "kind": "whole",
+          "meaning": "签署、确认"
+        },
+        {
+          "text": "off",
+          "kind": "whole",
+          "meaning": "核结、放行"
+        }
+      ],
+      "etymology": "由动词短语 sign off（签字结案/批准）名词化而来的职场与工程管理高频词。",
+      "mnemonic": "sign（签字落款）+ off（核准放行）→ 评审单签下大名，正式放行进入下一阶段。",
+      "relatives": [
+        "sign off",
+        "approval",
+        "gatekeeper"
+      ],
+      "synonyms": [
+        "formal approval",
+        "authorization",
+        "green light"
+      ],
+      "antonyms": [
+        "rejection",
+        "hold"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000132",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "com-",
+          "kind": "prefix",
+          "meaning": "完全、彻底"
+        },
+        {
+          "text": "pli",
+          "kind": "root",
+          "meaning": "填满、履行（拉丁语 complere）"
+        },
+        {
+          "text": "-ance",
+          "kind": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "etymology": "源自拉丁语 complere（履行、达成），经由动词 comply（遵守）派生出 compliance。",
+      "mnemonic": "com-（完全）+ pli（填满达到，同 complete）+ -ance → 把法规和审计条文的要求逐项完全达标。",
+      "relatives": [
+        "comply",
+        "compliant",
+        "non-compliant",
+        "complete"
+      ],
+      "synonyms": [
+        "conformance",
+        "adherence",
+        "regulatory alignment"
+      ],
+      "antonyms": [
+        "non-compliance",
+        "violation"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000133",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "govern",
+          "kind": "root",
+          "meaning": "掌舵、引导治理（拉丁语 gubernare / 希腊语 kybernan）"
+        },
+        {
+          "text": "-ance",
+          "kind": "suffix",
+          "meaning": "名词后缀，表示制度与体系"
+        }
+      ],
+      "etymology": "经由古法语 gouvernance 源自拉丁语 gubernare（掌舵、管理），溯源至希腊语 kybernan（舵手，与 Kubernetes 同源）。",
+      "mnemonic": "govern（掌舵引导，源自希腊语 kybernan，和 Kubernetes 同源！）+ -ance → 为多云体系掌舵定规矩。",
+      "relatives": [
+        "govern",
+        "cybernetics",
+        "Kubernetes"
+      ],
+      "synonyms": [
+        "oversight",
+        "policy framework",
+        "stewardship"
+      ],
+      "antonyms": [
+        "shadow IT",
+        "ungoverned sprawl"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000134",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "hand",
+          "kind": "whole",
+          "meaning": "手、递交"
+        },
+        {
+          "text": "over",
+          "kind": "whole",
+          "meaning": "移交给另一方"
+        }
+      ],
+      "etymology": "由动词短语 hand over（移交）名词化而来，广泛用于项目交付与值班交接。",
+      "mnemonic": "hand（手）+ over（递给下一棒）→ 像接力赛稳稳交接棒，不把问题和暗坑掉在地上。",
+      "relatives": [
+        "hand over",
+        "handoff",
+        "knowledge transfer"
+      ],
+      "synonyms": [
+        "handoff",
+        "transition",
+        "knowledge transfer"
+      ],
+      "antonyms": [
+        "abrupt departure",
+        "knowledge silo"
+      ],
+      "sources": []
+    },
+    {
+      "wordId": "v000135",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "lessons",
+          "kind": "whole",
+          "meaning": "教训、经验"
+        },
+        {
+          "text": "learned",
+          "kind": "whole",
+          "meaning": "汲取到的（后置定语）"
+        }
+      ],
+      "etymology": "项目管理与工程复盘固定短语，采用英语后置分词结构（lessons [that were] learned）。",
+      "mnemonic": "lessons（功课/教训）+ learned（切身学到的）→ 踩过的坑不要白踩，沉淀成团队下一次走得更稳的资产。",
+      "relatives": [
+        "retrospective",
+        "postmortem",
+        "takeaway"
+      ],
+      "synonyms": [
+        "key takeaways",
+        "retrospective insights",
+        "best practices"
+      ],
+      "antonyms": [
+        "repeated mistakes"
+      ],
+      "sources": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ep07",
+      "title": "Episode 07: Kubernetes 容器运行异常 — Troubleshooting OKE & EKS Pods",
+      "setting": "Staging stress test where PulseWatch Kubernetes pods experience CrashLoopBackOff, Pending, and Evicted states.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Marcus Chen",
+          "role": "Senior SRE / DevOps Engineer"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep07-l01",
+          "speaker": "1",
+          "en": "Kenji, good thing we ran a soak test before go-live—our PulseWatch Kubernetes deployment in staging is acting up badly.",
+          "zh": "健二，幸好上线前跑了烤机测试——预发环境的 PulseWatch Kubernetes 部署闹出大状况了。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l02",
+          "speaker": "2",
+          "en": "Walk me through the observed symptoms first. What does `kubectl get pods` show?",
+          "zh": "先带我过一遍观察到的表象。`kubectl get pods` 显示什么？",
+          "wordIds": [
+            "v000025",
+            "v000114"
+          ]
+        },
+        {
+          "id": "ep07-l03",
+          "speaker": "1",
+          "en": "We have three different failures at once: two Java alert-processor pods are in CrashLoopBackOff, one Go collector pod is stuck Pending, and another pod shows Evicted!",
+          "zh": "我们同时撞上了三种不同故障：两个 Java 告警处理 Pod 处于 CrashLoopBackOff，一个 Go 采集 Pod 卡在 Pending，还有一个 Pod 显示 Evicted！",
+          "wordIds": [
+            "v000098"
+          ]
+        },
+        {
+          "id": "ep07-l04",
+          "speaker": "2",
+          "en": "Let us tackle them methodically instead of guessing. Start with the Pending Go pod—run `kubectl describe pod`.",
+          "zh": "别瞎猜，我们逐个系统排查。先看 Pending 的 Go Pod——执行 `kubectl describe pod`。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l05",
+          "speaker": "1",
+          "en": "Look at the scheduler event: `0/6 nodes are available: 6 node(s) didn't match Pod's node affinity`.",
+          "zh": "看调度器事件：`0/6 nodes are available: 6 node(s) didn't match Pod's node affinity`。",
+          "wordIds": [
+            "v000095"
+          ]
+        },
+        {
+          "id": "ep07-l06",
+          "speaker": "2",
+          "en": "Aha! Check the Deployment manifest. I bet there is a label mismatch in our node affinity selector.",
+          "zh": "啊哈！查一下 Deployment 清单文件。我敢打赌节点亲和性选择器里的标签写错了。",
+          "wordIds": [
+            "v000095",
+            "v000102"
+          ]
+        },
+        {
+          "id": "ep07-l07",
+          "speaker": "1",
+          "en": "Found it! The manifest asks for `workload-tier: telemetry-highmem`, while Terraform labeled the OKE nodes `workload-tier: highmem`.",
+          "zh": "找到了！清单里要求 `workload-tier: telemetry-highmem`，而 Terraform 给 OKE 节点打的标签是 `workload-tier: highmem`。",
+          "wordIds": [
+            "v000074",
+            "v000102"
+          ]
+        },
+        {
+          "id": "ep07-l08",
+          "speaker": "2",
+          "en": "Clean fix—align the label in Git so the Kubernetes reconciliation loop schedules the pod cleanly.",
+          "zh": "干净的修复——在 Git 里把标签对齐，让 Kubernetes 调谐循环自动把 Pod 调度起来。",
+          "wordIds": [
+            "v000031",
+            "v000100"
+          ]
+        },
+        {
+          "id": "ep07-l09",
+          "speaker": "1",
+          "en": "Now onto the second issue: why did `syslog-collector-7f9b` get hit with eviction?",
+          "zh": "接着看第二个问题：为什么 `syslog-collector-7f9b` 遭遇了驱逐？",
+          "wordIds": [
+            "v000098"
+          ]
+        },
+        {
+          "id": "ep07-l10",
+          "speaker": "2",
+          "en": "Check the node conditions and kubelet events. Eviction almost always points to memory pressure or ephemeral disk pressure.",
+          "zh": "查节点状态和 kubelet 事件。Pod 驱逐几乎总是指向内存压力或临时磁盘压力。",
+          "wordIds": [
+            "v000098"
+          ]
+        },
+        {
+          "id": "ep07-l11",
+          "speaker": "1",
+          "en": "Bingo! `The node had condition: [DiskPressure]`. Wait—why did our container fill up 20 GB of local ephemeral storage?",
+          "zh": "中了！`The node had condition: [DiskPressure]`。等等——我们的容器怎么写满了 20 GB 本地临时存储？",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l12",
+          "speaker": "2",
+          "en": "Look at the Fluent Bit sidecar container config—is debug verbosity turned on, writing uncompressed Syslog dumps to `/tmp`?",
+          "zh": "看 Fluent Bit 边车容器的配置——是不是开了 debug 日志级别，把未压缩的 Syslog 报文全写进 `/tmp` 了？",
+          "wordIds": [
+            "v000101"
+          ]
+        },
+        {
+          "id": "ep07-l13",
+          "speaker": "1",
+          "en": "Yes! Someone left `Log_Level debug` in the staging sidecar manifest, filling the node disk in forty minutes.",
+          "zh": "是的！有人在预发边车清单里留着 `Log_Level debug`，四十分钟就把节点磁盘撑爆了。",
+          "wordIds": [
+            "v000013",
+            "v000101",
+            "v000102"
+          ]
+        },
+        {
+          "id": "ep07-l14",
+          "speaker": "2",
+          "en": "Setting `Log_Level info` and adding explicit ephemeral-storage limits will prevent future disk-pressure evictions.",
+          "zh": "把级别改成 `info` 并加上明确的临时存储上限，就能杜绝未来的磁盘压力驱逐。",
+          "wordIds": [
+            "v000053",
+            "v000098"
+          ]
+        },
+        {
+          "id": "ep07-l15",
+          "speaker": "1",
+          "en": "Okay, now the trickiest one: why are the Spring Boot replicas cycling in CrashLoopBackOff under load?",
+          "zh": "好，现在看最棘手的：为什么 Spring Boot 副本在加压后反复 CrashLoopBackOff？",
+          "wordIds": [
+            "v000094"
+          ]
+        },
+        {
+          "id": "ep07-l16",
+          "speaker": "2",
+          "en": "Let us inspect `kubectl logs --previous` and the probe events. Is it OOMKilled or a failing liveness probe?",
+          "zh": "看 `kubectl logs --previous` 和探针事件。是被 OOM 杀掉了，还是存活探针失败？",
+          "wordIds": [
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l17",
+          "speaker": "1",
+          "en": "Exit code 143, not 137—so kubelet sent SIGTERM! Look at the event: `Liveness probe failed: HTTP probe failed with statuscode: 503`.",
+          "zh": "退出码是 143 而不是 137——说明是 kubelet 发了 SIGTERM！看事件：`Liveness probe failed: HTTP probe failed with statuscode: 503`。",
+          "wordIds": [
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l18",
+          "speaker": "2",
+          "en": "Hold everything! Why is our liveness probe returning 503 under load? Check what endpoint it hits!",
+          "zh": "全员暂停！为什么存活探针在加压时返回 503？快查它打的是哪个接口！",
+          "wordIds": [
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l19",
+          "speaker": "1",
+          "en": "Oh no... both the readiness probe and the liveness probe are pointing at `/actuator/health`, which checks the downstream DynamoDB connection!",
+          "zh": "糟了……就绪探针和存活探针全都指向 `/actuator/health`，而这个端点会检查下游 DynamoDB 连接！",
+          "wordIds": [
+            "v000096",
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l20",
+          "speaker": "2",
+          "en": "Classic Kubernetes anti-pattern! When DynamoDB throttled briefly, the liveness probe killed healthy Spring Boot containers, triggering a cascading restart storm.",
+          "zh": "经典的 Kubernetes 反模式！当 DynamoDB 短暂限流时，存活探针把健康的 Spring Boot 容器全杀掉了，引发级联重启风暴。",
+          "wordIds": [
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l21",
+          "speaker": "1",
+          "en": "So the readiness probe should guard traffic using `/actuator/health/readiness`, while the liveness probe should only check internal JVM liveness?",
+          "zh": "也就是说，就绪探针应该用 `/actuator/health/readiness` 守住流量，而存活探针只检查 JVM 内部是否存活？",
+          "wordIds": [
+            "v000096",
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l22",
+          "speaker": "2",
+          "en": "Exactly! Also give Spring Boot a dedicated `startupProbe` and raise `initialDelaySeconds` so slow JVM warmups never get killed prematurely.",
+          "zh": "完全正确！再给 Spring Boot 配上专属 `startupProbe` 并调大启动宽限，避免 JVM 预热慢被误杀。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l23",
+          "speaker": "1",
+          "en": "Wait—we also saw intermittent 502 errors during rolling updates just before the crash. Why did active connections drop?",
+          "zh": "等等——崩溃前滚动更新时我们还看到偶发 502 错误。为什么活跃连接断了？",
+          "wordIds": [
+            "v000115"
+          ]
+        },
+        {
+          "id": "ep07-l24",
+          "speaker": "2",
+          "en": "Check our graceful shutdown setup. When Kubernetes sends SIGTERM, kube-proxy takes a few seconds to remove the pod IP from Service endpoints.",
+          "zh": "查一下我们的优雅停机配置。Kubernetes 发出 SIGTERM 时，kube-proxy 需要几秒才能把 Pod IP 从 Service 端点里摘干净。",
+          "wordIds": [
+            "v000103"
+          ]
+        },
+        {
+          "id": "ep07-l25",
+          "speaker": "1",
+          "en": "And our Spring Boot container exited immediately without a `preStop` sleep hook, dropping in-flight requests!",
+          "zh": "而我们的 Spring Boot 容器没有 `preStop` 延迟钩子，立刻退出把在途请求全断掉了！",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l26",
+          "speaker": "2",
+          "en": "Add a ten-second `preStop` hook, enable `server.shutdown=graceful` in Spring Boot, and set `terminationGracePeriodSeconds` to 45.",
+          "zh": "加上十秒的 `preStop` 钩子，在 Spring Boot 开启 `server.shutdown=graceful`，并把 `terminationGracePeriodSeconds` 设为 45。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l27",
+          "speaker": "1",
+          "en": "Let us also add a PodDisruptionBudget so at least two replicas remain available during cluster orchestration upgrades.",
+          "zh": "我们也加上 PodDisruptionBudget，保证集群编排升级期间至少有两个副本在线。",
+          "wordIds": [
+            "v000093",
+            "v000094"
+          ]
+        },
+        {
+          "id": "ep07-l28",
+          "speaker": "2",
+          "en": "Agreed. Push those four manifest fixes via PR so ArgoCD reconciles the staging cluster back to our clean desired state.",
+          "zh": "同意。把这四处清单修复通过 PR 推上去，让 ArgoCD 把预发集群调谐回干净的期望状态。",
+          "wordIds": [
+            "v000099",
+            "v000100",
+            "v000102"
+          ]
+        },
+        {
+          "id": "ep07-l29",
+          "speaker": "1",
+          "en": "PR merged and ArgoCD synced! Watch `kubectl get pods`—all three Go replicas and three Spring Boot replicas just turned Running and Ready!",
+          "zh": "PR 合并且 ArgoCD 同步完了！看 `kubectl get pods`——三个 Go 副本和三个 Spring Boot 副本全变成 Running 且 Ready 了！",
+          "wordIds": [
+            "v000094"
+          ]
+        },
+        {
+          "id": "ep07-l30",
+          "speaker": "2",
+          "en": "Now let us trigger a rolling deployment right in the middle of a live load test to verify zero 502s.",
+          "zh": "现在我们在实时压测中途触发一次滚动发布，验证零 502 报错。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l31",
+          "speaker": "1",
+          "en": "Load generator pushing 15,000 requests per second... rolling update in progress... zero 5xx errors! Graceful shutdown worked like magic.",
+          "zh": "压测机正推送每秒 15,000 请求……滚动升级进行中……零 5xx 报错！优雅停机像魔法一样丝滑。",
+          "wordIds": [
+            "v000103"
+          ]
+        },
+        {
+          "id": "ep07-l32",
+          "speaker": "2",
+          "en": "Let us also test killing one pod manually to verify Kubernetes orchestration self-healing and HPA scaling.",
+          "zh": "我们也手动删掉一个 Pod，验证 Kubernetes 编排自愈和 HPA 自动扩缩。",
+          "wordIds": [
+            "v000059",
+            "v000093"
+          ]
+        },
+        {
+          "id": "ep07-l33",
+          "speaker": "1",
+          "en": "Deleted `alert-processor-2`—within four seconds the controller spawned a fresh replica and the readiness probe held traffic until JVM warmup completed.",
+          "zh": "删掉了 `alert-processor-2`——四秒内控制器拉起了全新副本，且就绪探针一直等到 JVM 预热完成才放进流量。",
+          "wordIds": [
+            "v000094",
+            "v000096"
+          ]
+        },
+        {
+          "id": "ep07-l34",
+          "speaker": "2",
+          "en": "Check the sidecar disk usage too—is Fluent Bit staying flat?",
+          "zh": "再看下边车磁盘占用——Fluent Bit 保持平稳吗？",
+          "wordIds": [
+            "v000101"
+          ]
+        },
+        {
+          "id": "ep07-l35",
+          "speaker": "1",
+          "en": "Flat at 18 MB with smooth Syslog forwarding to CloudWatch and S3.",
+          "zh": "稳在 18 MB，Syslog 平滑转发至 CloudWatch 和 S3。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l36",
+          "speaker": "2",
+          "en": "Let us add a CI manifest linter rule that rejects any Deployment missing separate readiness and liveness probes.",
+          "zh": "我们在 CI 清单静态检查里加一条规则：凡是缺少独立就绪和存活探针的 Deployment 一律拦截。",
+          "wordIds": [
+            "v000097",
+            "v000102"
+          ]
+        },
+        {
+          "id": "ep07-l37",
+          "speaker": "1",
+          "en": "Smart! Turning staging bugs into automated CI rules is the best way to prevent recurrence.",
+          "zh": "聪明！把预发踩过的坑变成自动化 CI 规则，是防止复发的最好方式。",
+          "wordIds": [
+            "v000124"
+          ]
+        },
+        {
+          "id": "ep07-l38",
+          "speaker": "2",
+          "en": "Agreed. Let us attach the reproducible steps and verification metrics to our QA ticket so QA can reproduce the fix check and run full regression testing.",
+          "zh": "同意。我们把可复现步骤和验证指标附到 QA 工单上，方便 QA 复现核验并跑全量回归测试。",
+          "wordIds": [
+            "v000106",
+            "v000108",
+            "v000110",
+            "v000113",
+            "v000118"
+          ]
+        },
+        {
+          "id": "ep07-l39",
+          "speaker": "1",
+          "en": "Will do. Honestly, running this stress test before launch just saved us from a huge production headache.",
+          "zh": "马上办。说真的，上线前跑这场压测帮我们躲过了一场生产大灾难。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l40",
+          "speaker": "2",
+          "en": "That is why senior engineers love breaking things safely in staging first!",
+          "zh": "这就是资深工程师总爱先在预发安全“搞破坏”的原因！",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l41",
+          "speaker": "1",
+          "en": "Amen to that. Let me grab some lunch and prepare the production monitoring alerts next.",
+          "zh": "太对了。我去吃个午饭，接下来准备生产监控告警规则。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l42",
+          "speaker": "2",
+          "en": "Sounds like a plan—ping me once the Prometheus alert thresholds are ready for review.",
+          "zh": "就这么办——Prometheus 告警阈值准备好评审时叫我。",
+          "wordIds": [
+            "v000117"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep08",
+      "title": "Episode 08: 生产环境故障调查 — Sev-1 Incident Response Bridge",
+      "setting": "02:15 JST emergency Incident Response Bridge during the PulseWatch pilot after a sudden alert storm.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Kenji Sato",
+          "role": "Incident Commander (Principal Engineer)"
+        },
+        {
+          "speaker": "2",
+          "name": "Marcus Chen",
+          "role": "On-Call Senior SRE"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep08-l01",
+          "speaker": "1",
+          "en": "Thanks for jumping on so fast, Marcus. I acknowledged the PagerDuty page two minutes ago and declared a Severity 1 incident.",
+          "zh": "谢谢这么快上线，马库斯。我两分钟前确认响应了 PagerDuty 告警并宣布启动一级严重故障（Sev-1）。",
+          "wordIds": [
+            "v000013",
+            "v000030",
+            "v000112"
+          ]
+        },
+        {
+          "id": "ep08-l02",
+          "speaker": "2",
+          "en": "I am here, Kenji. First status update: our anomaly detection triggered on Tokyo alert ingestion—p99 latency crossed the 500 ms threshold and jumped to 4.2 seconds!",
+          "zh": "我到了，健二。第一条状态同步：东京告警采集触发了异常检测——P99 延迟冲破 500 毫秒阈值飙到了 4.2 秒！",
+          "wordIds": [
+            "v000016",
+            "v000067",
+            "v000116",
+            "v000117"
+          ]
+        },
+        {
+          "id": "ep08-l03",
+          "speaker": "1",
+          "en": "Let us stay calm and follow our incident playbook. First priority is mitigating customer impact; root cause comes second. What symptoms are pilot customers seeing?",
+          "zh": "保持冷静，按故障预案走。第一优先级是先止血减轻客户影响，根因排查排第二。试点客户看到的表象是什么？",
+          "wordIds": [
+            "v000114"
+          ]
+        },
+        {
+          "id": "ep08-l04",
+          "speaker": "2",
+          "en": "Delayed Slack notifications and intermittent 504 timeouts on the React alert dashboard. Error rate just hit 14 percent.",
+          "zh": "Slack 通知严重延迟，React 告警面板出现间歇性 504 超时。错误率刚冲到百分之十四。",
+          "wordIds": [
+            "v000115"
+          ]
+        },
+        {
+          "id": "ep08-l05",
+          "speaker": "1",
+          "en": "Did any deployment or Terraform change ship in the last two hours? Let us correlate our metrics with the GitHub Actions release timeline.",
+          "zh": "过去两小时内有代码发布或 Terraform 变更吗？我们把监控指标和 GitHub Actions 发布时间线关联比对一下。",
+          "wordIds": [
+            "v000118",
+            "v000120"
+          ]
+        },
+        {
+          "id": "ep08-l06",
+          "speaker": "2",
+          "en": "Checking now... yes! A minor Go collector release went out forty minutes ago, AND OCI reported scheduled optical maintenance in Osaka.",
+          "zh": "正在查……有！四十分钟前发了一个 Go 采集器小版本，同时 OCI 通报大阪有计划内光路维护。",
+          "wordIds": [
+            "v000013",
+            "v000062"
+          ]
+        },
+        {
+          "id": "ep08-l07",
+          "speaker": "1",
+          "en": "Two possible suspects—let us not jump to conclusions. Pull up OpenTelemetry distributed traces for the failing requests right now.",
+          "zh": "两个嫌疑目标——别急着下结论。立刻调出报错请求的 OpenTelemetry 分布式链路追踪。",
+          "wordIds": [
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep08-l08",
+          "speaker": "2",
+          "en": "Looking at three slow traces... interesting! The Go collector ingests packets in 5 milliseconds, so the new Go release looks clean. Eighty-five percent of the delay is inside the Lambda enrichment step!",
+          "zh": "看了三条慢追踪……有意思！Go 采集器 5 毫秒就收完包了，所以新 Go 版本看起来没问题。百分之八十五的耗时都卡在 Lambda 富化步骤里！",
+          "wordIds": [
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep08-l09",
+          "speaker": "1",
+          "en": "Drill into that Lambda trace span—what is Lambda waiting on?",
+          "zh": "钻取那条 Lambda 追踪跨度——Lambda 在等什么？",
+          "wordIds": [
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep08-l10",
+          "speaker": "2",
+          "en": "It is timing out on DNS resolution and HTTP calls to an external OCI inventory lookup service—every timeout triggers five aggressive retries without jitter!",
+          "zh": "它在等待调用外部 OCI 资产查询服务时的 DNS 解析和 HTTP 请求超时——而且每次超时都触发五次不带抖动的激进重试！",
+          "wordIds": [
+            "v000086",
+            "v000090"
+          ]
+        },
+        {
+          "id": "ep08-l11",
+          "speaker": "1",
+          "en": "There is our retry storm! Look at the DynamoDB and Lambda utilization metrics—concurrent Lambda executions just hit our account concurrency limit.",
+          "zh": "重试风暴现形了！看 DynamoDB 和 Lambda 利用率指标——Lambda 并发执行数刚打满我们账号的并发上限。",
+          "wordIds": [
+            "v000077",
+            "v000118"
+          ]
+        },
+        {
+          "id": "ep08-l12",
+          "speaker": "2",
+          "en": "And look at the OCI FastConnect telemetry: packet loss jumped to 18 percent right when their optical maintenance started, causing intermittent timeouts.",
+          "zh": "再看 OCI FastConnect 遥测：正好在他们光路维护开始时丢包率蹿到百分之十八，引发了间歇性超时。",
+          "wordIds": [
+            "v000062",
+            "v000115"
+          ]
+        },
+        {
+          "id": "ep08-l13",
+          "speaker": "1",
+          "en": "Everything correlates cleanly! Let us remediate immediately in two parallel steps.",
+          "zh": "所有线索严丝合缝关联上了！我们立刻分两路并行修复止血。",
+          "wordIds": [
+            "v000120",
+            "v000121"
+          ]
+        },
+        {
+          "id": "ep08-l14",
+          "speaker": "2",
+          "en": "Ready! Tell me what you want me to execute first.",
+          "zh": "就位！说吧，先让我执行哪一步。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l15",
+          "speaker": "1",
+          "en": "Step one: shift cross-cloud traffic off the degraded FastConnect circuit onto our healthy IPSec VPN workaround, and escalate a high-severity ticket to OCI Support.",
+          "zh": "第一步：把跨云流量从降级的 FastConnect 专线切到健康的 IPSec VPN 临时变通方案上，并向 OCI 原厂支持升级提一张高优工单。",
+          "wordIds": [
+            "v000043",
+            "v000112",
+            "v000122"
+          ]
+        },
+        {
+          "id": "ep08-l16",
+          "speaker": "2",
+          "en": "Executing the BGP local-preference change to fail over traffic to IPSec VPN now... done! Traffic shifted in three seconds.",
+          "zh": "正在调整 BGP local-preference 将流量故障切换到 IPSec VPN……完成！三秒完成切换。",
+          "wordIds": [
+            "v000079"
+          ]
+        },
+        {
+          "id": "ep08-l17",
+          "speaker": "1",
+          "en": "Step two: flip our feature flag to enable the cached inventory fallback in Lambda so enrichment stops blocking on live OCI lookups.",
+          "zh": "第二步：切开特性开关，开启 Lambda 里的本地缓存资产降级逻辑，让富化流程不再卡死在实时查 OCI 上。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l18",
+          "speaker": "2",
+          "en": "Feature flag flipped! Watch the dashboard... Lambda concurrency is dropping fast, and p99 latency just fell from 4.2 seconds down to 68 milliseconds!",
+          "zh": "特性开关切开了！看面板……Lambda 并发数迅速回落，P99 延迟刚从 4.2 秒掉回 68 毫秒！",
+          "wordIds": [
+            "v000067"
+          ]
+        },
+        {
+          "id": "ep08-l19",
+          "speaker": "1",
+          "en": "Awesome recovery! Error rate is back to 0.02 percent. Let us also check if any alert messages were lost or landed in the SQS dead-letter queue.",
+          "zh": "恢复得太棒了！错误率回到 0.02%。我们也查一下有没有告警消息丢失，或者进了 SQS 死信队列。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l20",
+          "speaker": "2",
+          "en": "Found 1,240 messages safely preserved in the dead-letter queue! Since our Lambda handler is idempotent, we can replay them cleanly.",
+          "zh": "在死信队列里找到 1,240 条完好保存的消息！因为我们的 Lambda 处理器是幂等的，我们可以安全重放。",
+          "wordIds": [
+            "v000104"
+          ]
+        },
+        {
+          "id": "ep08-l21",
+          "speaker": "1",
+          "en": "Trigger a throttled redrive from the dead-letter queue now so we do not create a second spike.",
+          "zh": "现在从死信队列触发限速重放，避免引发二次洪峰。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l22",
+          "speaker": "2",
+          "en": "Redrive running smoothly at 100 messages per second—zero duplicates in DynamoDB, and customer dashboards are fully caught up.",
+          "zh": "正以每秒 100 条平滑重放——DynamoDB 零重复记录，客户面板已完全追平。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l23",
+          "speaker": "1",
+          "en": "Let me post a clear thirty-minute status update to the stakeholder channel and Hannah confirming service restoration.",
+          "zh": "我这就给干系人频道和汉娜发一条清晰的三十分钟状态通告，确认服务已恢复。",
+          "wordIds": [
+            "v000016"
+          ]
+        },
+        {
+          "id": "ep08-l24",
+          "speaker": "2",
+          "en": "Wait—should we revert that Go collector release just in case?",
+          "zh": "等等——保险起见，我们要回退那个 Go 采集器版本吗？",
+          "wordIds": [
+            "v000107"
+          ]
+        },
+        {
+          "id": "ep08-l25",
+          "speaker": "1",
+          "en": "Good instinct to check, but our traces and metrics clearly exonerated the Go collector. Reverting unrelated code adds risk without helping.",
+          "zh": "谨慎检查的意识很好，但追踪和指标已经明确排除了 Go 采集器的嫌疑。回退无关代码只会徒增风险而无益。",
+          "wordIds": [
+            "v000107",
+            "v000118",
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep08-l26",
+          "speaker": "2",
+          "en": "Fair point. OCI Support just acknowledged our escalated ticket and confirmed a faulty optical transceiver on their Osaka edge router.",
+          "zh": "有道理。OCI 支持团队刚确认响应了我们的升级工单，证实大阪边缘路由器上有一个光模块故障。",
+          "wordIds": [
+            "v000030",
+            "v000122"
+          ]
+        },
+        {
+          "id": "ep08-l27",
+          "speaker": "1",
+          "en": "Glad we escalated early. Let us keep traffic pinned to the IPSec VPN workaround until OCI replaces the transceiver and confirms clean metrics.",
+          "zh": "幸好我们及时升级上报。在 OCI 换完光模块并确认指标干净之前，我们把流量锁在 IPSec VPN 临时方案上。",
+          "wordIds": [
+            "v000043",
+            "v000118",
+            "v000122"
+          ]
+        },
+        {
+          "id": "ep08-l28",
+          "speaker": "2",
+          "en": "Agreed. I am already noting down the exact timestamps and trace IDs so our blameless postmortem tomorrow will be super accurate.",
+          "zh": "同意。我已经记下精确时间戳和 Trace ID，明天对事不对人的故障复盘会非常精准。",
+          "wordIds": [
+            "v000119",
+            "v000123"
+          ]
+        },
+        {
+          "id": "ep08-l29",
+          "speaker": "1",
+          "en": "Look at the two systemic gaps we must fix to prevent recurrence: first, add exponential backoff with jitter and strict circuit breakers to Lambda.",
+          "zh": "看我们要修复以防止复发的两个系统性缺口：第一，给 Lambda 加上带随机抖动的指数退避和严格熔断器。",
+          "wordIds": [
+            "v000086",
+            "v000124"
+          ]
+        },
+        {
+          "id": "ep08-l30",
+          "speaker": "2",
+          "en": "Second, automate BGP failover when packet loss exceeds two percent—not just when the link goes completely hard down!",
+          "zh": "第二，当丢包率超过百分之二时就自动触发 BGP 故障切换——不能只等到链路彻底断死才切！",
+          "wordIds": [
+            "v000079"
+          ]
+        },
+        {
+          "id": "ep08-l31",
+          "speaker": "1",
+          "en": "Brilliant insight! Partial degradation—a gray failure—is far sneakier than a hard outage.",
+          "zh": "绝妙的洞察！局部降级——也就是灰色故障——比彻底断网隐蔽得多。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l32",
+          "speaker": "2",
+          "en": "We should also tune our monitoring threshold to alert on FastConnect packet loss above 0.5 percent.",
+          "zh": "我们也应该调优监控阈值，只要 FastConnect 丢包率高于 0.5% 就提前告警。",
+          "wordIds": [
+            "v000117"
+          ]
+        },
+        {
+          "id": "ep08-l33",
+          "speaker": "1",
+          "en": "Spot on. Since service has been completely green for twenty minutes, I am officially downgrading the incident from Severity 1 to Monitoring.",
+          "zh": "说得太对。既然服务已经连续二十分钟全绿，我正式将故障从一级降级为持续观察状态。",
+          "wordIds": [
+            "v000013",
+            "v000112"
+          ]
+        },
+        {
+          "id": "ep08-l34",
+          "speaker": "2",
+          "en": "I will stay on shift until 08:00 JST and do a thorough handover to the morning engineer with all VPN status details.",
+          "zh": "我会继续值班到日本时间早八点，并带着全部 VPN 状态细节向早班工程师做好细致交接。",
+          "wordIds": [
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep08-l35",
+          "speaker": "1",
+          "en": "Thank you for staying razor sharp at 2 a.m., Marcus. Great incident response under pressure.",
+          "zh": "感谢你在凌晨两点依然思路清晰，马库斯。高压下的应急响应非常出色。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l36",
+          "speaker": "2",
+          "en": "Thanks for leading the bridge calmly, Kenji. Try to get a few hours of sleep before the postmortem!",
+          "zh": "谢谢你冷静指挥作战桥，健二。复盘前抓紧睡几个小时！",
+          "wordIds": [
+            "v000123"
+          ]
+        },
+        {
+          "id": "ep08-l37",
+          "speaker": "1",
+          "en": "Will do. Ping me immediately if any secondary anomaly appears.",
+          "zh": "好的。如果有任何次生异常立刻叫我。",
+          "wordIds": [
+            "v000116"
+          ]
+        },
+        {
+          "id": "ep08-l38",
+          "speaker": "2",
+          "en": "Count on it. Night, Kenji!",
+          "zh": "包在我身上。晚安，健二！",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l39",
+          "speaker": "1",
+          "en": "Oh, one quick thing—please confirm the status page reflects resolved status before you log off the bridge.",
+          "zh": "哦，快速确认一下——退桥前请确认对外状态页已经更新为已恢复状态。",
+          "wordIds": [
+            "v000090"
+          ]
+        },
+        {
+          "id": "ep08-l40",
+          "speaker": "2",
+          "en": "Just refreshed it—all regions show Operational.",
+          "zh": "刚刷新确认了——全部区域显示正常运行。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l41",
+          "speaker": "1",
+          "en": "Perfect. Talk at 10:30 for the postmortem prep.",
+          "zh": "完美。十点半复盘准备会见。",
+          "wordIds": [
+            "v000123"
+          ]
+        },
+        {
+          "id": "ep08-l42",
+          "speaker": "2",
+          "en": "See you at 10:30!",
+          "zh": "十点半见！",
+          "wordIds": []
+        }
+      ]
+    },
+    {
+      "id": "ep09",
+      "title": "Episode 09: 项目风险、需求变更及跨团队协调 — Scope, Risk & PMO Alignment",
+      "setting": "Weekly PMO & Cross-Team Steering Meeting two weeks before general availability launch.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Hannah Kim",
+          "role": "Engineering Manager / PMO Lead"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep09-l01",
+          "speaker": "1",
+          "en": "Thanks for joining the steering sync, Kenji. We are two weeks from general availability, and two major topics just landed on my desk.",
+          "zh": "感谢参加项目指导同步会，健二。距离全面正式上线还有两周，我桌上刚落下来两个大议题。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l02",
+          "speaker": "2",
+          "en": "Let us go over both openly. What is first?",
+          "zh": "我们摊开来逐项过一遍。第一个是什么？",
+          "wordIds": [
+            "v000026"
+          ]
+        },
+        {
+          "id": "ep09-l03",
+          "speaker": "1",
+          "en": "Our enterprise banking client just asked if we can add live Azure Sentinel ingestion before launch day.",
+          "zh": "我们的企业银行客户刚问，能不能在上线日前把实时 Azure Sentinel 采集也加进去。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l04",
+          "speaker": "2",
+          "en": "Whoa—let me raise a concern immediately. Adding a brand-new cloud provider two weeks before launch is classic scope creep.",
+          "zh": "哇——我必须立刻提出担忧。上线前两周塞进一个全新云厂商是典型的需求蔓延。",
+          "wordIds": [
+            "v000036",
+            "v000130"
+          ]
+        },
+        {
+          "id": "ep09-l05",
+          "speaker": "1",
+          "en": "I agree with you, Kenji. How should we frame our response so the client feels heard without jeopardizing production quality?",
+          "zh": "我同意你的判断，健二。我们该怎么措辞回复，既让客户感到被重视，又不拿生产质量冒险？",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l06",
+          "speaker": "2",
+          "en": "First, acknowledge the business value of Azure Sentinel. Then walk them through the concrete constraints: security sign-off, compliance audits, and regression testing take at least four weeks.",
+          "zh": "首先认可 Azure Sentinel 的业务价值。然后带他们过一遍具体硬约束：安全签核、合规审计和回归测试至少需要四周。",
+          "wordIds": [
+            "v000025",
+            "v000030",
+            "v000046",
+            "v000108",
+            "v000131",
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep09-l07",
+          "speaker": "1",
+          "en": "And instead of saying a flat no, we can propose a formal Phase 2 amendment with clear acceptance criteria and a dedicated timeline.",
+          "zh": "而且不说生硬的“不行”，我们可以提议一份正式的第二阶段范围修正案，附上清晰的验收标准和专属排期。",
+          "wordIds": [
+            "v000047",
+            "v000050"
+          ]
+        },
+        {
+          "id": "ep09-l08",
+          "speaker": "2",
+          "en": "Exactly. Plus, thanks to the modularity and extensibility of our EventBridge adapter, Phase 2 Azure onboarding will be fast once we allocate two engineers.",
+          "zh": "完全正确。况且得益于 EventBridge 适配器的模块化和功能延展性，只要配两名工程师，二期接入 Azure 会非常快。",
+          "wordIds": [
+            "v000056",
+            "v000065"
+          ]
+        },
+        {
+          "id": "ep09-l09",
+          "speaker": "1",
+          "en": "Brilliant—that turns a tense pushback into a structured roadmap win. Now for topic two: security compliance just flagged one outstanding finding.",
+          "zh": "太棒了——把紧张的拒绝转化成了有章法的路线图双赢。现在看第二个议题：安全合规团队刚标出一个遗留未决项。",
+          "wordIds": [
+            "v000020",
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep09-l10",
+          "speaker": "2",
+          "en": "Tell me more. What is the severity of the finding?",
+          "zh": "详细说说。这个发现项的严重级别是什么？",
+          "wordIds": [
+            "v000112"
+          ]
+        },
+        {
+          "id": "ep09-l11",
+          "speaker": "1",
+          "en": "Medium-high severity: our Terraform pipeline currently runs with a broad staging IAM policy, and Security wants stricter governance before signing off.",
+          "zh": "中高严重级别：我们的 Terraform 流水线目前在预发环境用的是较宽泛的 IAM 策略，安全团队在签核前要求更严格的治理。",
+          "wordIds": [
+            "v000112",
+            "v000131",
+            "v000133"
+          ]
+        },
+        {
+          "id": "ep09-l12",
+          "speaker": "2",
+          "en": "That is a completely fair concern. Let us remediate it properly rather than asking for a temporary exception.",
+          "zh": "这个担忧完全合理。我们踏实整改修复它，不要去申请临时豁免。",
+          "wordIds": [
+            "v000121"
+          ]
+        },
+        {
+          "id": "ep09-l13",
+          "speaker": "1",
+          "en": "Do we have the engineering bandwidth to narrow the IAM roles without slipping behind schedule?",
+          "zh": "我们有足够的研发精力收紧 IAM 角色而不落后于计划吗？",
+          "wordIds": [
+            "v000022",
+            "v000085"
+          ]
+        },
+        {
+          "id": "ep09-l14",
+          "speaker": "2",
+          "en": "Let us check our resource constraints honestly. Marcus is wrapping up the automated gray-failure failover rules from last week's postmortem.",
+          "zh": "我们坦诚盘一下资源约束。马库斯正在收尾上周复盘会定下的灰色故障自动切换规则。",
+          "wordIds": [
+            "v000027",
+            "v000046",
+            "v000079",
+            "v000123",
+            "v000125"
+          ]
+        },
+        {
+          "id": "ep09-l15",
+          "speaker": "1",
+          "en": "Can we delegate the IAM least-privilege refactoring to Elena's platform squad, or pause a lower-priority UI polish ticket?",
+          "zh": "我们能把 IAM 最小权限重构委派给埃琳娜的平台小组，或者暂停一张低优先级前端微调工单吗？",
+          "wordIds": [
+            "v000035"
+          ]
+        },
+        {
+          "id": "ep09-l16",
+          "speaker": "2",
+          "en": "Pausing the UI dark-theme animation ticket for one sprint frees two days of my time—I can take the lead on the IAM policy hardening directly.",
+          "zh": "把深色主题动效工单暂停一个迭代就能腾出我两天时间——我可以直接牵头负责 IAM 策略加固。",
+          "wordIds": [
+            "v000011"
+          ]
+        },
+        {
+          "id": "ep09-l17",
+          "speaker": "1",
+          "en": "That keeps our launch on track! Let us also review our bottleneck analysis across the release pipeline.",
+          "zh": "这样就能让上线保持按计划推进！我们也复盘一下整个发布流水线的瓶颈分析吧。",
+          "wordIds": [
+            "v000021",
+            "v000068",
+            "v000129"
+          ]
+        },
+        {
+          "id": "ep09-l18",
+          "speaker": "2",
+          "en": "Good timing. Our bottleneck analysis revealed that manual QA sign-off and cross-team firewall tickets accounted for sixty percent of our wait time.",
+          "zh": "正好。我们的瓶颈分析显示，手工 QA 签核和跨团队防火墙工单占了百分之六十的等待时间。",
+          "wordIds": [
+            "v000068",
+            "v000129",
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep09-l19",
+          "speaker": "1",
+          "en": "How can we coordinate with QA and Security to remove that delivery bottleneck?",
+          "zh": "我们该怎么和 QA、安全团队协调来消除这个交付瓶颈？",
+          "wordIds": [
+            "v000010",
+            "v000032",
+            "v000068"
+          ]
+        },
+        {
+          "id": "ep09-l20",
+          "speaker": "2",
+          "en": "Two steps: expand our automated Playwright regression testing suite so QA trusts CI green builds, and pre-approve Terraform firewall templates under cloud governance.",
+          "zh": "两步走：扩展自动化 Playwright 回归测试套件让 QA 信任 CI 绿灯构建，并在云治理框架下预审 Terraform 防火墙模板。",
+          "wordIds": [
+            "v000108",
+            "v000133"
+          ]
+        },
+        {
+          "id": "ep09-l21",
+          "speaker": "1",
+          "en": "Security will love pre-approved templates because they guarantee consistent compliance on every deployment.",
+          "zh": "安全团队肯定喜欢预审模板，因为它们保证每次部署都具备一致的合规性。",
+          "wordIds": [
+            "v000052",
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep09-l22",
+          "speaker": "2",
+          "en": "Let us also verify our go-live contingency plan. What are our explicit abort criteria during Saturday's launch window?",
+          "zh": "我们也核实一下正式上线的应急预案。周六发布窗口期间，我们明确的熔断中止标准是什么？",
+          "wordIds": [
+            "v000053",
+            "v000126"
+          ]
+        },
+        {
+          "id": "ep09-l23",
+          "speaker": "1",
+          "en": "If error rates exceed one percent for five minutes, or if cross-cloud replication lag exceeds ten seconds, we immediately trigger our rollback contingency plan.",
+          "zh": "如果错误率连续五分钟超过百分之一，或者跨云复制延迟超过十秒，我们立即触发回滚应急预案。",
+          "wordIds": [
+            "v000013",
+            "v000080",
+            "v000126"
+          ]
+        },
+        {
+          "id": "ep09-l24",
+          "speaker": "2",
+          "en": "Clear and objective. Have we coordinated the on-call handover roster across Tokyo, Osaka, and Singapore for launch weekend?",
+          "zh": "清晰客观。上线周末横跨东京、大阪和新加坡的值班交接排班表协调好了吗？",
+          "wordIds": [
+            "v000032",
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep09-l25",
+          "speaker": "1",
+          "en": "Almost—Singapore confirmed two SREs, and I am waiting for Osaka Ops to acknowledge the shift schedule. I will touch base with their lead today.",
+          "zh": "快好了——新加坡确认了两名 SRE，我正在等大阪运维确认排班。今天我会和他们负责人碰个头。",
+          "wordIds": [
+            "v000030",
+            "v000039"
+          ]
+        },
+        {
+          "id": "ep09-l26",
+          "speaker": "2",
+          "en": "Let us also run one final game-day drill on Thursday to validate every alert threshold, escalation path, and runbook step.",
+          "zh": "周四我们也做最后一次实战演练，验证每条告警阈值、升级路径和运维手册步骤。",
+          "wordIds": [
+            "v000117",
+            "v000122"
+          ]
+        },
+        {
+          "id": "ep09-l27",
+          "speaker": "1",
+          "en": "Great call. Speaking of runbooks, how is our technical debt backlog looking after the pilot?",
+          "zh": "好主意。说到运维手册，试点之后我们的技术债待办池情况怎么样？",
+          "wordIds": [
+            "v000127",
+            "v000128"
+          ]
+        },
+        {
+          "id": "ep09-l28",
+          "speaker": "2",
+          "en": "Manageable. We logged four clear technical debt items—mostly older Python helper scripts—and scheduled them right after launch.",
+          "zh": "可控。我们记录了四条清晰的技术债条目——主要是几段老旧 Python 辅助脚本——已经排在上线后立即清理。",
+          "wordIds": [
+            "v000127"
+          ]
+        },
+        {
+          "id": "ep09-l29",
+          "speaker": "1",
+          "en": "I love how disciplined our backlog stays now. Every item has explicit acceptance criteria and clear priority.",
+          "zh": "我非常欣赏我们现在待办池的严谨度。每条都有明确的验收标准和清晰优先级。",
+          "wordIds": [
+            "v000047",
+            "v000053",
+            "v000128"
+          ]
+        },
+        {
+          "id": "ep09-l30",
+          "speaker": "2",
+          "en": "One last dependency to check: has Finance approved the updated AWS and OCI cost optimization forecast?",
+          "zh": "最后核对一个依赖项：财务部门批准更新后的 AWS 和 OCI 成本优化预测了吗？",
+          "wordIds": [
+            "v000019",
+            "v000082"
+          ]
+        },
+        {
+          "id": "ep09-l31",
+          "speaker": "1",
+          "en": "Yes! They were thrilled that our right-sizing and S3 archival tiers brought projected run-rate costs well under budget.",
+          "zh": "批了！看到我们的规格调优和 S3 归档层把预计运行成本稳稳控制在预算之内，他们高兴极了。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l32",
+          "speaker": "2",
+          "en": "Awesome. Let me seek clarification on one small legal point: does our backup retention policy need written client sign-off before go-live?",
+          "zh": "太好了。我再就一个小法务细节请求澄清：我们的备份保留策略上线前需要客户书面签核吗？",
+          "wordIds": [
+            "v000028",
+            "v000037",
+            "v000081",
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep09-l33",
+          "speaker": "1",
+          "en": "Good thinking—I will check with Legal and get back to you before tomorrow's stand-up.",
+          "zh": "想得周到——我向法务核实一下，明天站会前回复你。",
+          "wordIds": [
+            "v000015",
+            "v000038"
+          ]
+        },
+        {
+          "id": "ep09-l34",
+          "speaker": "2",
+          "en": "Thanks, Hannah. I will draft the client Phase 2 Azure proposal and start tightening the Terraform IAM roles this afternoon.",
+          "zh": "谢谢汉娜。今天下午我起草客户二期 Azure 方案，并开始收紧 Terraform IAM 角色。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l35",
+          "speaker": "1",
+          "en": "Let us circulate today's minutes to all steering attendees so everyone stays aligned on scope, risks, and launch criteria.",
+          "zh": "我们把今天的会议纪要发给所有指导会参会人员，让各方在范围、风险和上线标准上保持完全对齐。",
+          "wordIds": [
+            "v000012",
+            "v000013",
+            "v000031"
+          ]
+        },
+        {
+          "id": "ep09-l36",
+          "speaker": "2",
+          "en": "Sounds solid. We are in great shape for Saturday's launch!",
+          "zh": "很稳妥。周六正式上线我们胜券在握！",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l37",
+          "speaker": "1",
+          "en": "Couldn't have gotten here without your calm technical leadership, Kenji.",
+          "zh": "没有你沉稳的技术引领，我们走不到今天，健二。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l38",
+          "speaker": "2",
+          "en": "It has truly been a whole-team collaboration across AWS, OCI, QA, and PMO.",
+          "zh": "这真是 AWS、OCI、QA 和 PMO 全员协作的结晶。",
+          "wordIds": [
+            "v000033"
+          ]
+        },
+        {
+          "id": "ep09-l39",
+          "speaker": "1",
+          "en": "Let us wrap up here—talk tomorrow at 10:00 JST!",
+          "zh": "我们就此收尾——明早日本时间十点见！",
+          "wordIds": [
+            "v000027"
+          ]
+        },
+        {
+          "id": "ep09-l40",
+          "speaker": "2",
+          "en": "See you tomorrow, Hannah!",
+          "zh": "明天见，汉娜！",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l41",
+          "speaker": "1",
+          "en": "Oh, please copy Elena on the IAM least-privilege PR so she can fast-track the security review.",
+          "zh": "哦，IAM 最小权限 PR 记得抄送埃琳娜，方便她加急推动安全评审。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l42",
+          "speaker": "2",
+          "en": "Will tag her right when I open the PR.",
+          "zh": "提 PR 时马上 @ 她。",
+          "wordIds": []
+        }
+      ]
+    },
+    {
+      "id": "ep10",
+      "title": "Episode 10: 正式上线与项目复盘 — Production Go-Live & Retrospective",
+      "setting": "Post-launch project retrospective and lessons learned session one week after PulseWatch production go-live.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Elena Vance",
+          "role": "Principal Architect"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep10-l01",
+          "speaker": "1",
+          "en": "Congratulations, Kenji and team! One full week in production, 99.99 percent availability, zero Sev-1 outages, and glowing client feedback!",
+          "zh": "恭喜你，健二和整个团队！生产环境满打满算平稳运行一周，可用性 99.99%，零一级故障，客户赞不绝口！",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l02",
+          "speaker": "2",
+          "en": "Thank you, Elena! It feels wonderful to see our AWS and OCI cross-cloud platform deliver real business value smoothly.",
+          "zh": "谢谢埃琳娜！看到我们的 AWS 和 OCI 跨云平台平稳交付真正的业务价值，感觉太棒了。",
+          "wordIds": [
+            "v000010"
+          ]
+        },
+        {
+          "id": "ep10-l03",
+          "speaker": "1",
+          "en": "Today let us facilitate our formal project retrospective and capture actionable lessons learned before we kick off Phase 2.",
+          "zh": "今天我们主持正式的项目复盘会，在启动第二阶段前沉淀出可落地的经验教训。",
+          "wordIds": [
+            "v000034",
+            "v000135"
+          ]
+        },
+        {
+          "id": "ep10-l04",
+          "speaker": "2",
+          "en": "Let us start with what went exceptionally well. First, our Terraform modularity and reproducible CI pipelines let us stand up production in Tokyo and Osaka without a single manual click.",
+          "zh": "我们先看做得格外好的地方。第一，Terraform 模块化和可复现 CI 流水线让我们零手工点击就建好了东京和大阪生产环境。",
+          "wordIds": [
+            "v000056",
+            "v000106"
+          ]
+        },
+        {
+          "id": "ep10-l05",
+          "speaker": "1",
+          "en": "Second, running real chaos and failover drills before go-live paid massive dividends—our automated VPN failover and Kubernetes graceful shutdown worked flawlessly.",
+          "zh": "第二，上线前做真实的混沌与故障切换演练回报巨大——自动 VPN 切换和 Kubernetes 优雅停机运行得天衣无缝。",
+          "wordIds": [
+            "v000079",
+            "v000103"
+          ]
+        },
+        {
+          "id": "ep10-l06",
+          "speaker": "2",
+          "en": "Third, our blameless postmortem culture turned the pilot gray-failure outage into lasting guardrails: jittered retries, packet-loss thresholds, and circuit breakers.",
+          "zh": "第三，对事不对人的复盘文化把试点期的灰色故障转化成了永久护栏：带抖动的重试、丢包告警阈值和熔断器。",
+          "wordIds": [
+            "v000117",
+            "v000123"
+          ]
+        },
+        {
+          "id": "ep10-l07",
+          "speaker": "1",
+          "en": "I also want to highlight how effectively we prevented scope creep by turning the late Azure request into a well-scoped Phase 2 amendment.",
+          "zh": "我还想特别表扬我们如何高效阻止了需求蔓延，把临门一脚的 Azure 需求转化成了边界清晰的二期修正案。",
+          "wordIds": [
+            "v000050",
+            "v000130"
+          ]
+        },
+        {
+          "id": "ep10-l08",
+          "speaker": "2",
+          "en": "Now let us be candid about what we can improve next time. What stood out to you, Elena?",
+          "zh": "现在我们坦诚复盘下次还能改进哪些地方。埃琳娜，你印象最深的是什么？",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l09",
+          "speaker": "1",
+          "en": "Early cross-cloud networking prerequisites. We underestimated how long vendor BGP route advertisements and firewall tickets take—next time we should start them in Week 1.",
+          "zh": "跨云网络前置条件准备得还不够早。我们低估了厂商 BGP 路由宣告和防火墙工单耗时——下次第一周就该启动。",
+          "wordIds": [
+            "v000044",
+            "v000088"
+          ]
+        },
+        {
+          "id": "ep10-l10",
+          "speaker": "2",
+          "en": "Agreed! Another lesson learned: we should enforce separate Kubernetes readiness and liveness probes in our CI manifest linter from day one, not after staging breaks.",
+          "zh": "完全赞同！另一条经验教训：我们从第一天就应该在 CI 清单检查里强制校验独立的就绪和存活探针，而不是等预发翻车再补。",
+          "wordIds": [
+            "v000097",
+            "v000102",
+            "v000135"
+          ]
+        },
+        {
+          "id": "ep10-l11",
+          "speaker": "1",
+          "en": "And let us not forget test fixture isolation—flaky shared DynamoDB test tables cost us almost two days of debugging.",
+          "zh": "也别忘了测试夹具隔离——偶发抖动的共享 DynamoDB 测试表白白耗了我们近两天排障时间。",
+          "wordIds": [
+            "v000109"
+          ]
+        },
+        {
+          "id": "ep10-l12",
+          "speaker": "2",
+          "en": "True. On the bright side, our Playwright and Vitest regression testing suites gave QA complete confidence for rapid production sign-off.",
+          "zh": "确实。积极的一面是，Playwright 和 Vitest 回归测试套件让 QA 对快速生产签核充满信心。",
+          "wordIds": [
+            "v000108",
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep10-l13",
+          "speaker": "1",
+          "en": "Let us check our final operational handover to the 24/7 SRE operations team. Is every runbook verified?",
+          "zh": "我们再核对一下向 7×24 小时 SRE 运维团队的最终交接。每份运维手册都验证过了吗？",
+          "wordIds": [
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep10-l14",
+          "speaker": "2",
+          "en": "Yes—we walked the SRE team through every dashboard metric, distributed trace filter, escalation path, and decommission checklist during our handover workshops.",
+          "zh": "是的——我们在交接工作坊里带着 SRE 团队逐项过完了每项面板指标、分布式追踪筛选、升级路径和资源退役清单。",
+          "wordIds": [
+            "v000025",
+            "v000083",
+            "v000118",
+            "v000119",
+            "v000122",
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep10-l15",
+          "speaker": "1",
+          "en": "Speaking of decommission, did we safely decommission the legacy pilot VM cluster now that production traffic is fully migrated?",
+          "zh": "说到下线退役，既然生产流量已完全迁完，老旧的试点虚拟机集群安全退役了吗？",
+          "wordIds": [
+            "v000083"
+          ]
+        },
+        {
+          "id": "ep10-l16",
+          "speaker": "2",
+          "en": "Yes! After verifying zero inbound traffic for fourteen days and archiving encrypted snapshots under our backup retention policy, we decommissioned all legacy VMs yesterday.",
+          "zh": "是的！确认连续十四天零入站流量并按备份保留策略归档加密快照后，我们昨天把所有老旧虚拟机全部下线退役了。",
+          "wordIds": [
+            "v000081",
+            "v000083"
+          ]
+        },
+        {
+          "id": "ep10-l17",
+          "speaker": "1",
+          "en": "Our finance partner will be delighted—that completes our Q2 cost optimization target as well!",
+          "zh": "财务伙伴一定会非常开心——这连带把我们第二季度的成本优化目标也一并达成了！",
+          "wordIds": [
+            "v000082"
+          ]
+        },
+        {
+          "id": "ep10-l18",
+          "speaker": "2",
+          "en": "Let us review our technical debt plan for the next two sprints so nothing lingers silently.",
+          "zh": "我们也复核一下接下来两个迭代的技术债清理计划，确保没有隐患悄悄留存。",
+          "wordIds": [
+            "v000127"
+          ]
+        },
+        {
+          "id": "ep10-l19",
+          "speaker": "1",
+          "en": "All four technical debt items are prioritized in the backlog with explicit owners and acceptance criteria.",
+          "zh": "四项技术债全都排进了待办池优先级，配齐了明确负责人和验收标准。",
+          "wordIds": [
+            "v000047",
+            "v000053",
+            "v000127",
+            "v000128"
+          ]
+        },
+        {
+          "id": "ep10-l20",
+          "speaker": "2",
+          "en": "How are our compliance and cloud governance dashboards looking after a full week of production load?",
+          "zh": "满载运行一周后，我们的合规与云治理面板表现如何？",
+          "wordIds": [
+            "v000132",
+            "v000133"
+          ]
+        },
+        {
+          "id": "ep10-l21",
+          "speaker": "1",
+          "en": "One hundred percent compliant across AWS Config and OCI Cloud Guard—every KMS key, IAM policy, and S3 vault passed continuous checks.",
+          "zh": "AWS Config 和 OCI Cloud Guard 百分之百合规——每把 KMS 密钥、每条 IAM 策略和每个 S3 保险库都通过了持续检查。",
+          "wordIds": [
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep10-l22",
+          "speaker": "2",
+          "en": "And look at the system telemetry: average CPU utilization sits comfortably around 42 percent, horizontal scaling handled Monday's peak effortlessly, and p99 latency stayed at 54 ms.",
+          "zh": "再看系统遥测：平均 CPU 利用率稳稳停在 42% 左右，水平扩展轻松扛住了周一高峰，P99 延迟稳在 54 毫秒。",
+          "wordIds": [
+            "v000059",
+            "v000067",
+            "v000072",
+            "v000077"
+          ]
+        },
+        {
+          "id": "ep10-l23",
+          "speaker": "1",
+          "en": "That is textbook distributed systems engineering—high throughput, low latency, tight cohesion, and loose coupling.",
+          "zh": "这就是教科书级别的分布式系统工程——高吞吐、低延迟、高内聚、松耦合。",
+          "wordIds": [
+            "v000057",
+            "v000058",
+            "v000066",
+            "v000067",
+            "v000071"
+          ]
+        },
+        {
+          "id": "ep10-l24",
+          "speaker": "2",
+          "en": "I have also documented all lessons learned in Confluence and updated our starter Terraform and Kubernetes templates so future squads benefit immediately.",
+          "zh": "我也把全部经验教训沉淀进了 Confluence，并更新了初始 Terraform 和 Kubernetes 模板，让后续团队开箱即用。",
+          "wordIds": [
+            "v000135"
+          ]
+        },
+        {
+          "id": "ep10-l25",
+          "speaker": "1",
+          "en": "That is how you truly prevent recurrence and scale engineering excellence across an organization.",
+          "zh": "这才叫真正做到防复发，并把工程卓越经验复制到整个组织。",
+          "wordIds": [
+            "v000059",
+            "v000124"
+          ]
+        },
+        {
+          "id": "ep10-l26",
+          "speaker": "2",
+          "en": "So, what comes next for Phase 2? Are we kicking off the Azure Sentinel integration next Monday?",
+          "zh": "那么第二阶段接下来怎么安排？下周一启动 Azure Sentinel 集成吗？",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l27",
+          "speaker": "1",
+          "en": "Yes! Hannah already got client sign-off on the Phase 2 amendment, and you have been nominated to take the lead on the multi-cloud Azure architecture.",
+          "zh": "是的！汉娜已经拿到了客户对二期修正案的签核，大家一致推举你牵头主导 Azure 多云架构设计。",
+          "wordIds": [
+            "v000011",
+            "v000050",
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep10-l28",
+          "speaker": "2",
+          "en": "Honored to take the lead! Our transferable skills from AWS and OCI—plus our existing OpenTelemetry interoperability—will help us deliver Phase 2 even faster.",
+          "zh": "很荣幸牵头主导！我们在 AWS 和 OCI 上积累的可迁移技能，加上现有的 OpenTelemetry 互操作性，会帮我们更快交付第二阶段。",
+          "wordIds": [
+            "v000006",
+            "v000010",
+            "v000011",
+            "v000064"
+          ]
+        },
+        {
+          "id": "ep10-l29",
+          "speaker": "1",
+          "en": "Let us also mentor two mid-level engineers by delegating the Azure Terraform modules to them with close code reviews.",
+          "zh": "我们也通过把 Azure Terraform 模块委派给两名中级工程师并做好代码评审，顺带培养新人成长。",
+          "wordIds": [
+            "v000035"
+          ]
+        },
+        {
+          "id": "ep10-l30",
+          "speaker": "2",
+          "en": "Love that idea—growing team proficiency multiplies our collective delivery capacity far beyond any single architect.",
+          "zh": "非常赞成——提升整个团队的技术熟练度，能把集体交付能力放大到远超任何单个架构师。",
+          "wordIds": [
+            "v000001",
+            "v000010"
+          ]
+        },
+        {
+          "id": "ep10-l31",
+          "speaker": "1",
+          "en": "Before we wrap up this retrospective, is there any outstanding action item from the launch checklist?",
+          "zh": "在本次复盘收尾之前，上线检查清单里还有任何未解决的行动项吗？",
+          "wordIds": [
+            "v000017",
+            "v000020",
+            "v000027"
+          ]
+        },
+        {
+          "id": "ep10-l32",
+          "speaker": "2",
+          "en": "Zero outstanding items! Every single ticket is verified, closed, and linked in the final release minutes.",
+          "zh": "零遗留项！每一张工单都已验证关闭，并关联进了最终发布纪要。",
+          "wordIds": [
+            "v000013",
+            "v000020"
+          ]
+        },
+        {
+          "id": "ep10-l33",
+          "speaker": "1",
+          "en": "Kenji, looking back ninety days since your interview, you have exceeded every expectation we discussed.",
+          "zh": "健二，回顾从你面试到现在短短九十天，你超越了我们当初讨论的每一项期望。",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l34",
+          "speaker": "2",
+          "en": "Thank you, Elena. Joining a team that values open communication, clear ownership, and rigorous engineering has been a real joy.",
+          "zh": "谢谢埃琳娜。能加入一个崇尚坦诚沟通、明确担当和严谨工程文化的团队，真的非常愉快。",
+          "wordIds": [
+            "v000003"
+          ]
+        },
+        {
+          "id": "ep10-l35",
+          "speaker": "1",
+          "en": "Well earned! Let us publish the lessons learned summary and celebrate with the whole team tonight.",
+          "zh": "实至名归！我们发布这份经验教训总结，今晚和全队一起庆祝一下。",
+          "wordIds": [
+            "v000135"
+          ]
+        },
+        {
+          "id": "ep10-l36",
+          "speaker": "2",
+          "en": "Count me in! Let us wrap up and head over to the team celebration!",
+          "zh": "算我一个！收尾散会，去参加团队庆功吧！",
+          "wordIds": [
+            "v000027"
+          ]
+        },
+        {
+          "id": "ep10-l37",
+          "speaker": "1",
+          "en": "Wait—let me quickly double-check the zoom recording stopped cleanly so our Osaka teammates can watch the recap.",
+          "zh": "等等——我快速确认下 Zoom 录屏已干净结束，方便大阪队友回看复盘总结。",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l38",
+          "speaker": "2",
+          "en": "Confirmed, recording saved and linked to the retrospective minutes.",
+          "zh": "已确认，录屏已保存并挂到了复盘纪要里。",
+          "wordIds": [
+            "v000013"
+          ]
+        },
+        {
+          "id": "ep10-l39",
+          "speaker": "1",
+          "en": "Cheers to PulseWatch 1.0, Kenji—and onwards to Azure in Phase 2!",
+          "zh": "为 PulseWatch 1.0 干杯，健二——向二期 Azure 进发！",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l40",
+          "speaker": "2",
+          "en": "Cheers, Elena—onwards and upwards!",
+          "zh": "干杯，埃琳娜——更上一层楼！",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l41",
+          "speaker": "1",
+          "en": "Let us lock the v1.0 release tag in GitHub before we leave the room.",
+          "zh": "离开会议室前我们在 GitHub 上把 v1.0 发布标签锁上。",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l42",
+          "speaker": "2",
+          "en": "Tagged and verified—immutable `v1.0.0` is live!",
+          "zh": "已打标校验——不可变版本 `v1.0.0` 正式生效！",
+          "wordIds": [
+            "v000105"
+          ]
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list03-sc1",
+      "title": "IT 技术面试 (IT Technical Interview)",
+      "kind": "IT Technical Interview",
+      "imagePending": true,
+      "lines": [
+        {
+          "id": "list03-sc1-l1",
+          "speaker": "1",
+          "en": "We attached a Fluent Bit sidecar container to ship Syslog and Spring Boot logs without modifying application code.",
+          "zh": "我们挂载了一个 Fluent Bit 边车容器来转发 Syslog 和 Spring Boot 日志，无需改动业务代码。",
+          "wordIds": [
+            "v000101"
+          ],
+          "scene": "IT 技术面试 · sidecar container"
+        },
+        {
+          "id": "list03-sc1-l2",
+          "speaker": "2",
+          "en": "After upgrading Spring Boot to a new minor release, full regression testing caught an authentication header bug.",
+          "zh": "升级 Spring Boot 小版本后，全量回归测试捕获了一个认证请求头缺陷。",
+          "wordIds": [
+            "v000108"
+          ],
+          "scene": "IT 技术面试 · automated regression testing"
+        },
+        {
+          "id": "list03-sc1-l3",
+          "speaker": "1",
+          "en": "Capturing structured traces over twenty-four hours is the best way to diagnose an intermittent race condition.",
+          "zh": "连续二十四小时采集结构化链路追踪是诊断间歇性竞态条件的最佳方式。",
+          "wordIds": [
+            "v000115",
+            "v000119"
+          ],
+          "scene": "IT 技术面试 · intermittent packet loss"
+        },
+        {
+          "id": "list03-sc1-l4",
+          "speaker": "2",
+          "en": "If the Direct Connect BGP flap is not stabilized within fifteen minutes, escalate immediately to AWS Enterprise Support.",
+          "zh": "如果 Direct Connect 的 BGP 抖动在十五分钟内未能稳定，立即升级给 AWS 企业支持团队。",
+          "wordIds": [
+            "v000122"
+          ],
+          "scene": "IT 技术面试 · escalate to Tier 2 / leadership"
+        },
+        {
+          "id": "list03-sc1-l5",
+          "speaker": "1",
+          "en": "Before buying larger RDS instances, run a query bottleneck analysis using slow-query logs and execution plans.",
+          "zh": "在购买更大规格 RDS 实例之前，先用慢查询日志和执行计划做一次查询瓶颈分析。",
+          "wordIds": [
+            "v000129"
+          ],
+          "scene": "IT 技术面试 · conduct a bottleneck analysis"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000101",
+          "text": "【sidecar container（边车容器）】Kubernetes 经典设计模式（Sidecar Pattern），Istio/Envoy、Fluent Bit、Vault Agent、OpenTelemetry Collector 都广泛采用。"
+        },
+        {
+          "wordId": "v000108",
+          "text": "【automated regression testing（自动化回归测试）】CI/CD 质量门禁的核心组成，确保重构、依赖升级或热修复不会悄悄打破原本正常的核心业务。"
+        },
+        {
+          "wordId": "v000115",
+          "text": "【intermittent packet loss（间歇性丢包）】跨云网络联调与生产排障中，比“彻底断网”更折磨人的就是 intermittent timeout / intermittent packet loss。"
+        },
+        {
+          "wordId": "v000122",
+          "text": "【escalate to Tier 2 / leadership（升级给二线专家/管理层）】PagerDuty Escalation Policy、ITIL 故障升级流程、BSE/PL 风险管理必备核心词。"
+        },
+        {
+          "wordId": "v000129",
+          "text": "【conduct a bottleneck analysis（开展瓶颈分析）】无论做系统性能优化还是 DevOps DORA 指标（Lead Time for Changes）改进，第一步都是做 bottleneck analysis。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "In this IT Technical Interview scenario, what does \"sidecar\" refer to?",
+          "options": [
+            "边车容器（与主容器同 Pod 协同运行的辅助容器）",
+            "回归测试（确保新改动未破坏既有功能）",
+            "静态网页排版样式",
+            "个人休假审批流程"
+          ],
+          "answer": 0,
+          "explanation": "在本场景中，sidecar 意为“边车容器（与主容器同 Pod 协同运行的辅助容器）”。Kubernetes 经典设计模式（Sidecar Pattern），Istio/Envoy、Fluent Bit、Vault Agent、OpenTelemetry Collector 都广泛采用。"
+        }
+      ]
+    },
+    {
+      "id": "list03-sc2",
+      "title": "每日站会 (Daily Stand-up Meeting)",
+      "kind": "Daily Stand-up Meeting",
+      "imagePending": true,
+      "lines": [
+        {
+          "id": "list03-sc2-l1",
+          "speaker": "1",
+          "en": "Our GitHub Actions workflow validates every Kubernetes manifest for security policies before merging.",
+          "zh": "我们的 GitHub Actions 工作流在代码合并前会校验每个 Kubernetes 清单文件的安全策略。",
+          "wordIds": [
+            "v000102"
+          ],
+          "scene": "每日站会 · Kubernetes manifest"
+        },
+        {
+          "id": "list03-sc2-l2",
+          "speaker": "2",
+          "en": "Shared mutable test fixtures caused flaky failures whenever GitHub Actions executed specs in parallel.",
+          "zh": "共享的可变测试夹具导致 GitHub Actions 并行执行测试时出现偶发抖动失败。",
+          "wordIds": [
+            "v000105",
+            "v000109"
+          ],
+          "scene": "每日站会 · reusable test fixture"
+        },
+        {
+          "id": "list03-sc2-l3",
+          "speaker": "1",
+          "en": "AWS Cost Anomaly Detection caught a misconfigured Lambda recursion loop within two hours.",
+          "zh": "AWS 成本异常检测在两小时内就捕获了一个配置错误的 Lambda 递归循环。",
+          "wordIds": [
+            "v000116"
+          ],
+          "scene": "每日站会 · anomaly detection"
+        },
+        {
+          "id": "list03-sc2-l4",
+          "speaker": "2",
+          "en": "We held a blameless postmortem within forty-eight hours of the Osaka outage and published five concrete action items.",
+          "zh": "我们在大阪故障后四十八小时内召开了对事不对人的复盘会，并发布了五条具体改进行动项。",
+          "wordIds": [
+            "v000123"
+          ],
+          "scene": "每日站会 · blameless postmortem"
+        },
+        {
+          "id": "list03-sc2-l5",
+          "speaker": "1",
+          "en": "Clear acceptance criteria and a disciplined change-request process are our best defenses against scope creep.",
+          "zh": "清晰的验收标准和严谨的变更申请流程是我们防范需求蔓延的最佳防线。",
+          "wordIds": [
+            "v000130"
+          ],
+          "scene": "每日站会 · prevent scope creep"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000102",
+          "text": "【Kubernetes manifest（Kubernetes 清单文件）】航运集装箱隐喻的完美延续：Docker（码头工人）+ Container（集装箱）+ Manifest（装船清单）+ Kubernetes（舵手）。"
+        },
+        {
+          "wordId": "v000109",
+          "text": "【reusable test fixture（可复用的测试夹具）】pytest (`@pytest.fixture`)、JUnit、Playwright (`test.extend`) 和 Vitest 中最标准的测试工程术语。"
+        },
+        {
+          "wordId": "v000116",
+          "text": "【anomaly detection（异常检测）】现代 AIOps、CloudWatch Anomaly Detection 和 AWS Cost Anomaly Detection 的核心术语。"
+        },
+        {
+          "wordId": "v000123",
+          "text": "【blameless postmortem（对事不对人的无指责复盘）】Google SRE 文化的标志性实践；AWS 内部称类似机制为 COE（Correction of Errors）。"
+        },
+        {
+          "wordId": "v000130",
+          "text": "【prevent scope creep（防止需求蔓延）】BSE、PL、PMO 面试几乎必问：'How do you handle scope creep from stakeholders?'"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "In this Daily Stand-up Meeting scenario, what does \"manifest\" refer to?",
+          "options": [
+            "声明式清单文件（K8s YAML / Docker 清单）",
+            "测试夹具（测试前准备的固定基准数据与环境）",
+            "静态网页排版样式",
+            "个人休假审批流程"
+          ],
+          "answer": 0,
+          "explanation": "在本场景中，manifest 意为“声明式清单文件（K8s YAML / Docker 清单）”。航运集装箱隐喻的完美延续：Docker（码头工人）+ Container（集装箱）+ Manifest（装船清单）+ Kubernetes（舵手）。"
+        }
+      ]
+    },
+    {
+      "id": "list03-sc3",
+      "title": "架构设计评审 (Architecture Design Review)",
+      "kind": "Architecture Design Review",
+      "imagePending": true,
+      "lines": [
+        {
+          "id": "list03-sc3-l1",
+          "speaker": "1",
+          "en": "Implementing graceful shutdown in our Go and Spring Boot services eliminated 502 errors during rolling updates.",
+          "zh": "在 Go 和 Spring Boot 服务中实现优雅停机后，滚动更新期间的 502 错误彻底消失了。",
+          "wordIds": [
+            "v000103"
+          ],
+          "scene": "架构设计评审 · handle SIGTERM for graceful shutdown"
+        },
+        {
+          "id": "list03-sc3-l2",
+          "speaker": "2",
+          "en": "Before closing a ticket as unable to reproduce, check the exact browser version and IAM role permissions.",
+          "zh": "在以“无法复现”关闭工单前，先核对具体的浏览器版本和 IAM 角色权限。",
+          "wordIds": [
+            "v000106",
+            "v000110"
+          ],
+          "scene": "架构设计评审 · reproduce the issue locally"
+        },
+        {
+          "id": "list03-sc3-l3",
+          "speaker": "1",
+          "en": "Once error rates exceed the five-percent threshold, the circuit breaker trips and serves cached fallback responses.",
+          "zh": "一旦错误率超过百分之五的阈值，熔断器就会跳闸并返回缓存降级响应。",
+          "wordIds": [
+            "v000117"
+          ],
+          "scene": "架构设计评审 · alert threshold"
+        },
+        {
+          "id": "list03-sc3-l4",
+          "speaker": "2",
+          "en": "To prevent recurrence, we added an automated Terraform policy check that blocks unencrypted S3 buckets in CI.",
+          "zh": "为防止问题复发，我们在 CI 中新增了自动化 Terraform 策略检查，拦截未加密的 S3 存储桶。",
+          "wordIds": [
+            "v000124"
+          ],
+          "scene": "架构设计评审 · measures to prevent recurrence"
+        },
+        {
+          "id": "list03-sc3-l5",
+          "speaker": "1",
+          "en": "QA gave final sign-off on the TypeScript UI after all automated Playwright regression tests passed.",
+          "zh": "所有自动化 Playwright 回归测试通过后，QA 对 TypeScript 前端界面给出了最终验收签核。",
+          "wordIds": [
+            "v000131"
+          ],
+          "scene": "架构设计评审 · get security sign-off"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000103",
+          "text": "【handle SIGTERM for graceful shutdown（捕获 SIGTERM 信号实现优雅停机）】Kubernetes 滚动升级零 502 的必考知识点：preStop hook + SIGTERM handler + terminationGracePeriodSeconds。"
+        },
+        {
+          "wordId": "v000110",
+          "text": "【reproduce the issue locally（在本地复现该问题）】缺陷排查第一定律：能稳定 reproduce 的 bug 已经解决了一半；Jira 关闭原因里也有经典标签 `Cannot Reproduce`。"
+        },
+        {
+          "wordId": "v000117",
+          "text": "【alert threshold（告警阈值）】Prometheus Alertmanager、CloudWatch Alarms、Kubernetes HPA 和熔断器配置天天离不开 threshold。"
+        },
+        {
+          "wordId": "v000124",
+          "text": "【measures to prevent recurrence（防止复发的整改措施）】客户 RCA 报告和外企行为面试（STAR 的 Result + Learning 结尾）的黄金收尾词组。"
+        },
+        {
+          "wordId": "v000131",
+          "text": "【get security sign-off（获得安全团队正式签核）】外企发布治理标准环节：Architecture Sign-off → Security Sign-off → QA Sign-off → Go-Live。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "In this Architecture Design Review scenario, what does \"graceful shutdown\" refer to?",
+          "options": [
+            "优雅停机（排空在途请求后再退出）",
+            "复现（问题/故障/缺陷）",
+            "静态网页排版样式",
+            "个人休假审批流程"
+          ],
+          "answer": 0,
+          "explanation": "在本场景中，graceful shutdown 意为“优雅停机（排空在途请求后再退出）”。Kubernetes 滚动升级零 502 的必考知识点：preStop hook + SIGTERM handler + terminationGracePeriodSeconds。"
+        }
+      ]
+    },
+    {
+      "id": "list03-sc4",
+      "title": "云基础设施部署 (Cloud Infrastructure Deployment)",
+      "kind": "Cloud Infrastructure Deployment",
+      "imagePending": true,
+      "lines": [
+        {
+          "id": "list03-sc4-l1",
+          "speaker": "1",
+          "en": "Our deployment scripts must be idempotent so re-running a failed GitHub Actions job never creates duplicate resources.",
+          "zh": "我们的部署脚本必须具备幂等性，这样重跑失败的 GitHub Actions 任务绝不会创建重复资源。",
+          "wordIds": [
+            "v000104"
+          ],
+          "scene": "云基础设施部署 · idempotent API"
+        },
+        {
+          "id": "list03-sc4-l2",
+          "speaker": "2",
+          "en": "We noticed a discrepancy between the OpenAPI specification and the actual JSON response from the Java service.",
+          "zh": "我们发现 OpenAPI 规格文档与 Java 服务实际返回的 JSON 响应之间存在不一致。",
+          "wordIds": [
+            "v000111"
+          ],
+          "scene": "云基础设施部署 · data discrepancy"
+        },
+        {
+          "id": "list03-sc4-l3",
+          "speaker": "1",
+          "en": "In engineering interviews, pair your design decisions with concrete operational metrics you would monitor.",
+          "zh": "在工程面试中，把你的架构决策与上线后重点监控的具体运维指标结合起来讲。",
+          "wordIds": [
+            "v000118"
+          ],
+          "scene": "云基础设施部署 · key performance metrics"
+        },
+        {
+          "id": "list03-sc4-l4",
+          "speaker": "2",
+          "en": "Because of engineering resource constraints in Q2, we prioritized AWS and OCI first and phased Azure into Q3.",
+          "zh": "由于第二季度研发人力受限，我们优先交付了 AWS 和 OCI，把 Azure 排到了第三季度。",
+          "wordIds": [
+            "v000125"
+          ],
+          "scene": "云基础设施部署 · operate under resource constraints"
+        },
+        {
+          "id": "list03-sc4-l5",
+          "speaker": "1",
+          "en": "Automated AWS Config rules check continuous compliance across every Tokyo and Osaka account.",
+          "zh": "自动化 AWS Config 规则持续检查东京和大阪每个账号的合规状态。",
+          "wordIds": [
+            "v000132"
+          ],
+          "scene": "云基础设施部署 · regulatory compliance"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000104",
+          "text": "【idempotent API（幂等接口）】Terraform、Ansible、REST/gRPC 接口设计、EventBridge/SQS 消息消费的基石概念。"
+        },
+        {
+          "wordId": "v000111",
+          "text": "【data discrepancy（数据差异/不一致）】QA 缺陷报告、数据迁移核验、计费对账和审计合规报告中极具专业感的词汇。"
+        },
+        {
+          "wordId": "v000118",
+          "text": "【key performance metrics（关键性能指标）】跨云监控系统的核心数据类型：Metrics（Prometheus/CloudWatch）+ Logs（Syslog）+ Traces（OpenTelemetry）。"
+        },
+        {
+          "wordId": "v000125",
+          "text": "【operate under resource constraints（在资源受限条件下推进）】PMO 汇报和 Tech Lead 面试必考：面对有限的 headcount 和预算，如何通过裁剪范围、用托管服务和自动化破局。"
+        },
+        {
+          "wordId": "v000132",
+          "text": "【regulatory compliance（监管合规）】外企尤其是金融、医疗、跨国云平台项目最重视的词汇之一：Compliance as Code（合规即代码）。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "In this Cloud Infrastructure Deployment scenario, what does \"idempotent\" refer to?",
+          "options": [
+            "幂等的（重复执行多次结果完全一致）",
+            "差异；不一致之处（数据/配置/预期与实际不符）",
+            "静态网页排版样式",
+            "个人休假审批流程"
+          ],
+          "answer": 0,
+          "explanation": "在本场景中，idempotent 意为“幂等的（重复执行多次结果完全一致）”。Terraform、Ansible、REST/gRPC 接口设计、EventBridge/SQS 消息消费的基石概念。"
+        }
+      ]
+    },
+    {
+      "id": "list03-sc5",
+      "title": "网络故障排查 (Network Troubleshooting)",
+      "kind": "Network Troubleshooting",
+      "imagePending": true,
+      "lines": [
+        {
+          "id": "list03-sc5-l1",
+          "speaker": "1",
+          "en": "With immutable infrastructure, we never SSH into production servers to patch packages; we bake a new image and redeploy.",
+          "zh": "采用不可变基础设施后，我们从不 SSH 登录生产服务器手工打补丁，而是构建新镜像重新部署。",
+          "wordIds": [
+            "v000105"
+          ],
+          "scene": "网络故障排查 · immutable infrastructure"
+        },
+        {
+          "id": "list03-sc5-l2",
+          "speaker": "2",
+          "en": "Severity measures technical damage to the system, whereas priority defines the business order in which we fix it.",
+          "zh": "严重程度衡量对系统的技术破坏力，而优先级决定我们按业务需求修复的先后顺序。",
+          "wordIds": [
+            "v000112"
+          ],
+          "scene": "网络故障排查 · severity level"
+        },
+        {
+          "id": "list03-sc5-l3",
+          "speaker": "1",
+          "en": "Attaching a correlation ID lets engineers follow a single trace from the Vue frontend through Lambda to DynamoDB.",
+          "zh": "透传关联 ID 让工程师可以把一条追踪链路从 Vue 前端一路贯通 Lambda 直至 DynamoDB。",
+          "wordIds": [
+            "v000119",
+            "v000120"
+          ],
+          "scene": "网络故障排查 · distributed trace"
+        },
+        {
+          "id": "list03-sc5-l4",
+          "speaker": "2",
+          "en": "Our cutover contingency plan allowed us to route traffic back over IPSec VPN within five minutes if Direct Connect failed.",
+          "zh": "我们的割接应急预案保证：一旦 Direct Connect 异常，五分钟内就能把流量切回 IPSec VPN。",
+          "wordIds": [
+            "v000126"
+          ],
+          "scene": "网络故障排查 · activate the contingency plan"
+        },
+        {
+          "id": "list03-sc5-l5",
+          "speaker": "1",
+          "en": "As PMO lead, I set up lightweight architecture governance so major cross-cloud changes receive timely peer review.",
+          "zh": "作为 PMO 负责人，我建立了轻量级架构治理机制，确保重大跨云变更都能获得及时的同行评审。",
+          "wordIds": [
+            "v000133"
+          ],
+          "scene": "网络故障排查 · cloud governance"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000105",
+          "text": "【immutable infrastructure（不可变基础设施）】Immutable Infrastructure 是云原生消灭配置漂移（Configuration Drift）和“雪花服务器（Snowflake Servers）”的终极武器。"
+        },
+        {
+          "wordId": "v000112",
+          "text": "【severity level（严重级别（SEV-1/2/3））】PagerDuty、Jira、AWS Support 和 SRE 体系中 SEV-1 / SEV-2 / SEV-3 / SEV-4 的全称就是 Severity。"
+        },
+        {
+          "wordId": "v000119",
+          "text": "【distributed trace（分布式链路追踪）】AWS X-Ray、OpenTelemetry、Jaeger、`traceroute` 和 Java/Python Stack Trace 的核心词。"
+        },
+        {
+          "wordId": "v000126",
+          "text": "【activate the contingency plan（启动应急预案）】PMO 风险登记册（Risk Register）和重大发布 CAB（Change Advisory Board）审批的必审项。"
+        },
+        {
+          "wordId": "v000133",
+          "text": "【cloud governance（云治理）】有趣的词源彩蛋：governance 和 Kubernetes（希腊语“舵手”）共享同一个古老词根 kybernan（掌舵）！"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "In this Network Troubleshooting scenario, what does \"immutable\" refer to?",
+          "options": [
+            "不可变的（不可原地篡改，更新即重建替换）",
+            "严重级别（故障/缺陷等级 Sev-1 / Sev-2）",
+            "静态网页排版样式",
+            "个人休假审批流程"
+          ],
+          "answer": 0,
+          "explanation": "在本场景中，immutable 意为“不可变的（不可原地篡改，更新即重建替换）”。Immutable Infrastructure 是云原生消灭配置漂移（Configuration Drift）和“雪花服务器（Snowflake Servers）”的终极武器。"
+        }
+      ]
+    },
+    {
+      "id": "list03-sc6",
+      "title": "故障应急响应 (Incident Response Meeting)",
+      "kind": "Incident Response Meeting",
+      "imagePending": true,
+      "lines": [
+        {
+          "id": "list03-sc6-l1",
+          "speaker": "1",
+          "en": "Locking provider versions in `.terraform.lock.hcl` guarantees reproducible infrastructure builds across every runner.",
+          "zh": "在 `.terraform.lock.hcl` 中锁定 Provider 版本，能确保在任意执行机上实现可复现的基础设施构建。",
+          "wordIds": [
+            "v000106"
+          ],
+          "scene": "故障应急响应 · reproducible build"
+        },
+        {
+          "id": "list03-sc6-l2",
+          "speaker": "2",
+          "en": "Having minimal reproducible steps allowed the backend engineer to isolate the DynamoDB race condition in minutes.",
+          "zh": "有了最小可复现步骤，后端工程师几分钟就定位了 DynamoDB 竞态条件。",
+          "wordIds": [
+            "v000106",
+            "v000113"
+          ],
+          "scene": "故障应急响应 · provide clear reproducible steps"
+        },
+        {
+          "id": "list03-sc6-l3",
+          "speaker": "1",
+          "en": "Remember that two events correlating in time does not automatically prove causation—always verify with packet captures.",
+          "zh": "切记两个事件在时间上吻合（相关）并不自动等于因果，务必用抓包证据核实。",
+          "wordIds": [
+            "v000120"
+          ],
+          "scene": "故障应急响应 · correlate logs and metrics"
+        },
+        {
+          "id": "list03-sc6-l4",
+          "speaker": "2",
+          "en": "We reserve fifteen percent of every sprint capacity to pay down technical debt such as legacy Terraform state files.",
+          "zh": "我们在每个迭代中预留百分之十五的产能来偿还技术债，例如清理老旧 Terraform 状态文件。",
+          "wordIds": [
+            "v000127"
+          ],
+          "scene": "故障应急响应 · pay down technical debt"
+        },
+        {
+          "id": "list03-sc6-l5",
+          "speaker": "1",
+          "en": "During follow-the-sun on-call handover, the Tokyo engineer briefed the London shift on two active alerts.",
+          "zh": "在跨时区值班交班时，东京工程师向伦敦班次同步了两条进行中的告警。",
+          "wordIds": [
+            "v000134"
+          ],
+          "scene": "故障应急响应 · smooth handover"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000106",
+          "text": "【reproducible build（可复现构建）】消灭经典甩锅语 'It works on my machine' 的核心工程追求：lockfiles + Docker + Terraform + reproducible CI builds。"
+        },
+        {
+          "wordId": "v000113",
+          "text": "【provide clear reproducible steps（提供清晰的可复现步骤）】GitHub Issue Template、Jira Bug Template 和 AWS/OCI Support Case 的标准必填板块。"
+        },
+        {
+          "wordId": "v000120",
+          "text": "【correlate logs and metrics（将日志与监控指标关联分析）】AIOps 告警收敛（Alert Correlation）和微服务日志串联（Correlation ID）的核心专业词。"
+        },
+        {
+          "wordId": "v000127",
+          "text": "【pay down technical debt（偿还/清理技术债）】由 Ward Cunningham 提出的经典隐喻，外企 Tech Lead / Engineering Manager 面试高频必考话题。"
+        },
+        {
+          "wordId": "v000134",
+          "text": "【smooth handover（平稳交接）】跨国“日不落”值班（Follow-the-sun shift handover）以及开发项目向运维团队移交（Dev-to-Ops Handover）的必备词。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "In this Incident Response Meeting scenario, what does \"reproducible\" refer to?",
+          "options": [
+            "可复现的；可稳定重现的（构建/环境/缺陷）",
+            "可复现步骤（缺陷单里的标准操作步骤）",
+            "静态网页排版样式",
+            "个人休假审批流程"
+          ],
+          "answer": 0,
+          "explanation": "在本场景中，reproducible 意为“可复现的；可稳定重现的（构建/环境/缺陷）”。消灭经典甩锅语 'It works on my machine' 的核心工程追求：lockfiles + Docker + Terraform + reproducible CI builds。"
+        }
+      ]
+    },
+    {
+      "id": "list03-sc7",
+      "title": "项目管理与复盘 (Project Management and Retrospective)",
+      "kind": "Project Management and Retrospective",
+      "imagePending": true,
+      "lines": [
+        {
+          "id": "list03-sc7-l1",
+          "speaker": "1",
+          "en": "When error rates jumped right after deployment, we immediately reverted the pull request in GitHub.",
+          "zh": "部署后错误率立刻飙升，我们当即在 GitHub 上回退了那个合并请求。",
+          "wordIds": [
+            "v000107"
+          ],
+          "scene": "项目管理与复盘 · revert a commit"
+        },
+        {
+          "id": "list03-sc7-l2",
+          "speaker": "2",
+          "en": "During triage, list all observed symptoms first—elevated 5xx errors, rising latency, and dropped SNMP traps.",
+          "zh": "初步分诊时，先列出所有观察到的故障表象——5xx 错误上升、延迟升高和 SNMP trap 丢失。",
+          "wordIds": [
+            "v000114"
+          ],
+          "scene": "项目管理与复盘 · treat the symptom, not the root cause"
+        },
+        {
+          "id": "list03-sc7-l3",
+          "speaker": "1",
+          "en": "Once the BGP prefix list was corrected, service health was fully remediated across both regions.",
+          "zh": "修正 BGP 前缀列表后，两个区域的服务健康度得到了彻底修复。",
+          "wordIds": [
+            "v000121"
+          ],
+          "scene": "项目管理与复盘 · auto-remediate"
+        },
+        {
+          "id": "list03-sc7-l4",
+          "speaker": "2",
+          "en": "During Friday's backlog refinement, we broke the Azure monitor integration into five small Jira stories.",
+          "zh": "在周五的待办需求梳理会上，我们把 Azure 监控集成拆成了五个小粒度 Jira 需求卡。",
+          "wordIds": [
+            "v000128"
+          ],
+          "scene": "项目管理与复盘 · backlog grooming / refinement"
+        },
+        {
+          "id": "list03-sc7-l5",
+          "speaker": "1",
+          "en": "Applying lessons learned from our Tokyo launch made the Osaka region rollout twice as fast and completely incident-free.",
+          "zh": "将东京上线的经验教训应用到大阪区域发布后，速度提升了一倍且全程零故障。",
+          "wordIds": [
+            "v000135"
+          ],
+          "scene": "项目管理与复盘 · capture lessons learned"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000107",
+          "text": "【revert a commit（撤销一次代码提交（git revert））】线上应急恢复最快手段往往不是现场硬修，而是先 revert 回上一个已知健康版本止血，再慢慢排查根因。"
+        },
+        {
+          "wordId": "v000114",
+          "text": "【treat the symptom, not the root cause（治标不治本）】Google SRE 书籍核心原则：Alert on symptoms (user-facing impact), investigate root causes."
+        },
+        {
+          "wordId": "v000121",
+          "text": "【auto-remediate（自动修复自愈）】AWS Config Auto-Remediation、云安全合规整改（CSPM）和 SRE 故障复盘高频词。"
+        },
+        {
+          "wordId": "v000128",
+          "text": "【backlog grooming / refinement（待办需求梳理）】Jira、Scrum、Kanban 每天高频词：Product Backlog、Sprint Backlog、Backlog Refinement。"
+        },
+        {
+          "wordId": "v000135",
+          "text": "【capture lessons learned（沉淀经验教训）】PMO 项目结项、Sprint Retrospective 和行为面试题 'What did you learn from that failure?' 的金句高频词。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "In this Project Management and Retrospective scenario, what does \"revert\" refer to?",
+          "options": [
+            "回退；撤销恢复到先前版本（如 git revert）",
+            "故障表象；外在症状（区别于根因）",
+            "静态网页排版样式",
+            "个人休假审批流程"
+          ],
+          "answer": 0,
+          "explanation": "在本场景中，revert 意为“回退；撤销恢复到先前版本（如 git revert）”。线上应急恢复最快手段往往不是现场硬修，而是先 revert 回上一个已知健康版本止血，再慢慢排查根因。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "quiz-101",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nWe attached a Fluent Bit ________ container to ship Syslog and Spring Boot logs without modifying application code.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "clarify",
+        "sidecar",
+        "collaborate",
+        "get back to someone"
+      ],
+      "answer": 1,
+      "translation": "我们挂载了一个 Fluent Bit 边车容器来转发 Syslog 和 Spring Boot 日志，无需改动业务代码。",
+      "explanation": "正确答案是 “sidecar”（sidecar：边车容器（与主容器同 Pod 协同运行的辅助容器））。Kubernetes 经典设计模式（Sidecar Pattern），Istio/Envoy、Fluent Bit、Vault Agent、OpenTelemetry Collector 都广泛采用。",
+      "wordIds": [
+        "v000101"
+      ],
+      "testedWordIds": [
+        "v000101"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-102",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nOur GitHub Actions workflow validates every Kubernetes ________ for security policies before merging.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "align",
+        "coordinate",
+        "manifest",
+        "collaborate"
+      ],
+      "answer": 2,
+      "translation": "我们的 GitHub Actions 工作流在代码合并前会校验每个 Kubernetes 清单文件的安全策略。",
+      "explanation": "正确答案是 “manifest”（manifest：声明式清单文件（K8s YAML / Docker 清单））。航运集装箱隐喻的完美延续：Docker（码头工人）+ Container（集装箱）+ Manifest（装船清单）+ Kubernetes（舵手）。",
+      "wordIds": [
+        "v000102"
+      ],
+      "testedWordIds": [
+        "v000102"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-103",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nImplementing ________ in our Go and Spring Boot services eliminated 502 errors during rolling updates.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "facilitate",
+        "get back to someone",
+        "take into account",
+        "graceful shutdown"
+      ],
+      "answer": 3,
+      "translation": "在 Go 和 Spring Boot 服务中实现优雅停机后，滚动更新期间的 502 错误彻底消失了。",
+      "explanation": "正确答案是 “graceful shutdown”（graceful shutdown：优雅停机（排空在途请求后再退出））。Kubernetes 滚动升级零 502 的必考知识点：preStop hook + SIGTERM handler + terminationGracePeriodSeconds。",
+      "wordIds": [
+        "v000103"
+      ],
+      "testedWordIds": [
+        "v000103"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-104",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nOur deployment scripts must be ________ so re-running a failed GitHub Actions job never creates duplicate resources.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "idempotent",
+        "prerequisite",
+        "applicable",
+        "cohesion"
+      ],
+      "answer": 0,
+      "translation": "我们的部署脚本必须具备幂等性，这样重跑失败的 GitHub Actions 任务绝不会创建重复资源。",
+      "explanation": "正确答案是 “idempotent”（idempotent：幂等的（重复执行多次结果完全一致））。Terraform、Ansible、REST/gRPC 接口设计、EventBridge/SQS 消息消费的基石概念。",
+      "wordIds": [
+        "v000104"
+      ],
+      "testedWordIds": [
+        "v000104"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-105",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nWith ________ infrastructure, we never SSH into production servers to patch packages; we bake a new image and redeploy.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "acceptance criteria",
+        "immutable",
+        "amendment",
+        "explicit"
+      ],
+      "answer": 1,
+      "translation": "采用不可变基础设施后，我们从不 SSH 登录生产服务器手工打补丁，而是构建新镜像重新部署。",
+      "explanation": "正确答案是 “immutable”（immutable：不可变的（不可原地篡改，更新即重建替换））。Immutable Infrastructure 是云原生消灭配置漂移（Configuration Drift）和“雪花服务器（Snowflake Servers）”的终极武器。",
+      "wordIds": [
+        "v000105"
+      ],
+      "testedWordIds": [
+        "v000105"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-106",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nLocking provider versions in `.terraform.lock.hcl` guarantees ________ infrastructure builds across every runner.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "amendment",
+        "modularity",
+        "reproducible",
+        "maintainability"
+      ],
+      "answer": 2,
+      "translation": "在 `.terraform.lock.hcl` 中锁定 Provider 版本，能确保在任意执行机上实现可复现的基础设施构建。",
+      "explanation": "正确答案是 “reproducible”（reproducible：可复现的；可稳定重现的（构建/环境/缺陷））。消灭经典甩锅语 'It works on my machine' 的核心工程追求：lockfiles + Docker + Terraform + reproducible CI builds。",
+      "wordIds": [
+        "v000106"
+      ],
+      "testedWordIds": [
+        "v000106"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-107",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nWhen error rates jumped right after deployment, we immediately ________ the pull request in GitHub.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "explicit",
+        "deprecated",
+        "coupling",
+        "reverted"
+      ],
+      "answer": 3,
+      "translation": "部署后错误率立刻飙升，我们当即在 GitHub 上回退了那个合并请求。",
+      "explanation": "正确答案是 “reverted”（revert：回退；撤销恢复到先前版本（如 git revert））。线上应急恢复最快手段往往不是现场硬修，而是先 revert 回上一个已知健康版本止血，再慢慢排查根因。",
+      "wordIds": [
+        "v000107"
+      ],
+      "testedWordIds": [
+        "v000107"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-108",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nOur Playwright and Vitest pipelines run automated ________ on every pull request in GitHub Actions.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "regression testing",
+        "implicit",
+        "scalability",
+        "interoperability"
+      ],
+      "answer": 0,
+      "translation": "我们的 Playwright 和 Vitest 流水线在 GitHub Actions 中对每个 PR 自动执行回归测试。",
+      "explanation": "正确答案是 “regression testing”（regression testing：回归测试（确保新改动未破坏既有功能））。CI/CD 质量门禁的核心组成，确保重构、依赖升级或热修复不会悄悄打破原本正常的核心业务。",
+      "wordIds": [
+        "v000108"
+      ],
+      "testedWordIds": [
+        "v000108"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-109",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nWe created anonymized Syslog ________ in JSON so every Vitest and pytest run uses deterministic inputs.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "coupling",
+        "test fixtures",
+        "cohesion",
+        "scalability"
+      ],
+      "answer": 1,
+      "translation": "我们用 JSON 创建了脱敏后的 Syslog 测试夹具，确保每次 Vitest 和 pytest 运行都使用确定性输入。",
+      "explanation": "正确答案是 “test fixtures”（test fixture：测试夹具（测试前准备的固定基准数据与环境））。pytest (`@pytest.fixture`)、JUnit、Playwright (`test.extend`) 和 Vitest 中最标准的测试工程术语。",
+      "wordIds": [
+        "v000109"
+      ],
+      "testedWordIds": [
+        "v000109"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-110",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nI finally ________ the intermittent timeout locally by simulating 120 ms network jitter with Docker.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "resilience",
+        "interoperability",
+        "reproduced",
+        "bottleneck"
+      ],
+      "answer": 2,
+      "translation": "我通过用 Docker 模拟 120 毫秒网络抖动，终于在本地复现了这个间歇性超时问题。",
+      "explanation": "正确答案是 “reproduced”（reproduce：复现（问题/故障/缺陷））。缺陷排查第一定律：能稳定 reproduce 的 bug 已经解决了一半；Jira 关闭原因里也有经典标签 `Cannot Reproduce`。",
+      "wordIds": [
+        "v000110"
+      ],
+      "testedWordIds": [
+        "v000110"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-111",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nAutomated reconciliation flagged a small ________ between CloudWatch alert counts and our DynamoDB summary table.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "compatibility",
+        "loosely coupled",
+        "utilization",
+        "discrepancy"
+      ],
+      "answer": 3,
+      "translation": "自动对账任务标出了 CloudWatch 告警计数与 DynamoDB 汇总表之间的一处微小差异。",
+      "explanation": "正确答案是 “discrepancy”（discrepancy：差异；不一致之处（数据/配置/预期与实际不符））。QA 缺陷报告、数据迁移核验、计费对账和审计合规报告中极具专业感的词汇。",
+      "wordIds": [
+        "v000111"
+      ],
+      "testedWordIds": [
+        "v000111"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-112",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nBecause customer traffic across Tokyo was impacted, the on-call lead classified the outage as ________ 1.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "Severity",
+        "throughput",
+        "trade-off",
+        "horizontal scaling"
+      ],
+      "answer": 0,
+      "translation": "由于东京区域的客户流量受到影响，值班负责人将此次故障定级为一级严重故障（Sev-1）。",
+      "explanation": "正确答案是 “Severity”（severity：严重级别（故障/缺陷等级 Sev-1 / Sev-2））。PagerDuty、Jira、AWS Support 和 SRE 体系中 SEV-1 / SEV-2 / SEV-3 / SEV-4 的全称就是 Severity。",
+      "wordIds": [
+        "v000112"
+      ],
+      "testedWordIds": [
+        "v000112"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-113",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nPlease include exact ________, expected behavior, and actual logs in every Jira bug report.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "trade-off",
+        "reproducible steps",
+        "resource allocation",
+        "backup retention"
+      ],
+      "answer": 1,
+      "translation": "请在每张 Jira 缺陷单里写清准确的可复现步骤、预期行为和实际日志。",
+      "explanation": "正确答案是 “reproducible steps”（reproducible steps：可复现步骤（缺陷单里的标准操作步骤））。GitHub Issue Template、Jira Bug Template 和 AWS/OCI Support Case 的标准必填板块。",
+      "wordIds": [
+        "v000113"
+      ],
+      "testedWordIds": [
+        "v000113"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-114",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nRestarting the Java pods only masked the ________; the real root cause was an exhausted connection pool.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "latency",
+        "trade-off",
+        "symptom",
+        "distributed system"
+      ],
+      "answer": 2,
+      "translation": "重启 Java Pod 只是掩盖了表象，真正的根因是数据库连接池耗尽。",
+      "explanation": "正确答案是 “symptom”（symptom：故障表象；外在症状（区别于根因））。Google SRE 书籍核心原则：Alert on symptoms (user-facing impact), investigate root causes.",
+      "wordIds": [
+        "v000114"
+      ],
+      "testedWordIds": [
+        "v000114"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-115",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nUsers reported ________ 502 errors every few hours, which we traced to one unhealthy pod behind the load balancer.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "loosely coupled",
+        "resource allocation",
+        "replication",
+        "intermittent"
+      ],
+      "answer": 3,
+      "translation": "用户反馈每隔几小时就会出现间歇性 502 错误，我们最终定位到负载均衡器后面有一个异常 Pod。",
+      "explanation": "正确答案是 “intermittent”（intermittent：间歇性的；时好时坏的（最棘手的偶发故障））。跨云网络联调与生产排障中，比“彻底断网”更折磨人的就是 intermittent timeout / intermittent packet loss。",
+      "wordIds": [
+        "v000115"
+      ],
+      "testedWordIds": [
+        "v000115"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-116",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nCloudWatch ________ detection alerted us to an unusual spike in outbound VPC traffic at 3 a.m.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "anomaly",
+        "provision",
+        "workload",
+        "resource allocation"
+      ],
+      "answer": 0,
+      "translation": "CloudWatch 异常检测在凌晨三点向我们发出了出站 VPC 流量异常飙升告警。",
+      "explanation": "正确答案是 “anomaly”（anomaly：异常；偏离基线的异常波动）。现代 AIOps、CloudWatch Anomaly Detection 和 AWS Cost Anomaly Detection 的核心术语。",
+      "wordIds": [
+        "v000116"
+      ],
+      "testedWordIds": [
+        "v000116"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-117",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nWe lowered the latency alert ________ to 150 ms so the SRE team gets warned before SLA breaches occur.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "managed service",
+        "threshold",
+        "replication",
+        "handshake"
+      ],
+      "answer": 1,
+      "translation": "我们将延迟告警阈值下调到了 150 毫秒，让 SRE 团队在违反 SLA 之前就能收到预警。",
+      "explanation": "正确答案是 “threshold”（threshold：阈值；触发临界线）。Prometheus Alertmanager、CloudWatch Alarms、Kubernetes HPA 和熔断器配置天天离不开 threshold。",
+      "wordIds": [
+        "v000117"
+      ],
+      "testedWordIds": [
+        "v000117"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-118",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nOur Go agent exports Prometheus ________ for SNMP poll latency, queue depth, and dropped packets.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "failover",
+        "jitter",
+        "metrics",
+        "orchestration"
+      ],
+      "answer": 2,
+      "translation": "我们的 Go 代理导出了涵盖 SNMP 轮询延迟、队列深度和丢包率的 Prometheus 指标。",
+      "explanation": "正确答案是 “metrics”（metric：监控指标；量化度量值）。跨云监控系统的核心数据类型：Metrics（Prometheus/CloudWatch）+ Logs（Syslog）+ Traces（OpenTelemetry）。",
+      "wordIds": [
+        "v000118"
+      ],
+      "testedWordIds": [
+        "v000118"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-119",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nOpenTelemetry distributed ________ immediately showed that eighty percent of request latency occurred inside the KMS decrypt call.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "cost optimization",
+        "bandwidth",
+        "route advertisement",
+        "traces"
+      ],
+      "answer": 3,
+      "translation": "OpenTelemetry 分布式追踪立刻显示出百分之八十的请求延迟都花在了 KMS 解密调用上。",
+      "explanation": "正确答案是 “traces”（trace：分布式链路追踪；溯源排查）。AWS X-Ray、OpenTelemetry、Jaeger、`traceroute` 和 Java/Python Stack Trace 的核心词。",
+      "wordIds": [
+        "v000119"
+      ],
+      "testedWordIds": [
+        "v000119"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-120",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nBy ________ Kubernetes pod restarts with Direct Connect BGP flaps, we realized the network drop triggered the outage.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "correlating",
+        "bandwidth",
+        "traffic flow",
+        "liveness probe"
+      ],
+      "answer": 0,
+      "translation": "把 Kubernetes Pod 重启时间与 Direct Connect BGP 抖动关联比对后，我们意识到是网络闪断引发了故障。",
+      "explanation": "正确答案是 “correlating”（correlate：关联分析；把多源告警与日志对应起来）。AIOps 告警收敛（Alert Correlation）和微服务日志串联（Correlation ID）的核心专业词。",
+      "wordIds": [
+        "v000120"
+      ],
+      "testedWordIds": [
+        "v000120"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-121",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nWe built an EventBridge and Lambda workflow to auto-________ publicly exposed S3 buckets within sixty seconds.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "route advertisement",
+        "remediate",
+        "resolution",
+        "bidirectional"
+      ],
+      "answer": 1,
+      "translation": "我们搭建了一套 EventBridge 加 Lambda 的工作流，可在六十秒内自动修复被公网暴露的 S3 存储桶。",
+      "explanation": "正确答案是 “remediate”（remediate：修复补救；消除故障或安全隐患）。AWS Config Auto-Remediation、云安全合规整改（CSPM）和 SRE 故障复盘高频词。",
+      "wordIds": [
+        "v000121"
+      ],
+      "testedWordIds": [
+        "v000121"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-122",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nIf the Direct Connect BGP flap is not stabilized within fifteen minutes, ________ immediately to AWS Enterprise Support.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "traffic flow",
+        "readiness probe",
+        "escalate",
+        "sidecar"
+      ],
+      "answer": 2,
+      "translation": "如果 Direct Connect 的 BGP 抖动在十五分钟内未能稳定，立即升级给 AWS 企业支持团队。",
+      "explanation": "正确答案是 “escalate”（escalate：升级上报（将严重故障/风险向上级或二三线专家升级））。PagerDuty Escalation Policy、ITIL 故障升级流程、BSE/PL 风险管理必备核心词。",
+      "wordIds": [
+        "v000122"
+      ],
+      "testedWordIds": [
+        "v000122"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-123",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nWe held a blameless ________ within forty-eight hours of the Osaka outage and published five concrete action items.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "replica",
+        "node affinity",
+        "readiness probe",
+        "postmortem"
+      ],
+      "answer": 3,
+      "translation": "我们在大阪故障后四十八小时内召开了对事不对人的复盘会，并发布了五条具体改进行动项。",
+      "explanation": "正确答案是 “postmortem”（postmortem：故障复盘报告/复盘会（事后深度根因分析））。Google SRE 文化的标志性实践；AWS 内部称类似机制为 COE（Correction of Errors）。",
+      "wordIds": [
+        "v000123"
+      ],
+      "testedWordIds": [
+        "v000123"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-124",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nTo ________, we added an automated Terraform policy check that blocks unencrypted S3 buckets in CI.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "prevent recurrence",
+        "liveness probe",
+        "sidecar",
+        "immutable"
+      ],
+      "answer": 0,
+      "translation": "为防止问题复发，我们在 CI 中新增了自动化 Terraform 策略检查，拦截未加密的 S3 存储桶。",
+      "explanation": "正确答案是 “prevent recurrence”（prevent recurrence：防止故障再次发生；杜绝复发）。客户 RCA 报告和外企行为面试（STAR 的 Result + Learning 结尾）的黄金收尾词组。",
+      "wordIds": [
+        "v000124"
+      ],
+      "testedWordIds": [
+        "v000124"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-125",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nBecause of engineering ________ in Q2, we prioritized AWS and OCI first and phased Azure into Q3.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "reconciliation",
+        "resource constraints",
+        "revert",
+        "symptom"
+      ],
+      "answer": 1,
+      "translation": "由于第二季度研发人力受限，我们优先交付了 AWS 和 OCI，把 Azure 排到了第三季度。",
+      "explanation": "正确答案是 “resource constraints”（resource constraint：资源受限；人力或算力瓶颈约束）。PMO 汇报和 Tech Lead 面试必考：面对有限的 headcount 和预算，如何通过裁剪范围、用托管服务和自动化破局。",
+      "wordIds": [
+        "v000125"
+      ],
+      "testedWordIds": [
+        "v000125"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-126",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nOur cutover ________ allowed us to route traffic back over IPSec VPN within five minutes if Direct Connect failed.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "graceful shutdown",
+        "reproducible",
+        "contingency plan",
+        "test fixture"
+      ],
+      "answer": 2,
+      "translation": "我们的割接应急预案保证：一旦 Direct Connect 异常，五分钟内就能把流量切回 IPSec VPN。",
+      "explanation": "正确答案是 “contingency plan”（contingency plan：应急预案；备选兜底方案（Plan B））。PMO 风险登记册（Risk Register）和重大发布 CAB（Change Advisory Board）审批的必审项。",
+      "wordIds": [
+        "v000126"
+      ],
+      "testedWordIds": [
+        "v000126"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-127",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nWe reserve fifteen percent of every sprint capacity to pay down ________ such as legacy Terraform state files.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "reproducible",
+        "severity",
+        "metric",
+        "technical debt"
+      ],
+      "answer": 3,
+      "translation": "我们在每个迭代中预留百分之十五的产能来偿还技术债，例如清理老旧 Terraform 状态文件。",
+      "explanation": "正确答案是 “technical debt”（technical debt：技术债（为赶进度留下的后期维护与重构成本））。由 Ward Cunningham 提出的经典隐喻，外企 Tech Lead / Engineering Manager 面试高频必考话题。",
+      "wordIds": [
+        "v000127"
+      ],
+      "testedWordIds": [
+        "v000127"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-128",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nDuring Friday's ________ refinement, we broke the Azure monitor integration into five small Jira stories.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "backlog",
+        "test fixture",
+        "discrepancy",
+        "reproducible steps"
+      ],
+      "answer": 0,
+      "translation": "在周五的待办需求梳理会上，我们把 Azure 监控集成拆成了五个小粒度 Jira 需求卡。",
+      "explanation": "正确答案是 “backlog”（backlog：待办事项列表（敏捷需求池）；积压工单）。Jira、Scrum、Kanban 每天高频词：Product Backlog、Sprint Backlog、Backlog Refinement。",
+      "wordIds": [
+        "v000128"
+      ],
+      "testedWordIds": [
+        "v000128"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-129",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nOur end-to-end ________ revealed that container image builds, not unit tests, consumed seventy percent of CI time.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "severity",
+        "bottleneck analysis",
+        "threshold",
+        "escalate"
+      ],
+      "answer": 1,
+      "translation": "端到端瓶颈分析显示，消耗百分之七十 CI 时间的是容器镜像构建，而不是单元测试。",
+      "explanation": "正确答案是 “bottleneck analysis”（bottleneck analysis：瓶颈分析（定位性能或流程卡点））。无论做系统性能优化还是 DevOps DORA 指标（Lead Time for Changes）改进，第一步都是做 bottleneck analysis。",
+      "wordIds": [
+        "v000129"
+      ],
+      "testedWordIds": [
+        "v000129"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-130",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nAdding ad-hoc Azure dashboards mid-sprint without formal change control is classic ________.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "intermittent",
+        "anomaly",
+        "scope creep",
+        "threshold"
+      ],
+      "answer": 2,
+      "translation": "在迭代中途未经正式变更控制就临时塞进 Azure 仪表盘需求，这是典型的需求蔓延。",
+      "explanation": "正确答案是 “scope creep”（scope creep：需求蔓延；范围失控膨胀）。BSE、PL、PMO 面试几乎必问：'How do you handle scope creep from stakeholders?'",
+      "wordIds": [
+        "v000130"
+      ],
+      "testedWordIds": [
+        "v000130"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-131",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nWe cannot trigger the production Terraform apply until both Security and PMO provide written ________.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "metric",
+        "escalate",
+        "contingency plan",
+        "sign-off"
+      ],
+      "answer": 3,
+      "translation": "在安全团队和 PMO 都给出书面签核之前，我们不能触发生产环境的 Terraform apply。",
+      "explanation": "正确答案是 “sign-off”（sign-off：正式签核批准；验收放行）。外企发布治理标准环节：Architecture Sign-off → Security Sign-off → QA Sign-off → Go-Live。",
+      "wordIds": [
+        "v000131"
+      ],
+      "testedWordIds": [
+        "v000131"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-132",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nEncrypting all DynamoDB tables with customer-managed AWS KMS keys satisfied our financial ________ requirements.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "compliance",
+        "remediate",
+        "backlog",
+        "proficiency"
+      ],
+      "answer": 0,
+      "translation": "使用客户自主管理的 AWS KMS 密钥加密所有 DynamoDB 表，满足了我们的金融合规要求。",
+      "explanation": "正确答案是 “compliance”（compliance：合规性；符合法规与安全标准）。外企尤其是金融、医疗、跨国云平台项目最重视的词汇之一：Compliance as Code（合规即代码）。",
+      "wordIds": [
+        "v000132"
+      ],
+      "testedWordIds": [
+        "v000132"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-133",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nStrong cloud ________ uses AWS Organizations SCPs and mandatory resource tags to balance autonomy with control.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "prevent recurrence",
+        "governance",
+        "technical debt",
+        "scope creep"
+      ],
+      "answer": 1,
+      "translation": "健全的云治理利用 AWS Organizations SCP 和强制资源标签，在研发自主权与风控之间取得平衡。",
+      "explanation": "正确答案是 “governance”（governance：治理体系（云治理 / 数据治理 / 项目治理））。有趣的词源彩蛋：governance 和 Kubernetes（希腊语“舵手”）共享同一个古老词根 kybernan（掌舵）！",
+      "wordIds": [
+        "v000133"
+      ],
+      "testedWordIds": [
+        "v000133"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-134",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nBefore transitioning the monitoring platform to the SRE operations team, we completed a two-week structured ________.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "technical debt",
+        "governance",
+        "handover",
+        "track record"
+      ],
+      "answer": 2,
+      "translation": "在将监控平台移交给 SRE 运维团队前，我们完成了为期两周的结构化交接。",
+      "explanation": "正确答案是 “handover”（handover：工作交接；值班交班；项目移交）。跨国“日不落”值班（Follow-the-sun shift handover）以及开发项目向运维团队移交（Dev-to-Ops Handover）的必备词。",
+      "wordIds": [
+        "v000134"
+      ],
+      "testedWordIds": [
+        "v000134"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-135",
+      "part": 5,
+      "prompt": "Choose the best word or phrase to complete this IT workplace sentence:\nAt the end of the AWS-to-OCI migration, we published a ________ document covering BGP quirks and Terraform state locking.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "scope creep",
+        "compliance",
+        "handover",
+        "lessons learned"
+      ],
+      "answer": 3,
+      "translation": "AWS 到 OCI 迁移收官时，我们发布了一份经验教训文档，总结了 BGP 坑点与 Terraform 状态锁经验。",
+      "explanation": "正确答案是 “lessons learned”（lessons learned：经验教训；项目复盘沉淀）。PMO 项目结项、Sprint Retrospective 和行为面试题 'What did you learn from that failure?' 的金句高频词。",
+      "wordIds": [
+        "v000135"
+      ],
+      "testedWordIds": [
+        "v000135"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 语境填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-170",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"graceful shutdown\" (n. phr.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "优雅停机（排空在途请求后再退出）",
+        "详细阐述；展开说明",
+        "主持引导；促进；使……更顺畅",
+        "简短碰个头；联系同步一下近况"
+      ],
+      "answer": 0,
+      "translation": "graceful shutdown：优雅停机（排空在途请求后再退出）（Stopping a service or pod cleanly by stopping new requests, finishing in-flight work, and closing connections before exiting.）",
+      "explanation": "“graceful shutdown” 在 Kubernetes 容器编排 语境中意为“优雅停机（排空在途请求后再退出）”。常见搭配：handle SIGTERM for graceful shutdown（捕获 SIGTERM 信号实现优雅停机）。",
+      "wordIds": [
+        "v000103"
+      ],
+      "testedWordIds": [
+        "v000103"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-171",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"reproducible\" (adj.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "深入调查；排查研究",
+        "可复现的；可稳定重现的（构建/环境/缺陷）",
+        "先决条件；前置要求",
+        "验收标准"
+      ],
+      "answer": 1,
+      "translation": "reproducible：可复现的；可稳定重现的（构建/环境/缺陷）（Capable of being recreated identically across different machines, CI runs, or debugging environments.）",
+      "explanation": "“reproducible” 在 DevOps 与工程自动化 语境中意为“可复现的；可稳定重现的（构建/环境/缺陷）”。常见搭配：reproducible build（可复现构建）。",
+      "wordIds": [
+        "v000106"
+      ],
+      "testedWordIds": [
+        "v000106"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-172",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"test fixture\" (n. phr.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "先决条件；前置要求",
+        "假设前提；默认假定",
+        "测试夹具（测试前准备的固定基准数据与环境）",
+        "约束条件；硬性限制"
+      ],
+      "answer": 2,
+      "translation": "test fixture：测试夹具（测试前准备的固定基准数据与环境）（A fixed, repeatable baseline of mock data, sample payloads, or initialized state used to run reliable tests.）",
+      "explanation": "“test fixture” 在 软件测试与质量保障 语境中意为“测试夹具（测试前准备的固定基准数据与环境）”。常见搭配：reusable test fixture（可复用的测试夹具）。",
+      "wordIds": [
+        "v000109"
+      ],
+      "testedWordIds": [
+        "v000109"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-173",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"severity\" (n.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "修订版本；修改版（文档/配置/镜像）",
+        "已弃用的；即将下线不推荐使用的",
+        "冗余备份（高可用架构关键机制）",
+        "严重级别（故障/缺陷等级 Sev-1 / Sev-2）"
+      ],
+      "answer": 3,
+      "translation": "severity：严重级别（故障/缺陷等级 Sev-1 / Sev-2）（The technical impact level of a bug, security vulnerability, or production outage (e.g., SEV-1 critical vs SEV-3 minor).）",
+      "explanation": "“severity” 在 软件测试与质量保障 语境中意为“严重级别（故障/缺陷等级 Sev-1 / Sev-2）”。常见搭配：severity level（严重级别（SEV-1/2/3））。",
+      "wordIds": [
+        "v000112"
+      ],
+      "testedWordIds": [
+        "v000112"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-174",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"intermittent\" (adj.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "间歇性的；时好时坏的（最棘手的偶发故障）",
+        "修订版本；修改版（文档/配置/镜像）",
+        "明确的；显式声明的",
+        "耦合；模块间依赖紧密度"
+      ],
+      "answer": 0,
+      "translation": "intermittent：间歇性的；时好时坏的（最棘手的偶发故障）（Occurring irregularly at unpredictable intervals rather than continuously, making diagnosis harder.）",
+      "explanation": "“intermittent” 在 监控排障与应急响应 语境中意为“间歇性的；时好时坏的（最棘手的偶发故障）”。常见搭配：intermittent packet loss（间歇性丢包）。",
+      "wordIds": [
+        "v000115"
+      ],
+      "testedWordIds": [
+        "v000115"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-175",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"metric\" (n.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "隐式的；未明言的；默认的",
+        "监控指标；量化度量值",
+        "模块化；模块化程度",
+        "内聚性；模块职责聚焦度"
+      ],
+      "answer": 1,
+      "translation": "metric：监控指标；量化度量值（A numeric time-series measurement used to track system health, performance, cost, or delivery outcomes.）",
+      "explanation": "“metric” 在 监控排障与应急响应 语境中意为“监控指标；量化度量值”。常见搭配：key performance metrics（关键性能指标）。",
+      "wordIds": [
+        "v000118"
+      ],
+      "testedWordIds": [
+        "v000118"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-176",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"remediate\" (v.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "可扩展性；随负载增长的伸缩能力",
+        "吞吐量；单位时间处理能力",
+        "修复补救；消除故障或安全隐患",
+        "开通配置；自动化制备（云资源）"
+      ],
+      "answer": 2,
+      "translation": "remediate：修复补救；消除故障或安全隐患（To fix a production issue, security misconfiguration, or compliance violation and restore a healthy state.）",
+      "explanation": "“remediate” 在 监控排障与应急响应 语境中意为“修复补救；消除故障或安全隐患”。常见搭配：auto-remediate（自动修复自愈）。",
+      "wordIds": [
+        "v000121"
+      ],
+      "testedWordIds": [
+        "v000121"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-177",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"prevent recurrence\" (v. phr.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "互操作性；跨系统互通能力",
+        "权衡取舍；利弊折中",
+        "工作负载（运行在云/集群上的应用及任务）",
+        "防止故障再次发生；杜绝复发"
+      ],
+      "answer": 3,
+      "translation": "prevent recurrence：防止故障再次发生；杜绝复发（To implement lasting architectural, monitoring, or CI/CD guardrails so the same incident cannot happen again.）",
+      "explanation": "“prevent recurrence” 在 监控排障与应急响应 语境中意为“防止故障再次发生；杜绝复发”。常见搭配：measures to prevent recurrence（防止复发的整改措施）。",
+      "wordIds": [
+        "v000124"
+      ],
+      "testedWordIds": [
+        "v000124"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-178",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"technical debt\" (n. phr.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "技术债（为赶进度留下的后期维护与重构成本）",
+        "权衡取舍；利弊折中",
+        "水平扩展（横向加节点 / Scale Out）",
+        "资源分配（算力/内存/人力配额）"
+      ],
+      "answer": 0,
+      "translation": "technical debt：技术债（为赶进度留下的后期维护与重构成本）（The accumulated future maintenance cost caused by choosing quick, short-term engineering shortcuts over cleaner long-term solutions.）",
+      "explanation": "“technical debt” 在 项目管理与云治理 语境中意为“技术债（为赶进度留下的后期维护与重构成本）”。常见搭配：pay down technical debt（偿还/清理技术债）。",
+      "wordIds": [
+        "v000127"
+      ],
+      "testedWordIds": [
+        "v000127"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-179",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"scope creep\" (n. phr.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "工作负载（运行在云/集群上的应用及任务）",
+        "需求蔓延；范围失控膨胀",
+        "资源分配（算力/内存/人力配额）",
+        "云托管服务"
+      ],
+      "answer": 1,
+      "translation": "scope creep：需求蔓延；范围失控膨胀（Uncontrolled, unapproved expansion of project requirements after work has begun without adjusting timeline or budget.）",
+      "explanation": "“scope creep” 在 项目管理与云治理 语境中意为“需求蔓延；范围失控膨胀”。常见搭配：prevent scope creep（防止需求蔓延）。",
+      "wordIds": [
+        "v000130"
+      ],
+      "testedWordIds": [
+        "v000130"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-180",
+      "part": 5,
+      "prompt": "In IT workplace English, what does \"governance\" (n.) mean?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "故障切换；主备自动倒换",
+        "网络带宽；（职场引申）个人/团队精力与时间余量",
+        "治理体系（云治理 / 数据治理 / 项目治理）",
+        "网络流量路径；数据流向"
+      ],
+      "answer": 2,
+      "translation": "governance：治理体系（云治理 / 数据治理 / 项目治理）（The framework of policies, guardrails, roles, and review processes guiding how cloud accounts, data, and projects are managed.）",
+      "explanation": "“governance” 在 项目管理与云治理 语境中意为“治理体系（云治理 / 数据治理 / 项目治理）”。常见搭配：cloud governance（云治理）。",
+      "wordIds": [
+        "v000133"
+      ],
+      "testedWordIds": [
+        "v000133"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 英文选中文释义",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-214",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 边车容器（与主容器同 Pod 协同运行的辅助容器）",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "sidecar",
+        "traffic flow",
+        "reproducible",
+        "reproduce"
+      ],
+      "answer": 0,
+      "translation": "边车容器（与主容器同 Pod 协同运行的辅助容器） → sidecar (/ˈsaɪd.kɑːr/)",
+      "explanation": "正确表达为 “sidecar”。英文释义：A helper container running alongside the main application container in the same Kubernetes pod to handle logging, proxying, or mTLS.",
+      "wordIds": [
+        "v000101"
+      ],
+      "testedWordIds": [
+        "v000101"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-215",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 幂等的（重复执行多次结果完全一致）",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "test fixture",
+        "idempotent",
+        "reproducible steps",
+        "threshold"
+      ],
+      "answer": 1,
+      "translation": "幂等的（重复执行多次结果完全一致） → idempotent (/ˌaɪ.demˈpoʊ.tənt/)",
+      "explanation": "正确表达为 “idempotent”。英文释义：Producing the exact same end state whether an operation, API call, or Terraform run is executed once or multiple times.",
+      "wordIds": [
+        "v000104"
+      ],
+      "testedWordIds": [
+        "v000104"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-216",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 回退；撤销恢复到先前版本（如 git revert）",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "anomaly",
+        "correlate",
+        "revert",
+        "prevent recurrence"
+      ],
+      "answer": 2,
+      "translation": "回退；撤销恢复到先前版本（如 git revert） → revert (/rɪˈvɝːt/)",
+      "explanation": "正确表达为 “revert”。英文释义：To undo a faulty commit, configuration change, or deployment and return cleanly to a prior known-good state.",
+      "wordIds": [
+        "v000107"
+      ],
+      "testedWordIds": [
+        "v000107"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-217",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 复现（问题/故障/缺陷）",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "postmortem",
+        "technical debt",
+        "sign-off",
+        "reproduce"
+      ],
+      "answer": 3,
+      "translation": "复现（问题/故障/缺陷） → reproduce (/ˌriː.prəˈduːs/)",
+      "explanation": "正确表达为 “reproduce”。英文释义：To deliberately trigger an observed bug or production failure again under controlled conditions.",
+      "wordIds": [
+        "v000110"
+      ],
+      "testedWordIds": [
+        "v000110"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-218",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 可复现步骤（缺陷单里的标准操作步骤）",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "reproducible steps",
+        "scope creep",
+        "handover",
+        "reproduce"
+      ],
+      "answer": 0,
+      "translation": "可复现步骤（缺陷单里的标准操作步骤） → reproducible steps (/ˌriː.prəˈduː.sə.bəl steps/)",
+      "explanation": "正确表达为 “reproducible steps”。英文释义：A clear, ordered sequence of inputs and actions that lets any engineer reliably trigger the same bug.",
+      "wordIds": [
+        "v000113"
+      ],
+      "testedWordIds": [
+        "v000113"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-219",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 异常；偏离基线的异常波动",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "intermittent",
+        "anomaly",
+        "correlate",
+        "prevent recurrence"
+      ],
+      "answer": 1,
+      "translation": "异常；偏离基线的异常波动 → anomaly (/əˈnɑː.mə.li/)",
+      "explanation": "正确表达为 “anomaly”。英文释义：A metric reading, traffic pattern, or system behavior that deviates sharply from the established baseline.",
+      "wordIds": [
+        "v000116"
+      ],
+      "testedWordIds": [
+        "v000116"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-220",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 分布式链路追踪；溯源排查",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "postmortem",
+        "ownership",
+        "trace",
+        "adaptability"
+      ],
+      "answer": 2,
+      "translation": "分布式链路追踪；溯源排查 → trace (/treɪs/)",
+      "explanation": "正确表达为 “trace”。英文释义：An end-to-end record of a request's journey across microservices (noun), or the act of following logs and packets back to a root cause (verb).",
+      "wordIds": [
+        "v000119"
+      ],
+      "testedWordIds": [
+        "v000119"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-221",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 升级上报（将严重故障/风险向上级或二三线专家升级）",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "transferable skills",
+        "deliver",
+        "briefing",
+        "escalate"
+      ],
+      "answer": 3,
+      "translation": "升级上报（将严重故障/风险向上级或二三线专家升级） → escalate (/ˈes.kə.leɪt/)",
+      "explanation": "正确表达为 “escalate”。英文释义：To raise an urgent incident, blocker, or project risk to a higher tier of engineering support or leadership.",
+      "wordIds": [
+        "v000122"
+      ],
+      "testedWordIds": [
+        "v000122"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-222",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 资源受限；人力或算力瓶颈约束",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "resource constraint",
+        "minutes",
+        "action item",
+        "on track"
+      ],
+      "answer": 0,
+      "translation": "资源受限；人力或算力瓶颈约束 → resource constraint (/ˈriː.sɔːrs kənˈstreɪnt/)",
+      "explanation": "正确表达为 “resource constraint”。英文释义：A shortage or cap on engineering headcount, budget, cloud quota, or hardware capacity affecting delivery.",
+      "wordIds": [
+        "v000125"
+      ],
+      "testedWordIds": [
+        "v000125"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-223",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 待办事项列表（敏捷需求池）；积压工单",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "outstanding",
+        "backlog",
+        "bring up",
+        "clarify"
+      ],
+      "answer": 1,
+      "translation": "待办事项列表（敏捷需求池）；积压工单 → backlog (/ˈbæk.lɑːɡ/)",
+      "explanation": "正确表达为 “backlog”。英文释义：A prioritized list of pending user stories, engineering improvements, or accumulated support tickets awaiting execution.",
+      "wordIds": [
+        "v000128"
+      ],
+      "testedWordIds": [
+        "v000128"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-224",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 正式签核批准；验收放行",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "wrap up",
+        "align",
+        "sign-off",
+        "delegate"
+      ],
+      "answer": 2,
+      "translation": "正式签核批准；验收放行 → sign-off (/ˈsaɪn.ɑːf/)",
+      "explanation": "正确表达为 “sign-off”。英文释义：Formal approval from a stakeholder, security reviewer, or QA lead authorizing a design, release, or milestone completion.",
+      "wordIds": [
+        "v000131"
+      ],
+      "testedWordIds": [
+        "v000131"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-225",
+      "part": 5,
+      "prompt": "Select the most accurate IT English expression for: 工作交接；值班交班；项目移交",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "facilitate",
+        "get back to someone",
+        "take into account",
+        "handover"
+      ],
+      "answer": 3,
+      "translation": "工作交接；值班交班；项目移交 → handover (/ˈhændˌoʊ.vɚ/)",
+      "explanation": "正确表达为 “handover”。英文释义：The structured transfer of system ownership, runbooks, credentials, and operational context from one team or shift to another.",
+      "wordIds": [
+        "v000134"
+      ],
+      "testedWordIds": [
+        "v000134"
+      ],
+      "difficulty": "B1",
+      "application": "IT 职场英语 · 中文选英文词组",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-259",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"Kubernetes 清单文件\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "capture lessons learned",
+        "Kubernetes manifest",
+        "container orchestration",
+        "pod replica"
+      ],
+      "answer": 1,
+      "translation": "Kubernetes manifest = Kubernetes 清单文件",
+      "explanation": "固定搭配 “Kubernetes manifest” 意为“Kubernetes 清单文件”。其他常用搭配还包括：apply a manifest（应用清单配置（kubectl apply））。",
+      "wordIds": [
+        "v000102"
+      ],
+      "testedWordIds": [
+        "v000102"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-260",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"不可变基础设施\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "demonstrate proficiency in",
+        "apply transferable skills",
+        "immutable infrastructure",
+        "take the lead on"
+      ],
+      "answer": 2,
+      "translation": "immutable infrastructure = 不可变基础设施",
+      "explanation": "固定搭配 “immutable infrastructure” 意为“不可变基础设施”。其他常用搭配还包括：immutable container image（不可变容器镜像）。",
+      "wordIds": [
+        "v000105"
+      ],
+      "testedWordIds": [
+        "v000105"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-261",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"自动化回归测试\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "take ownership of",
+        "proven track record",
+        "demonstrate adaptability",
+        "automated regression testing"
+      ],
+      "answer": 3,
+      "translation": "automated regression testing = 自动化回归测试",
+      "explanation": "固定搭配 “automated regression testing” 意为“自动化回归测试”。其他常用搭配还包括：run the regression testing suite（执行回归测试套件）。",
+      "wordIds": [
+        "v000108"
+      ],
+      "testedWordIds": [
+        "v000108"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-262",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"数据差异/不一致\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "data discrepancy",
+        "demonstrate adaptability",
+        "take minutes",
+        "cross-team dependency"
+      ],
+      "answer": 0,
+      "translation": "data discrepancy = 数据差异/不一致",
+      "explanation": "固定搭配 “data discrepancy” 意为“数据差异/不一致”。其他常用搭配还包括：investigate a discrepancy（排查一处不一致）。",
+      "wordIds": [
+        "v000111"
+      ],
+      "testedWordIds": [
+        "v000111"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-263",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"治标不治本\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "apply transferable skills",
+        "treat the symptom, not the root cause",
+        "leverage managed services",
+        "meeting attendees"
+      ],
+      "answer": 1,
+      "translation": "treat the symptom, not the root cause = 治标不治本",
+      "explanation": "固定搭配 “treat the symptom, not the root cause” 意为“治标不治本”。其他常用搭配还包括：observed symptoms（观察到的故障表象）。",
+      "wordIds": [
+        "v000114"
+      ],
+      "testedWordIds": [
+        "v000114"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-264",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"告警阈值\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "deliver on time",
+        "assign an action item",
+        "alert threshold",
+        "bring up a concern"
+      ],
+      "answer": 2,
+      "translation": "alert threshold = 告警阈值",
+      "explanation": "固定搭配 “alert threshold” 意为“告警阈值”。其他常用搭配还包括：exceed the threshold（超过阈值）。",
+      "wordIds": [
+        "v000117"
+      ],
+      "testedWordIds": [
+        "v000117"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-265",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"将日志与监控指标关联分析\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "executive briefing",
+        "hit a blocker",
+        "fall behind schedule",
+        "correlate logs and metrics"
+      ],
+      "answer": 3,
+      "translation": "correlate logs and metrics = 将日志与监控指标关联分析",
+      "explanation": "固定搭配 “correlate logs and metrics” 意为“将日志与监控指标关联分析”。其他常用搭配还包括：correlation ID（链路关联 ID）。",
+      "wordIds": [
+        "v000120"
+      ],
+      "testedWordIds": [
+        "v000120"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-266",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"对事不对人的无指责复盘\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "blameless postmortem",
+        "hit a blocker",
+        "cross-team dependency",
+        "outstanding issues"
+      ],
+      "answer": 0,
+      "translation": "blameless postmortem = 对事不对人的无指责复盘",
+      "explanation": "固定搭配 “blameless postmortem” 意为“对事不对人的无指责复盘”。其他常用搭配还包括：write a postmortem report（撰写故障复盘报告）。",
+      "wordIds": [
+        "v000123"
+      ],
+      "testedWordIds": [
+        "v000123"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-267",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"启动应急预案\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "fall behind schedule",
+        "activate the contingency plan",
+        "wrap up the meeting",
+        "coordinate across teams"
+      ],
+      "answer": 1,
+      "translation": "activate the contingency plan = 启动应急预案",
+      "explanation": "固定搭配 “activate the contingency plan” 意为“启动应急预案”。其他常用搭配还包括：prepare a contingency plan（制定兜底预案）。",
+      "wordIds": [
+        "v000126"
+      ],
+      "testedWordIds": [
+        "v000126"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-268",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"开展瓶颈分析\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "go over the checklist",
+        "clarify the requirements",
+        "conduct a bottleneck analysis",
+        "acknowledge an alert"
+      ],
+      "answer": 2,
+      "translation": "conduct a bottleneck analysis = 开展瓶颈分析",
+      "explanation": "固定搭配 “conduct a bottleneck analysis” 意为“开展瓶颈分析”。其他常用搭配还包括：end-to-end bottleneck analysis（端到端瓶颈分析）。",
+      "wordIds": [
+        "v000129"
+      ],
+      "testedWordIds": [
+        "v000129"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-269",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"监管合规\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "acknowledge an alert",
+        "raise a valid concern",
+        "take latency into account",
+        "regulatory compliance"
+      ],
+      "answer": 3,
+      "translation": "regulatory compliance = 监管合规",
+      "explanation": "固定搭配 “regulatory compliance” 意为“监管合规”。其他常用搭配还包括：compliance audit（合规审计）。",
+      "wordIds": [
+        "v000132"
+      ],
+      "testedWordIds": [
+        "v000132"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-270",
+      "part": 5,
+      "prompt": "Which English IT collocation matches \"沉淀经验教训\"?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "capture lessons learned",
+        "facilitate a retrospective",
+        "seek clarification on",
+        "reach out to someone"
+      ],
+      "answer": 0,
+      "translation": "capture lessons learned = 沉淀经验教训",
+      "explanation": "固定搭配 “capture lessons learned” 意为“沉淀经验教训”。其他常用搭配还包括：apply lessons learned（把经验教训落实到后续项目）。",
+      "wordIds": [
+        "v000135"
+      ],
+      "testedWordIds": [
+        "v000135"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 固定搭配填空",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-275",
+      "part": 6,
+      "prompt": "Which term classifies the technical damage and customer impact level (such as SEV-1 vs SEV-3) of a production outage?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "severity",
+        "priority",
+        "backlog",
+        "utilization"
+      ],
+      "answer": 0,
+      "translation": "哪一个术语用于划分生产故障的技术破坏力和客户影响等级（如 SEV-1 与 SEV-3）？",
+      "explanation": "severity 衡量故障或漏洞的技术严重程度（SEV-1~4），而 priority 决定排期修复的先后顺序。",
+      "wordIds": [
+        "v000112",
+        "v000018"
+      ],
+      "testedWordIds": [
+        "v000112",
+        "v000018"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 技术术语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-276",
+      "part": 6,
+      "prompt": "Elevated 504 timeouts visible to dashboard users are caused by an exhausted DB pool. What do we call the 504 timeouts?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "root cause",
+        "symptom",
+        "postmortem",
+        "workaround"
+      ],
+      "answer": 1,
+      "translation": "用户看到的 504 超时是由数据库连接池耗尽引起的，这些 504 超时属于什么？",
+      "explanation": "symptom 是用户和监控表层观察到的故障表象，root cause 才是底层根因。",
+      "wordIds": [
+        "v000114",
+        "v000123"
+      ],
+      "testedWordIds": [
+        "v000114",
+        "v000123"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 技术术语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-278",
+      "part": 6,
+      "prompt": "Running the exact same Terraform apply or HTTP PUT call three times produces the exact same end state without duplicates. Which adjective describes this?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "immutable",
+        "intermittent",
+        "implicit",
+        "idempotent"
+      ],
+      "answer": 3,
+      "translation": "把同一条 Terraform apply 或 HTTP PUT 连续执行三次得到完全相同的结果且不产生重复记录，这叫什么特性？",
+      "explanation": "idempotent 指重复执行结果不变（幂等）；immutable 指创建后不可原地修改（不可变）。",
+      "wordIds": [
+        "v000104",
+        "v000105"
+      ],
+      "testedWordIds": [
+        "v000104",
+        "v000105"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 技术术语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-285",
+      "part": 6,
+      "prompt": "Uncontrolled, unapproved feature additions sneaking into a sprint without adjusting timeline or budget are known as ________.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "amendment",
+        "backlog",
+        "scope creep",
+        "sign-off"
+      ],
+      "answer": 2,
+      "translation": "未经审批、不调工期和预算就悄悄塞进迭代的失控需求膨胀叫什么？",
+      "explanation": "scope creep 是失控的需求蔓延；amendment 是经正式签批的条款范围修正案。",
+      "wordIds": [
+        "v000130",
+        "v000050"
+      ],
+      "testedWordIds": [
+        "v000130",
+        "v000050"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 技术术语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-288",
+      "part": 6,
+      "prompt": "A nightly billing check found that DynamoDB totals did not match the audit ledger. What is this unexpected mismatch called?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "anomaly",
+        "discrepancy",
+        "severity",
+        "cohesion"
+      ],
+      "answer": 1,
+      "translation": "每晚计费对账发现 DynamoDB 汇总与审计账本对不上，这种意外不一致叫什么？",
+      "explanation": "discrepancy 指两个本应一致的数据源或文档之间出现偏差；anomaly 偏时间序列指标偏离基线。",
+      "wordIds": [
+        "v000111",
+        "v000116"
+      ],
+      "testedWordIds": [
+        "v000111",
+        "v000116"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 技术术语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-289",
+      "part": 6,
+      "prompt": "Which term refers to the overarching framework of cloud guardrails, roles, and review policies (rather than audit conformance itself)?",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "compliance",
+        "handover",
+        "governance",
+        "backlog"
+      ],
+      "answer": 2,
+      "translation": "哪一个术语指企业制定云护栏、权责与评审制度的顶层治理框架（而非合规达标状态本身）？",
+      "explanation": "governance 是制定护栏和制度的治理体系，compliance 是遵守法规标准的合规状态。",
+      "wordIds": [
+        "v000133",
+        "v000132"
+      ],
+      "testedWordIds": [
+        "v000133",
+        "v000132"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 技术术语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-290",
+      "part": 6,
+      "prompt": "A Fluent Bit container running inside the exact same Kubernetes Pod as our Spring Boot app to ship Syslog streams is called a ________.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "replica",
+        "manifest",
+        "test fixture",
+        "sidecar"
+      ],
+      "answer": 3,
+      "translation": "与 Spring Boot 应用部署在同一个 Pod 内负责转发 Syslog 的 Fluent Bit 辅助容器叫什么？",
+      "explanation": "同 Pod 共享 localhost 与存储卷的辅助容器叫 sidecar（边车容器）。",
+      "wordIds": [
+        "v000101",
+        "v000094"
+      ],
+      "testedWordIds": [
+        "v000101",
+        "v000094"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 技术术语辨析",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-302",
+      "part": 3,
+      "prompt": "What eliminated the 502 errors during rolling updates?",
+      "transcript": [
+        {
+          "id": "quiz-302-t1",
+          "speaker": "1",
+          "en": "How did we eliminate those brief 502 errors during rolling deployments?",
+          "zh": "是什么消除了滚动升级期间的 502 错误？",
+          "wordIds": [
+            "v000103"
+          ]
+        },
+        {
+          "id": "quiz-302-t2",
+          "speaker": "2",
+          "en": "We added a preStop hook and enabled SIGTERM graceful shutdown so pods finish in-flight requests before exiting.",
+          "zh": "配置 preStop 钩子和 SIGTERM 优雅停机让在途请求排空后再退出。",
+          "wordIds": [
+            "v000103"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Doubling the database storage size",
+        "Disabling readiness probes",
+        "Using manual SSH restarts",
+        "Adding a preStop hook and SIGTERM graceful shutdown"
+      ],
+      "answer": 3,
+      "translation": "是什么消除了滚动升级期间的 502 错误？",
+      "explanation": "配置 preStop 钩子和 SIGTERM 优雅停机让在途请求排空后再退出。",
+      "wordIds": [
+        "v000103"
+      ],
+      "testedWordIds": [
+        "v000103"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 听力理解",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-303",
+      "part": 3,
+      "prompt": "What action does Speaker 2 recommend first?",
+      "transcript": [
+        {
+          "id": "quiz-303-t1",
+          "speaker": "1",
+          "en": "Error rates spiked right after the 2 p.m. release—should we debug live?",
+          "zh": "第二位说话人建议优先采取什么行动？",
+          "wordIds": [
+            "v000107"
+          ]
+        },
+        {
+          "id": "quiz-303-t2",
+          "speaker": "2",
+          "en": "No, let us revert the pull request immediately to restore service, then reproduce the bug in staging.",
+          "zh": "先回退版本（revert）快速止血恢复业务，再去预发复现排查。",
+          "wordIds": [
+            "v000107"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Immediately revert the release to restore customer service",
+        "SSH into production to edit files live",
+        "Wait until tomorrow's stand-up",
+        "Silence all PagerDuty alerts"
+      ],
+      "answer": 0,
+      "translation": "第二位说话人建议优先采取什么行动？",
+      "explanation": "先回退版本（revert）快速止血恢复业务，再去预发复现排查。",
+      "wordIds": [
+        "v000107"
+      ],
+      "testedWordIds": [
+        "v000107"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 听力理解",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-304",
+      "part": 3,
+      "prompt": "What did correlating traces and network metrics prove?",
+      "transcript": [
+        {
+          "id": "quiz-304-t1",
+          "speaker": "1",
+          "en": "Did the Go release cause the latency spike?",
+          "zh": "将追踪与网络指标关联分析后证实了什么？",
+          "wordIds": [
+            "v000120"
+          ]
+        },
+        {
+          "id": "quiz-304-t2",
+          "speaker": "2",
+          "en": "When we correlated traces with network metrics, the Go pod took only 5 ms—the delay came from OCI optical packet loss.",
+          "zh": "关联追踪和网络指标排除了 Go 发布嫌疑，锁定 OCI 光路丢包。",
+          "wordIds": [
+            "v000120"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The Go release had a memory leak",
+        "The latency came from OCI optical packet loss rather than the Go release",
+        "DynamoDB was completely offline",
+        "No latency spike occurred"
+      ],
+      "answer": 1,
+      "translation": "将追踪与网络指标关联分析后证实了什么？",
+      "explanation": "关联追踪和网络指标排除了 Go 发布嫌疑，锁定 OCI 光路丢包。",
+      "wordIds": [
+        "v000120"
+      ],
+      "testedWordIds": [
+        "v000120"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 听力理解",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-305",
+      "part": 3,
+      "prompt": "How does Speaker 2 propose handling the late request?",
+      "transcript": [
+        {
+          "id": "quiz-305-t1",
+          "speaker": "1",
+          "en": "The client asked to add Azure Sentinel monitoring two weeks before go-live.",
+          "zh": "第二位说话人建议如何处理这个临门一脚的新需求？",
+          "wordIds": [
+            "v000130"
+          ]
+        },
+        {
+          "id": "quiz-305-t2",
+          "speaker": "2",
+          "en": "Let us prevent scope creep by proposing a formal Phase 2 amendment right after launch.",
+          "zh": "通过正式二期修正案（Phase 2 amendment）承接需求，防止一期需求蔓延。",
+          "wordIds": [
+            "v000130"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Skip regression testing to squeeze it in",
+        "Ignore the client's email",
+        "Defer it cleanly into a formal Phase 2 amendment",
+        "Cancel the AWS and OCI launch"
+      ],
+      "answer": 2,
+      "translation": "第二位说话人建议如何处理这个临门一脚的新需求？",
+      "explanation": "通过正式二期修正案（Phase 2 amendment）承接需求，防止一期需求蔓延。",
+      "wordIds": [
+        "v000130"
+      ],
+      "testedWordIds": [
+        "v000130"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 听力理解",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-313",
+      "part": 4,
+      "prompt": "What triggered the Kubernetes pod evictions?",
+      "transcript": [],
+      "passage": "Marcus explained in stand-up: 'Leftover debug logs in the Fluent Bit sidecar triggered DiskPressure pod evictions on two staging nodes.'",
+      "options": [
+        "A missing DNS forwarding rule",
+        "Too many React users logging in",
+        "An expired SSL certificate",
+        "Excessive debug logs filling node ephemeral disk space"
+      ],
+      "answer": 3,
+      "translation": "是什么触发了 Kubernetes Pod 驱逐？",
+      "explanation": "边车容器遗留的 debug 日志写满节点磁盘，触发了 DiskPressure 驱逐。",
+      "wordIds": [
+        "v000098"
+      ],
+      "testedWordIds": [
+        "v000098"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 工作会议理解",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-314",
+      "part": 4,
+      "prompt": "What is Hannah asking the team to complete by Wednesday?",
+      "transcript": [],
+      "passage": "Hannah asked in the steering call: 'Can we remediate the overly broad staging IAM role before Wednesday's security sign-off?'",
+      "options": [
+        "Tighten and fix the staging IAM permissions to pass security review",
+        "Ignore the security audit finding",
+        "Grant admin access to every developer",
+        "Delay sign-off by two months"
+      ],
+      "answer": 0,
+      "translation": "汉娜希望团队在周三前完成什么？",
+      "explanation": "remediate 指整改修复安全或合规配置缺陷。",
+      "wordIds": [
+        "v000121"
+      ],
+      "testedWordIds": [
+        "v000121"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 工作会议理解",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-315",
+      "part": 4,
+      "prompt": "What milestone did Kenji confirm?",
+      "transcript": [],
+      "passage": "Before closing the launch readiness call, Kenji confirmed: 'We finished the two-week handover with Osaka SRE, and every escalation runbook is verified.'",
+      "options": [
+        "The project was cancelled before launch",
+        "Operational knowledge and verified runbooks have been transferred to Osaka SRE",
+        "All runbooks were deleted",
+        "Osaka SRE refused to join on-call"
+      ],
+      "answer": 1,
+      "translation": "健二确认完成了哪项里程碑？",
+      "explanation": "structured handover 意味着运维手册与值班职责已平稳移交。",
+      "wordIds": [
+        "v000134"
+      ],
+      "testedWordIds": [
+        "v000134"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 工作会议理解",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-329",
+      "part": 7,
+      "prompt": "Choose the most accurate, natural IT English translation for:\n「在 SRE 面试中，讲故障故事千万别停在“服务恢复了”，一定要说明你做了什么改造来防止复发。」",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "Always check the Kubernetes and Terraform provider compatibility matrix before upgrading cluster nodes.",
+        "In SRE interviews, never end your outage story at recovery—always explain what you changed to prevent recurrence.",
+        "Load testing confirmed our Go API sustains twenty thousand requests per second in peak throughput.",
+        "Let us document the trade-offs between AWS Direct Connect and IPSec VPN in our ADR so leadership can decide."
+      ],
+      "answer": 1,
+      "translation": "在 SRE 面试中，讲故障故事千万别停在“服务恢复了”，一定要说明你做了什么改造来防止复发。",
+      "explanation": "参考译文：In SRE interviews, never end your outage story at recovery—always explain what you changed to prevent recurrence.。核心词汇为 “prevent recurrence”（防止故障再次发生；杜绝复发）。",
+      "wordIds": [
+        "v000124"
+      ],
+      "testedWordIds": [
+        "v000124"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 英文句子翻译",
+      "reviewed": true
+    },
+    {
+      "id": "quiz-330",
+      "part": 7,
+      "prompt": "Choose the most accurate, natural IT English translation for:\n「将东京上线的经验教训应用到大阪区域发布后，速度提升了一倍且全程零故障。」",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "Manual firewall ticket approvals became the biggest delivery bottleneck for our multi-cloud releases.",
+        "Let us document the trade-offs between AWS Direct Connect and IPSec VPN in our ADR so leadership can decide.",
+        "Applying lessons learned from our Tokyo launch made the Osaka region rollout twice as fast and completely incident-free.",
+        "Loosely coupled services allow the React frontend and Go backend to deploy on independent release cycles."
+      ],
+      "answer": 2,
+      "translation": "将东京上线的经验教训应用到大阪区域发布后，速度提升了一倍且全程零故障。",
+      "explanation": "参考译文：Applying lessons learned from our Tokyo launch made the Osaka region rollout twice as fast and completely incident-free.。核心词汇为 “lessons learned”（经验教训；项目复盘沉淀）。",
+      "wordIds": [
+        "v000135"
+      ],
+      "testedWordIds": [
+        "v000135"
+      ],
+      "difficulty": "B2",
+      "application": "IT 职场英语 · 英文句子翻译",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "全部 135 个 IT 职场核心词汇均已配置完整英美音标、固定搭配、场景例句、连续剧情、面试/会议训练与专项测试题。",
+    "本阶段未生成静态配图（images 数组保持为空，场景标注 imagePending: true），无图片状态下所有朗读、测试与 3D 动态可视化均可完整使用。"
+  ]
+}

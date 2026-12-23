@@ -1,0 +1,250 @@
+Speaker 1: /əˈplɪk.ə.bəl/ ,/ˈæp.lɪ.kə.bəl/
+Speaker 1: "applicable","applicable","applicable"
+Speaker 2: adj.，适用的；符合当前条件的。常用搭配：where applicable（在适用情况下）；not applicable (N/A)（不适用）。
+Speaker 2: 主动回忆请用英文表达：这份 IAM 加固指南同时适用于 AWS 商业区域和专用 VPC 端点。
+Speaker 1: This IAM hardening guide is applicable to both AWS commercial regions and dedicated VPC endpoints.
+Speaker 1: /kənˈsɪs.tənt/ ,/kənˈsɪs.tənt/
+Speaker 1: "consistent","consistent","consistent"
+Speaker 2: adj.，一致的；稳定连贯的。常用搭配：consistent with（与……保持一致）；eventual consistency（最终一致性）。
+Speaker 2: 主动回忆请用英文表达：使用 Terraform 可以确保开发、预发和生产环境的 VPC 拓扑完全一致。
+Speaker 1: Using Terraform ensures our dev, staging, and production VPC layouts remain completely consistent.
+Speaker 1: /ɪkˈsplɪs.ɪt/ ,/ɪkˈsplɪs.ɪt/
+Speaker 1: "explicit","explicit","explicit"
+Speaker 2: adj.，明确的；显式声明的。常用搭配：explicit IAM deny（显式 IAM 拒绝策略）；explicit error handling（显式错误处理）。
+Speaker 2: 主动回忆请用英文表达：在 AWS IAM 中，显式拒绝规则永远优先于附加在角色上的任何允许策略。
+Speaker 1: In AWS IAM, an explicit deny rule always overrides any allow policy attached to a role.
+Speaker 1: /ɪmˈplɪs.ɪt/ ,/ɪmˈplɪs.ɪt/
+Speaker 1: "implicit","implicit","implicit"
+Speaker 2: adj.，隐式的；未明言的；默认的。常用搭配：implicit dependency（隐式依赖）；implicit deny（默认隐式拒绝）。
+Speaker 2: 主动回忆请用英文表达：AWS IAM 对所有未显式允许的 API 调用都执行默认隐式拒绝。
+Speaker 1: AWS IAM enforces an implicit deny for every API call that is not explicitly permitted.
+Speaker 1: /ˈdep.rə.keɪ.tɪd/ ,/ˈdep.rə.keɪ.t̬ɪd/
+Speaker 1: "deprecated","deprecated","deprecated"
+Speaker 2: adj.，已弃用的；即将下线不推荐使用的。常用搭配：deprecated API endpoint（已弃用的 API 端点）；mark as deprecated（标记为已弃用）。
+Speaker 2: 主动回忆请用英文表达：在将 Kubernetes 升级到 1.31 之前，我们扫描了全部清单文件以排查已弃用的 Ingress 和 PodSecurity API。
+Speaker 1: Before upgrading Kubernetes to 1.31, we scanned all manifests for deprecated Ingress and PodSecurity APIs.
+Speaker 1: /ˌmɒd.jʊˈlær.ə.ti/ ,/ˌmɑː.dʒəˈler.ə.t̬i/
+Speaker 1: "modularity","modularity","modularity"
+Speaker 2: n.，模块化；模块化程度。常用搭配：improve modularity（提升模块化程度）；high modularity（高度模块化）。
+Speaker 2: 主动回忆请用英文表达：以高模块化思路设计 Terraform 代码库，让我们在东京和大阪复用了同一套 VPC 模块。
+Speaker 1: Designing our Terraform codebase with high modularity let us reuse the same VPC module across Tokyo and Osaka.
+Speaker 1: /ˈkʌp.lɪŋ/ ,/ˈkʌp.lɪŋ/
+Speaker 1: "coupling","coupling","coupling"
+Speaker 2: n.，耦合；模块间依赖紧密度。常用搭配：tight coupling（紧耦合）；reduce coupling（降低耦合度）。
+Speaker 2: 主动回忆请用英文表达：微服务之间直接共享数据库造成了紧耦合，拖慢了表结构迁移。
+Speaker 1: Direct database sharing between microservices created tight coupling and slowed down schema migrations.
+Speaker 1: /kəʊˈhiː.ʒən/ ,/koʊˈhiː.ʒən/
+Speaker 1: "cohesion","cohesion","cohesion"
+Speaker 2: n.，内聚性；模块职责聚焦度。常用搭配：high cohesion（高内聚）；functional cohesion（功能内聚）。
+Speaker 2: 主动回忆请用英文表达：把庞大的工具类拆分为聚焦业务域的包之后，代码内聚性大幅提升。
+Speaker 1: Splitting the giant utility class into focused domain packages dramatically improved code cohesion.
+Speaker 1: /ˌskeɪ.ləˈbɪl.ə.ti/ ,/ˌskeɪ.ləˈbɪl.ə.t̬i/
+Speaker 1: "scalability","scalability","scalability"
+Speaker 2: n.，可扩展性；随负载增长的伸缩能力。常用搭配：horizontal scalability（水平扩展能力）；design for scalability（面向可扩展性进行架构设计）。
+Speaker 2: 主动回忆请用英文表达：我们在应用负载均衡器后采用无状态 Go 接口 Pod，以实现平滑的可扩展性。
+Speaker 1: We chose stateless Go API pods behind an Application Load Balancer to achieve seamless scalability.
+Speaker 1: /rɪˈzɪl.jəns/ ,/rɪˈzɪl.jəns/
+Speaker 1: "resilience","resilience","resilience"
+Speaker 2: n.，韧性；抗故障与快速自愈能力。常用搭配：fault resilience（容错韧性）；build resilience into the architecture（在架构中内建韧性）。
+Speaker 2: 主动回忆请用英文表达：在东京和大阪部署主备集群显著增强了我们的灾备韧性。
+Speaker 1: Deploying active-standby clusters across Tokyo and Osaka significantly strengthened our disaster resilience.
+Speaker 1: /rɪˈdʌn.dən.si/ ,/rɪˈdʌn.dən.si/
+Speaker 1: "redundancy","redundancy","redundancy"
+Speaker 2: n.，冗余备份（高可用架构关键机制）。常用搭配：network redundancy（网络冗余）；N+1 redundancy（N+1 冗余架构）。
+Speaker 2: 主动回忆请用英文表达：我们将 AWS Direct Connect 与 IPSec VPN 隧道配对，以保障生产流量的网络冗余。
+Speaker 1: We paired AWS Direct Connect with an IPSec VPN tunnel to guarantee network redundancy for production traffic.
+Speaker 1: /meɪnˌteɪ.nəˈbɪl.ə.ti/ ,/meɪnˌteɪ.nəˈbɪl.ə.t̬i/
+Speaker 1: "maintainability","maintainability","maintainability"
+Speaker 2: n.，可维护性。常用搭配：long-term maintainability（长期可维护性）；improve code maintainability（提升代码可维护性）。
+Speaker 2: 主动回忆请用英文表达：严格的 TypeScript 类型和自动化 Vitest 测试套件大幅提升了前端可维护性。
+Speaker 1: Strong TypeScript types and automated Vitest suites dramatically improved our frontend maintainability.
+Speaker 1: /kəmˌpæt.əˈbɪl.ə.ti/ ,/kəmˌpæt̬.əˈbɪl.ə.t̬i/
+Speaker 1: "compatibility","compatibility","compatibility"
+Speaker 2: n.，兼容性。常用搭配：backward compatibility（向后兼容性）；compatibility matrix（兼容性矩阵）。
+Speaker 2: 主动回忆请用英文表达：我们在 v2 REST API 中保留了向后兼容性，确保旧版 Vue 客户端在发布期间不会中断。
+Speaker 1: We preserved backward compatibility in the v2 REST API so older Vue clients would not break during rollout.
+Speaker 1: /ˌɪn.tərˌɒp.ər.əˈbɪl.ə.ti/ ,/ˌɪn.t̬ɚˌɑː.pɚ.əˈbɪl.ə.t̬i/
+Speaker 1: "interoperability","interoperability","interoperability"
+Speaker 2: n.，互操作性；跨系统互通能力。常用搭配：cross-cloud interoperability（跨云互操作性）；protocol interoperability（协议互操作性）。
+Speaker 2: 主动回忆请用英文表达：采用标准 BGP 和 OpenTelemetry 确保了 AWS、OCI 和 Azure 工作负载之间的顺畅互操作性。
+Speaker 1: Using standard BGP and OpenTelemetry ensured clean interoperability between AWS, OCI, and Azure workloads.
+Speaker 1: /ɪkˌsten.səˈbɪl.ə.ti/ ,/ɪkˌsten.səˈbɪl.ə.t̬i/
+Speaker 1: "extensibility","extensibility","extensibility"
+Speaker 2: n.，可扩展性（功能/插件延展能力）。常用搭配：plugin extensibility（插件扩展能力）；design for extensibility（面向功能延展性设计）。
+Speaker 2: 主动回忆请用英文表达：我们为功能延展性设计了云厂商适配器接口，因此新增 Azure 监控无需重写核心代码。
+Speaker 1: We designed a provider adapter interface for extensibility so adding Azure monitors requires zero core rewrites.
+Speaker 1: /ˈθruː.pʊt/ ,/ˈθruː.pʊt/
+Speaker 1: "throughput","throughput","throughput"
+Speaker 2: n.，吞吐量；单位时间处理能力。常用搭配：peak throughput（峰值吞吐量）；increase throughput（提升吞吐量）。
+Speaker 2: 主动回忆请用英文表达：批量写入 DynamoDB 使我们的 Syslog 采集吞吐量翻倍，且未增加计算成本。
+Speaker 1: Batching DynamoDB writes doubled our Syslog ingestion throughput without raising compute costs.
+Speaker 1: /ˈleɪ.tən.si/ ,/ˈleɪ.tən.si/
+Speaker 1: "latency","latency","latency"
+Speaker 2: n.，延迟；端到端响应耗时。常用搭配：p99 latency（P99 尾延迟）；round-trip latency（往返延迟（RTT））。
+Speaker 2: 主动回忆请用英文表达：把 Redis 缓存迁到同一可用区后，接口 P99 延迟从 180 毫秒降到了 28 毫秒。
+Speaker 1: Moving the Redis cache into the same availability zone cut p99 API latency from 180 ms to 28 ms.
+Speaker 1: /ˈbɒt.əl.nek/ ,/ˈbɑː.t̬əl.nek/
+Speaker 1: "bottleneck","bottleneck","bottleneck"
+Speaker 2: n.，瓶颈；拖慢全局的狭窄环节。常用搭配：identify a bottleneck（定位性能瓶颈）；database bottleneck（数据库瓶颈）。
+Speaker 2: 主动回忆请用英文表达：性能剖析显示，Python 中单线程的 JSON 序列化是我们主要的 CPU 瓶颈。
+Speaker 1: Profiling showed that single-threaded JSON serialization in Python was our main CPU bottleneck.
+Speaker 1: /ˈtreɪd.ɒf/ ,/ˈtreɪd.ɑːf/
+Speaker 1: "trade-off","trade-off","trade-off"
+Speaker 2: n.，权衡取舍；利弊折中。常用搭配：weigh the trade-offs（权衡利弊）；cost-performance trade-off（成本与性能的权衡）。
+Speaker 2: 主动回忆请用英文表达：每套分布式架构都涉及强一致性、可用性与延迟之间的权衡取舍。
+Speaker 1: Every distributed architecture involves trade-offs between strong consistency, availability, and latency.
+Speaker 1: /ˌluːs.li ˈkʌp.əld/ ,/ˌluːs.li ˈkʌp.əld/
+Speaker 1: "loosely coupled","loosely coupled","loosely coupled"
+Speaker 2: adj. phr.，松耦合的。常用搭配：loosely coupled microservices（松耦合微服务）；loosely coupled architecture（松耦合架构）。
+Speaker 2: 主动回忆请用英文表达：通过把告警发布到 AWS EventBridge，我们的采集服务和工单服务保持了松耦合。
+Speaker 1: By publishing alerts to AWS EventBridge, our ingestion and ticketing services remain loosely coupled.
+Speaker 1: /dɪˈstrɪb.juː.tɪd ˈsɪs.təm/ ,/dɪˈstrɪb.jə.t̬ɪd ˈsɪs.təm/
+Speaker 1: "distributed system","distributed system","distributed system"
+Speaker 2: n. phr.，分布式系统。常用搭配：design a distributed system（设计分布式系统）；distributed systems troubleshooting（分布式系统排障）。
+Speaker 2: 主动回忆请用英文表达：在横跨 AWS 和 OCI 的分布式系统中，网络分区和时钟偏移是不可避免的。
+Speaker 1: In a distributed system spanning AWS and OCI, network partitions and clock skew are inevitable.
+Speaker 1: /ˌhɒr.ɪˈzɒn.təl ˈskeɪ.lɪŋ/ ,/ˌhɔːr.əˈzɑːn.t̬əl ˈskeɪ.lɪŋ/
+Speaker 1: "horizontal scaling","horizontal scaling","horizontal scaling"
+Speaker 2: n. phr.，水平扩展（横向加节点 / Scale Out）。常用搭配：enable horizontal scaling（支持水平扩展）；Kubernetes Horizontal Pod Autoscaler（Kubernetes Pod 水平自动扩缩器（HPA））。
+Speaker 2: 主动回忆请用英文表达：将会话状态存入 DynamoDB 而非本地内存，为我们的 Spring Boot Pod 解锁了干净的水平扩展能力。
+Speaker 1: Storing session state in DynamoDB instead of local memory unlocked clean horizontal scaling for our Spring Boot pods.
+Speaker 1: /prəˈvɪʒ.ən/ ,/prəˈvɪʒ.ən/
+Speaker 1: "provision","provision","provision"
+Speaker 2: v.，开通配置；自动化制备（云资源）。常用搭配：provision infrastructure with Terraform（用 Terraform 制备基础设施）；automated provisioning（自动化资源开通）。
+Speaker 2: 主动回忆请用英文表达：我们使用 Terraform 和 GitHub Actions 在各环境自动化制备完全一致的 AWS VPC 和 OCI VCN。
+Speaker 1: We use Terraform and GitHub Actions to provision identical AWS VPCs and OCI VCNs across environments.
+Speaker 1: /ˈwɜːk.ləʊd/ ,/ˈwɝːk.loʊd/
+Speaker 1: "workload","workload","workload"
+Speaker 2: n.，工作负载（运行在云/集群上的应用及任务）。常用搭配：production workload（生产工作负载）；containerized workload（容器化工作负载）。
+Speaker 2: 主动回忆请用英文表达：我们使用节点亲和性将对延迟敏感的监控工作负载隔离到专用 Kubernetes 工作节点上。
+Speaker 1: We isolate latency-sensitive monitoring workloads onto dedicated Kubernetes worker nodes using node affinity.
+Speaker 1: /rɪˈzɔːs ˌæl.əˈkeɪ.ʃən/ ,/ˈriː.sɔːrs ˌæl.əˈkeɪ.ʃən/
+Speaker 1: "resource allocation","resource allocation","resource allocation"
+Speaker 2: n. phr.，资源分配（算力/内存/人力配额）。常用搭配：optimize resource allocation（优化资源分配）；CPU and memory resource allocation（CPU 与内存资源分配）。
+Speaker 2: 主动回忆请用英文表达：合理调优 Kubernetes 的 requests 和 limits 将我们的集群资源分配效率提升了百分之三十。
+Speaker 1: Right-sizing Kubernetes requests and limits improved our cluster resource allocation by thirty percent.
+Speaker 1: /ˈmæn.ɪdʒd ˈsɜː.vɪs/ ,/ˈmæn.ɪdʒd ˈsɝː.vɪs/
+Speaker 1: "managed service","managed service","managed service"
+Speaker 2: n. phr.，云托管服务。常用搭配：adopt a managed service（采用云托管服务）；fully managed service（全托管服务）。
+Speaker 2: 主动回忆请用英文表达：选择 DynamoDB 这样的全托管服务，让我们精干的 SRE 团队摆脱了手工打补丁的负担。
+Speaker 1: Choosing a fully managed service like DynamoDB freed our small SRE team from manual cluster patching.
+Speaker 1: /ˌjuː.təl.aɪˈzeɪ.ʃən/ ,/ˌjuː.t̬əl.əˈzeɪ.ʃən/
+Speaker 1: "utilization","utilization","utilization"
+Speaker 2: n.，利用率；资源使用率。常用搭配：CPU utilization（CPU 利用率）；high memory utilization（高内存使用率）。
+Speaker 2: 主动回忆请用英文表达：只要平均 CPU 利用率持续超过百分之六十五，我们的 HPA 就会横向扩容 Go 采集器 Pod。
+Speaker 1: Our HPA scales out Go collector pods whenever average CPU utilization stays above sixty-five percent.
+Speaker 1: /ˌiː.læsˈtɪs.ə.ti/ ,/ˌɪ.læsˈtɪs.ə.t̬i/
+Speaker 1: "elasticity","elasticity","elasticity"
+Speaker 2: n.，弹性伸缩能力（能扩也能自动缩）。常用搭配：cloud elasticity（云弹性）；automatic elasticity（自动弹性伸缩）。
+Speaker 2: 主动回忆请用英文表达：真正的云弹性意味着每天晚上自动缩容测试集群，而不仅仅是在高峰期扩容。
+Speaker 1: True cloud elasticity means scaling down test clusters every night, not just scaling up during traffic peaks.
+Speaker 1: /ˈfeɪlˌəʊ.vər/ ,/ˈfeɪlˌoʊ.vɚ/
+Speaker 1: "failover","failover","failover"
+Speaker 2: n.，故障切换；主备自动倒换。常用搭配：automatic failover（自动故障切换）；failover drill（故障切换演练）。
+Speaker 2: 主动回忆请用英文表达：当东京主库卡死时，RDS 在四十秒内完成了向备用可用区的自动故障切换。
+Speaker 1: When the Tokyo primary database froze, RDS completed an automatic failover to the standby AZ in forty seconds.
+Speaker 1: /ˌrep.lɪˈkeɪ.ʃən/ ,/ˌrep.ləˈkeɪ.ʃən/
+Speaker 1: "replication","replication","replication"
+Speaker 2: n.，数据复制；多节点副本同步。常用搭配：cross-region replication（跨区域复制）；asynchronous replication（异步复制）。
+Speaker 2: 主动回忆请用英文表达：DynamoDB 全局表自动处理东京与大阪之间的多区域数据复制。
+Speaker 1: DynamoDB Global Tables handle multi-region replication automatically between Tokyo and Osaka.
+Speaker 1: /ˈbæk.ʌp rɪˈten.ʃən/ ,/ˈbæk.ʌp rɪˈten.ʃən/
+Speaker 1: "backup retention","backup retention","backup retention"
+Speaker 2: n. phr.，备份保留策略/周期。常用搭配：backup retention period（备份保留周期）；configure backup retention（配置备份保留策略）。
+Speaker 2: 主动回忆请用英文表达：我们为 DynamoDB 时间点恢复配置了三十五天的备份保留窗口。
+Speaker 1: We configured a thirty-five-day backup retention window for DynamoDB point-in-time recovery.
+Speaker 1: /kɒst ˌɒp.tɪ.maɪˈzeɪ.ʃən/ ,/kɑːst ˌɑːp.tə.məˈzeɪ.ʃən/
+Speaker 1: "cost optimization","cost optimization","cost optimization"
+Speaker 2: n. phr.，成本优化（云 FinOps 核心支柱）。常用搭配：cloud cost optimization（云成本优化）；cost optimization initiative（成本优化专项）。
+Speaker 2: 主动回忆请用英文表达：我们的云成本优化工作通过清理闲置 NAT 网关和过大规格节点，显著降低了 AWS 月度支出。
+Speaker 1: Our cloud cost optimization effort cut monthly AWS spend by eliminating idle NAT gateways and oversized nodes.
+Speaker 1: /ˌdiː.kəˈmɪʃ.ən/ ,/ˌdiː.kəˈmɪʃ.ən/
+Speaker 1: "decommission","decommission","decommission"
+Speaker 2: v.，正式下线退役；拆除停用（旧系统/资源）。常用搭配：decommission legacy servers（下线退役老旧服务器）；decommissioning plan（系统退网下线计划）。
+Speaker 2: 主动回忆请用英文表达：当旧版 VPN 汇聚设备连续十四天零流量后，我们安全地将其下线退役。
+Speaker 1: Once zero traffic remained on the legacy VPN concentrator for fourteen days, we safely decommissioned it.
+Speaker 1: /ˈhænd.ʃeɪk/ ,/ˈhænd.ʃeɪk/
+Speaker 1: "handshake","handshake","handshake"
+Speaker 2: n.，协议握手（TCP 三次握手 / TLS 握手）。常用搭配：TCP three-way handshake（TCP 三次握手）；TLS handshake failure（TLS 握手失败）。
+Speaker 2: 主动回忆请用英文表达：抓包显示 TCP 三次握手成功了，但 TLS 握手因证书过期而失败。
+Speaker 1: Packet captures showed the TCP three-way handshake succeeded, but the TLS handshake failed due to an expired certificate.
+Speaker 1: /ˈbænd.wɪdθ/ ,/ˈbænd.wɪdθ/
+Speaker 1: "bandwidth","bandwidth","bandwidth"
+Speaker 2: n.，网络带宽；（职场引申）个人/团队精力与时间余量。常用搭配：dedicated bandwidth（专用带宽）；bandwidth saturation（带宽打满饱和）。
+Speaker 2: 主动回忆请用英文表达：我们开通了一条 1 Gbps 的 AWS Direct Connect 专线，为跨云遥测保障专用带宽。
+Speaker 1: We provisioned a 1 Gbps AWS Direct Connect circuit to guarantee dedicated bandwidth for cross-cloud telemetry.
+Speaker 1: /ˈdʒɪt.ər/ ,/ˈdʒɪt̬.ɚ/
+Speaker 1: "jitter","jitter","jitter"
+Speaker 2: n.，网络抖动；（重试策略中的）随机退避抖动。常用搭配：network jitter（网络延迟抖动）；exponential backoff with jitter（带随机抖动的指数退避）。
+Speaker 2: 主动回忆请用英文表达：平均延迟 25 毫秒看起来还行，但公网 VPN 上的高抖动打乱了实时遥测数据流。
+Speaker 1: Average latency looked acceptable at 25 ms, but high jitter over the public VPN disrupted real-time telemetry streams.
+Speaker 1: /ruːt ˌprɒp.əˈɡeɪ.ʃən/ ,/raʊt ˌprɑː.pəˈɡeɪ.ʃən/
+Speaker 1: "route propagation","route propagation","route propagation"
+Speaker 2: n. phr.，路由传播（VPC 路由表自动学习动态路由）。常用搭配：enable route propagation（开启路由传播）；BGP route propagation（BGP 路由传播）。
+Speaker 2: 主动回忆请用英文表达：在私有子网路由表上开启路由传播后，AWS 自动学到了 OCI 的 CIDR 网段。
+Speaker 1: After enabling route propagation on the private subnet route tables, AWS learned the OCI CIDR blocks automatically.
+Speaker 1: /ruːt ˌæd.vəˈtaɪz.mənt/ ,/raʊt ˌæd.vɚˈtaɪz.mənt/
+Speaker 1: "route advertisement","route advertisement","route advertisement"
+Speaker 2: n. phr.，路由宣告（BGP 对等体向外通告网段）。常用搭配：BGP route advertisement（BGP 路由宣告）；filter route advertisements（过滤路由宣告）。
+Speaker 2: 主动回忆请用英文表达：我们检查了 OCI DRG 上的 BGP 会话，发现新建的 /24 子网漏在了路由宣告之外。
+Speaker 1: We checked the BGP session on OCI DRG and discovered the new /24 subnet was missing from our route advertisement.
+Speaker 1: /ɪnˌkæp.sjʊˈleɪ.ʃən/ ,/ɪnˌkæp.səˈleɪ.ʃən/
+Speaker 1: "encapsulation","encapsulation","encapsulation"
+Speaker 2: n.，封装（网络报文封装 / 面向对象封装）。常用搭配：packet encapsulation（数据包封装）；VXLAN encapsulation overhead（VXLAN 封装开销）。
+Speaker 2: 主动回忆请用英文表达：IPSec VPN 封装会增加头部字节，因此我们将隧道接口 MTU 降到 1400 以避免数据包分片。
+Speaker 1: IPSec VPN encapsulation adds header bytes, so we lowered the tunnel interface MTU to 1400 to avoid packet fragmentation.
+Speaker 1: /ˌrez.əˈluː.ʃən/ ,/ˌrez.əˈluː.ʃən/
+Speaker 1: "resolution","resolution","resolution"
+Speaker 2: n.，域名解析（DNS）；故障解决闭环。常用搭配：DNS resolution（DNS 域名解析）；incident resolution（故障解决闭环）。
+Speaker 2: 主动回忆请用英文表达：AWS Route 53 与 OCI 私有 DNS 之间的跨云域名解析需要配置条件转发规则。
+Speaker 1: Private DNS resolution between AWS Route 53 and OCI Private DNS required configuring conditional forwarding rules.
+Speaker 1: /ˈtræf.ɪk fləʊ/ ,/ˈtræf.ɪk floʊ/
+Speaker 1: "traffic flow","traffic flow","traffic flow"
+Speaker 2: n. phr.，网络流量路径；数据流向。常用搭配：trace the traffic flow（追踪网络流量路径）；east-west traffic flow（东西向内部流量）。
+Speaker 2: 主动回忆请用英文表达：修改防火墙规则前，务必画出包含请求路径和回程路径的完整流量流向图。
+Speaker 1: Before changing firewall rules, always draw the complete traffic flow including both request and return paths.
+Speaker 1: /ˌbaɪ.daɪˈrek.ʃən.əl/ ,/ˌbaɪ.dəˈrek.ʃən.əl/
+Speaker 1: "bidirectional","bidirectional","bidirectional"
+Speaker 2: adj.，双向的（双工通信/双向同步）。常用搭配：bidirectional connectivity（双向连通性）；bidirectional replication（双向数据复制）。
+Speaker 2: 主动回忆请用英文表达：我们验证了 AWS 东京 VPC 与 OCI 大阪 VCN 之间的双向 ping 和 TCP 连通性。
+Speaker 1: We verified bidirectional ping and TCP connectivity between the AWS Tokyo VPC and OCI Osaka VCN.
+Speaker 1: /ˌɔː.kɪˈstreɪ.ʃən/ ,/ˌɔːr.kəˈstreɪ.ʃən/
+Speaker 1: "orchestration","orchestration","orchestration"
+Speaker 2: n.，容器编排；自动化协同调度。常用搭配：container orchestration（容器编排）；workflow orchestration（工作流编排）。
+Speaker 2: 主动回忆请用英文表达：Kubernetes 负责我们 AWS EKS 和 OCI OKE 生产集群的容器编排。
+Speaker 1: Kubernetes handles container orchestration across our AWS EKS and OCI OKE production clusters.
+Speaker 1: /ˈrep.lɪ.kə/ ,/ˈrep.lə.kə/
+Speaker 1: "replica","replica","replica"
+Speaker 2: n.，副本（Pod 副本 / 数据库只读副本）。常用搭配：pod replica（Pod 副本）；read replica（数据库只读副本）。
+Speaker 2: 主动回忆请用英文表达：我们将 Go 告警网关至少运行三个副本，分散部署在不同的可用区。
+Speaker 1: We run at least three replicas of our Go alert gateway spread across separate availability zones.
+Speaker 1: /nəʊd əˈfɪn.ə.ti/ ,/noʊd əˈfɪn.ə.t̬i/
+Speaker 1: "node affinity","node affinity","node affinity"
+Speaker 2: n. phr.，节点亲和性（K8s 调度约束规则）。常用搭配：configure node affinity（配置节点亲和性）；required node affinity（硬性节点亲和性（requiredDuringScheduling））。
+Speaker 2: 主动回忆请用英文表达：我们配置了节点亲和性规则，使内存密集型 Java 采集器只调度到大内存工作节点池。
+Speaker 1: We applied node affinity rules so memory-intensive Java collectors only schedule onto high-RAM worker pools.
+Speaker 1: /ˈred.i.nəs prəʊb/ ,/ˈred.i.nəs proʊb/
+Speaker 1: "readiness probe","readiness probe","readiness probe"
+Speaker 2: n. phr.，就绪探针（K8s 流量接入健康检查）。常用搭配：fail a readiness probe（就绪探针检查失败）；HTTP readiness probe（HTTP 就绪探针）。
+Speaker 2: 主动回忆请用英文表达：由于 Spring Boot 预热需要二十秒，我们的就绪探针会暂缓接入流量，直到 `/actuator/health/readiness` 返回 200。
+Speaker 1: Because Spring Boot takes twenty seconds to warm up, our readiness probe holds back traffic until `/actuator/health/readiness` returns 200.
+Speaker 1: /ˈlaɪv.nəs prəʊb/ ,/ˈlaɪv.nəs proʊb/
+Speaker 1: "liveness probe","liveness probe","liveness probe"
+Speaker 2: n. phr.，存活探针（K8s 进程僵死自愈检测）。常用搭配：liveness probe failure（存活探针失败）；trigger a restart via liveness probe（通过存活探针触发容器重启）。
+Speaker 2: 主动回忆请用英文表达：我们的存活探针捕获了一个死锁的 Go 工作线程，并自动重启容器恢复了处理。
+Speaker 1: Our liveness probe caught a deadlocked Go worker thread and automatically restarted the container to restore processing.
+Speaker 1: /ɪˈvɪk.ʃən/ ,/ɪˈvɪk.ʃən/
+Speaker 1: "eviction","eviction","eviction"
+Speaker 2: n.，Pod 驱逐（节点资源告急或排空时踢出容器）。常用搭配：pod eviction（Pod 驱逐）；disk-pressure eviction（磁盘压力引发的驱逐）。
+Speaker 2: 主动回忆请用英文表达：未轮转的调试日志塞满了临时存储，触发了两个工作节点上的 kubelet Pod 驱逐。
+Speaker 1: Unrotated debug logs filled ephemeral storage and triggered kubelet pod eviction on two worker nodes.
+Speaker 1: /dɪˈzaɪəd steɪt/ ,/dɪˈzaɪɚd steɪt/
+Speaker 1: "desired state","desired state","desired state"
+Speaker 2: n. phr.，期望状态（声明式系统与 IaC 核心概念）。常用搭配：declare the desired state（声明期望状态）；converge toward the desired state（向期望状态收敛）。
+Speaker 2: 主动回忆请用英文表达：Kubernetes 和 Terraform 都基于声明式模型：你定义期望状态，引擎负责消除漂移。
+Speaker 1: Both Kubernetes and Terraform operate on a declarative model: you define the desired state, and the engine reconciles drift.
+Speaker 1: /ˌrek.ənˌsɪl.iˈeɪ.ʃən/ ,/ˌrek.ənˌsɪl.iˈeɪ.ʃən/
+Speaker 1: "reconciliation","reconciliation","reconciliation"
+Speaker 2: n.，状态调谐；对账对齐（K8s 控制循环核心）。常用搭配：reconciliation loop（状态调谐循环）；controller reconciliation（控制器调谐）。
+Speaker 2: 主动回忆请用英文表达：如果某个工作节点宕机，Kubernetes 调谐循环会自动在其他节点重新调度缺失的 Pod。
+Speaker 1: If a worker node dies, the Kubernetes reconciliation loop automatically schedules missing pods elsewhere.

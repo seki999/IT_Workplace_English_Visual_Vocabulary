@@ -1,0 +1,700 @@
+Speaker 1: "proficiency"
+Speaker 2: n. 精通；熟练程度。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: Over the past two decades, I have built strong proficiency in Java, Spring Boot, and cloud-native architecture.
+Speaker 2: 在过去二十多年里，我在 Java、Spring Boot 和云原生架构方面积累了深厚的熟练度。
+Speaker 1: Over the past two decades, I have built strong proficiency in Java, Spring Boot, and cloud-native architecture.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: The role requires hands-on proficiency with Terraform and GitHub Actions for multi-region deployments.
+Speaker 2: 该岗位要求具备使用 Terraform 和 GitHub Actions 进行多区域部署的实战能力。
+Speaker 1: The role requires hands-on proficiency with Terraform and GitHub Actions for multi-region deployments.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: During the architecture walkthrough, she demonstrated deep proficiency in troubleshooting AWS Direct Connect routing.
+Speaker 2: 在架构讲解过程中，她展现了对 AWS Direct Connect 路由排障的深厚功底。
+Speaker 1: During the architecture walkthrough, she demonstrated deep proficiency in troubleshooting AWS Direct Connect routing.
+Speaker 1: "accomplishment"
+Speaker 2: n. 成就；实际交付成果。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: One key accomplishment was migrating our legacy monitoring stack to an event-driven Lambda and DynamoDB pipeline.
+Speaker 2: 一项核心成果是将老旧的监控栈迁移到了基于 Lambda 和 DynamoDB 的事件驱动流水线。
+Speaker 1: One key accomplishment was migrating our legacy monitoring stack to an event-driven Lambda and DynamoDB pipeline.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: In behavioral interviews, frame each accomplishment with concrete technical constraints and outcomes.
+Speaker 2: 在行为面试中，用具体的技术约束和落地结果来阐述每一项成果。
+Speaker 1: In behavioral interviews, frame each accomplishment with concrete technical constraints and outcomes.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Completing the AWS-to-OCI cross-cloud interconnect ahead of the audit window was a major team accomplishment.
+Speaker 2: 在审计窗口前完成 AWS 到 OCI 的跨云互联是团队的一项重要成就。
+Speaker 1: Completing the AWS-to-OCI cross-cloud interconnect ahead of the audit window was a major team accomplishment.
+Speaker 1: "ownership"
+Speaker 2: n. 主人翁意识；端到端负责。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: I took end-to-end ownership of the SNMP and Syslog ingestion service from architecture design to on-call runbooks.
+Speaker 2: 我端到端负责了 SNMP 与 Syslog 采集服务，从架构设计一直到值班运维手册。
+Speaker 1: I took end-to-end ownership of the SNMP and Syslog ingestion service from architecture design to on-call runbooks.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Without clear ownership across the network and platform teams, cross-cloud firewall tickets stalled for days.
+Speaker 2: 由于网络团队和平台团队之间缺乏明确的责任归属，跨云防火墙工单停滞了好几天。
+Speaker 1: Without clear ownership across the network and platform teams, cross-cloud firewall tickets stalled for days.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: In Amazon-style leadership interviews, ownership means fixing systemic gaps rather than saying that is another team's job.
+Speaker 2: 在亚马逊风格的领导力面试中，ownership 意味着主动补齐系统性缺口，而不是推诿给其他团队。
+Speaker 1: In Amazon-style leadership interviews, ownership means fixing systemic gaps rather than saying that is another team's job.
+Speaker 1: "initiative"
+Speaker 2: n. 主动性；专项倡议/改进计划。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: I took the initiative to automate our Terraform plan checks in GitHub Actions before anyone requested it.
+Speaker 2: 在没人要求的情况下，我主动在 GitHub Actions 里自动化了 Terraform plan 检查。
+Speaker 1: I took the initiative to automate our Terraform plan checks in GitHub Actions before anyone requested it.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Our cloud observability initiative unified metrics across AWS, OCI, and Azure into one alerting pipeline.
+Speaker 2: 我们的云可观测性专项计划把 AWS、OCI 和 Azure 的监控指标统一进了同一条告警流水线。
+Speaker 1: Our cloud observability initiative unified metrics across AWS, OCI, and Azure into one alerting pipeline.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: Hiring managers look for senior engineers who show initiative when documentation is outdated.
+Speaker 2: 招聘经理非常看重在文档过时时能主动补齐的资深工程师。
+Speaker 1: Hiring managers look for senior engineers who show initiative when documentation is outdated.
+Speaker 1: "track record"
+Speaker 2: n. phr. 过往实绩；长期履历记录。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: I bring a proven track record of delivering enterprise backend systems in Java, Go, and Python.
+Speaker 2: 我拥有使用 Java、Go 和 Python 交付企业级后端系统的成熟实绩。
+Speaker 1: I bring a proven track record of delivering enterprise backend systems in Java, Go, and Python.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: We selected this managed database service because it has a solid track record of multi-AZ uptime.
+Speaker 2: 我们选择这项托管数据库服务，是因为它在多可用区高可用方面有扎实的运行记录。
+Speaker 1: We selected this managed database service because it has a solid track record of multi-AZ uptime.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Her track record as a bridge SE helped align stakeholders across Tokyo and Singapore engineering offices.
+Speaker 2: 她作为桥接工程师的出色履历帮助东京和新加坡研发团队高效对齐。
+Speaker 1: Her track record as a bridge SE helped align stakeholders across Tokyo and Singapore engineering offices.
+Speaker 1: "transferable skills"
+Speaker 2: n. phr. 可迁移技能。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: Even if a team uses Azure instead of AWS, my VPC networking and Terraform design are directly transferable skills.
+Speaker 2: 即使团队用 Azure 而不是 AWS，我的 VPC 网络设计和 Terraform 架构能力都是可以直接迁移的技能。
+Speaker 1: Even if a team uses Azure instead of AWS, my VPC networking and Terraform design are directly transferable skills.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: Years of BSE and PL communication gave me transferable skills in stakeholder alignment and risk escalation.
+Speaker 2: 多年的 BSE 和 PL 沟通经历让我积累了跨干系人对齐和风险升级的可迁移能力。
+Speaker 1: Years of BSE and PL communication gave me transferable skills in stakeholder alignment and risk escalation.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Strong debugging discipline is one of the most valuable transferable skills across Java, Go, and Python codebases.
+Speaker 2: 严谨的排障方法论是跨 Java、Go 和 Python 代码库最具价值的可迁移技能之一。
+Speaker 1: Strong debugging discipline is one of the most valuable transferable skills across Java, Go, and Python codebases.
+Speaker 1: "adaptability"
+Speaker 2: n. 适应能力；快速应变力。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: Moving smoothly from Java Spring Boot services to Go microservices demonstrated my technical adaptability.
+Speaker 2: 从 Java Spring Boot 服务平稳切换到 Go 微服务体现了我的技术适应能力。
+Speaker 1: Moving smoothly from Java Spring Boot services to Go microservices demonstrated my technical adaptability.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: In global delivery teams, adaptability is essential when compliance rules shift mid-project.
+Speaker 2: 在跨国交付团队中，当合规要求在项目中途变化时，适应能力至关重要。
+Speaker 1: In global delivery teams, adaptability is essential when compliance rules shift mid-project.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Our cloud architecture relies on modularity to maintain long-term adaptability across AWS and OCI.
+Speaker 2: 我们的云架构依赖模块化设计，以保持跨 AWS 和 OCI 的长期适应性。
+Speaker 1: Our cloud architecture relies on modularity to maintain long-term adaptability across AWS and OCI.
+Speaker 1: "accomplish"
+Speaker 2: v. 完成；实现（有难度的目标）。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: We accomplished a zero-downtime cutover between Tokyo and Osaka clusters using blue-green routing.
+Speaker 2: 我们通过蓝绿路由实现了东京与大阪集群之间的零停机切换。
+Speaker 1: We accomplished a zero-downtime cutover between Tokyo and Osaka clusters using blue-green routing.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: What did your team accomplish during the last two-week sprint?
+Speaker 2: 你们团队在过去两周的迭代里完成了哪些成果？
+Speaker 1: What did your team accomplish during the last two-week sprint?
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: By standardizing Terraform modules, we accomplished in two days what previously took three weeks.
+Speaker 2: 通过标准化 Terraform 模块，我们在两天内完成了以前需要三周的工作。
+Speaker 1: By standardizing Terraform modules, we accomplished in two days what previously took three weeks.
+Speaker 1: "leverage"
+Speaker 2: v. / n. 充分利用；发挥……的杠杆优势。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: We leveraged AWS EventBridge and Lambda to decouple alert enrichment from the core SNMP collector.
+Speaker 2: 我们充分利用 AWS EventBridge 和 Lambda 将告警富化逻辑与核心 SNMP 采集器解耦。
+Speaker 1: We leveraged AWS EventBridge and Lambda to decouple alert enrichment from the core SNMP collector.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: In my new role, I want to leverage my 20 years of architecture and PMO experience to accelerate cloud delivery.
+Speaker 2: 在新岗位上，我希望充分发挥自己二十年的架构与 PMO 经验来加速云端交付。
+Speaker 1: In my new role, I want to leverage my 20 years of architecture and PMO experience to accelerate cloud delivery.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Instead of building a custom key store, the team leveraged AWS KMS for automated encryption key rotation.
+Speaker 2: 团队没有自研密钥库，而是充分利用 AWS KMS 实现自动加密密钥轮换。
+Speaker 1: Instead of building a custom key store, the team leveraged AWS KMS for automated encryption key rotation.
+Speaker 1: "deliver"
+Speaker 2: v. 交付；如期兑现成果。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: As a technical lead, I focus on helping the team deliver reliable releases without burning out.
+Speaker 2: 作为技术负责人，我专注于帮助团队稳定交付高质量版本，同时避免过度消耗。
+Speaker 1: As a technical lead, I focus on helping the team deliver reliable releases without burning out.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: We delivered the cross-cloud monitoring MVP across AWS and OCI within the agreed twelve-week timeline.
+Speaker 2: 我们在约定的十二周工期内交付了覆盖 AWS 和 OCI 的跨云监控 MVP。
+Speaker 1: We delivered the cross-cloud monitoring MVP across AWS and OCI within the agreed twelve-week timeline.
+Speaker 2: 场景三：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Can we still deliver the TypeScript dashboard update if the backend schema changes this Friday?
+Speaker 2: 如果本周五后端数据结构变更，我们还能按期交付 TypeScript 仪表盘更新吗？
+Speaker 1: Can we still deliver the TypeScript dashboard update if the backend schema changes this Friday?
+Speaker 1: "take the lead"
+Speaker 2: v. phr. 牵头主导；带头推进。
+Speaker 2: 场景一：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: When the production VPN tunnel flapped at midnight, I took the lead on coordinating the AWS and OCI network engineers.
+Speaker 2: 当午夜生产 VPN 隧道抖动时，我牵头协调 AWS 和 OCI 网络工程师排查。
+Speaker 1: When the production VPN tunnel flapped at midnight, I took the lead on coordinating the AWS and OCI network engineers.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Would you like to take the lead on drafting the Kubernetes migration runbook for next sprint?
+Speaker 2: 下个迭代你愿意牵头起草 Kubernetes 迁移运维手册吗？
+Speaker 1: Would you like to take the lead on drafting the Kubernetes migration runbook for next sprint?
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: In my previous company, I regularly took the lead in architecture reviews and vendor evaluations.
+Speaker 2: 在上一家公司，我经常牵头主导架构评审和供应商技术评估。
+Speaker 1: In my previous company, I regularly took the lead in architecture reviews and vendor evaluations.
+Speaker 1: "attendee"
+Speaker 2: n. 参会人员；出席者。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Please make sure every attendee from the OCI networking team receives the updated architecture slides.
+Speaker 2: 请确保来自 OCI 网络团队的每位参会人员都收到更新后的架构幻灯片。
+Speaker 1: Please make sure every attendee from the OCI networking team receives the updated architecture slides.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: We kept the stand-up attendees to eight engineers so the call finishes within fifteen minutes.
+Speaker 2: 我们将站会参会人数控制在八名工程师以内，以确保会议在十五分钟内结束。
+Speaker 1: We kept the stand-up attendees to eight engineers so the call finishes within fifteen minutes.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Since two key attendees are based in Osaka, let us record the briefing for asynchronous review.
+Speaker 2: 由于两位核心参会人在大阪，我们录制这次简报以便异步回看。
+Speaker 1: Since two key attendees are based in Osaka, let us record the briefing for asynchronous review.
+Speaker 1: "minutes"
+Speaker 2: n. (pl.) 会议纪要。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: I will take minutes during today's architecture review and post them in Confluence right after.
+Speaker 2: 今天的架构评审我来做会议纪要，会后马上发到 Confluence。
+Speaker 1: I will take minutes during today's architecture review and post them in Confluence right after.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Could you check the meeting minutes from Tuesday to confirm who owns the KMS policy update?
+Speaker 2: 你能查一下周二的会议纪要，确认一下谁负责 KMS 策略更新吗？
+Speaker 1: Could you check the meeting minutes from Tuesday to confirm who owns the KMS policy update?
+Speaker 2: 场景三：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: We circulated the minutes to both the AWS and OCI teams so there is no ambiguity on BGP ASN assignments.
+Speaker 2: 我们把会议纪要发给了 AWS 和 OCI 双方团队，确保 BGP ASN 分配没有歧义。
+Speaker 1: We circulated the minutes to both the AWS and OCI teams so there is no ambiguity on BGP ASN assignments.
+Speaker 1: "briefing"
+Speaker 2: n. 情况简报；会前通气会。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Before the migration window opens, the release manager will hold a ten-minute technical briefing.
+Speaker 2: 在迁移窗口开启前，发布经理将召开十分钟的技术通气简报会。
+Speaker 1: Before the migration window opens, the release manager will hold a ten-minute technical briefing.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Thank you for the concise briefing on the FastConnect packet loss; our leadership now understands the impact.
+Speaker 2: 感谢你关于 FastConnect 丢包问题的精炼简报，管理层现在清楚影响范围了。
+Speaker 1: Thank you for the concise briefing on the FastConnect packet loss; our leadership now understands the impact.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: We prepared a one-page briefing for the PMO covering budget utilization and remaining milestones.
+Speaker 2: 我们为 PMO 准备了一页简报，涵盖预算使用率和剩余里程碑。
+Speaker 1: We prepared a one-page briefing for the PMO covering budget utilization and remaining milestones.
+Speaker 1: "stand-up meeting"
+Speaker 2: n. phr. 每日站会（敏捷短会）。
+Speaker 2: 场景一：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: In our daily stand-up meeting, each engineer shares yesterday's progress, today's plan, and any blockers.
+Speaker 2: 在我们的每日站会中，每位工程师同步昨日进展、今日计划以及阻塞项。
+Speaker 1: In our daily stand-up meeting, each engineer shares yesterday's progress, today's plan, and any blockers.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Let us take the detailed Terraform module debate offline so the stand-up meeting stays under fifteen minutes.
+Speaker 2: 我们把详细的 Terraform 模块讨论放到会后线下沟通，让站会控制在十五分钟以内。
+Speaker 1: Let us take the detailed Terraform module debate offline so the stand-up meeting stays under fifteen minutes.
+Speaker 2: 场景三：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Because our team spans Tokyo and Bangalore, we hold our stand-up meeting at 10:00 JST.
+Speaker 2: 由于团队分布在东京和班加罗尔，我们在日本时间上午十点召开每日站会。
+Speaker 1: Because our team spans Tokyo and Bangalore, we hold our stand-up meeting at 10:00 JST.
+Speaker 1: "status update"
+Speaker 2: n. phr. 进度更新；状态同步。
+Speaker 2: 场景一：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Here is a quick status update on the OKE cluster upgrade: staging passed all smoke tests this morning.
+Speaker 2: 汇报一下 OKE 集群升级的进度更新：预发环境今早已通过全部冒烟测试。
+Speaker 1: Here is a quick status update on the OKE cluster upgrade: staging passed all smoke tests this morning.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: During a severity-one outage, the incident commander sends a status update every thirty minutes.
+Speaker 2: 在一级故障期间，故障指挥官每三十分钟发送一次状态通告。
+Speaker 1: During a severity-one outage, the incident commander sends a status update every thirty minutes.
+Speaker 2: 场景三：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Could you share a brief status update on the Direct Connect BGP session before the client call?
+Speaker 2: 客户会议前，你能同步一下 Direct Connect BGP 会话的简短进度吗？
+Speaker 1: Could you share a brief status update on the Direct Connect BGP session before the client call?
+Speaker 1: "action item"
+Speaker 2: n. phr. 待办行动项。
+Speaker 2: 场景一：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Let us wrap up by reviewing our action items and confirming the owner for each Terraform change.
+Speaker 2: 我们最后回顾一下各项待办行动项，并确认每项 Terraform 变更的负责人。
+Speaker 1: Let us wrap up by reviewing our action items and confirming the owner for each Terraform change.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: My main action item from the postmortem is adding automated readiness probes to all Spring Boot pods.
+Speaker 2: 我在复盘会后的主要行动项是为所有 Spring Boot Pod 加上自动化就绪探针。
+Speaker 1: My main action item from the postmortem is adding automated readiness probes to all Spring Boot pods.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Every action item in the minutes must have one clear owner and a target completion date.
+Speaker 2: 会议纪要里的每一条行动项都必须有唯一负责人和目标完成日期。
+Speaker 1: Every action item in the minutes must have one clear owner and a target completion date.
+Speaker 1: "blocker"
+Speaker 2: n. 阻塞项；卡点问题。
+Speaker 2: 场景一：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: I have one blocker today: I am waiting for IAM permissions to create the KMS key in the staging account.
+Speaker 2: 我今天有一个阻塞项：正在等待在预发账号里创建 KMS 密钥的 IAM 权限。
+Speaker 1: I have one blocker today: I am waiting for IAM permissions to create the KMS key in the staging account.
+Speaker 2: 场景二：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Please flag any network firewall blockers immediately rather than waiting until the weekly sync.
+Speaker 2: 请一遇到网络防火墙阻塞项就立即提出来，不要等到周会。
+Speaker 1: Please flag any network firewall blockers immediately rather than waiting until the weekly sync.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Our engineering manager stepped in to remove the security review blocker before the release freeze.
+Speaker 2: 我们的工程经理出面在发布冻结前清除了安全评审阻塞项。
+Speaker 1: Our engineering manager stepped in to remove the security review blocker before the release freeze.
+Speaker 1: "dependency"
+Speaker 2: n. 依赖项；前置依赖关系。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Our Kubernetes deployment has a hard dependency on the OCI FastConnect circuit being provisioned first.
+Speaker 2: 我们的 Kubernetes 部署对 OCI FastConnect 专线的先期开通有硬性依赖。
+Speaker 1: Our Kubernetes deployment has a hard dependency on the OCI FastConnect circuit being provisioned first.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Let us map out all cross-team dependencies before committing to the Q3 launch date.
+Speaker 2: 在承诺第三季度上线日期前，我们先梳理清楚所有跨团队依赖。
+Speaker 1: Let us map out all cross-team dependencies before committing to the Q3 launch date.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Updating the Spring Boot dependency resolved three critical security vulnerabilities found by GitHub Actions.
+Speaker 2: 升级这个 Spring Boot 依赖库解决了 GitHub Actions 扫描出的三个高危安全漏洞。
+Speaker 1: Updating the Spring Boot dependency resolved three critical security vulnerabilities found by GitHub Actions.
+Speaker 1: "outstanding"
+Speaker 2: adj. 未解决的；待处理的（职场会议高频义，也指杰出的）。
+Speaker 2: 场景一：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Before we request production sign-off, we still have two outstanding security tickets to close.
+Speaker 2: 在申请生产签核前，我们还有两张未解决的安全工单需要关闭。
+Speaker 1: Before we request production sign-off, we still have two outstanding security tickets to close.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Are there any outstanding questions on the DynamoDB partition key design?
+Speaker 2: 关于 DynamoDB 分区键设计，还有任何悬而未决的问题吗？
+Speaker 1: Are there any outstanding questions on the DynamoDB partition key design?
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: The SRE team did an outstanding job automating failover drills across both cloud providers.
+Speaker 2: SRE 团队在自动化跨云故障切换演练方面做得非常出色。
+Speaker 1: The SRE team did an outstanding job automating failover drills across both cloud providers.
+Speaker 1: "on track"
+Speaker 2: adj. phr. 按计划推进；在正轨上。
+Speaker 2: 场景一：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Good news: the Tokyo Terraform deployment is on track for Friday's staging cutover.
+Speaker 2: 好消息：东京区域的 Terraform 部署正按计划推进，周五可进行预发切换。
+Speaker 1: Good news: the Tokyo Terraform deployment is on track for Friday's staging cutover.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Adding a second Go engineer helped us get the Syslog parser back on track after the spec revision.
+Speaker 2: 增派一名 Go 工程师后，我们在需求修订后重新让 Syslog 解析器回到正轨。
+Speaker 1: Adding a second Go engineer helped us get the Syslog parser back on track after the spec revision.
+Speaker 2: 场景三：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: We are on track to finish regression testing before the change freeze starts.
+Speaker 2: 我们正按计划在变更冻结开始前完成回归测试。
+Speaker 1: We are on track to finish regression testing before the change freeze starts.
+Speaker 1: "behind schedule"
+Speaker 2: adj. phr. 落后于计划；进度延期。
+Speaker 2: 场景一：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: We are two days behind schedule on the VPN tunnel tests because the partner firewall rules were delayed.
+Speaker 2: 由于合作方防火墙规则延期，我们的 VPN 隧道测试比计划落后了两天。
+Speaker 1: We are two days behind schedule on the VPN tunnel tests because the partner firewall rules were delayed.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: If the API schema review slips again, the frontend Vue team will fall behind schedule.
+Speaker 2: 如果接口文档评审再次推迟，前端 Vue 团队就会落后于计划。
+Speaker 1: If the API schema review slips again, the frontend Vue team will fall behind schedule.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: To recover from running behind schedule, we parallelized integration tests in GitHub Actions.
+Speaker 2: 为了追回落后的进度，我们在 GitHub Actions 中并行化了集成测试。
+Speaker 1: To recover from running behind schedule, we parallelized integration tests in GitHub Actions.
+Speaker 1: "ahead of schedule"
+Speaker 2: adj. phr. 提前于计划；超前完成。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Thanks to reusable Terraform modules, we provisioned the Osaka disaster-recovery VPC ahead of schedule.
+Speaker 2: 得益于可复用的 Terraform 模块，我们提前完成了大阪容灾 VPC 的开通。
+Speaker 1: Thanks to reusable Terraform modules, we provisioned the Osaka disaster-recovery VPC ahead of schedule.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: The Go telemetry collector is running ahead of schedule, so I can help with Kubernetes manifest reviews.
+Speaker 2: Go 遥测采集器的进度超前了，所以我可以帮忙评审 Kubernetes 清单文件。
+Speaker 1: The Go telemetry collector is running ahead of schedule, so I can help with Kubernetes manifest reviews.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: Delivering the compliance audit migration ahead of schedule gave QA extra days for regression testing.
+Speaker 2: 提前交付合规审计迁移为测试团队多争取了几天回归测试时间。
+Speaker 1: Delivering the compliance audit migration ahead of schedule gave QA extra days for regression testing.
+Speaker 1: "bring up"
+Speaker 2: v. phr. 提出（话题/问题）；拉起（服务/节点）。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: I want to bring up a latency concern we observed on the Tokyo-to-Osaka replication link.
+Speaker 2: 我想提出我们在东京到大阪复制链路上观察到的延迟隐忧。
+Speaker 1: I want to bring up a latency concern we observed on the Tokyo-to-Osaka replication link.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Thanks for bringing up the IAM least-privilege requirement before we froze the Terraform code.
+Speaker 2: 感谢你在我们冻结 Terraform 代码之前提出 IAM 最小权限要求。
+Speaker 1: Thanks for bringing up the IAM least-privilege requirement before we froze the Terraform code.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: The automation script brought up three fresh Kubernetes worker nodes in under four minutes.
+Speaker 2: 自动化脚本在不到四分钟内拉起了三个新的 Kubernetes 工作节点。
+Speaker 1: The automation script brought up three fresh Kubernetes worker nodes in under four minutes.
+Speaker 1: "walk through"
+Speaker 2: v. phr. 逐步讲解；带着过一遍流程/代码。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Let me walk you through the AWS Direct Connect and OCI FastConnect routing diagram step by step.
+Speaker 2: 让我一步步带你们过一遍 AWS Direct Connect 与 OCI FastConnect 的路由图。
+Speaker 1: Let me walk you through the AWS Direct Connect and OCI FastConnect routing diagram step by step.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: In the system design interview, I walked the panel through how EventBridge fans out alerts to Lambda.
+Speaker 2: 在系统设计面试中，我带着面试官逐步讲解了 EventBridge 如何将告警扇出到 Lambda。
+Speaker 1: In the system design interview, I walked the panel through how EventBridge fans out alerts to Lambda.
+Speaker 2: 场景三：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Could you walk us through the exact reproducible steps from the QA bug ticket?
+Speaker 2: 你能带着我们一步步过一遍 QA 缺陷单里的复现步骤吗？
+Speaker 1: Could you walk us through the exact reproducible steps from the QA bug ticket?
+Speaker 1: "go over"
+Speaker 2: v. phr. 复核；逐项过一遍。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Before we approve the production deployment, let us go over the rollback checklist together.
+Speaker 2: 在批准生产部署前，我们一起过一遍回滚检查清单。
+Speaker 1: Before we approve the production deployment, let us go over the rollback checklist together.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: We went over all outstanding action items from last week's postmortem during the SRE sync.
+Speaker 2: 在 SRE 同步会上，我们逐项复核了上周复盘会遗留的所有行动项。
+Speaker 1: We went over all outstanding action items from last week's postmortem during the SRE sync.
+Speaker 2: 场景三：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Could we spend five minutes going over the TypeScript API contract changes?
+Speaker 2: 我们能花五分钟过一遍 TypeScript 接口契约的变更吗？
+Speaker 1: Could we spend five minutes going over the TypeScript API contract changes?
+Speaker 1: "wrap up"
+Speaker 2: v. phr. 结束收尾；总结散会。
+Speaker 2: 场景一：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: We have two minutes left, so let us wrap up by confirming who owns the Syslog alerting rule.
+Speaker 2: 我们还剩两分钟，让我们确认一下谁负责 Syslog 告警规则，然后收尾散会。
+Speaker 1: We have two minutes left, so let us wrap up by confirming who owns the Syslog alerting rule.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: I am wrapping up the unit tests for the Java webhook handler and will open a PR this afternoon.
+Speaker 2: 我正在收尾 Java webhook 处理器的单元测试，今天下午提 PR。
+Speaker 1: I am wrapping up the unit tests for the Java webhook handler and will open a PR this afternoon.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: To wrap up our retrospective, we agreed to automate load tests before every major Kubernetes upgrade.
+Speaker 2: 最后总结一下本次复盘会：我们一致同意在每次 Kubernetes 大版本升级前自动化压测。
+Speaker 1: To wrap up our retrospective, we agreed to automate load tests before every major Kubernetes upgrade.
+Speaker 1: "clarify"
+Speaker 2: v. 澄清；把模糊点说清楚。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Just to clarify, should the DynamoDB table retain raw Syslog events for thirty days or ninety days?
+Speaker 2: 我确认澄清一下，DynamoDB 表里的原始 Syslog 事件应该保留三十天还是九十天？
+Speaker 1: Just to clarify, should the DynamoDB table retain raw Syslog events for thirty days or ninety days?
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Our BSE clarified the encryption compliance rule with the client before we wrote any Terraform code.
+Speaker 2: 在编写 Terraform 代码前，我们的 BSE 向客户澄清了加密合规要求。
+Speaker 1: Our BSE clarified the encryption compliance rule with the client before we wrote any Terraform code.
+Speaker 2: 场景三：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Could you clarify whether the OKE ingress controller terminates TLS or forwards it to the pod?
+Speaker 2: 你能澄清一下是 OKE 入口控制器终止 TLS，还是透传给 Pod 吗？
+Speaker 1: Could you clarify whether the OKE ingress controller terminates TLS or forwards it to the pod?
+Speaker 1: "elaborate"
+Speaker 2: v. 详细阐述；展开说明。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: Could you elaborate on how your team handled BGP route failover between Direct Connect and VPN?
+Speaker 2: 你能详细阐述一下你们团队是如何处理 Direct Connect 与 VPN 之间的 BGP 路由切换的吗？
+Speaker 1: Could you elaborate on how your team handled BGP route failover between Direct Connect and VPN?
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Let me elaborate on the latency trade-off between synchronous and asynchronous database replication.
+Speaker 2: 让我展开说明同步与异步数据库复制之间的延迟权衡。
+Speaker 1: Let me elaborate on the latency trade-off between synchronous and asynchronous database replication.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: During the postmortem, the SRE elaborated on why the liveness probe triggered cascading pod restarts.
+Speaker 2: 在复盘会上，SRE 详细说明了为什么存活探针引发了级联 Pod 重启。
+Speaker 1: During the postmortem, the SRE elaborated on why the liveness probe triggered cascading pod restarts.
+Speaker 1: "acknowledge"
+Speaker 2: v. 确认收到；承认；响应确认（如 ACK）。
+Speaker 2: 场景一：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: The on-call engineer acknowledged the PagerDuty alert within two minutes and opened the incident channel.
+Speaker 2: 值班工程师在两分钟内确认响应了 PagerDuty 告警并拉起了故障处理频道。
+Speaker 1: The on-call engineer acknowledged the PagerDuty alert within two minutes and opened the incident channel.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: I want to acknowledge the QA team's concern about test fixture stability before we change the schema.
+Speaker 2: 在我们修改数据结构之前，我想先正面回应 QA 团队对测试夹具稳定性的担忧。
+Speaker 1: I want to acknowledge the QA team's concern about test fixture stability before we change the schema.
+Speaker 2: 场景三：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: In TCP, the receiver sends a SYN-ACK packet to acknowledge the client's connection request.
+Speaker 2: 在 TCP 协议中，接收端会发送 SYN-ACK 数据包以确认客户端的连接请求。
+Speaker 1: In TCP, the receiver sends a SYN-ACK packet to acknowledge the client's connection request.
+Speaker 1: "align"
+Speaker 2: v. 对齐；达成一致；使协调同步。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Let us align on the EventBridge event schema today so the Java and Python services do not diverge.
+Speaker 2: 我们今天先把 EventBridge 事件结构对齐，免得 Java 和 Python 服务各自走偏。
+Speaker 1: Let us align on the EventBridge event schema today so the Java and Python services do not diverge.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: As a PL, I schedule a brief weekly sync to keep the cloud, security, and QA teams aligned.
+Speaker 2: 作为项目负责人，我每周安排一次简短同步会，让云平台、安全和 QA 团队保持一致。
+Speaker 1: As a PL, I schedule a brief weekly sync to keep the cloud, security, and QA teams aligned.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Our backup retention policy must align with the customer's financial compliance standards.
+Speaker 2: 我们的备份保留策略必须与客户的金融合规标准保持一致。
+Speaker 1: Our backup retention policy must align with the customer's financial compliance standards.
+Speaker 1: "coordinate"
+Speaker 2: v. 协调；统筹安排。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: I coordinated the cutover window with AWS support, the OCI network team, and our Osaka operations center.
+Speaker 2: 我统筹协调了 AWS 支持团队、OCI 网络团队以及大阪运维中心的割接窗口。
+Speaker 1: I coordinated the cutover window with AWS support, the OCI network team, and our Osaka operations center.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: During the incident, the BSE coordinated updates between Japanese stakeholders and English-speaking SREs.
+Speaker 2: 故障期间，BSE 在日方干系人和英语 SRE 团队之间协调信息同步。
+Speaker 1: During the incident, the BSE coordinated updates between Japanese stakeholders and English-speaking SREs.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: We need to coordinate database migrations carefully so zero-downtime deployments remain safe.
+Speaker 2: 我们需要细致协调数据库迁移步骤，以保证零停机部署安全可靠。
+Speaker 1: We need to coordinate database migrations carefully so zero-downtime deployments remain safe.
+Speaker 1: "collaborate"
+Speaker 2: v. 协作；共同合作完成。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: I collaborated closely with frontend React engineers to optimize GraphQL pagination and cut latency.
+Speaker 2: 我与前端 React 工程师紧密协作，优化了 GraphQL 分页并降低了延迟。
+Speaker 1: I collaborated closely with frontend React engineers to optimize GraphQL pagination and cut latency.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Security and DevOps collaborated on reusable Terraform guardrails for KMS encryption.
+Speaker 2: 安全团队和 DevOps 团队合作打造了用于 KMS 加密的可复用 Terraform 安全护栏。
+Speaker 1: Security and DevOps collaborated on reusable Terraform guardrails for KMS encryption.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Good documentation makes it far easier for distributed teams to collaborate across time zones.
+Speaker 2: 优质的文档让分布式团队跨时区协作轻松得多。
+Speaker 1: Good documentation makes it far easier for distributed teams to collaborate across time zones.
+Speaker 1: "facilitate"
+Speaker 2: v. 主持引导；促进；使……更顺畅。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: As the technical lead, I facilitated the architecture design review so both backend and network voices were heard.
+Speaker 2: 作为技术负责人，我主持引导了架构评审会，让后端和网络团队的意见都得到充分表达。
+Speaker 1: As the technical lead, I facilitated the architecture design review so both backend and network voices were heard.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Standardized CI/CD templates facilitate faster onboarding for new Go and Python engineers.
+Speaker 2: 标准化的 CI/CD 模板让新加入的 Go 和 Python 工程师更容易快速上手。
+Speaker 1: Standardized CI/CD templates facilitate faster onboarding for new Go and Python engineers.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: She facilitated a blameless postmortem that focused on monitoring gaps instead of individual mistakes.
+Speaker 2: 她主持了一场对事不对人的故障复盘会，聚焦监控盲区而非个人失误。
+Speaker 1: She facilitated a blameless postmortem that focused on monitoring gaps instead of individual mistakes.
+Speaker 1: "delegate"
+Speaker 2: v. 委派；合理授权分配任务。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: I delegated the Terraform tagging cleanup to a mid-level engineer while I focused on the Direct Connect cutover.
+Speaker 2: 我把 Terraform 标签清理任务委派给了一名中级工程师，自己则专注于 Direct Connect 割接。
+Speaker 1: I delegated the Terraform tagging cleanup to a mid-level engineer while I focused on the Direct Connect cutover.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Effective delegation requires clear acceptance criteria rather than micromanaging every pull request.
+Speaker 2: 高效的授权委派需要清晰的验收标准，而不是对每个 PR 微观管理。
+Speaker 1: Effective delegation requires clear acceptance criteria rather than micromanaging every pull request.
+Speaker 2: 场景三：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: In DNS, a parent zone can delegate a subdomain to an independent Route 53 hosted zone.
+Speaker 2: 在 DNS 架构中，父域名可以将子域名委派给独立的 Route 53 托管区域。
+Speaker 1: In DNS, a parent zone can delegate a subdomain to an independent Route 53 hosted zone.
+Speaker 1: "raise a concern"
+Speaker 2: v. phr. 提出担忧；指出潜在风险。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: I would like to raise a concern about running the database failover without a secondary DNS check.
+Speaker 2: 我想就未做备用 DNS 检查便执行数据库故障切换提出一点担忧。
+Speaker 1: I would like to raise a concern about running the database failover without a secondary DNS check.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Several engineers raised concerns about single-AZ deployment during the readiness review.
+Speaker 2: 在上线就绪评审期间，几位工程师对单可用区部署提出了担忧。
+Speaker 1: Several engineers raised concerns about single-AZ deployment during the readiness review.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: Creating a safe team culture ensures junior developers feel comfortable raising a concern early.
+Speaker 2: 营造安全的团队文化能让初级开发者在早期就放心提出风险担忧。
+Speaker 1: Creating a safe team culture ensures junior developers feel comfortable raising a concern early.
+Speaker 1: "seek clarification"
+Speaker 2: v. phr. 请求澄清；寻求明确说明。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: When the acceptance criteria looked contradictory, I sought clarification from the product owner immediately.
+Speaker 2: 当验收标准看起来自相矛盾时，我立即向产品负责人请求了澄清。
+Speaker 1: When the acceptance criteria looked contradictory, I sought clarification from the product owner immediately.
+Speaker 2: 场景二：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: We should seek clarification on the VPN encryption cipher before generating Terraform configs.
+Speaker 2: 我们在生成 Terraform 配置前应该先澄清 VPN 加密算法要求。
+Speaker 1: We should seek clarification on the VPN encryption cipher before generating Terraform configs.
+Speaker 2: 场景三：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Never hesitate to seek clarification during global calls; guessing silently creates costly rework.
+Speaker 2: 在跨国电话会议里千万别不好意思请求澄清；默默猜测会造成昂贵的返工。
+Speaker 1: Never hesitate to seek clarification during global calls; guessing silently creates costly rework.
+Speaker 1: "get back to someone"
+Speaker 2: v. phr. 稍后回复某人；查清楚后再给某人答复。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: I do not have the exact DynamoDB read capacity figure in front of me, so let me check and get back to you by 3 p.m.
+Speaker 2: 我手头没有确切的 DynamoDB 读容量数字，我查一下下午三点前回复你。
+Speaker 1: I do not have the exact DynamoDB read capacity figure in front of me, so let me check and get back to you by 3 p.m.
+Speaker 2: 场景二：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: The OCI network engineer got back to us within an hour with the updated BGP route table.
+Speaker 2: OCI 网络工程师在一小时内就带着更新后的 BGP 路由表回复了我们。
+Speaker 1: The OCI network engineer got back to us within an hour with the updated BGP route table.
+Speaker 2: 场景三：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Thanks for bringing up that edge case—I will verify it in staging and get back to the team tomorrow.
+Speaker 2: 感谢提出这个边界情况，我在预发环境验证完明天回复大家。
+Speaker 1: Thanks for bringing up that edge case—I will verify it in staging and get back to the team tomorrow.
+Speaker 1: "touch base"
+Speaker 2: v. phr. 简短碰个头；联系同步一下近况。
+Speaker 2: 场景一：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Let us touch base right after stand-up to review the Kubernetes node affinity rules.
+Speaker 2: 我们站会后马上简短碰个头，核对一下 Kubernetes 节点亲和性规则。
+Speaker 1: Let us touch base right after stand-up to review the Kubernetes node affinity rules.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: I touched base with the security lead this morning, and our KMS key policy is ready for sign-off.
+Speaker 2: 我今早和安全负责人简短沟通了一下，我们的 KMS 密钥策略已经可以签核了。
+Speaker 1: I touched base with the security lead this morning, and our KMS key policy is ready for sign-off.
+Speaker 2: 场景三：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Just touching base to see if you need any extra Syslog samples for the parser tests.
+Speaker 2: 简单同步一下，看看你做解析器测试还需要额外的 Syslog 样本吗？
+Speaker 1: Just touching base to see if you need any extra Syslog samples for the parser tests.
+Speaker 1: "reach out"
+Speaker 2: v. phr. 主动联系；向……求助或对接。
+Speaker 2: 场景一：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: I reached out to AWS Enterprise Support to confirm the Direct Connect BGP maintenance window.
+Speaker 2: 我主动联系了 AWS 企业支持团队，确认 Direct Connect 的 BGP 维护窗口。
+Speaker 1: I reached out to AWS Enterprise Support to confirm the Direct Connect BGP maintenance window.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Please feel free to reach out if you hit any blockers while running the local Docker Compose stack.
+Speaker 2: 如果在运行本地 Docker Compose 环境时遇到任何卡点，请随时联系我。
+Speaker 1: Please feel free to reach out if you hit any blockers while running the local Docker Compose stack.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: When the alert volume spiked, our SRE reached out to the upstream payment API team immediately.
+Speaker 2: 告警量激增时，我们的 SRE 立即联系了上游支付接口团队。
+Speaker 1: When the alert volume spiked, our SRE reached out to the upstream payment API team immediately.
+Speaker 1: "look into"
+Speaker 2: v. phr. 深入调查；排查研究。
+Speaker 2: 场景一：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: I am looking into why the Kubernetes readiness probe timed out intermittently after the Java upgrade.
+Speaker 2: 我正在排查为什么 Java 升级后 Kubernetes 就绪探针会间歇性超时。
+Speaker 1: I am looking into why the Kubernetes readiness probe timed out intermittently after the Java upgrade.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: Thanks for reporting the SNMP trap discrepancy—I will look into it right after stand-up.
+Speaker 2: 感谢反馈 SNMP trap 差异问题，我站会结束后马上排查。
+Speaker 1: Thanks for reporting the SNMP trap discrepancy—I will look into it right after stand-up.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: We looked into using AWS Transit Gateway versus direct VPC peering before choosing our topology.
+Speaker 2: 在选定拓扑之前，我们深入研究了使用 AWS Transit Gateway 还是直接 VPC 对等连接。
+Speaker 1: We looked into using AWS Transit Gateway versus direct VPC peering before choosing our topology.
+Speaker 1: "take into account"
+Speaker 2: v. phr. 将……考虑在内；纳入考量。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Our disaster-recovery plan takes cross-region data transfer fees and KMS key replication into account.
+Speaker 2: 我们的容灾方案将跨区域数据传输费用和 KMS 密钥复制都考虑在内了。
+Speaker 1: Our disaster-recovery plan takes cross-region data transfer fees and KMS key replication into account.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Did the sprint estimate take regression testing and security sign-off into account?
+Speaker 2: 这次迭代排期把回归测试和安全签核考虑进去了吗？
+Speaker 1: Did the sprint estimate take regression testing and security sign-off into account?
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Taking Japanese data residency laws into account, we deployed all production workloads in Tokyo and Osaka.
+Speaker 2: 考虑到日本数据驻留法规，我们将所有生产负载都部署在了东京和大阪区域。
+Speaker 1: Taking Japanese data residency laws into account, we deployed all production workloads in Tokyo and Osaka.
+Speaker 1: "workaround"
+Speaker 2: n. 临时变通方案；应急绕行方案。
+Speaker 2: 场景一：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: As a temporary workaround, we routed Syslog traffic over the backup IPSec VPN while investigating FastConnect.
+Speaker 2: 作为临时变通方案，我们在排查 FastConnect 期间先把 Syslog 流量切到了备用 IPSec VPN。
+Speaker 1: As a temporary workaround, we routed Syslog traffic over the backup IPSec VPN while investigating FastConnect.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: We documented the workaround in the runbook and created a backlog ticket for the permanent fix.
+Speaker 2: 我们把临时变通方案写进了运维手册，并在待办列表里建了永久修复工单。
+Speaker 1: We documented the workaround in the runbook and created a backlog ticket for the permanent fix.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Never let an undocumented workaround stay in production forever, or it becomes hidden technical debt.
+Speaker 2: 绝不能让没有文档记录的临时变通方案永久留在生产环境，否则它会演变成隐形技术债。
+Speaker 1: Never let an undocumented workaround stay in production forever, or it becomes hidden technical debt.
+Speaker 1: "prerequisite"
+Speaker 2: n. / adj. 先决条件；前置要求。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Enabling VPC DNS hostnames is a mandatory prerequisite before deploying our private EKS endpoints.
+Speaker 2: 在部署私有 EKS 端点之前，开启 VPC DNS 主机名是一项强制性先决条件。
+Speaker 1: Enabling VPC DNS hostnames is a mandatory prerequisite before deploying our private EKS endpoints.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Please verify every prerequisite in the README, including Terraform 1.9 and AWS CLI v2.
+Speaker 2: 请核实 README 中的每一项前置条件，包括 Terraform 1.9 和 AWS CLI v2。
+Speaker 1: Please verify every prerequisite in the README, including Terraform 1.9 and AWS CLI v2.
+Speaker 2: 场景三：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Mutual TLS authentication is a prerequisite for connecting partner gateways to our Syslog collector.
+Speaker 2: 双向 TLS 认证是合作伙伴网关接入我们 Syslog 采集器的先决条件。
+Speaker 1: Mutual TLS authentication is a prerequisite for connecting partner gateways to our Syslog collector.
+Speaker 1: "assumption"
+Speaker 2: n. 假设前提；默认假定。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Our capacity model relied on the assumption that peak SNMP polling stays below five thousand events per second.
+Speaker 2: 我们的容量模型基于一个假设：峰值 SNMP 轮询维持在每秒五千条事件以下。
+Speaker 1: Our capacity model relied on the assumption that peak SNMP polling stays below five thousand events per second.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Let us document all key assumptions explicitly in the RFC so reviewers can challenge them early.
+Speaker 2: 让我们在 RFC 文档里明确写出所有关键假设，方便评审人员尽早提出质疑。
+Speaker 1: Let us document all key assumptions explicitly in the RFC so reviewers can challenge them early.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Never base a production failover script on an untested assumption about DNS TTL propagation.
+Speaker 2: 绝不要把生产故障切换脚本建立在未经验证的 DNS TTL 传播假设上。
+Speaker 1: Never base a production failover script on an untested assumption about DNS TTL propagation.
+Speaker 1: "constraint"
+Speaker 2: n. 约束条件；硬性限制。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Our primary regulatory constraint is that customer telemetry data cannot leave the Japan region.
+Speaker 2: 我们最核心的合规约束是客户遥测数据不能离开日本区域。
+Speaker 1: Our primary regulatory constraint is that customer telemetry data cannot leave the Japan region.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: Given the tight memory constraint on edge IoT gateways, we wrote the monitoring agent in Go instead of Java.
+Speaker 2: 考虑到边缘 IoT 网关严格的内存限制，我们用 Go 而不是 Java 编写了监控代理。
+Speaker 1: Given the tight memory constraint on edge IoT gateways, we wrote the monitoring agent in Go instead of Java.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: In relational databases, a foreign key constraint prevents orphaned records during concurrent updates.
+Speaker 2: 在关系型数据库中，外键约束可以防止并发更新时产生孤儿记录。
+Speaker 1: In relational databases, a foreign key constraint prevents orphaned records during concurrent updates.
+Speaker 1: "acceptance criteria"
+Speaker 2: n. phr. (pl.) 验收标准。
+Speaker 2: 场景一：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Every Jira story must include measurable acceptance criteria before it enters sprint planning.
+Speaker 2: 每张 Jira 需求卡在进入迭代规划前都必须包含可量化的验收标准。
+Speaker 1: Every Jira story must include measurable acceptance criteria before it enters sprint planning.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: One acceptance criterion for the failover module is automatic recovery in under sixty seconds.
+Speaker 2: 故障切换模块的一项验收标准是在六十秒内完成自动恢复。
+Speaker 1: One acceptance criterion for the failover module is automatic recovery in under sixty seconds.
+Speaker 2: 场景三：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: QA confirmed that the React alert dashboard met all acceptance criteria across desktop and mobile viewports.
+Speaker 2: QA 确认 React 告警面板在桌面和移动端视口下均满足全部验收标准。
+Speaker 1: QA confirmed that the React alert dashboard met all acceptance criteria across desktop and mobile viewports.
+Speaker 1: "edge case"
+Speaker 2: n. phr. 边界情况；极端异常场景。
+Speaker 2: 场景一：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Our unit tests covered normal Syslog payloads, but we missed the edge case of truncated UTF-8 multibyte strings.
+Speaker 2: 我们的单元测试覆盖了正常 Syslog 报文，但漏掉了截断的 UTF-8 多字节字符串这种边界情况。
+Speaker 1: Our unit tests covered normal Syslog payloads, but we missed the edge case of truncated UTF-8 multibyte strings.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: In coding interviews, always discuss empty inputs, timeouts, and duplicate-event edge cases before writing code.
+Speaker 2: 在算法和编码面试中，写代码前务必先讨论空输入、超时和重复事件等边界情况。
+Speaker 1: In coding interviews, always discuss empty inputs, timeouts, and duplicate-event edge cases before writing code.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: How does the DynamoDB writer handle the edge case where two EventBridge events arrive out of order?
+Speaker 2: DynamoDB 写入服务如何处理两条 EventBridge 事件乱序到达的边界情况？
+Speaker 1: How does the DynamoDB writer handle the edge case where two EventBridge events arrive out of order?
+Speaker 1: "revision"
+Speaker 2: n. 修订版本；修改版（文档/配置/镜像）。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Please check the revision history table in the API spec to see which fields changed in v2.3.
+Speaker 2: 请查看接口规格书里的修订历史表，看看 v2.3 修改了哪些字段。
+Speaker 1: Please check the revision history table in the API spec to see which fields changed in v2.3.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Kubernetes keeps a history of deployment revisions so we can revert cleanly with one command.
+Speaker 2: Kubernetes 会保留部署修订版本历史，方便我们用一条命令干净回滚。
+Speaker 1: Kubernetes keeps a history of deployment revisions so we can revert cleanly with one command.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: After the security audit, we published a major revision of our cross-cloud network architecture document.
+Speaker 2: 安全审计之后，我们发布了跨云网络架构文档的一个重要修订版。
+Speaker 1: After the security audit, we published a major revision of our cross-cloud network architecture document.
+Speaker 1: "amendment"
+Speaker 2: n. 正式修正案；条款变更补充。
+Speaker 2: 场景一：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Adding Azure monitoring to the current phase requires a formal scope amendment signed by the PMO.
+Speaker 2: 把 Azure 监控纳入当前阶段需要由 PMO 签署一份正式的范围变更修正案。
+Speaker 1: Adding Azure monitoring to the current phase requires a formal scope amendment signed by the PMO.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: We submitted an amendment to the cloud governance policy to allow automated KMS key rotation.
+Speaker 2: 我们提交了一份云治理政策修订案，以允许自动化 KMS 密钥轮换。
+Speaker 1: We submitted an amendment to the cloud governance policy to allow automated KMS key rotation.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Every amendment to the production SLA must be reviewed by both legal and site reliability leadership.
+Speaker 2: 对生产 SLA 的每一项修正条款都必须经过法务与 SRE 负责人共同评审。
+Speaker 1: Every amendment to the production SLA must be reviewed by both legal and site reliability leadership.

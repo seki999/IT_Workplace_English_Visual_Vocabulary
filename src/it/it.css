@@ -1,0 +1,365 @@
+.it-module {
+  display: grid;
+  gap: 1rem;
+}
+
+.it-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 14px;
+  border: 1px solid var(--learn-border, rgba(148, 163, 184, 0.25));
+  background: linear-gradient(135deg, rgba(15, 43, 70, 0.1), rgba(14, 165, 233, 0.08));
+}
+
+.it-banner p {
+  margin: 0.25rem 0 0;
+  opacity: 0.85;
+  font-size: 0.92rem;
+}
+
+.it-controls-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.it-controls-inline label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+}
+
+.it-split {
+  display: grid;
+  grid-template-columns: minmax(250px, 310px) 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.it-sidebar {
+  max-height: 76vh;
+  overflow: auto;
+  padding: 0.85rem;
+  border-radius: 14px;
+  border: 1px solid var(--learn-border, rgba(148, 163, 184, 0.25));
+  background: var(--learn-surface, #fff);
+}
+
+.it-sidebar h3 {
+  margin: 0 0 0.75rem;
+  font-size: 0.95rem;
+}
+
+.it-sidebar ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.it-sidebar button {
+  width: 100%;
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: rgba(148, 163, 184, 0.08);
+  color: inherit;
+  cursor: pointer;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.it-sidebar button.active {
+  border-color: #0284c7;
+  background: rgba(2, 132, 199, 0.14);
+}
+
+.it-sidebar button.done small {
+  color: #059669;
+}
+
+.it-sidebar button small {
+  font-size: 0.75rem;
+  opacity: 0.78;
+}
+
+.it-sidebar button span {
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+.it-detail {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.it-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.it-pill {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: rgba(2, 132, 199, 0.14);
+  color: #0369a1;
+}
+
+[data-theme="dark"] .it-pill {
+  color: #7dd3fc;
+}
+
+.it-pill.secondary {
+  background: rgba(16, 185, 129, 0.15);
+  color: #047857;
+}
+
+[data-theme="dark"] .it-pill.secondary {
+  color: #6ee7b7;
+}
+
+.it-pill.muted {
+  background: rgba(148, 163, 184, 0.2);
+  color: inherit;
+}
+
+.it-question-en {
+  margin: 0.2rem 0 0;
+  font-size: 1.2rem;
+  line-height: 1.45;
+}
+
+.it-question-zh {
+  margin: 0;
+  opacity: 0.82;
+}
+
+.it-context {
+  padding: 0.75rem 1rem;
+  border-left: 3px solid #0284c7;
+  background: rgba(2, 132, 199, 0.06);
+  border-radius: 0 8px 8px 0;
+  margin: 0;
+}
+
+.it-partner-bubble {
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(14, 165, 233, 0.25);
+  background: rgba(14, 165, 233, 0.06);
+  display: grid;
+  gap: 0.45rem;
+}
+
+.it-target-box h4 {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+}
+
+.it-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.it-chip {
+  font-size: 0.82rem;
+  padding: 0.24rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(148, 163, 184, 0.1);
+}
+
+.it-chip.hit {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.18);
+  color: #047857;
+  font-weight: 600;
+}
+
+[data-theme="dark"] .it-chip.hit {
+  color: #6ee7b7;
+}
+
+.it-practice-area textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 0.35rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  font: inherit;
+  background: inherit;
+  color: inherit;
+}
+
+.it-tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.it-tab-bar button.selected {
+  background: #0284c7;
+  color: #fff;
+  border-color: #0284c7;
+}
+
+.it-answer-panel {
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  background: rgba(16, 185, 129, 0.06);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.it-ref-en {
+  font-size: 1.04rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.it-ref-zh {
+  margin: 0;
+  opacity: 0.85;
+}
+
+.it-custom-note {
+  margin: 0;
+  font-size: 0.86rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  background: rgba(245, 158, 11, 0.12);
+}
+
+.it-subgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.85rem;
+}
+
+.it-subgrid h4 {
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+}
+
+.it-subgrid ul {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.it-checklist {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.it-checklist h4 {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.it-quiz-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.it-quiz-prompt {
+  margin: 0.25rem 0;
+  white-space: pre-line;
+  font-size: 1.05rem;
+}
+
+.it-options {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.it-status-banner {
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.15);
+  font-weight: 600;
+}
+
+.it-week-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.75rem;
+}
+
+.it-week-card {
+  text-align: left;
+  cursor: pointer;
+  display: grid;
+  gap: 0.35rem;
+  color: inherit;
+}
+
+.it-week-card.selected {
+  border-color: #0284c7;
+  box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.2);
+}
+
+.it-day-list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.it-day-card.done {
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+.it-day-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.it-ext-card {
+  margin-top: 0.9rem;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(2, 132, 199, 0.24);
+  background: rgba(2, 132, 199, 0.05);
+  font-size: 0.9rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.it-ext-card h4 {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.it-ext-card ul {
+  margin: 0.25rem 0 0;
+  padding-left: 1.15rem;
+}
+
+@media (max-width: 900px) {
+  .it-split {
+    grid-template-columns: 1fr;
+  }
+  .it-sidebar {
+    max-height: 36vh;
+  }
+}

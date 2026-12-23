@@ -1,0 +1,4867 @@
+{
+  "v000101": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "k8s_pod",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "sidecar",
+            "info": "sidecar：边车容器（与主容器同 Pod 协同运行的辅助容器）。Kubernetes 经典设计模式（Sidecar Pattern），Istio/Envoy、Fluent Bit、Vault Agent、OpenTelemetry Collector 都广泛采用。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Kubernetes",
+            "info": "高频搭配：sidecar container（边车容器）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "sidecar · 边车容器（与主容器同 Pod 协同运行的辅助容器）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "sidecar container"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "side（旁边）+ car（摩托车边斗）→ 像挂在摩托车旁边的边斗一样，主容器专注业务，边斗负责日志、加密和监控。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_orchestration",
+        "labels": {
+          "title": "App + Sidecar Proxy Pod",
+          "sub": "同 Pod 协同边车容器"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "sidecar",
+            "zh": "边车容器（与主容器同 Pod 协同运行的辅助容器）"
+          },
+          {
+            "id": "f1",
+            "text": "sidecars",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "sidecar pattern",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "k8s_pod",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000102": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "k8s_pod",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "manifest",
+            "info": "manifest：声明式清单文件（K8s YAML / Docker 清单）。航运集装箱隐喻的完美延续：Docker（码头工人）+ Container（集装箱）+ Manifest（装船清单）+ Kubernetes（舵手）。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Kubernetes",
+            "info": "高频搭配：Kubernetes manifest（Kubernetes 清单文件）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "manifest · 声明式清单文件（K8s YAML / Docker 清单）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "Kubernetes manifest"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "mani（手，拉丁语 manus）+ fest（抓住/清晰可见）→ 原指轮船货单清单，现在指装进集装箱（Docker/K8s）的声明清单。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_orchestration",
+        "labels": {
+          "title": "Declarative YAML Manifest",
+          "sub": "声明式资源清单驱动编排"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "manifest",
+        "parts": [
+          {
+            "text": "mani",
+            "kind": "root",
+            "meaning": "手（拉丁语 manus）"
+          },
+          {
+            "text": "fest",
+            "kind": "root",
+            "meaning": "触及、明显（拉丁语 manifestus）"
+          }
+        ],
+        "steps": [
+          {
+            "result": "manifest",
+            "rule": "mani（手（拉丁语 manus）） + fest（触及、明显（拉丁语 manifestus））"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "manifest",
+            "zh": "声明式清单文件（K8s YAML / Docker 清单）"
+          },
+          {
+            "id": "f1",
+            "text": "manifests",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "k8s_pod",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000103": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "k8s_pod",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "graceful shutdown",
+            "info": "graceful shutdown：优雅停机（排空在途请求后再退出）。Kubernetes 滚动升级零 502 的必考知识点：preStop hook + SIGTERM handler + terminationGracePeriodSeconds。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Kubernetes",
+            "info": "高频搭配：handle SIGTERM for graceful shutdown（捕获 SIGTERM 信号实现优雅停机）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "graceful shutdown · 优雅停机（排空在途请求后再退出）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "handle SIGTERM for graceful shutdown"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "graceful（从容优雅的）+ shutdown（关机停服）→ 餐厅打烊前先挂“停止迎客”牌，等桌上的客人都吃完结账再关灯。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_orchestration",
+        "labels": {
+          "title": "SIGTERM Graceful Drain",
+          "sub": "排空在途请求后平滑退出"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "graceful shutdown",
+            "zh": "优雅停机（排空在途请求后再退出）"
+          },
+          {
+            "id": "f1",
+            "text": "shut down gracefully",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "k8s_pod",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000104": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "pipeline_gate",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "idempotent",
+            "info": "idempotent：幂等的（重复执行多次结果完全一致）。Terraform、Ansible、REST/gRPC 接口设计、EventBridge/SQS 消息消费的基石概念。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "DevOps",
+            "info": "高频搭配：idempotent API（幂等接口）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "idempotent · 幂等的（重复执行多次结果完全一致）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "idempotent API"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "idem（拉丁语“相同”）+ potent（力量/效果）→ 执行一次和执行十次，效果完全相同。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_idempotent",
+        "labels": {
+          "title": "f(f(x)) = f(x) Idempotent",
+          "sub": "重复执行多次结果完全一致"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "idempotent",
+        "parts": [
+          {
+            "text": "idem",
+            "kind": "root",
+            "meaning": "相同的（拉丁语 idem）"
+          },
+          {
+            "text": "potent",
+            "kind": "root",
+            "meaning": "有力量的、产生效果的（拉丁语 potens）"
+          }
+        ],
+        "steps": [
+          {
+            "result": "idempotent",
+            "rule": "idem（相同的（拉丁语 idem）） + potent（有力量的、产生效果的（拉丁语 potens））"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "idempotent",
+            "zh": "幂等的（重复执行多次结果完全一致）"
+          },
+          {
+            "id": "f1",
+            "text": "idempotency",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "idempotently",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "pipeline_gate",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000105": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "k8s_pod",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "immutable",
+            "info": "immutable：不可变的（不可原地篡改，更新即重建替换）。Immutable Infrastructure 是云原生消灭配置漂移（Configuration Drift）和“雪花服务器（Snowflake Servers）”的终极武器。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "DevOps",
+            "info": "高频搭配：immutable infrastructure（不可变基础设施）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "immutable · 不可变的（不可原地篡改，更新即重建替换）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "immutable infrastructure"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "im-（不）+ mut（改变，同 mutate/mutation）+ -able → 烧录封装好就绝不原地改动，想改就发新版替换。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_idempotent",
+        "labels": {
+          "title": "Immutable Image Replacement",
+          "sub": "永不原地篡改 · 重建替换升级"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "immutable",
+        "parts": [
+          {
+            "text": "im-",
+            "kind": "prefix",
+            "meaning": "否定、不（in- 在 m 前同化）"
+          },
+          {
+            "text": "mut",
+            "kind": "root",
+            "meaning": "变化、改变（拉丁语 mutare）"
+          },
+          {
+            "text": "-able",
+            "kind": "suffix",
+            "meaning": "形容词后缀"
+          }
+        ],
+        "steps": [
+          {
+            "result": "immutable",
+            "rule": "im-（否定、不（in- 在 m 前同化）） + mut（变化、改变（拉丁语 mutare）） + -able（形容词后缀）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "immutable",
+            "zh": "不可变的（不可原地篡改，更新即重建替换）"
+          },
+          {
+            "id": "f1",
+            "text": "immutability",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "mutable",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "k8s_pod",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000106": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "pipeline_gate",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "reproducible",
+            "info": "reproducible：可复现的；可稳定重现的（构建/环境/缺陷）。消灭经典甩锅语 'It works on my machine' 的核心工程追求：lockfiles + Docker + Terraform + reproducible CI builds。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "DevOps",
+            "info": "高频搭配：reproducible build（可复现构建）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "reproducible · 可复现的；可稳定重现的（构建/环境/缺陷）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "reproducible build"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "re-（再次）+ produc（产出，同 produce）+ -ible → 不管谁在什么机器上跑，都能再次产出分毫不差的结果。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_idempotent",
+        "labels": {
+          "title": "Reproducible CI Builds",
+          "sub": "任意环境稳定重现一致结果"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "reproducible",
+        "parts": [
+          {
+            "text": "re-",
+            "kind": "prefix",
+            "meaning": "再次"
+          },
+          {
+            "text": "pro-",
+            "kind": "prefix",
+            "meaning": "向前"
+          },
+          {
+            "text": "duc",
+            "kind": "root",
+            "meaning": "引导、产生（拉丁语 ducere）"
+          },
+          {
+            "text": "-ible",
+            "kind": "suffix",
+            "meaning": "形容词后缀，表示能够"
+          }
+        ],
+        "steps": [
+          {
+            "result": "reproducible",
+            "rule": "re-（再次） + pro-（向前） + duc（引导、产生（拉丁语 ducere）） + -ible（形容词后缀，表示能够）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "reproducible",
+            "zh": "可复现的；可稳定重现的（构建/环境/缺陷）"
+          },
+          {
+            "id": "f1",
+            "text": "reproducibility",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "reproduce",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "pipeline_gate",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000107": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "pipeline_gate",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "revert",
+            "info": "revert：回退；撤销恢复到先前版本（如 git revert）。线上应急恢复最快手段往往不是现场硬修，而是先 revert 回上一个已知健康版本止血，再慢慢排查根因。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "DevOps",
+            "info": "高频搭配：revert a commit（撤销一次代码提交（git revert））"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "revert · 回退；撤销恢复到先前版本（如 git revert）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "revert a commit"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "re-（向回）+ vert（转，同 convert/invert）→ 发现线上异常立刻掉头转回上一个安全版本。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_idempotent",
+        "labels": {
+          "title": "Safe Git / Release Revert",
+          "sub": "快速干净回退至健康版本"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "revert",
+        "parts": [
+          {
+            "text": "re-",
+            "kind": "prefix",
+            "meaning": "向回"
+          },
+          {
+            "text": "vert",
+            "kind": "root",
+            "meaning": "转、扭转（拉丁语 vertere）"
+          }
+        ],
+        "steps": [
+          {
+            "result": "revert",
+            "rule": "re-（向回） + vert（转、扭转（拉丁语 vertere））"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "revert",
+            "zh": "回退；撤销恢复到先前版本（如 git revert）"
+          },
+          {
+            "id": "f1",
+            "text": "reverts",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "reverted",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "reverting",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "pipeline_gate",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000108": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "pipeline_gate",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "regression testing",
+            "info": "regression testing：回归测试（确保新改动未破坏既有功能）。CI/CD 质量门禁的核心组成，确保重构、依赖升级或热修复不会悄悄打破原本正常的核心业务。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Software Testing",
+            "info": "高频搭配：automated regression testing（自动化回归测试）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "regression testing · 回归测试（确保新改动未破坏既有功能）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "automated regression testing"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "re-（向后）+ gress（走，同 progress）→ 防止系统改完新功能反而“往回倒退”的防护网测试。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_reconciliation",
+        "labels": {
+          "title": "regression testing",
+          "sub": "回归测试（确保新改动未破坏既有功能）"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "regression testing",
+        "parts": [
+          {
+            "text": "re-",
+            "kind": "prefix",
+            "meaning": "向后、倒退"
+          },
+          {
+            "text": "gress",
+            "kind": "root",
+            "meaning": "行走、迈步（拉丁语 gradi）"
+          },
+          {
+            "text": "-ion",
+            "kind": "suffix",
+            "meaning": "名词后缀"
+          },
+          {
+            "text": "testing",
+            "kind": "whole",
+            "meaning": "测试"
+          }
+        ],
+        "steps": [
+          {
+            "result": "regression testing",
+            "rule": "re-（向后、倒退） + gress（行走、迈步（拉丁语 gradi）） + -ion（名词后缀） + testing（测试）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "regression testing",
+            "zh": "回归测试（确保新改动未破坏既有功能）"
+          },
+          {
+            "id": "f1",
+            "text": "regression test",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "regression suite",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "pipeline_gate",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000109": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "pipeline_gate",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "test fixture",
+            "info": "test fixture：测试夹具（测试前准备的固定基准数据与环境）。pytest (`@pytest.fixture`)、JUnit、Playwright (`test.extend`) 和 Vitest 中最标准的测试工程术语。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Software Testing",
+            "info": "高频搭配：reusable test fixture（可复用的测试夹具）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "test fixture · 测试夹具（测试前准备的固定基准数据与环境）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "reusable test fixture"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "test（测试）+ fixture（固定夹具）→ 像工厂质检台上的精密夹具一样，把测试输入和环境牢牢固定住。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_reconciliation",
+        "labels": {
+          "title": "test fixture",
+          "sub": "测试夹具（测试前准备的固定基准数据与环境）"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "test fixture",
+            "zh": "测试夹具（测试前准备的固定基准数据与环境）"
+          },
+          {
+            "id": "f1",
+            "text": "test fixtures",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "pipeline_gate",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000110": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "pipeline_gate",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "reproduce",
+            "info": "reproduce：复现（问题/故障/缺陷）。缺陷排查第一定律：能稳定 reproduce 的 bug 已经解决了一半；Jira 关闭原因里也有经典标签 `Cannot Reproduce`。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Software Testing",
+            "info": "高频搭配：reproduce the issue locally（在本地复现该问题）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "reproduce · 复现（问题/故障/缺陷）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "reproduce the issue locally"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "re-（再次）+ produce（产生出来）→ 把线上冒出来的 bug 在测试环境再精确“生”出来一次。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_reconciliation",
+        "labels": {
+          "title": "reproduce",
+          "sub": "复现（问题/故障/缺陷）"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "reproduce",
+        "parts": [
+          {
+            "text": "re-",
+            "kind": "prefix",
+            "meaning": "再次"
+          },
+          {
+            "text": "produce",
+            "kind": "root",
+            "meaning": "产生、制造"
+          }
+        ],
+        "steps": [
+          {
+            "result": "reproduce",
+            "rule": "re-（再次） + produce（产生、制造）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "reproduce",
+            "zh": "复现（问题/故障/缺陷）"
+          },
+          {
+            "id": "f1",
+            "text": "reproduces",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "reproduced",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "reproducing",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "pipeline_gate",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000111": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "discrepancy",
+            "info": "discrepancy：差异；不一致之处（数据/配置/预期与实际不符）。QA 缺陷报告、数据迁移核验、计费对账和审计合规报告中极具专业感的词汇。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Software Testing",
+            "info": "高频搭配：data discrepancy（数据差异/不一致）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "discrepancy · 差异；不一致之处（数据/配置/预期与实际不符）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "data discrepancy"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "dis-（分开不合拍）+ crep（发出响声）+ -ancy → 两个本该齐奏的乐器发出不和谐的杂音，即对不上的差异。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_reconciliation",
+        "labels": {
+          "title": "Detect State Discrepancy",
+          "sub": "比对识别预期与实际差异"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "discrepancy",
+        "parts": [
+          {
+            "text": "dis-",
+            "kind": "prefix",
+            "meaning": "分开、不一致"
+          },
+          {
+            "text": "crep",
+            "kind": "root",
+            "meaning": "作响、发声（拉丁语 crepare）"
+          },
+          {
+            "text": "-ancy",
+            "kind": "suffix",
+            "meaning": "名词后缀"
+          }
+        ],
+        "steps": [
+          {
+            "result": "discrepancy",
+            "rule": "dis-（分开、不一致） + crep（作响、发声（拉丁语 crepare）） + -ancy（名词后缀）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "discrepancy",
+            "zh": "差异；不一致之处（数据/配置/预期与实际不符）"
+          },
+          {
+            "id": "f1",
+            "text": "discrepancies",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000112": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "pipeline_gate",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "severity",
+            "info": "severity：严重级别（故障/缺陷等级 Sev-1 / Sev-2）。PagerDuty、Jira、AWS Support 和 SRE 体系中 SEV-1 / SEV-2 / SEV-3 / SEV-4 的全称就是 Severity。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Software Testing",
+            "info": "高频搭配：severity level（严重级别（SEV-1/2/3））"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "severity · 严重级别（故障/缺陷等级 Sev-1 / Sev-2）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "severity level"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "sever（严厉严峻，同 severe）+ -ity → 决定半夜要不要叫醒全员拉起作战室的定级标尺。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_reconciliation",
+        "labels": {
+          "title": "severity",
+          "sub": "严重级别（故障/缺陷等级 Sev-1 / Sev-2）"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "severity",
+        "parts": [
+          {
+            "text": "sever",
+            "kind": "root",
+            "meaning": "严峻的、严重的（拉丁语 severus）"
+          },
+          {
+            "text": "-ity",
+            "kind": "suffix",
+            "meaning": "名词后缀，表示程度"
+          }
+        ],
+        "steps": [
+          {
+            "result": "severity",
+            "rule": "sever（严峻的、严重的（拉丁语 severus）） + -ity（名词后缀，表示程度）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "severity",
+            "zh": "严重级别（故障/缺陷等级 Sev-1 / Sev-2）"
+          },
+          {
+            "id": "f1",
+            "text": "severities",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "severe",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "severely",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "pipeline_gate",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000113": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "pipeline_gate",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "reproducible steps",
+            "info": "reproducible steps：可复现步骤（缺陷单里的标准操作步骤）。GitHub Issue Template、Jira Bug Template 和 AWS/OCI Support Case 的标准必填板块。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Software Testing",
+            "info": "高频搭配：provide clear reproducible steps（提供清晰的可复现步骤）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "reproducible steps · 可复现步骤（缺陷单里的标准操作步骤）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "provide clear reproducible steps"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "reproducible（可稳定重现的）+ steps（1-2-3 清晰步骤）→ 让接手排查的同事照着点就能立刻复现。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_reconciliation",
+        "labels": {
+          "title": "reproducible steps",
+          "sub": "可复现步骤（缺陷单里的标准操作步骤）"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "reproducible steps",
+            "zh": "可复现步骤（缺陷单里的标准操作步骤）"
+          },
+          {
+            "id": "f1",
+            "text": "steps to reproduce",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "repro steps",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "pipeline_gate",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000114": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "symptom",
+            "info": "symptom：故障表象；外在症状（区别于根因）。Google SRE 书籍核心原则：Alert on symptoms (user-facing impact), investigate root causes."
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：treat the symptom, not the root cause（治标不治本）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "symptom · 故障表象；外在症状（区别于根因）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "treat the symptom, not the root cause"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "sym-（一起）+ ptom（落下发生）→ 借用医学“症状”，线上报错和告警就是系统发烧流鼻涕的症状。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_monitoring",
+        "labels": {
+          "title": "Symptom → Root Cause",
+          "sub": "透过表象告警深挖底层根因"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "symptom",
+        "parts": [
+          {
+            "text": "sym-",
+            "kind": "prefix",
+            "meaning": "共同、伴随（希腊语 syn-）"
+          },
+          {
+            "text": "ptom",
+            "kind": "root",
+            "meaning": "发生、落下（希腊语 piptein）"
+          }
+        ],
+        "steps": [
+          {
+            "result": "symptom",
+            "rule": "sym-（共同、伴随（希腊语 syn-）） + ptom（发生、落下（希腊语 piptein））"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "symptom",
+            "zh": "故障表象；外在症状（区别于根因）"
+          },
+          {
+            "id": "f1",
+            "text": "symptoms",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "symptomatic",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000115": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "intermittent",
+            "info": "intermittent：间歇性的；时好时坏的（最棘手的偶发故障）。跨云网络联调与生产排障中，比“彻底断网”更折磨人的就是 intermittent timeout / intermittent packet loss。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：intermittent packet loss（间歇性丢包）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "intermittent · 间歇性的；时好时坏的（最棘手的偶发故障）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "intermittent packet loss"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "inter-（间隔）+ mitt（放出，同 transmit）+ -ent → 隔一会儿冒出来一次，断断续续。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_jitter",
+        "labels": {
+          "title": "Intermittent Failure Pattern",
+          "sub": "不规则偶发波动最需长时追踪"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "intermittent",
+        "parts": [
+          {
+            "text": "inter-",
+            "kind": "prefix",
+            "meaning": "在……之间、间隔"
+          },
+          {
+            "text": "mitt",
+            "kind": "root",
+            "meaning": "发送、暂停放出（拉丁语 mittere）"
+          },
+          {
+            "text": "-ent",
+            "kind": "suffix",
+            "meaning": "形容词后缀"
+          }
+        ],
+        "steps": [
+          {
+            "result": "intermittent",
+            "rule": "inter-（在……之间、间隔） + mitt（发送、暂停放出（拉丁语 mittere）） + -ent（形容词后缀）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "intermittent",
+            "zh": "间歇性的；时好时坏的（最棘手的偶发故障）"
+          },
+          {
+            "id": "f1",
+            "text": "intermittently",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000116": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "anomaly",
+            "info": "anomaly：异常；偏离基线的异常波动。现代 AIOps、CloudWatch Anomaly Detection 和 AWS Cost Anomaly Detection 的核心术语。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：anomaly detection（异常检测）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "anomaly · 异常；偏离基线的异常波动"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "anomaly detection"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "an-（不）+ omal（平坦均匀，希腊语 homalos）+ -y → 原本平缓的监控基线突然冒出不正常的尖峰。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_monitoring",
+        "labels": {
+          "title": "Baseline Anomaly Detection",
+          "sub": "自动捕获偏离基线的异常尖峰"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "anomaly",
+        "parts": [
+          {
+            "text": "an-",
+            "kind": "prefix",
+            "meaning": "不、非（希腊语否定前缀）"
+          },
+          {
+            "text": "omal",
+            "kind": "root",
+            "meaning": "均匀的、平齐的（希腊语 homalos）"
+          },
+          {
+            "text": "-y",
+            "kind": "suffix",
+            "meaning": "名词后缀"
+          }
+        ],
+        "steps": [
+          {
+            "result": "anomaly",
+            "rule": "an-（不、非（希腊语否定前缀）） + omal（均匀的、平齐的（希腊语 homalos）） + -y（名词后缀）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "anomaly",
+            "zh": "异常；偏离基线的异常波动"
+          },
+          {
+            "id": "f1",
+            "text": "anomalies",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "anomalous",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000117": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "threshold",
+            "info": "threshold：阈值；触发临界线。Prometheus Alertmanager、CloudWatch Alarms、Kubernetes HPA 和熔断器配置天天离不开 threshold。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：alert threshold（告警阈值）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "threshold · 阈值；触发临界线"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "alert threshold"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "原意是“门槛（thresh + hold）”→ 跨过这道门槛线，监控告警或自动扩容就会立刻触发。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_monitoring",
+        "labels": {
+          "title": "Alert Threshold Trigger",
+          "sub": "指标越过临界线触发告警"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "threshold",
+            "zh": "阈值；触发临界线"
+          },
+          {
+            "id": "f1",
+            "text": "thresholds",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000118": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "metric",
+            "info": "metric：监控指标；量化度量值。跨云监控系统的核心数据类型：Metrics（Prometheus/CloudWatch）+ Logs（Syslog）+ Traces（OpenTelemetry）。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：key performance metrics（关键性能指标）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "metric · 监控指标；量化度量值"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "key performance metrics"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "metr（测量，同 meter/telemetry）+ -ic → 可观测性仪表盘上跳动的数字标尺。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_monitoring",
+        "labels": {
+          "title": "Time-Series Metrics",
+          "sub": "持续量化采集系统健康度"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "metric",
+        "parts": [
+          {
+            "text": "metr",
+            "kind": "root",
+            "meaning": "测量、计量（希腊语 metron）"
+          },
+          {
+            "text": "-ic",
+            "kind": "suffix",
+            "meaning": "名词/形容词后缀"
+          }
+        ],
+        "steps": [
+          {
+            "result": "metric",
+            "rule": "metr（测量、计量（希腊语 metron）） + -ic（名词/形容词后缀）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "metric",
+            "zh": "监控指标；量化度量值"
+          },
+          {
+            "id": "f1",
+            "text": "metrics",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000119": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "trace",
+            "info": "trace：分布式链路追踪；溯源排查。AWS X-Ray、OpenTelemetry、Jaeger、`traceroute` 和 Java/Python Stack Trace 的核心词。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：distributed trace（分布式链路追踪）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "trace · 分布式链路追踪；溯源排查"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "distributed trace"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "trace（顺着足迹一路追踪）→ 给每个请求挂上 Trace ID，跨十个微服务也能秒查慢在哪一跳。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_monitoring",
+        "labels": {
+          "title": "Distributed Trace Waterfall",
+          "sub": "端到端追踪请求每跳耗时"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "trace",
+        "parts": [
+          {
+            "text": "trace",
+            "kind": "root",
+            "meaning": "足迹、拉出轨迹（源自拉丁语 trahere 拉、拖）"
+          }
+        ],
+        "steps": [
+          {
+            "result": "trace",
+            "rule": "trace（足迹、拉出轨迹（源自拉丁语 trahere 拉、拖））"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "trace",
+            "zh": "分布式链路追踪；溯源排查"
+          },
+          {
+            "id": "f1",
+            "text": "traces",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "traced",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "tracing",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000120": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "correlate",
+            "info": "correlate：关联分析；把多源告警与日志对应起来。AIOps 告警收敛（Alert Correlation）和微服务日志串联（Correlation ID）的核心专业词。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：correlate logs and metrics（将日志与监控指标关联分析）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "correlate · 关联分析；把多源告警与日志对应起来"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "correlate logs and metrics"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "cor-（共同，com- 在 r 前同化）+ relate（关联）→ 把分散在 AWS、OCI 和 K8s 里的线索拼成同一张时间线真相图。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_monitoring",
+        "labels": {
+          "title": "Correlate Logs & Metrics",
+          "sub": "多源时间线交叉关联定位"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "correlate",
+        "parts": [
+          {
+            "text": "cor-",
+            "kind": "prefix",
+            "meaning": "共同、互相（com- 同化形式）"
+          },
+          {
+            "text": "relate",
+            "kind": "root",
+            "meaning": "关联、联系"
+          }
+        ],
+        "steps": [
+          {
+            "result": "correlate",
+            "rule": "cor-（共同、互相（com- 同化形式）） + relate（关联、联系）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "correlate",
+            "zh": "关联分析；把多源告警与日志对应起来"
+          },
+          {
+            "id": "f1",
+            "text": "correlates",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "correlated",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "correlating",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000121": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "shield_vault",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "remediate",
+            "info": "remediate：修复补救；消除故障或安全隐患。AWS Config Auto-Remediation、云安全合规整改（CSPM）和 SRE 故障复盘高频词。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：auto-remediate（自动修复自愈）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "remediate · 修复补救；消除故障或安全隐患"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "auto-remediate"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "remed（药方、补救，同 remedy）+ -iate → 对症下药把安全漏洞或线上故障彻底治愈。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_monitoring",
+        "labels": {
+          "title": "Automated Remediation",
+          "sub": "快速整改修复恢复健康态"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "remediate",
+        "parts": [
+          {
+            "text": "re-",
+            "kind": "prefix",
+            "meaning": "再次、恢复"
+          },
+          {
+            "text": "med",
+            "kind": "root",
+            "meaning": "医治、疗愈（拉丁语 mederi，同 medicine）"
+          },
+          {
+            "text": "-iate",
+            "kind": "suffix",
+            "meaning": "动词后缀"
+          }
+        ],
+        "steps": [
+          {
+            "result": "remediate",
+            "rule": "re-（再次、恢复） + med（医治、疗愈（拉丁语 mederi，同 medicine）） + -iate（动词后缀）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "remediate",
+            "zh": "修复补救；消除故障或安全隐患"
+          },
+          {
+            "id": "f1",
+            "text": "remediates",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "remediated",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "remediating",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "shield_vault",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000122": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "escalate",
+            "info": "escalate：升级上报（将严重故障/风险向上级或二三线专家升级）。PagerDuty Escalation Policy、ITIL 故障升级流程、BSE/PL 风险管理必备核心词。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：escalate to Tier 2 / leadership（升级给二线专家/管理层）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "escalate · 升级上报（将严重故障/风险向上级或二三线专家升级）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "escalate to Tier 2 / leadership"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "escal（扶梯，同 escalator）+ -ate → 问题解决不了时，乘自动扶梯迅速送往更高层级专家或管理层处理。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_monitoring",
+        "labels": {
+          "title": "escalate",
+          "sub": "升级上报（将严重故障/风险向上级或二三线专家升级）"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "escalate",
+        "parts": [
+          {
+            "text": "escal",
+            "kind": "root",
+            "meaning": "阶梯、攀升（来自拉丁语 scala 梯子）"
+          },
+          {
+            "text": "-ate",
+            "kind": "suffix",
+            "meaning": "动词后缀"
+          }
+        ],
+        "steps": [
+          {
+            "result": "escalate",
+            "rule": "escal（阶梯、攀升（来自拉丁语 scala 梯子）） + -ate（动词后缀）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "escalate",
+            "zh": "升级上报（将严重故障/风险向上级或二三线专家升级）"
+          },
+          {
+            "id": "f1",
+            "text": "escalates",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "escalated",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "escalating",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000123": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "postmortem",
+            "info": "postmortem：故障复盘报告/复盘会（事后深度根因分析）。Google SRE 文化的标志性实践；AWS 内部称类似机制为 COE（Correction of Errors）。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：blameless postmortem（对事不对人的无指责复盘）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "postmortem · 故障复盘报告/复盘会（事后深度根因分析）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "blameless postmortem"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "post-（在……之后）+ mort（死亡，拉丁语 mors）→ 原意“尸检”，IT 借指对挂掉的生产故障做科学解剖复盘。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_monitoring",
+        "labels": {
+          "title": "postmortem",
+          "sub": "故障复盘报告/复盘会（事后深度根因分析）"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "postmortem",
+        "parts": [
+          {
+            "text": "post-",
+            "kind": "prefix",
+            "meaning": "在……之后（拉丁语 post）"
+          },
+          {
+            "text": "mortem",
+            "kind": "root",
+            "meaning": "死亡、终止（拉丁语 mors / mortis）"
+          }
+        ],
+        "steps": [
+          {
+            "result": "postmortem",
+            "rule": "post-（在……之后（拉丁语 post）） + mortem（死亡、终止（拉丁语 mors / mortis））"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "postmortem",
+            "zh": "故障复盘报告/复盘会（事后深度根因分析）"
+          },
+          {
+            "id": "f1",
+            "text": "postmortems",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "post-mortem",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000124": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "prevent recurrence",
+            "info": "prevent recurrence：防止故障再次发生；杜绝复发。客户 RCA 报告和外企行为面试（STAR 的 Result + Learning 结尾）的黄金收尾词组。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Troubleshooting",
+            "info": "高频搭配：measures to prevent recurrence（防止复发的整改措施）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "prevent recurrence · 防止故障再次发生；杜绝复发"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "measures to prevent recurrence"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "prevent（阻挡防止）+ re-（再次）+ cur（跑回来，同 occur/current）+ -ence → 装上护栏，不让同一个坑再跑回来。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_monitoring",
+        "labels": {
+          "title": "prevent recurrence",
+          "sub": "防止故障再次发生；杜绝复发"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "prevent recurrence",
+            "zh": "防止故障再次发生；杜绝复发"
+          },
+          {
+            "id": "f1",
+            "text": "prevents recurrence",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "prevented recurrence",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "preventing recurrence",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000125": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "shield_vault",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "resource constraint",
+            "info": "resource constraint：资源受限；人力或算力瓶颈约束。PMO 汇报和 Tech Lead 面试必考：面对有限的 headcount 和预算，如何通过裁剪范围、用托管服务和自动化破局。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：operate under resource constraints（在资源受限条件下推进）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "resource constraint · 资源受限；人力或算力瓶颈约束"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "operate under resource constraints"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "resource（人力/算力/预算）+ constraint（硬框约束）→ 巧妇难为无米之炊时，如何做优先级取舍。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_failover",
+        "labels": {
+          "title": "resource constraint",
+          "sub": "资源受限；人力或算力瓶颈约束"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "resource constraint",
+            "zh": "资源受限；人力或算力瓶颈约束"
+          },
+          {
+            "id": "f1",
+            "text": "resource constraints",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "shield_vault",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000126": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "pipeline_gate",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "contingency plan",
+            "info": "contingency plan：应急预案；备选兜底方案（Plan B）。PMO 风险登记册（Risk Register）和重大发布 CAB（Change Advisory Board）审批的必审项。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：activate the contingency plan（启动应急预案）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "contingency plan · 应急预案；备选兜底方案（Plan B）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "activate the contingency plan"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "con-（共同）+ ting（触碰发生，同 contact）+ -ency + plan → 万一“突发状况碰上了”，马上掏出的 Plan B。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_failover",
+        "labels": {
+          "title": "Plan A → Plan B Fallback",
+          "sub": "割接应急兜底预案"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "contingency plan",
+        "parts": [
+          {
+            "text": "con-",
+            "kind": "prefix",
+            "meaning": "共同、伴随"
+          },
+          {
+            "text": "ting",
+            "kind": "root",
+            "meaning": "触及、偶发（拉丁语 tangere）"
+          },
+          {
+            "text": "-ency",
+            "kind": "suffix",
+            "meaning": "名词后缀，表示可能发生的意外"
+          },
+          {
+            "text": "plan",
+            "kind": "whole",
+            "meaning": "预案、计划"
+          }
+        ],
+        "steps": [
+          {
+            "result": "contingency plan",
+            "rule": "con-（共同、伴随） + ting（触及、偶发（拉丁语 tangere）） + -ency（名词后缀，表示可能发生的意外） + plan（预案、计划）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "contingency plan",
+            "zh": "应急预案；备选兜底方案（Plan B）"
+          },
+          {
+            "id": "f1",
+            "text": "contingency plans",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "pipeline_gate",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000127": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "shield_vault",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "technical debt",
+            "info": "technical debt：技术债（为赶进度留下的后期维护与重构成本）。由 Ward Cunningham 提出的经典隐喻，外企 Tech Lead / Engineering Manager 面试高频必考话题。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：pay down technical debt（偿还/清理技术债）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "technical debt · 技术债（为赶进度留下的后期维护与重构成本）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "pay down technical debt"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "technical（技术上的）+ debt（欠债，b 不发音）→ 借了今天赶工期的快钱，将来要连本带利还维护时间。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_failover",
+        "labels": {
+          "title": "technical debt",
+          "sub": "技术债（为赶进度留下的后期维护与重构成本）"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "technical debt",
+            "zh": "技术债（为赶进度留下的后期维护与重构成本）"
+          },
+          {
+            "id": "f1",
+            "text": "tech debt",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "shield_vault",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000128": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "shield_vault",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "backlog",
+            "info": "backlog：待办事项列表（敏捷需求池）；积压工单。Jira、Scrum、Kanban 每天高频词：Product Backlog、Sprint Backlog、Backlog Refinement。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：backlog grooming / refinement（待办需求梳理）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "backlog · 待办事项列表（敏捷需求池）；积压工单"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "backlog grooming / refinement"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "back（背后储备）+ log（备用的原木，非日志）→ 排好优先级、随时等下个 Sprint 拉进来做的需求池。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_failover",
+        "labels": {
+          "title": "backlog",
+          "sub": "待办事项列表（敏捷需求池）；积压工单"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "backlog",
+            "zh": "待办事项列表（敏捷需求池）；积压工单"
+          },
+          {
+            "id": "f1",
+            "text": "backlogs",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "product backlog",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "sprint backlog",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "shield_vault",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000129": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "metric_screen",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "bottleneck analysis",
+            "info": "bottleneck analysis：瓶颈分析（定位性能或流程卡点）。无论做系统性能优化还是 DevOps DORA 指标（Lead Time for Changes）改进，第一步都是做 bottleneck analysis。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：conduct a bottleneck analysis（开展瓶颈分析）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "bottleneck analysis · 瓶颈分析（定位性能或流程卡点）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "conduct a bottleneck analysis"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "bottleneck（瓶颈）+ analysis（系统剖析）→ 用数据而非拍脑袋，精准揪出拖慢全局的那一环。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_bottleneck",
+        "labels": {
+          "title": "Pipeline Bottleneck Scan",
+          "sub": "精准定位最慢限速环节"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "bottleneck analysis",
+            "zh": "瓶颈分析（定位性能或流程卡点）"
+          },
+          {
+            "id": "f1",
+            "text": "bottleneck analyses",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "metric_screen",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000130": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "shield_vault",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "scope creep",
+            "info": "scope creep：需求蔓延；范围失控膨胀。BSE、PL、PMO 面试几乎必问：'How do you handle scope creep from stakeholders?'"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：prevent scope creep（防止需求蔓延）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "scope creep · 需求蔓延；范围失控膨胀"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "prevent scope creep"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "scope（项目范围边界）+ creep（像藤蔓一样悄悄爬行蔓延）→ 需求不知不觉爬出围栏，把工期拖垮。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_failover",
+        "labels": {
+          "title": "scope creep",
+          "sub": "需求蔓延；范围失控膨胀"
+        }
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "shield_vault",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000131": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "shield_vault",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "sign-off",
+            "info": "sign-off：正式签核批准；验收放行。外企发布治理标准环节：Architecture Sign-off → Security Sign-off → QA Sign-off → Go-Live。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：get security sign-off（获得安全团队正式签核）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "sign-off · 正式签核批准；验收放行"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "get security sign-off"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "sign（签字落款）+ off（核准放行）→ 评审单签下大名，正式放行进入下一阶段。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_failover",
+        "labels": {
+          "title": "sign-off",
+          "sub": "正式签核批准；验收放行"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "sign-off",
+            "zh": "正式签核批准；验收放行"
+          },
+          {
+            "id": "f1",
+            "text": "sign-offs",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "sign off on",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "shield_vault",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000132": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "shield_vault",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "compliance",
+            "info": "compliance：合规性；符合法规与安全标准。外企尤其是金融、医疗、跨国云平台项目最重视的词汇之一：Compliance as Code（合规即代码）。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：regulatory compliance（监管合规）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "compliance · 合规性；符合法规与安全标准"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "regulatory compliance"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "com-（完全）+ pli（填满达到，同 complete）+ -ance → 把法规和审计条文的要求逐项完全达标。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_failover",
+        "labels": {
+          "title": "compliance",
+          "sub": "合规性；符合法规与安全标准"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "compliance",
+        "parts": [
+          {
+            "text": "com-",
+            "kind": "prefix",
+            "meaning": "完全、彻底"
+          },
+          {
+            "text": "pli",
+            "kind": "root",
+            "meaning": "填满、履行（拉丁语 complere）"
+          },
+          {
+            "text": "-ance",
+            "kind": "suffix",
+            "meaning": "名词后缀"
+          }
+        ],
+        "steps": [
+          {
+            "result": "compliance",
+            "rule": "com-（完全、彻底） + pli（填满、履行（拉丁语 complere）） + -ance（名词后缀）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "compliance",
+            "zh": "合规性；符合法规与安全标准"
+          },
+          {
+            "id": "f1",
+            "text": "compliant",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "non-compliant",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "comply",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "shield_vault",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000133": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "shield_vault",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "governance",
+            "info": "governance：治理体系（云治理 / 数据治理 / 项目治理）。有趣的词源彩蛋：governance 和 Kubernetes（希腊语“舵手”）共享同一个古老词根 kybernan（掌舵）！"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：cloud governance（云治理）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "governance · 治理体系（云治理 / 数据治理 / 项目治理）"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "cloud governance"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "govern（掌舵引导，源自希腊语 kybernan，和 Kubernetes 同源！）+ -ance → 为多云体系掌舵定规矩。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_failover",
+        "labels": {
+          "title": "governance",
+          "sub": "治理体系（云治理 / 数据治理 / 项目治理）"
+        }
+      },
+      {
+        "id": "morph",
+        "template": "morph",
+        "base": "governance",
+        "parts": [
+          {
+            "text": "govern",
+            "kind": "root",
+            "meaning": "掌舵、引导治理（拉丁语 gubernare / 希腊语 kybernan）"
+          },
+          {
+            "text": "-ance",
+            "kind": "suffix",
+            "meaning": "名词后缀，表示制度与体系"
+          }
+        ],
+        "steps": [
+          {
+            "result": "governance",
+            "rule": "govern（掌舵、引导治理（拉丁语 gubernare / 希腊语 kybernan）） + -ance（名词后缀，表示制度与体系）"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "governance",
+            "zh": "治理体系（云治理 / 数据治理 / 项目治理）"
+          },
+          {
+            "id": "f1",
+            "text": "govern",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "governed",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "构词拆解",
+        "morph",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "shield_vault",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000134": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "person",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "handover",
+            "info": "handover：工作交接；值班交班；项目移交。跨国“日不落”值班（Follow-the-sun shift handover）以及开发项目向运维团队移交（Dev-to-Ops Handover）的必备词。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：smooth handover（平稳交接）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "handover · 工作交接；值班交班；项目移交"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "smooth handover"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "hand（手）+ over（递给下一棒）→ 像接力赛稳稳交接棒，不把问题和暗坑掉在地上。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_ownership",
+        "labels": {
+          "title": "Structured Shift Handover",
+          "sub": "文档与值班职责平稳交接"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "handover",
+            "zh": "工作交接；值班交班；项目移交"
+          },
+          {
+            "id": "f1",
+            "text": "handovers",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f2",
+            "text": "hand over",
+            "zh": "常见变形"
+          },
+          {
+            "id": "f3",
+            "text": "handoff",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f2",
+            "label": "变形"
+          },
+          {
+            "from": "f0",
+            "to": "f3",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "person",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  },
+  "v000135": {
+    "scenes": [
+      {
+        "id": "tech3d",
+        "template": "object3d",
+        "ground": "#132238",
+        "sky": "#0b1628",
+        "models": [
+          {
+            "id": "primary",
+            "kind": "shield_vault",
+            "pos": [
+              -1.2,
+              0,
+              0
+            ],
+            "scale": 1.15,
+            "label": "lessons learned",
+            "info": "lessons learned：经验教训；项目复盘沉淀。PMO 项目结项、Sprint Retrospective 和行为面试题 'What did you learn from that failure?' 的金句高频词。"
+          },
+          {
+            "id": "context",
+            "kind": "cloud_hub",
+            "pos": [
+              1.4,
+              0,
+              0
+            ],
+            "scale": 1.0,
+            "label": "Project Management",
+            "info": "高频搭配：capture lessons learned（沉淀经验教训）"
+          }
+        ],
+        "beats": [
+          {
+            "focus": null,
+            "action": "pulse",
+            "caption": "lessons learned · 经验教训；项目复盘沉淀"
+          },
+          {
+            "focus": "primary",
+            "action": "rise",
+            "caption": "capture lessons learned"
+          },
+          {
+            "focus": "context",
+            "action": "orbit",
+            "caption": "lessons（功课/教训）+ learned（切身学到的）→ 踩过的坑不要白踩，沉淀成团队下一次走得更稳的资产。"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "template": "abstract",
+        "kind": "it_failover",
+        "labels": {
+          "title": "lessons learned",
+          "sub": "经验教训；项目复盘沉淀"
+        }
+      },
+      {
+        "id": "flow",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "f0",
+            "text": "lessons learned",
+            "zh": "经验教训；项目复盘沉淀"
+          },
+          {
+            "id": "f1",
+            "text": "lesson learned",
+            "zh": "常见变形"
+          }
+        ],
+        "edges": [
+          {
+            "from": "f0",
+            "to": "f1",
+            "label": "变形"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "concept",
+        0
+      ],
+      [
+        "常见词形",
+        "flow",
+        0
+      ],
+      [
+        "常用搭配",
+        "tech3d",
+        1
+      ],
+      [
+        "可以联想",
+        "tech3d",
+        2
+      ]
+    ],
+    "emblem": "shield_vault",
+    "intro": [
+      "tech3d",
+      0
+    ]
+  }
+}

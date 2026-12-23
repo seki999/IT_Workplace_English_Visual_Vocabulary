@@ -1,0 +1,917 @@
+{
+  "id": "list03",
+  "title": "List 03 · K8s、DevOps、测试排障与项目管理 (35词)",
+  "description": "Kubernetes, DevOps, Software Testing, Troubleshooting & Project Management",
+  "items": [
+    {
+      "id": "v000101",
+      "sourceKey": "ef99603b9b2a7635bf34b56f18e60bd0e266b9535703f9b618ffb5e00c8e447b",
+      "word": "sidecar",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈsaɪd.kɑːr/",
+        "us": "/ˈsaɪd.kɑːr/"
+      },
+      "meaning": "边车容器（与主容器同 Pod 协同运行的辅助容器）",
+      "collocation": {
+        "en": "sidecar container",
+        "zh": "边车容器"
+      },
+      "example": {
+        "en": "We attached a Fluent Bit sidecar container to ship Syslog and Spring Boot logs without modifying application code.",
+        "zh": "我们挂载了一个 Fluent Bit 边车容器来转发 Syslog 和 Spring Boot 日志，无需改动业务代码。"
+      },
+      "images": [],
+      "notes": "Kubernetes 经典设计模式（Sidecar Pattern），Istio/Envoy、Fluent Bit、Vault Agent、OpenTelemetry Collector 都广泛采用。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000102",
+      "sourceKey": "8794067a3007295d8141d9f36ba200befcbcf97315640931da65194e880b8b89",
+      "word": "manifest",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈmæn.ɪ.fest/",
+        "us": "/ˈmæn.ə.fest/"
+      },
+      "meaning": "声明式清单文件（K8s YAML / Docker 清单）",
+      "collocation": {
+        "en": "Kubernetes manifest",
+        "zh": "Kubernetes 清单文件"
+      },
+      "example": {
+        "en": "Our GitHub Actions workflow validates every Kubernetes manifest for security policies before merging.",
+        "zh": "我们的 GitHub Actions 工作流在代码合并前会校验每个 Kubernetes 清单文件的安全策略。"
+      },
+      "images": [],
+      "notes": "航运集装箱隐喻的完美延续：Docker（码头工人）+ Container（集装箱）+ Manifest（装船清单）+ Kubernetes（舵手）。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000103",
+      "sourceKey": "b70117b90acacff99ba3a58284e6d29d5cabfd8ab5e1a7d948680a70a8a1b8b1",
+      "word": "graceful shutdown",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈɡreɪs.fəl ˈʃʌt.daʊn/",
+        "us": "/ˈɡreɪs.fəl ˈʃʌt.daʊn/"
+      },
+      "meaning": "优雅停机（排空在途请求后再退出）",
+      "collocation": {
+        "en": "handle SIGTERM for graceful shutdown",
+        "zh": "捕获 SIGTERM 信号实现优雅停机"
+      },
+      "example": {
+        "en": "Implementing graceful shutdown in our Go and Spring Boot services eliminated 502 errors during rolling updates.",
+        "zh": "在 Go 和 Spring Boot 服务中实现优雅停机后，滚动更新期间的 502 错误彻底消失了。"
+      },
+      "images": [],
+      "notes": "Kubernetes 滚动升级零 502 的必考知识点：preStop hook + SIGTERM handler + terminationGracePeriodSeconds。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000104",
+      "sourceKey": "b727a0394fb2bdb3d4e2dafce6b3ba8e6058dda87f30b84c50f6006a8ded2ec7",
+      "word": "idempotent",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˌaɪ.demˈpəʊ.tənt/",
+        "us": "/ˌaɪ.demˈpoʊ.tənt/"
+      },
+      "meaning": "幂等的（重复执行多次结果完全一致）",
+      "collocation": {
+        "en": "idempotent API",
+        "zh": "幂等接口"
+      },
+      "example": {
+        "en": "Our deployment scripts must be idempotent so re-running a failed GitHub Actions job never creates duplicate resources.",
+        "zh": "我们的部署脚本必须具备幂等性，这样重跑失败的 GitHub Actions 任务绝不会创建重复资源。"
+      },
+      "images": [],
+      "notes": "Terraform、Ansible、REST/gRPC 接口设计、EventBridge/SQS 消息消费的基石概念。",
+      "tags": [
+        "cat09",
+        "DevOps",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000105",
+      "sourceKey": "59ad4bbe3889692b6875edafb76355399a511dea24811d7edb252d9a6c6d635e",
+      "word": "immutable",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ɪˈmjuː.tə.bəl/",
+        "us": "/ɪˈmjuː.t̬ə.bəl/"
+      },
+      "meaning": "不可变的（不可原地篡改，更新即重建替换）",
+      "collocation": {
+        "en": "immutable infrastructure",
+        "zh": "不可变基础设施"
+      },
+      "example": {
+        "en": "With immutable infrastructure, we never SSH into production servers to patch packages; we bake a new image and redeploy.",
+        "zh": "采用不可变基础设施后，我们从不 SSH 登录生产服务器手工打补丁，而是构建新镜像重新部署。"
+      },
+      "images": [],
+      "notes": "Immutable Infrastructure 是云原生消灭配置漂移（Configuration Drift）和“雪花服务器（Snowflake Servers）”的终极武器。",
+      "tags": [
+        "cat09",
+        "DevOps",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000106",
+      "sourceKey": "8c47dda3ae7809ed59c39cd67f915a061521bbb9cc805d9249ca1f8d42b70800",
+      "word": "reproducible",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˌriː.prəˈdjuː.sə.bəl/",
+        "us": "/ˌriː.prəˈduː.sə.bəl/"
+      },
+      "meaning": "可复现的；可稳定重现的（构建/环境/缺陷）",
+      "collocation": {
+        "en": "reproducible build",
+        "zh": "可复现构建"
+      },
+      "example": {
+        "en": "Locking provider versions in `.terraform.lock.hcl` guarantees reproducible infrastructure builds across every runner.",
+        "zh": "在 `.terraform.lock.hcl` 中锁定 Provider 版本，能确保在任意执行机上实现可复现的基础设施构建。"
+      },
+      "images": [],
+      "notes": "消灭经典甩锅语 'It works on my machine' 的核心工程追求：lockfiles + Docker + Terraform + reproducible CI builds。",
+      "tags": [
+        "cat09",
+        "DevOps",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000107",
+      "sourceKey": "3ea90a311ee71e6204b4ebc5157b0d55ff8a2ddfa8b1ef505f18d447a4a795b1",
+      "word": "revert",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/rɪˈvɜːt/",
+        "us": "/rɪˈvɝːt/"
+      },
+      "meaning": "回退；撤销恢复到先前版本（如 git revert）",
+      "collocation": {
+        "en": "revert a commit",
+        "zh": "撤销一次代码提交（git revert）"
+      },
+      "example": {
+        "en": "When error rates jumped right after deployment, we immediately reverted the pull request in GitHub.",
+        "zh": "部署后错误率立刻飙升，我们当即在 GitHub 上回退了那个合并请求。"
+      },
+      "images": [],
+      "notes": "线上应急恢复最快手段往往不是现场硬修，而是先 revert 回上一个已知健康版本止血，再慢慢排查根因。",
+      "tags": [
+        "cat09",
+        "DevOps",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000108",
+      "sourceKey": "d3650cee10bb10a5cf0d4e78e495d928f05bdb9ead05dbd18a69c61dee601f40",
+      "word": "regression testing",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/rɪˈɡreʃ.ən ˈtes.tɪŋ/",
+        "us": "/rɪˈɡreʃ.ən ˈtes.tɪŋ/"
+      },
+      "meaning": "回归测试（确保新改动未破坏既有功能）",
+      "collocation": {
+        "en": "automated regression testing",
+        "zh": "自动化回归测试"
+      },
+      "example": {
+        "en": "Our Playwright and Vitest pipelines run automated regression testing on every pull request in GitHub Actions.",
+        "zh": "我们的 Playwright 和 Vitest 流水线在 GitHub Actions 中对每个 PR 自动执行回归测试。"
+      },
+      "images": [],
+      "notes": "CI/CD 质量门禁的核心组成，确保重构、依赖升级或热修复不会悄悄打破原本正常的核心业务。",
+      "tags": [
+        "cat10",
+        "Software Testing",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000109",
+      "sourceKey": "7a6554598ecdbc09cb82dc553cbb429461fa3ba6b3e0d095bd77dfff6ed8f9f0",
+      "word": "test fixture",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/test ˈfɪks.tʃər/",
+        "us": "/test ˈfɪks.tʃɚ/"
+      },
+      "meaning": "测试夹具（测试前准备的固定基准数据与环境）",
+      "collocation": {
+        "en": "reusable test fixture",
+        "zh": "可复用的测试夹具"
+      },
+      "example": {
+        "en": "We created anonymized Syslog test fixtures in JSON so every Vitest and pytest run uses deterministic inputs.",
+        "zh": "我们用 JSON 创建了脱敏后的 Syslog 测试夹具，确保每次 Vitest 和 pytest 运行都使用确定性输入。"
+      },
+      "images": [],
+      "notes": "pytest (`@pytest.fixture`)、JUnit、Playwright (`test.extend`) 和 Vitest 中最标准的测试工程术语。",
+      "tags": [
+        "cat10",
+        "Software Testing",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000110",
+      "sourceKey": "c4ac99c43f110cfac16c1ca1772002feae47f66a018f5dafec845289668e18cc",
+      "word": "reproduce",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˌriː.prəˈdjuːs/",
+        "us": "/ˌriː.prəˈduːs/"
+      },
+      "meaning": "复现（问题/故障/缺陷）",
+      "collocation": {
+        "en": "reproduce the issue locally",
+        "zh": "在本地复现该问题"
+      },
+      "example": {
+        "en": "I finally reproduced the intermittent timeout locally by simulating 120 ms network jitter with Docker.",
+        "zh": "我通过用 Docker 模拟 120 毫秒网络抖动，终于在本地复现了这个间歇性超时问题。"
+      },
+      "images": [],
+      "notes": "缺陷排查第一定律：能稳定 reproduce 的 bug 已经解决了一半；Jira 关闭原因里也有经典标签 `Cannot Reproduce`。",
+      "tags": [
+        "cat10",
+        "Software Testing",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000111",
+      "sourceKey": "e10fb691a752230dc9cdf46c65b874274b433e4d2449795adc6e339e21052051",
+      "word": "discrepancy",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/dɪˈskrep.ən.si/",
+        "us": "/dɪˈskrep.ən.si/"
+      },
+      "meaning": "差异；不一致之处（数据/配置/预期与实际不符）",
+      "collocation": {
+        "en": "data discrepancy",
+        "zh": "数据差异/不一致"
+      },
+      "example": {
+        "en": "Automated reconciliation flagged a small discrepancy between CloudWatch alert counts and our DynamoDB summary table.",
+        "zh": "自动对账任务标出了 CloudWatch 告警计数与 DynamoDB 汇总表之间的一处微小差异。"
+      },
+      "images": [],
+      "notes": "QA 缺陷报告、数据迁移核验、计费对账和审计合规报告中极具专业感的词汇。",
+      "tags": [
+        "cat10",
+        "Software Testing",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000112",
+      "sourceKey": "aa60b84090cb04320b94e889137c272e41e43bbf5fb9248537f16e4d7bbbcb58",
+      "word": "severity",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/sɪˈver.ə.ti/",
+        "us": "/səˈver.ə.t̬i/"
+      },
+      "meaning": "严重级别（故障/缺陷等级 Sev-1 / Sev-2）",
+      "collocation": {
+        "en": "severity level",
+        "zh": "严重级别（SEV-1/2/3）"
+      },
+      "example": {
+        "en": "Because customer traffic across Tokyo was impacted, the on-call lead classified the outage as Severity 1.",
+        "zh": "由于东京区域的客户流量受到影响，值班负责人将此次故障定级为一级严重故障（Sev-1）。"
+      },
+      "images": [],
+      "notes": "PagerDuty、Jira、AWS Support 和 SRE 体系中 SEV-1 / SEV-2 / SEV-3 / SEV-4 的全称就是 Severity。",
+      "tags": [
+        "cat10",
+        "Software Testing",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000113",
+      "sourceKey": "610aed977f240db88303c3e8edc02072a4ff7e5d30c321e6d179d73af8fcfed7",
+      "word": "reproducible steps",
+      "partOfSpeech": "n. phr. (pl.)",
+      "ipa": {
+        "uk": "/ˌriː.prəˈdjuː.sə.bəl steps/",
+        "us": "/ˌriː.prəˈduː.sə.bəl steps/"
+      },
+      "meaning": "可复现步骤（缺陷单里的标准操作步骤）",
+      "collocation": {
+        "en": "provide clear reproducible steps",
+        "zh": "提供清晰的可复现步骤"
+      },
+      "example": {
+        "en": "Please include exact reproducible steps, expected behavior, and actual logs in every Jira bug report.",
+        "zh": "请在每张 Jira 缺陷单里写清准确的可复现步骤、预期行为和实际日志。"
+      },
+      "images": [],
+      "notes": "GitHub Issue Template、Jira Bug Template 和 AWS/OCI Support Case 的标准必填板块。",
+      "tags": [
+        "cat10",
+        "Software Testing",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000114",
+      "sourceKey": "2ed990171770b48c827e7c506d704a3c8a418483834c5b1c52082305d76916d2",
+      "word": "symptom",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈsɪmp.təm/",
+        "us": "/ˈsɪmp.təm/"
+      },
+      "meaning": "故障表象；外在症状（区别于根因）",
+      "collocation": {
+        "en": "treat the symptom, not the root cause",
+        "zh": "治标不治本"
+      },
+      "example": {
+        "en": "Restarting the Java pods only masked the symptom; the real root cause was an exhausted connection pool.",
+        "zh": "重启 Java Pod 只是掩盖了表象，真正的根因是数据库连接池耗尽。"
+      },
+      "images": [],
+      "notes": "Google SRE 书籍核心原则：Alert on symptoms (user-facing impact), investigate root causes.",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000115",
+      "sourceKey": "ee31b8e1e499d1cadd79923e837f1c45a997deaefd3d5c5e47b36c2ca373a11c",
+      "word": "intermittent",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˌɪn.təˈmɪt.ənt/",
+        "us": "/ˌɪn.t̬ɚˈmɪt.ənt/"
+      },
+      "meaning": "间歇性的；时好时坏的（最棘手的偶发故障）",
+      "collocation": {
+        "en": "intermittent packet loss",
+        "zh": "间歇性丢包"
+      },
+      "example": {
+        "en": "Users reported intermittent 502 errors every few hours, which we traced to one unhealthy pod behind the load balancer.",
+        "zh": "用户反馈每隔几小时就会出现间歇性 502 错误，我们最终定位到负载均衡器后面有一个异常 Pod。"
+      },
+      "images": [],
+      "notes": "跨云网络联调与生产排障中，比“彻底断网”更折磨人的就是 intermittent timeout / intermittent packet loss。",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000116",
+      "sourceKey": "528e4145b2d2662da6c960d5fcc8fbc270bacbf173ccff22c174ee2c80338402",
+      "word": "anomaly",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/əˈnɒm.ə.li/",
+        "us": "/əˈnɑː.mə.li/"
+      },
+      "meaning": "异常；偏离基线的异常波动",
+      "collocation": {
+        "en": "anomaly detection",
+        "zh": "异常检测"
+      },
+      "example": {
+        "en": "CloudWatch anomaly detection alerted us to an unusual spike in outbound VPC traffic at 3 a.m.",
+        "zh": "CloudWatch 异常检测在凌晨三点向我们发出了出站 VPC 流量异常飙升告警。"
+      },
+      "images": [],
+      "notes": "现代 AIOps、CloudWatch Anomaly Detection 和 AWS Cost Anomaly Detection 的核心术语。",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000117",
+      "sourceKey": "be673738d1ffb970fadd213ef1b527d318574dac7319c5f302a1c338f8d21243",
+      "word": "threshold",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈθreʃ.həʊld/",
+        "us": "/ˈθreʃ.hoʊld/"
+      },
+      "meaning": "阈值；触发临界线",
+      "collocation": {
+        "en": "alert threshold",
+        "zh": "告警阈值"
+      },
+      "example": {
+        "en": "We lowered the latency alert threshold to 150 ms so the SRE team gets warned before SLA breaches occur.",
+        "zh": "我们将延迟告警阈值下调到了 150 毫秒，让 SRE 团队在违反 SLA 之前就能收到预警。"
+      },
+      "images": [],
+      "notes": "Prometheus Alertmanager、CloudWatch Alarms、Kubernetes HPA 和熔断器配置天天离不开 threshold。",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000118",
+      "sourceKey": "f6ea158576daf93099e9e87ea3ca103ec4a93fb6692866682109a7b0cfafb39f",
+      "word": "metric",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈmet.rɪk/",
+        "us": "/ˈmet.rɪk/"
+      },
+      "meaning": "监控指标；量化度量值",
+      "collocation": {
+        "en": "key performance metrics",
+        "zh": "关键性能指标"
+      },
+      "example": {
+        "en": "Our Go agent exports Prometheus metrics for SNMP poll latency, queue depth, and dropped packets.",
+        "zh": "我们的 Go 代理导出了涵盖 SNMP 轮询延迟、队列深度和丢包率的 Prometheus 指标。"
+      },
+      "images": [],
+      "notes": "跨云监控系统的核心数据类型：Metrics（Prometheus/CloudWatch）+ Logs（Syslog）+ Traces（OpenTelemetry）。",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000119",
+      "sourceKey": "6a3aafaf5d34e44d7c0e87eeb48f65576ede02f463c31edbb7cf48a68449b6f2",
+      "word": "trace",
+      "partOfSpeech": "n. / v.",
+      "ipa": {
+        "uk": "/treɪs/",
+        "us": "/treɪs/"
+      },
+      "meaning": "分布式链路追踪；溯源排查",
+      "collocation": {
+        "en": "distributed trace",
+        "zh": "分布式链路追踪"
+      },
+      "example": {
+        "en": "OpenTelemetry distributed traces immediately showed that eighty percent of request latency occurred inside the KMS decrypt call.",
+        "zh": "OpenTelemetry 分布式追踪立刻显示出百分之八十的请求延迟都花在了 KMS 解密调用上。"
+      },
+      "images": [],
+      "notes": "AWS X-Ray、OpenTelemetry、Jaeger、`traceroute` 和 Java/Python Stack Trace 的核心词。",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000120",
+      "sourceKey": "57c730fb1c0c893caa634c1cc04708240d993c8bd6f1c91328d0c1659985bc59",
+      "word": "correlate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈkɒr.ə.leɪt/",
+        "us": "/ˈkɔːr.ə.leɪt/"
+      },
+      "meaning": "关联分析；把多源告警与日志对应起来",
+      "collocation": {
+        "en": "correlate logs and metrics",
+        "zh": "将日志与监控指标关联分析"
+      },
+      "example": {
+        "en": "By correlating Kubernetes pod restarts with Direct Connect BGP flaps, we realized the network drop triggered the outage.",
+        "zh": "把 Kubernetes Pod 重启时间与 Direct Connect BGP 抖动关联比对后，我们意识到是网络闪断引发了故障。"
+      },
+      "images": [],
+      "notes": "AIOps 告警收敛（Alert Correlation）和微服务日志串联（Correlation ID）的核心专业词。",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000121",
+      "sourceKey": "aff01b4eae96fa2acae70b25512d315dcaa40eb3cf22a73843ae5684c104698e",
+      "word": "remediate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/rɪˈmiː.di.eɪt/",
+        "us": "/rɪˈmiː.di.eɪt/"
+      },
+      "meaning": "修复补救；消除故障或安全隐患",
+      "collocation": {
+        "en": "auto-remediate",
+        "zh": "自动修复自愈"
+      },
+      "example": {
+        "en": "We built an EventBridge and Lambda workflow to auto-remediate publicly exposed S3 buckets within sixty seconds.",
+        "zh": "我们搭建了一套 EventBridge 加 Lambda 的工作流，可在六十秒内自动修复被公网暴露的 S3 存储桶。"
+      },
+      "images": [],
+      "notes": "AWS Config Auto-Remediation、云安全合规整改（CSPM）和 SRE 故障复盘高频词。",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000122",
+      "sourceKey": "6476c32d35f0ce08881853c497d53c3e559d5f3b8ad199a80673ded2f91d5d94",
+      "word": "escalate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈes.kə.leɪt/",
+        "us": "/ˈes.kə.leɪt/"
+      },
+      "meaning": "升级上报（将严重故障/风险向上级或二三线专家升级）",
+      "collocation": {
+        "en": "escalate to Tier 2 / leadership",
+        "zh": "升级给二线专家/管理层"
+      },
+      "example": {
+        "en": "If the Direct Connect BGP flap is not stabilized within fifteen minutes, escalate immediately to AWS Enterprise Support.",
+        "zh": "如果 Direct Connect 的 BGP 抖动在十五分钟内未能稳定，立即升级给 AWS 企业支持团队。"
+      },
+      "images": [],
+      "notes": "PagerDuty Escalation Policy、ITIL 故障升级流程、BSE/PL 风险管理必备核心词。",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000123",
+      "sourceKey": "f9cd66128ade137eaa1af78b8a8ffe0f43d9730a40bd857122fe611454d092dc",
+      "word": "postmortem",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌpəʊstˈmɔː.təm/",
+        "us": "/ˌpoʊstˈmɔːr.t̬əm/"
+      },
+      "meaning": "故障复盘报告/复盘会（事后深度根因分析）",
+      "collocation": {
+        "en": "blameless postmortem",
+        "zh": "对事不对人的无指责复盘"
+      },
+      "example": {
+        "en": "We held a blameless postmortem within forty-eight hours of the Osaka outage and published five concrete action items.",
+        "zh": "我们在大阪故障后四十八小时内召开了对事不对人的复盘会，并发布了五条具体改进行动项。"
+      },
+      "images": [],
+      "notes": "Google SRE 文化的标志性实践；AWS 内部称类似机制为 COE（Correction of Errors）。",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000124",
+      "sourceKey": "64c500e7541f71f4344569809a840f1067c68c9f730fb5b8a8c5131e444e3757",
+      "word": "prevent recurrence",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/prɪˈvent rɪˈkʌr.əns/",
+        "us": "/prɪˈvent rɪˈkɝː.əns/"
+      },
+      "meaning": "防止故障再次发生；杜绝复发",
+      "collocation": {
+        "en": "measures to prevent recurrence",
+        "zh": "防止复发的整改措施"
+      },
+      "example": {
+        "en": "To prevent recurrence, we added an automated Terraform policy check that blocks unencrypted S3 buckets in CI.",
+        "zh": "为防止问题复发，我们在 CI 中新增了自动化 Terraform 策略检查，拦截未加密的 S3 存储桶。"
+      },
+      "images": [],
+      "notes": "客户 RCA 报告和外企行为面试（STAR 的 Result + Learning 结尾）的黄金收尾词组。",
+      "tags": [
+        "cat11",
+        "Troubleshooting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000125",
+      "sourceKey": "90d0a12c1c7f04c6a0dfbb723c0ff53dcefeb21cf83bb6c018a7a5e156387317",
+      "word": "resource constraint",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/rɪˈzɔːs kənˈstreɪnt/",
+        "us": "/ˈriː.sɔːrs kənˈstreɪnt/"
+      },
+      "meaning": "资源受限；人力或算力瓶颈约束",
+      "collocation": {
+        "en": "operate under resource constraints",
+        "zh": "在资源受限条件下推进"
+      },
+      "example": {
+        "en": "Because of engineering resource constraints in Q2, we prioritized AWS and OCI first and phased Azure into Q3.",
+        "zh": "由于第二季度研发人力受限，我们优先交付了 AWS 和 OCI，把 Azure 排到了第三季度。"
+      },
+      "images": [],
+      "notes": "PMO 汇报和 Tech Lead 面试必考：面对有限的 headcount 和预算，如何通过裁剪范围、用托管服务和自动化破局。",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000126",
+      "sourceKey": "36e95951382f1577f0d51c0649602b2129234e56ba15ac176aed7c5e9f11402c",
+      "word": "contingency plan",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/kənˈtɪn.dʒən.si plæn/",
+        "us": "/kənˈtɪn.dʒən.si plæn/"
+      },
+      "meaning": "应急预案；备选兜底方案（Plan B）",
+      "collocation": {
+        "en": "activate the contingency plan",
+        "zh": "启动应急预案"
+      },
+      "example": {
+        "en": "Our cutover contingency plan allowed us to route traffic back over IPSec VPN within five minutes if Direct Connect failed.",
+        "zh": "我们的割接应急预案保证：一旦 Direct Connect 异常，五分钟内就能把流量切回 IPSec VPN。"
+      },
+      "images": [],
+      "notes": "PMO 风险登记册（Risk Register）和重大发布 CAB（Change Advisory Board）审批的必审项。",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000127",
+      "sourceKey": "d11a5a9849fa348a28f6bd3ba9ad874e344fe01236611b42c999c18d6b8f5150",
+      "word": "technical debt",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈtek.nɪ.kəl det/",
+        "us": "/ˈtek.nɪ.kəl det/"
+      },
+      "meaning": "技术债（为赶进度留下的后期维护与重构成本）",
+      "collocation": {
+        "en": "pay down technical debt",
+        "zh": "偿还/清理技术债"
+      },
+      "example": {
+        "en": "We reserve fifteen percent of every sprint capacity to pay down technical debt such as legacy Terraform state files.",
+        "zh": "我们在每个迭代中预留百分之十五的产能来偿还技术债，例如清理老旧 Terraform 状态文件。"
+      },
+      "images": [],
+      "notes": "由 Ward Cunningham 提出的经典隐喻，外企 Tech Lead / Engineering Manager 面试高频必考话题。",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000128",
+      "sourceKey": "b9e4f9ff02bed3106a00e994e9d0315c85ba3c511af31dfa0596fb388589f5b3",
+      "word": "backlog",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbæk.lɒɡ/",
+        "us": "/ˈbæk.lɑːɡ/"
+      },
+      "meaning": "待办事项列表（敏捷需求池）；积压工单",
+      "collocation": {
+        "en": "backlog grooming / refinement",
+        "zh": "待办需求梳理"
+      },
+      "example": {
+        "en": "During Friday's backlog refinement, we broke the Azure monitor integration into five small Jira stories.",
+        "zh": "在周五的待办需求梳理会上，我们把 Azure 监控集成拆成了五个小粒度 Jira 需求卡。"
+      },
+      "images": [],
+      "notes": "Jira、Scrum、Kanban 每天高频词：Product Backlog、Sprint Backlog、Backlog Refinement。",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000129",
+      "sourceKey": "4db79d758c28ce093c8ce5d5306e62e3baf17bb4790ca9f54c0ffc96f0b36d64",
+      "word": "bottleneck analysis",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈbɒt.əl.nek əˈnæl.ə.sɪs/",
+        "us": "/ˈbɑː.t̬əl.nek əˈnæl.ə.sɪs/"
+      },
+      "meaning": "瓶颈分析（定位性能或流程卡点）",
+      "collocation": {
+        "en": "conduct a bottleneck analysis",
+        "zh": "开展瓶颈分析"
+      },
+      "example": {
+        "en": "Our end-to-end bottleneck analysis revealed that container image builds, not unit tests, consumed seventy percent of CI time.",
+        "zh": "端到端瓶颈分析显示，消耗百分之七十 CI 时间的是容器镜像构建，而不是单元测试。"
+      },
+      "images": [],
+      "notes": "无论做系统性能优化还是 DevOps DORA 指标（Lead Time for Changes）改进，第一步都是做 bottleneck analysis。",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000130",
+      "sourceKey": "e72573d9e15cd4875c378df1a30eaaca2fadd0f6e3e4924be1acce2d6df291a5",
+      "word": "scope creep",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/skəʊp kriːp/",
+        "us": "/skoʊp kriːp/"
+      },
+      "meaning": "需求蔓延；范围失控膨胀",
+      "collocation": {
+        "en": "prevent scope creep",
+        "zh": "防止需求蔓延"
+      },
+      "example": {
+        "en": "Adding ad-hoc Azure dashboards mid-sprint without formal change control is classic scope creep.",
+        "zh": "在迭代中途未经正式变更控制就临时塞进 Azure 仪表盘需求，这是典型的需求蔓延。"
+      },
+      "images": [],
+      "notes": "BSE、PL、PMO 面试几乎必问：'How do you handle scope creep from stakeholders?'",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000131",
+      "sourceKey": "f2064a73634932a3f549f974e7906f1b00a5aa74dd03bab9cf407f92b61e9fc2",
+      "word": "sign-off",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈsaɪn.ɒf/",
+        "us": "/ˈsaɪn.ɑːf/"
+      },
+      "meaning": "正式签核批准；验收放行",
+      "collocation": {
+        "en": "get security sign-off",
+        "zh": "获得安全团队正式签核"
+      },
+      "example": {
+        "en": "We cannot trigger the production Terraform apply until both Security and PMO provide written sign-off.",
+        "zh": "在安全团队和 PMO 都给出书面签核之前，我们不能触发生产环境的 Terraform apply。"
+      },
+      "images": [],
+      "notes": "外企发布治理标准环节：Architecture Sign-off → Security Sign-off → QA Sign-off → Go-Live。",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000132",
+      "sourceKey": "3c7f560f5e62be08d94515cee5bf2ad78aee11343b4b19a2f67c65c642ccffce",
+      "word": "compliance",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kəmˈplaɪ.əns/",
+        "us": "/kəmˈplaɪ.əns/"
+      },
+      "meaning": "合规性；符合法规与安全标准",
+      "collocation": {
+        "en": "regulatory compliance",
+        "zh": "监管合规"
+      },
+      "example": {
+        "en": "Encrypting all DynamoDB tables with customer-managed AWS KMS keys satisfied our financial compliance requirements.",
+        "zh": "使用客户自主管理的 AWS KMS 密钥加密所有 DynamoDB 表，满足了我们的金融合规要求。"
+      },
+      "images": [],
+      "notes": "外企尤其是金融、医疗、跨国云平台项目最重视的词汇之一：Compliance as Code（合规即代码）。",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000133",
+      "sourceKey": "dec8915b2a61b4975584e737db77bbceb4c0095b53161a413612b7481ec53eff",
+      "word": "governance",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈɡʌv.ən.əns/",
+        "us": "/ˈɡʌv.ɚ.nəns/"
+      },
+      "meaning": "治理体系（云治理 / 数据治理 / 项目治理）",
+      "collocation": {
+        "en": "cloud governance",
+        "zh": "云治理"
+      },
+      "example": {
+        "en": "Strong cloud governance uses AWS Organizations SCPs and mandatory resource tags to balance autonomy with control.",
+        "zh": "健全的云治理利用 AWS Organizations SCP 和强制资源标签，在研发自主权与风控之间取得平衡。"
+      },
+      "images": [],
+      "notes": "有趣的词源彩蛋：governance 和 Kubernetes（希腊语“舵手”）共享同一个古老词根 kybernan（掌舵）！",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000134",
+      "sourceKey": "6a8a898bbe59c31d90f8e415d405ce214734b919f06f9031637f691f28f822cb",
+      "word": "handover",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈhændˌəʊ.vər/",
+        "us": "/ˈhændˌoʊ.vɚ/"
+      },
+      "meaning": "工作交接；值班交班；项目移交",
+      "collocation": {
+        "en": "smooth handover",
+        "zh": "平稳交接"
+      },
+      "example": {
+        "en": "Before transitioning the monitoring platform to the SRE operations team, we completed a two-week structured handover.",
+        "zh": "在将监控平台移交给 SRE 运维团队前，我们完成了为期两周的结构化交接。"
+      },
+      "images": [],
+      "notes": "跨国“日不落”值班（Follow-the-sun shift handover）以及开发项目向运维团队移交（Dev-to-Ops Handover）的必备词。",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000135",
+      "sourceKey": "ee733f6bd50b713559f7678067a3f6c5ad1a341271affd91afb1d5fd44be48b9",
+      "word": "lessons learned",
+      "partOfSpeech": "n. phr. (pl.)",
+      "ipa": {
+        "uk": "/ˈles.ənz lɜːnd/",
+        "us": "/ˈles.ənz lɝːnd/"
+      },
+      "meaning": "经验教训；项目复盘沉淀",
+      "collocation": {
+        "en": "capture lessons learned",
+        "zh": "沉淀经验教训"
+      },
+      "example": {
+        "en": "At the end of the AWS-to-OCI migration, we published a lessons learned document covering BGP quirks and Terraform state locking.",
+        "zh": "AWS 到 OCI 迁移收官时，我们发布了一份经验教训文档，总结了 BGP 坑点与 Terraform 状态锁经验。"
+      },
+      "images": [],
+      "notes": "PMO 项目结项、Sprint Retrospective 和行为面试题 'What did you learn from that failure?' 的金句高频词。",
+      "tags": [
+        "cat12",
+        "Project Management",
+        "P0"
+      ]
+    }
+  ]
+}

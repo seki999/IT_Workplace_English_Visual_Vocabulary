@@ -1,0 +1,175 @@
+Speaker 1: /ˈsaɪd.kɑːr/ ,/ˈsaɪd.kɑːr/
+Speaker 1: "sidecar","sidecar","sidecar"
+Speaker 2: n.，边车容器（与主容器同 Pod 协同运行的辅助容器）。常用搭配：sidecar container（边车容器）；sidecar proxy（边车代理（如 Envoy））。
+Speaker 2: 主动回忆请用英文表达：我们挂载了一个 Fluent Bit 边车容器来转发 Syslog 和 Spring Boot 日志，无需改动业务代码。
+Speaker 1: We attached a Fluent Bit sidecar container to ship Syslog and Spring Boot logs without modifying application code.
+Speaker 1: /ˈmæn.ɪ.fest/ ,/ˈmæn.ə.fest/
+Speaker 1: "manifest","manifest","manifest"
+Speaker 2: n.，声明式清单文件（K8s YAML / Docker 清单）。常用搭配：Kubernetes manifest（Kubernetes 清单文件）；apply a manifest（应用清单配置（kubectl apply））。
+Speaker 2: 主动回忆请用英文表达：我们的 GitHub Actions 工作流在代码合并前会校验每个 Kubernetes 清单文件的安全策略。
+Speaker 1: Our GitHub Actions workflow validates every Kubernetes manifest for security policies before merging.
+Speaker 1: /ˈɡreɪs.fəl ˈʃʌt.daʊn/ ,/ˈɡreɪs.fəl ˈʃʌt.daʊn/
+Speaker 1: "graceful shutdown","graceful shutdown","graceful shutdown"
+Speaker 2: n. phr.，优雅停机（排空在途请求后再退出）。常用搭配：handle SIGTERM for graceful shutdown（捕获 SIGTERM 信号实现优雅停机）；graceful shutdown period（优雅停机宽限期（terminationGracePeriodSeconds））。
+Speaker 2: 主动回忆请用英文表达：在 Go 和 Spring Boot 服务中实现优雅停机后，滚动更新期间的 502 错误彻底消失了。
+Speaker 1: Implementing graceful shutdown in our Go and Spring Boot services eliminated 502 errors during rolling updates.
+Speaker 1: /ˌaɪ.demˈpəʊ.tənt/ ,/ˌaɪ.demˈpoʊ.tənt/
+Speaker 1: "idempotent","idempotent","idempotent"
+Speaker 2: adj.，幂等的（重复执行多次结果完全一致）。常用搭配：idempotent API（幂等接口）；idempotent Terraform script（幂等的 Terraform 脚本）。
+Speaker 2: 主动回忆请用英文表达：我们的部署脚本必须具备幂等性，这样重跑失败的 GitHub Actions 任务绝不会创建重复资源。
+Speaker 1: Our deployment scripts must be idempotent so re-running a failed GitHub Actions job never creates duplicate resources.
+Speaker 1: /ɪˈmjuː.tə.bəl/ ,/ɪˈmjuː.t̬ə.bəl/
+Speaker 1: "immutable","immutable","immutable"
+Speaker 2: adj.，不可变的（不可原地篡改，更新即重建替换）。常用搭配：immutable infrastructure（不可变基础设施）；immutable container image（不可变容器镜像）。
+Speaker 2: 主动回忆请用英文表达：采用不可变基础设施后，我们从不 SSH 登录生产服务器手工打补丁，而是构建新镜像重新部署。
+Speaker 1: With immutable infrastructure, we never SSH into production servers to patch packages; we bake a new image and redeploy.
+Speaker 1: /ˌriː.prəˈdjuː.sə.bəl/ ,/ˌriː.prəˈduː.sə.bəl/
+Speaker 1: "reproducible","reproducible","reproducible"
+Speaker 2: adj.，可复现的；可稳定重现的（构建/环境/缺陷）。常用搭配：reproducible build（可复现构建）；reproducible environment（可复现环境）。
+Speaker 2: 主动回忆请用英文表达：在 `.terraform.lock.hcl` 中锁定 Provider 版本，能确保在任意执行机上实现可复现的基础设施构建。
+Speaker 1: Locking provider versions in `.terraform.lock.hcl` guarantees reproducible infrastructure builds across every runner.
+Speaker 1: /rɪˈvɜːt/ ,/rɪˈvɝːt/
+Speaker 1: "revert","revert","revert"
+Speaker 2: v.，回退；撤销恢复到先前版本（如 git revert）。常用搭配：revert a commit（撤销一次代码提交（git revert））；revert to the previous version（回退到上一个版本）。
+Speaker 2: 主动回忆请用英文表达：部署后错误率立刻飙升，我们当即在 GitHub 上回退了那个合并请求。
+Speaker 1: When error rates jumped right after deployment, we immediately reverted the pull request in GitHub.
+Speaker 1: /rɪˈɡreʃ.ən ˈtes.tɪŋ/ ,/rɪˈɡreʃ.ən ˈtes.tɪŋ/
+Speaker 1: "regression testing","regression testing","regression testing"
+Speaker 2: n. phr.，回归测试（确保新改动未破坏既有功能）。常用搭配：automated regression testing（自动化回归测试）；run the regression testing suite（执行回归测试套件）。
+Speaker 2: 主动回忆请用英文表达：我们的 Playwright 和 Vitest 流水线在 GitHub Actions 中对每个 PR 自动执行回归测试。
+Speaker 1: Our Playwright and Vitest pipelines run automated regression testing on every pull request in GitHub Actions.
+Speaker 1: /test ˈfɪks.tʃər/ ,/test ˈfɪks.tʃɚ/
+Speaker 1: "test fixture","test fixture","test fixture"
+Speaker 2: n. phr.，测试夹具（测试前准备的固定基准数据与环境）。常用搭配：reusable test fixture（可复用的测试夹具）；SNMP payload test fixture（SNMP 报文测试夹具）。
+Speaker 2: 主动回忆请用英文表达：我们用 JSON 创建了脱敏后的 Syslog 测试夹具，确保每次 Vitest 和 pytest 运行都使用确定性输入。
+Speaker 1: We created anonymized Syslog test fixtures in JSON so every Vitest and pytest run uses deterministic inputs.
+Speaker 1: /ˌriː.prəˈdjuːs/ ,/ˌriː.prəˈduːs/
+Speaker 1: "reproduce","reproduce","reproduce"
+Speaker 2: v.，复现（问题/故障/缺陷）。常用搭配：reproduce the issue locally（在本地复现该问题）；unable to reproduce（无法复现）。
+Speaker 2: 主动回忆请用英文表达：我通过用 Docker 模拟 120 毫秒网络抖动，终于在本地复现了这个间歇性超时问题。
+Speaker 1: I finally reproduced the intermittent timeout locally by simulating 120 ms network jitter with Docker.
+Speaker 1: /dɪˈskrep.ən.si/ ,/dɪˈskrep.ən.si/
+Speaker 1: "discrepancy","discrepancy","discrepancy"
+Speaker 2: n.，差异；不一致之处（数据/配置/预期与实际不符）。常用搭配：data discrepancy（数据差异/不一致）；investigate a discrepancy（排查一处不一致）。
+Speaker 2: 主动回忆请用英文表达：自动对账任务标出了 CloudWatch 告警计数与 DynamoDB 汇总表之间的一处微小差异。
+Speaker 1: Automated reconciliation flagged a small discrepancy between CloudWatch alert counts and our DynamoDB summary table.
+Speaker 1: /sɪˈver.ə.ti/ ,/səˈver.ə.t̬i/
+Speaker 1: "severity","severity","severity"
+Speaker 2: n.，严重级别（故障/缺陷等级 Sev-1 / Sev-2）。常用搭配：severity level（严重级别（SEV-1/2/3））；classify the severity（评定严重级别）。
+Speaker 2: 主动回忆请用英文表达：由于东京区域的客户流量受到影响，值班负责人将此次故障定级为一级严重故障（Sev-1）。
+Speaker 1: Because customer traffic across Tokyo was impacted, the on-call lead classified the outage as Severity 1.
+Speaker 1: /ˌriː.prəˈdjuː.sə.bəl steps/ ,/ˌriː.prəˈduː.sə.bəl steps/
+Speaker 1: "reproducible steps","reproducible steps","reproducible steps"
+Speaker 2: n. phr. (pl.)，可复现步骤（缺陷单里的标准操作步骤）。常用搭配：provide clear reproducible steps（提供清晰的可复现步骤）；minimal reproducible steps（最小可复现步骤）。
+Speaker 2: 主动回忆请用英文表达：请在每张 Jira 缺陷单里写清准确的可复现步骤、预期行为和实际日志。
+Speaker 1: Please include exact reproducible steps, expected behavior, and actual logs in every Jira bug report.
+Speaker 1: /ˈsɪmp.təm/ ,/ˈsɪmp.təm/
+Speaker 1: "symptom","symptom","symptom"
+Speaker 2: n.，故障表象；外在症状（区别于根因）。常用搭配：treat the symptom, not the root cause（治标不治本）；observed symptoms（观察到的故障表象）。
+Speaker 2: 主动回忆请用英文表达：重启 Java Pod 只是掩盖了表象，真正的根因是数据库连接池耗尽。
+Speaker 1: Restarting the Java pods only masked the symptom; the real root cause was an exhausted connection pool.
+Speaker 1: /ˌɪn.təˈmɪt.ənt/ ,/ˌɪn.t̬ɚˈmɪt.ənt/
+Speaker 1: "intermittent","intermittent","intermittent"
+Speaker 2: adj.，间歇性的；时好时坏的（最棘手的偶发故障）。常用搭配：intermittent packet loss（间歇性丢包）；intermittent timeout（偶发/间歇性超时）。
+Speaker 2: 主动回忆请用英文表达：用户反馈每隔几小时就会出现间歇性 502 错误，我们最终定位到负载均衡器后面有一个异常 Pod。
+Speaker 1: Users reported intermittent 502 errors every few hours, which we traced to one unhealthy pod behind the load balancer.
+Speaker 1: /əˈnɒm.ə.li/ ,/əˈnɑː.mə.li/
+Speaker 1: "anomaly","anomaly","anomaly"
+Speaker 2: n.，异常；偏离基线的异常波动。常用搭配：anomaly detection（异常检测）；traffic anomaly（流量异常）。
+Speaker 2: 主动回忆请用英文表达：CloudWatch 异常检测在凌晨三点向我们发出了出站 VPC 流量异常飙升告警。
+Speaker 1: CloudWatch anomaly detection alerted us to an unusual spike in outbound VPC traffic at 3 a.m.
+Speaker 1: /ˈθreʃ.həʊld/ ,/ˈθreʃ.hoʊld/
+Speaker 1: "threshold","threshold","threshold"
+Speaker 2: n.，阈值；触发临界线。常用搭配：alert threshold（告警阈值）；exceed the threshold（超过阈值）。
+Speaker 2: 主动回忆请用英文表达：我们将延迟告警阈值下调到了 150 毫秒，让 SRE 团队在违反 SLA 之前就能收到预警。
+Speaker 1: We lowered the latency alert threshold to 150 ms so the SRE team gets warned before SLA breaches occur.
+Speaker 1: /ˈmet.rɪk/ ,/ˈmet.rɪk/
+Speaker 1: "metric","metric","metric"
+Speaker 2: n.，监控指标；量化度量值。常用搭配：key performance metrics（关键性能指标）；collect custom metrics（采集自定义监控指标）。
+Speaker 2: 主动回忆请用英文表达：我们的 Go 代理导出了涵盖 SNMP 轮询延迟、队列深度和丢包率的 Prometheus 指标。
+Speaker 1: Our Go agent exports Prometheus metrics for SNMP poll latency, queue depth, and dropped packets.
+Speaker 1: /treɪs/ ,/treɪs/
+Speaker 1: "trace","trace","trace"
+Speaker 2: n. / v.，分布式链路追踪；溯源排查。常用搭配：distributed trace（分布式链路追踪）；trace the root cause（溯源排查根本原因）。
+Speaker 2: 主动回忆请用英文表达：OpenTelemetry 分布式追踪立刻显示出百分之八十的请求延迟都花在了 KMS 解密调用上。
+Speaker 1: OpenTelemetry distributed traces immediately showed that eighty percent of request latency occurred inside the KMS decrypt call.
+Speaker 1: /ˈkɒr.ə.leɪt/ ,/ˈkɔːr.ə.leɪt/
+Speaker 1: "correlate","correlate","correlate"
+Speaker 2: v.，关联分析；把多源告警与日志对应起来。常用搭配：correlate logs and metrics（将日志与监控指标关联分析）；correlation ID（链路关联 ID）。
+Speaker 2: 主动回忆请用英文表达：把 Kubernetes Pod 重启时间与 Direct Connect BGP 抖动关联比对后，我们意识到是网络闪断引发了故障。
+Speaker 1: By correlating Kubernetes pod restarts with Direct Connect BGP flaps, we realized the network drop triggered the outage.
+Speaker 1: /rɪˈmiː.di.eɪt/ ,/rɪˈmiː.di.eɪt/
+Speaker 1: "remediate","remediate","remediate"
+Speaker 2: v.，修复补救；消除故障或安全隐患。常用搭配：auto-remediate（自动修复自愈）；remediate a security vulnerability（修复安全漏洞）。
+Speaker 2: 主动回忆请用英文表达：我们搭建了一套 EventBridge 加 Lambda 的工作流，可在六十秒内自动修复被公网暴露的 S3 存储桶。
+Speaker 1: We built an EventBridge and Lambda workflow to auto-remediate publicly exposed S3 buckets within sixty seconds.
+Speaker 1: /ˈes.kə.leɪt/ ,/ˈes.kə.leɪt/
+Speaker 1: "escalate","escalate","escalate"
+Speaker 2: v.，升级上报（将严重故障/风险向上级或二三线专家升级）。常用搭配：escalate to Tier 2 / leadership（升级给二线专家/管理层）；escalation path（升级上报路径）。
+Speaker 2: 主动回忆请用英文表达：如果 Direct Connect 的 BGP 抖动在十五分钟内未能稳定，立即升级给 AWS 企业支持团队。
+Speaker 1: If the Direct Connect BGP flap is not stabilized within fifteen minutes, escalate immediately to AWS Enterprise Support.
+Speaker 1: /ˌpəʊstˈmɔː.təm/ ,/ˌpoʊstˈmɔːr.t̬əm/
+Speaker 1: "postmortem","postmortem","postmortem"
+Speaker 2: n.，故障复盘报告/复盘会（事后深度根因分析）。常用搭配：blameless postmortem（对事不对人的无指责复盘）；write a postmortem report（撰写故障复盘报告）。
+Speaker 2: 主动回忆请用英文表达：我们在大阪故障后四十八小时内召开了对事不对人的复盘会，并发布了五条具体改进行动项。
+Speaker 1: We held a blameless postmortem within forty-eight hours of the Osaka outage and published five concrete action items.
+Speaker 1: /prɪˈvent rɪˈkʌr.əns/ ,/prɪˈvent rɪˈkɝː.əns/
+Speaker 1: "prevent recurrence","prevent recurrence","prevent recurrence"
+Speaker 2: v. phr.，防止故障再次发生；杜绝复发。常用搭配：measures to prevent recurrence（防止复发的整改措施）；automate guardrails to prevent recurrence（自动化护栏以杜绝复发）。
+Speaker 2: 主动回忆请用英文表达：为防止问题复发，我们在 CI 中新增了自动化 Terraform 策略检查，拦截未加密的 S3 存储桶。
+Speaker 1: To prevent recurrence, we added an automated Terraform policy check that blocks unencrypted S3 buckets in CI.
+Speaker 1: /rɪˈzɔːs kənˈstreɪnt/ ,/ˈriː.sɔːrs kənˈstreɪnt/
+Speaker 1: "resource constraint","resource constraint","resource constraint"
+Speaker 2: n. phr.，资源受限；人力或算力瓶颈约束。常用搭配：operate under resource constraints（在资源受限条件下推进）；engineering resource constraints（研发人力受限）。
+Speaker 2: 主动回忆请用英文表达：由于第二季度研发人力受限，我们优先交付了 AWS 和 OCI，把 Azure 排到了第三季度。
+Speaker 1: Because of engineering resource constraints in Q2, we prioritized AWS and OCI first and phased Azure into Q3.
+Speaker 1: /kənˈtɪn.dʒən.si plæn/ ,/kənˈtɪn.dʒən.si plæn/
+Speaker 1: "contingency plan","contingency plan","contingency plan"
+Speaker 2: n. phr.，应急预案；备选兜底方案（Plan B）。常用搭配：activate the contingency plan（启动应急预案）；prepare a contingency plan（制定兜底预案）。
+Speaker 2: 主动回忆请用英文表达：我们的割接应急预案保证：一旦 Direct Connect 异常，五分钟内就能把流量切回 IPSec VPN。
+Speaker 1: Our cutover contingency plan allowed us to route traffic back over IPSec VPN within five minutes if Direct Connect failed.
+Speaker 1: /ˈtek.nɪ.kəl det/ ,/ˈtek.nɪ.kəl det/
+Speaker 1: "technical debt","technical debt","technical debt"
+Speaker 2: n. phr.，技术债（为赶进度留下的后期维护与重构成本）。常用搭配：pay down technical debt（偿还/清理技术债）；accumulate technical debt（积累技术债）。
+Speaker 2: 主动回忆请用英文表达：我们在每个迭代中预留百分之十五的产能来偿还技术债，例如清理老旧 Terraform 状态文件。
+Speaker 1: We reserve fifteen percent of every sprint capacity to pay down technical debt such as legacy Terraform state files.
+Speaker 1: /ˈbæk.lɒɡ/ ,/ˈbæk.lɑːɡ/
+Speaker 1: "backlog","backlog","backlog"
+Speaker 2: n.，待办事项列表（敏捷需求池）；积压工单。常用搭配：backlog grooming / refinement（待办需求梳理）；prioritize the backlog（对需求池排优先级）。
+Speaker 2: 主动回忆请用英文表达：在周五的待办需求梳理会上，我们把 Azure 监控集成拆成了五个小粒度 Jira 需求卡。
+Speaker 1: During Friday's backlog refinement, we broke the Azure monitor integration into five small Jira stories.
+Speaker 1: /ˈbɒt.əl.nek əˈnæl.ə.sɪs/ ,/ˈbɑː.t̬əl.nek əˈnæl.ə.sɪs/
+Speaker 1: "bottleneck analysis","bottleneck analysis","bottleneck analysis"
+Speaker 2: n. phr.，瓶颈分析（定位性能或流程卡点）。常用搭配：conduct a bottleneck analysis（开展瓶颈分析）；end-to-end bottleneck analysis（端到端瓶颈分析）。
+Speaker 2: 主动回忆请用英文表达：端到端瓶颈分析显示，消耗百分之七十 CI 时间的是容器镜像构建，而不是单元测试。
+Speaker 1: Our end-to-end bottleneck analysis revealed that container image builds, not unit tests, consumed seventy percent of CI time.
+Speaker 1: /skəʊp kriːp/ ,/skoʊp kriːp/
+Speaker 1: "scope creep","scope creep","scope creep"
+Speaker 2: n. phr.，需求蔓延；范围失控膨胀。常用搭配：prevent scope creep（防止需求蔓延）；manage scope creep（管控范围膨胀）。
+Speaker 2: 主动回忆请用英文表达：在迭代中途未经正式变更控制就临时塞进 Azure 仪表盘需求，这是典型的需求蔓延。
+Speaker 1: Adding ad-hoc Azure dashboards mid-sprint without formal change control is classic scope creep.
+Speaker 1: /ˈsaɪn.ɒf/ ,/ˈsaɪn.ɑːf/
+Speaker 1: "sign-off","sign-off","sign-off"
+Speaker 2: n.，正式签核批准；验收放行。常用搭配：get security sign-off（获得安全团队正式签核）；production release sign-off（生产发布放行签核）。
+Speaker 2: 主动回忆请用英文表达：在安全团队和 PMO 都给出书面签核之前，我们不能触发生产环境的 Terraform apply。
+Speaker 1: We cannot trigger the production Terraform apply until both Security and PMO provide written sign-off.
+Speaker 1: /kəmˈplaɪ.əns/ ,/kəmˈplaɪ.əns/
+Speaker 1: "compliance","compliance","compliance"
+Speaker 2: n.，合规性；符合法规与安全标准。常用搭配：regulatory compliance（监管合规）；compliance audit（合规审计）。
+Speaker 2: 主动回忆请用英文表达：使用客户自主管理的 AWS KMS 密钥加密所有 DynamoDB 表，满足了我们的金融合规要求。
+Speaker 1: Encrypting all DynamoDB tables with customer-managed AWS KMS keys satisfied our financial compliance requirements.
+Speaker 1: /ˈɡʌv.ən.əns/ ,/ˈɡʌv.ɚ.nəns/
+Speaker 1: "governance","governance","governance"
+Speaker 2: n.，治理体系（云治理 / 数据治理 / 项目治理）。常用搭配：cloud governance（云治理）；data governance（数据治理）。
+Speaker 2: 主动回忆请用英文表达：健全的云治理利用 AWS Organizations SCP 和强制资源标签，在研发自主权与风控之间取得平衡。
+Speaker 1: Strong cloud governance uses AWS Organizations SCPs and mandatory resource tags to balance autonomy with control.
+Speaker 1: /ˈhændˌəʊ.vər/ ,/ˈhændˌoʊ.vɚ/
+Speaker 1: "handover","handover","handover"
+Speaker 2: n.，工作交接；值班交班；项目移交。常用搭配：smooth handover（平稳交接）；on-call shift handover（值班交班）。
+Speaker 2: 主动回忆请用英文表达：在将监控平台移交给 SRE 运维团队前，我们完成了为期两周的结构化交接。
+Speaker 1: Before transitioning the monitoring platform to the SRE operations team, we completed a two-week structured handover.
+Speaker 1: /ˈles.ənz lɜːnd/ ,/ˈles.ənz lɝːnd/
+Speaker 1: "lessons learned","lessons learned","lessons learned"
+Speaker 2: n. phr. (pl.)，经验教训；项目复盘沉淀。常用搭配：capture lessons learned（沉淀经验教训）；apply lessons learned（把经验教训落实到后续项目）。
+Speaker 2: 主动回忆请用英文表达：AWS 到 OCI 迁移收官时，我们发布了一份经验教训文档，总结了 BGP 坑点与 Terraform 状态锁经验。
+Speaker 1: At the end of the AWS-to-OCI migration, we published a lessons learned document covering BGP quirks and Terraform state locking.

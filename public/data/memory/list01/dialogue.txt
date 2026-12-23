@@ -1,0 +1,400 @@
+Speaker 1: [prəˈfɪʃ.ən.si]
+Speaker 1: "proficiency"
+Speaker 2: 精通；熟练程度
+Speaker 2: 展现出在……方面的熟练度；技术熟练度；实战精通能力
+Speaker 1: demonstrate proficiency in; technical proficiency; hands-on proficiency
+Speaker 2: 你在 IT 工作中怎么用“proficiency”？ / 展现出在……方面的熟练度。
+Speaker 1: How do we apply proficiency here?
+Speaker 1: We demonstrate proficiency in.
+Speaker 1: [əˈkɑːm.plɪʃ.mənt]
+Speaker 1: "accomplishment"
+Speaker 2: 成就；实际交付成果
+Speaker 2: 核心成就；最引以为傲的成果；可量化的成果
+Speaker 1: key accomplishment; proudest accomplishment; measurable accomplishment
+Speaker 2: 你在 IT 工作中怎么用“accomplishment”？ / 核心成就。
+Speaker 1: How do we apply accomplishment here?
+Speaker 1: Focus on key accomplishment.
+Speaker 1: [ˈoʊ.nɚ.ʃɪp]
+Speaker 1: "ownership"
+Speaker 2: 主人翁意识；端到端负责
+Speaker 2: 对……承担端到端责任；端到端负责；明确的责任归属
+Speaker 1: take ownership of; end-to-end ownership; clear ownership
+Speaker 2: 你在 IT 工作中怎么用“ownership”？ / 对……承担端到端责任。
+Speaker 1: How do we apply ownership here?
+Speaker 1: We take ownership of.
+Speaker 1: [ɪˈnɪʃ.ə.tɪv]
+Speaker 1: "initiative"
+Speaker 2: 主动性；专项倡议/改进计划
+Speaker 2: 采取主动；率先行动；降本专项计划；主导一项专项改进计划
+Speaker 1: take the initiative; cost-saving initiative; lead an initiative
+Speaker 2: 你在 IT 工作中怎么用“initiative”？ / 采取主动；率先行动。
+Speaker 1: How do we apply initiative here?
+Speaker 1: We take the initiative.
+Speaker 1: [ˈtræk ˌrek.ɚd]
+Speaker 1: "track record"
+Speaker 2: 过往实绩；长期履历记录
+Speaker 2: 经过验证的过往实绩；强大的按期交付履历；在……方面扎实的过往表现
+Speaker 1: proven track record; strong track record of delivering; solid track record in
+Speaker 2: 你在 IT 工作中怎么用“track record”？ / 经过验证的过往实绩。
+Speaker 1: How do we apply track record here?
+Speaker 1: Focus on proven track record.
+Speaker 1: [trænsˈfɝː.ə.bəl skɪlz]
+Speaker 1: "transferable skills"
+Speaker 2: 可迁移技能
+Speaker 2: 运用可迁移技能；核心可迁移技能；高度可迁移的能力
+Speaker 1: apply transferable skills; core transferable skills; highly transferable skills
+Speaker 2: 你在 IT 工作中怎么用“transferable skills”？ / 运用可迁移技能。
+Speaker 1: How do we apply transferable skills here?
+Speaker 1: We apply transferable skills.
+Speaker 1: [əˌdæp.təˈbɪl.ə.t̬i]
+Speaker 1: "adaptability"
+Speaker 2: 适应能力；快速应变力
+Speaker 2: 展现出适应能力；对需求变化的适应力；高度适应性
+Speaker 1: demonstrate adaptability; adaptability to changing requirements; high adaptability
+Speaker 2: 你在 IT 工作中怎么用“adaptability”？ / 展现出适应能力。
+Speaker 1: How do we apply adaptability here?
+Speaker 1: We demonstrate adaptability.
+Speaker 1: [əˈkɑːm.plɪʃ]
+Speaker 1: "accomplish"
+Speaker 2: 完成；实现（有难度的目标）
+Speaker 2: 实现目标；完成迁移任务；在预算内完成
+Speaker 1: accomplish a goal; accomplish the migration; accomplish within budget
+Speaker 2: 你在 IT 工作中怎么用“accomplish”？ / 实现目标。
+Speaker 1: How do we apply accomplish here?
+Speaker 1: We accomplish a goal.
+Speaker 1: [ˈlev.ɚ.ɪdʒ]
+Speaker 1: "leverage"
+Speaker 2: 充分利用；发挥……的杠杆优势
+Speaker 2: 充分利用托管服务；复用现有基础设施；借助自动化手段
+Speaker 1: leverage managed services; leverage existing infrastructure; leverage automation
+Speaker 2: 你在 IT 工作中怎么用“leverage”？ / 充分利用托管服务。
+Speaker 1: How do we apply leverage here?
+Speaker 1: We leverage managed services.
+Speaker 1: [dɪˈlɪv.ɚ]
+Speaker 1: "deliver"
+Speaker 2: 交付；如期兑现成果
+Speaker 2: 按期交付；交付业务价值；交付可用于生产的代码
+Speaker 1: deliver on time; deliver business value; deliver production-ready code
+Speaker 2: 你在 IT 工作中怎么用“deliver”？ / 按期交付。
+Speaker 1: How do we apply deliver here?
+Speaker 1: We deliver on time.
+Speaker 1: [teɪk ðə liːd]
+Speaker 1: "take the lead"
+Speaker 2: 牵头主导；带头推进
+Speaker 2: 牵头负责某项任务；带头推动解决……；挺身而出承担主导角色
+Speaker 1: take the lead on; take the lead in resolving; step up and take the lead
+Speaker 2: 你在 IT 工作中怎么用“take the lead”？ / 牵头负责某项任务。
+Speaker 1: How do we apply take the lead here?
+Speaker 1: We take the lead on.
+Speaker 1: [əˌtenˈdiː]
+Speaker 1: "attendee"
+Speaker 2: 参会人员；出席者
+Speaker 2: 与会人员；可选参会人；核心参会人员
+Speaker 1: meeting attendees; optional attendee; key attendees
+Speaker 2: 你在 IT 工作中怎么用“attendee”？ / 与会人员。
+Speaker 1: How do we apply attendee here?
+Speaker 1: Focus on meeting attendees.
+Speaker 1: [ˈmɪn.ɪts]
+Speaker 1: "minutes"
+Speaker 2: 会议纪要
+Speaker 2: 做会议纪要；分发会议纪要；会议纪要（MoM）
+Speaker 1: take minutes; circulate the minutes; meeting minutes
+Speaker 2: 你在 IT 工作中怎么用“minutes”？ / 做会议纪要。
+Speaker 1: How do we apply minutes here?
+Speaker 1: We take minutes.
+Speaker 1: [ˈbriː.fɪŋ]
+Speaker 1: "briefing"
+Speaker 2: 情况简报；会前通气会
+Speaker 2: 管理层简报；故障情况简报；做一次简短通气汇报
+Speaker 1: executive briefing; incident briefing; give a quick briefing
+Speaker 2: 你在 IT 工作中怎么用“briefing”？ / 管理层简报。
+Speaker 1: How do we apply briefing here?
+Speaker 1: Focus on executive briefing.
+Speaker 1: [ˈstænd.ʌp ˈmiː.t̬ɪŋ]
+Speaker 1: "stand-up meeting"
+Speaker 2: 每日站会（敏捷短会）
+Speaker 2: 每日站会；主持每日站会；在站会上提出阻塞项
+Speaker 1: daily stand-up meeting; run the stand-up meeting; raise a blocker in stand-up
+Speaker 2: 你在 IT 工作中怎么用“stand-up meeting”？ / 每日站会。
+Speaker 1: How do we apply stand-up meeting here?
+Speaker 1: Focus on daily stand-up meeting.
+Speaker 1: [ˈstæt̬.əs ˈʌp.deɪt]
+Speaker 1: "status update"
+Speaker 2: 进度更新；状态同步
+Speaker 2: 做一次简短进度更新；每小时状态通告；在 Slack 发送进度更新
+Speaker 1: give a quick status update; hourly status update; post a status update in Slack
+Speaker 2: 你在 IT 工作中怎么用“status update”？ / 做一次简短进度更新。
+Speaker 1: How do we apply status update here?
+Speaker 1: We give a quick status update.
+Speaker 1: [ˈæk.ʃən ˈaɪ.təm]
+Speaker 1: "action item"
+Speaker 2: 待办行动项
+Speaker 2: 指派待办行动项；跟进行动项；记录行动项
+Speaker 1: assign an action item; follow up on action items; capture action items
+Speaker 2: 你在 IT 工作中怎么用“action item”？ / 指派待办行动项。
+Speaker 1: How do we apply action item here?
+Speaker 1: We assign an action item.
+Speaker 1: [ˈblɑː.kɚ]
+Speaker 1: "blocker"
+Speaker 2: 阻塞项；卡点问题
+Speaker 2: 遇到阻塞卡点；清除阻塞项；尽早暴露阻塞项
+Speaker 1: hit a blocker; remove a blocker; flag a blocker early
+Speaker 2: 你在 IT 工作中怎么用“blocker”？ / 遇到阻塞卡点。
+Speaker 1: How do we apply blocker here?
+Speaker 1: We hit a blocker.
+Speaker 1: [dɪˈpen.dən.si]
+Speaker 1: "dependency"
+Speaker 2: 依赖项；前置依赖关系
+Speaker 2: 跨团队依赖；外部依赖；循环依赖
+Speaker 1: cross-team dependency; external dependency; circular dependency
+Speaker 2: 你在 IT 工作中怎么用“dependency”？ / 跨团队依赖。
+Speaker 1: How do we apply dependency here?
+Speaker 1: Focus on cross-team dependency.
+Speaker 1: [ˌaʊtˈstæn.dɪŋ]
+Speaker 1: "outstanding"
+Speaker 2: 未解决的；待处理的（职场会议高频义，也指杰出的）
+Speaker 2: 未解决的问题；遗留待办任务；尚未闭环的行动项
+Speaker 1: outstanding issues; outstanding tasks; outstanding action items
+Speaker 2: 你在 IT 工作中怎么用“outstanding”？ / 未解决的问题。
+Speaker 1: How do we apply outstanding here?
+Speaker 1: We outstanding issues.
+Speaker 1: [ɑːn træk]
+Speaker 1: "on track"
+Speaker 2: 按计划推进；在正轨上
+Speaker 2: 保持按计划推进；按计划准备发布；重新回到正轨
+Speaker 1: stay on track; on track for release; get back on track
+Speaker 2: 你在 IT 工作中怎么用“on track”？ / 保持按计划推进。
+Speaker 1: How do we apply on track here?
+Speaker 1: We stay on track.
+Speaker 1: [bɪˈhaɪnd ˈskedʒ.uːl]
+Speaker 1: "behind schedule"
+Speaker 2: 落后于计划；进度延期
+Speaker 2: 进度落后于计划；比计划晚了两天；面临延期风险
+Speaker 1: fall behind schedule; two days behind schedule; risk falling behind schedule
+Speaker 2: 你在 IT 工作中怎么用“behind schedule”？ / 进度落后于计划。
+Speaker 1: How do we apply behind schedule here?
+Speaker 1: We fall behind schedule.
+Speaker 1: [əˈhed əv ˈskedʒ.uːl]
+Speaker 1: "ahead of schedule"
+Speaker 2: 提前于计划；超前完成
+Speaker 2: 提前完成；提前交付；略微超前于计划
+Speaker 1: finish ahead of schedule; deliver ahead of schedule; slightly ahead of schedule
+Speaker 2: 你在 IT 工作中怎么用“ahead of schedule”？ / 提前完成。
+Speaker 1: How do we apply ahead of schedule here?
+Speaker 1: We finish ahead of schedule.
+Speaker 1: [brɪŋ ʌp]
+Speaker 1: "bring up"
+Speaker 2: 提出（话题/问题）；拉起（服务/节点）
+Speaker 2: 提出一项担忧；在会上提出某个话题；拉起备用节点
+Speaker 1: bring up a concern; bring up a topic in the meeting; bring up a standby node
+Speaker 2: 你在 IT 工作中怎么用“bring up”？ / 提出一项担忧。
+Speaker 1: How do we apply bring up here?
+Speaker 1: We bring up a concern.
+Speaker 1: [wɑːk θruː]
+Speaker 1: "walk through"
+Speaker 2: 逐步讲解；带着过一遍流程/代码
+Speaker 2: 带某人逐步过一遍架构；逐步演示部署步骤；代码走查讲解
+Speaker 1: walk someone through the architecture; walk through the deployment steps; code walkthrough
+Speaker 2: 你在 IT 工作中怎么用“walk through”？ / 带某人逐步过一遍架构。
+Speaker 1: How do we apply walk through here?
+Speaker 1: Focus on walk through today.
+Speaker 1: [ɡoʊ ˈoʊ.vɚ]
+Speaker 1: "go over"
+Speaker 2: 复核；逐项过一遍
+Speaker 2: 过一遍检查清单；复核代码合并请求；先过一遍会议议程
+Speaker 1: go over the checklist; go over the pull request; go over the agenda
+Speaker 2: 你在 IT 工作中怎么用“go over”？ / 过一遍检查清单。
+Speaker 1: How do we apply go over here?
+Speaker 1: We go over the checklist.
+Speaker 1: [ræp ʌp]
+Speaker 1: "wrap up"
+Speaker 2: 结束收尾；总结散会
+Speaker 2: 结束会议；收尾一项任务；最后总结一下
+Speaker 1: wrap up the meeting; wrap up a task; to wrap up
+Speaker 2: 你在 IT 工作中怎么用“wrap up”？ / 结束会议。
+Speaker 1: How do we apply wrap up here?
+Speaker 1: We wrap up the meeting.
+Speaker 1: [ˈkler.ə.faɪ]
+Speaker 1: "clarify"
+Speaker 2: 澄清；把模糊点说清楚
+Speaker 2: 澄清需求；澄清某个要点；我确认澄清一下
+Speaker 1: clarify the requirements; clarify a point; just to clarify
+Speaker 2: 你在 IT 工作中怎么用“clarify”？ / 澄清需求。
+Speaker 1: How do we apply clarify here?
+Speaker 1: We clarify the requirements.
+Speaker 1: [ɪˈlæb.ə.reɪt]
+Speaker 1: "elaborate"
+Speaker 2: 详细阐述；展开说明
+Speaker 2: 就某一点展开详述；能否请你详细说明一下……；进一步展开阐述
+Speaker 1: elaborate on a point; could you elaborate on; elaborate further
+Speaker 2: 你在 IT 工作中怎么用“elaborate”？ / 就某一点展开详述。
+Speaker 1: How do we apply elaborate here?
+Speaker 1: We elaborate on a point.
+Speaker 1: [əkˈnɑː.lɪdʒ]
+Speaker 1: "acknowledge"
+Speaker 2: 确认收到；承认；响应确认（如 ACK）
+Speaker 2: 确认响应一条告警；正视/承认一项风险；确认收到
+Speaker 1: acknowledge an alert; acknowledge a risk; acknowledge receipt
+Speaker 2: 你在 IT 工作中怎么用“acknowledge”？ / 确认响应一条告警。
+Speaker 1: How do we apply acknowledge here?
+Speaker 1: We acknowledge an alert.
+Speaker 1: [əˈlaɪn]
+Speaker 1: "align"
+Speaker 2: 对齐；达成一致；使协调同步
+Speaker 2: 就技术方案达成对齐；与干系人对齐；保持同步一致
+Speaker 1: align on the approach; align with stakeholders; stay aligned
+Speaker 2: 你在 IT 工作中怎么用“align”？ / 就技术方案达成对齐。
+Speaker 1: How do we apply align here?
+Speaker 1: We align on the approach.
+Speaker 1: [koʊˈɔːr.dən.eɪt]
+Speaker 1: "coordinate"
+Speaker 2: 协调；统筹安排
+Speaker 2: 跨团队协调；统筹协调维护窗口；与供应商协同对接
+Speaker 1: coordinate across teams; coordinate a maintenance window; coordinate with vendors
+Speaker 2: 你在 IT 工作中怎么用“coordinate”？ / 跨团队协调。
+Speaker 1: How do we apply coordinate here?
+Speaker 1: We coordinate across teams.
+Speaker 1: [kəˈlæb.ə.reɪt]
+Speaker 1: "collaborate"
+Speaker 2: 协作；共同合作完成
+Speaker 2: 与……紧密协作；共同合作设计方案；跨职能协作
+Speaker 1: collaborate closely with; collaborate on the design; cross-functional collaboration
+Speaker 2: 你在 IT 工作中怎么用“collaborate”？ / 与……紧密协作。
+Speaker 1: How do we apply collaborate here?
+Speaker 1: We collaborate closely with.
+Speaker 1: [fəˈsɪl.ə.teɪt]
+Speaker 1: "facilitate"
+Speaker 2: 主持引导；促进；使……更顺畅
+Speaker 2: 主持复盘会；引导技术讨论；促进知识交接
+Speaker 1: facilitate a retrospective; facilitate technical discussions; facilitate knowledge transfer
+Speaker 2: 你在 IT 工作中怎么用“facilitate”？ / 主持复盘会。
+Speaker 1: How do we apply facilitate here?
+Speaker 1: We facilitate a retrospective.
+Speaker 1: [ˈdel.ə.ɡeɪt]
+Speaker 1: "delegate"
+Speaker 2: 委派；合理授权分配任务
+Speaker 2: 高效委派任务；将负责权授权给……；将日常运维任务委派出去
+Speaker 1: delegate tasks effectively; delegate ownership to; delegate routine operations
+Speaker 2: 你在 IT 工作中怎么用“delegate”？ / 高效委派任务。
+Speaker 1: How do we apply delegate here?
+Speaker 1: We delegate tasks effectively.
+Speaker 1: [reɪz ə kənˈsɝːn]
+Speaker 1: "raise a concern"
+Speaker 2: 提出担忧；指出潜在风险
+Speaker 2: 提出一个有道理的担忧；就……提出担忧；提出安全隐忧
+Speaker 1: raise a valid concern; raise a concern about; raise a security concern
+Speaker 2: 你在 IT 工作中怎么用“raise a concern”？ / 提出一个有道理的担忧。
+Speaker 1: How do we apply raise a concern here?
+Speaker 1: Focus on raise a concern today.
+Speaker 1: [siːk ˌkler.ə.fəˈkeɪ.ʃən]
+Speaker 1: "seek clarification"
+Speaker 2: 请求澄清；寻求明确说明
+Speaker 2: 就……请求澄清；向客户寻求澄清；主动寻求澄清
+Speaker 1: seek clarification on; seek clarification from the client; proactively seek clarification
+Speaker 2: 你在 IT 工作中怎么用“seek clarification”？ / 就……请求澄清。
+Speaker 1: How do we apply seek clarification here?
+Speaker 1: We seek clarification on.
+Speaker 1: [ɡet bæk tuː ˈsʌm.wʌn]
+Speaker 1: "get back to someone"
+Speaker 2: 稍后回复某人；查清楚后再给某人答复
+Speaker 2: 今天下班前回复你；带着结论回复某人；我确认一下再回复你
+Speaker 1: get back to you by EOD; get back to someone with an answer; let me check and get back to you
+Speaker 2: 你在 IT 工作中怎么用“get back to someone”？ / 今天下班前回复你。
+Speaker 1: How do we apply get back to someone here?
+Speaker 1: Focus on get back to someone today.
+Speaker 1: [tʌtʃ beɪs]
+Speaker 1: "touch base"
+Speaker 2: 简短碰个头；联系同步一下近况
+Speaker 2: 和某人简短碰头沟通；快速同步一下；站会后简短聊一下
+Speaker 1: touch base with someone; touch base quickly; touch base after stand-up
+Speaker 2: 你在 IT 工作中怎么用“touch base”？ / 和某人简短碰头沟通。
+Speaker 1: How do we apply touch base here?
+Speaker 1: We touch base with someone.
+Speaker 1: [riːtʃ aʊt]
+Speaker 1: "reach out"
+Speaker 2: 主动联系；向……求助或对接
+Speaker 2: 主动联系某人；主动求助；随时欢迎联系我
+Speaker 1: reach out to someone; reach out for help; feel free to reach out
+Speaker 2: 你在 IT 工作中怎么用“reach out”？ / 主动联系某人。
+Speaker 1: How do we apply reach out here?
+Speaker 1: We reach out to someone.
+Speaker 1: [lʊk ˈɪn.tuː]
+Speaker 1: "look into"
+Speaker 2: 深入调查；排查研究
+Speaker 2: 排查根本原因；调查这个问题；目前正在排查
+Speaker 1: look into the root cause; look into the issue; currently looking into
+Speaker 2: 你在 IT 工作中怎么用“look into”？ / 排查根本原因。
+Speaker 1: How do we apply look into here?
+Speaker 1: We look into the root cause.
+Speaker 1: [teɪk ˈɪn.tuː əˈkaʊnt]
+Speaker 1: "take into account"
+Speaker 2: 将……考虑在内；纳入考量
+Speaker 2: 将延迟纳入考量；把成本优化考虑在内；将边界情况考虑进去
+Speaker 1: take latency into account; take cost optimization into account; take edge cases into account
+Speaker 2: 你在 IT 工作中怎么用“take into account”？ / 将延迟纳入考量。
+Speaker 1: How do we apply take into account here?
+Speaker 1: Focus on take into account today.
+Speaker 1: [ˈwɝːk.ə.raʊnd]
+Speaker 1: "workaround"
+Speaker 2: 临时变通方案；应急绕行方案
+Speaker 2: 临时变通方案；部署临时绕行方案；用永久修复替换临时方案
+Speaker 1: temporary workaround; put a workaround in place; replace a workaround with a permanent fix
+Speaker 2: 你在 IT 工作中怎么用“workaround”？ / 临时变通方案。
+Speaker 1: How do we apply workaround here?
+Speaker 1: Focus on temporary workaround.
+Speaker 1: [ˌpriːˈrek.wə.zɪt]
+Speaker 1: "prerequisite"
+Speaker 2: 先决条件；前置要求
+Speaker 2: 满足所有先决条件；部署前置条件；安全先决条件
+Speaker 1: meet all prerequisites; deployment prerequisite; security prerequisite
+Speaker 2: 你在 IT 工作中怎么用“prerequisite”？ / 满足所有先决条件。
+Speaker 1: How do we apply prerequisite here?
+Speaker 1: We meet all prerequisites.
+Speaker 1: [əˈsʌmp.ʃən]
+Speaker 1: "assumption"
+Speaker 2: 假设前提；默认假定
+Speaker 2: 验证某项假设；关键设计假设；质疑某项默认假定
+Speaker 1: validate an assumption; key design assumptions; challenge an assumption
+Speaker 2: 你在 IT 工作中怎么用“assumption”？ / 验证某项假设。
+Speaker 1: How do we apply assumption here?
+Speaker 1: We validate an assumption.
+Speaker 1: [kənˈstreɪnt]
+Speaker 1: "constraint"
+Speaker 2: 约束条件；硬性限制
+Speaker 2: 技术约束；预算限制；在既定约束内开展设计
+Speaker 1: technical constraint; budget constraint; work within constraints
+Speaker 2: 你在 IT 工作中怎么用“constraint”？ / 技术约束。
+Speaker 1: How do we apply constraint here?
+Speaker 1: Focus on technical constraint.
+Speaker 1: [əkˈsep.təns kraɪˈtɪr.i.ə]
+Speaker 1: "acceptance criteria"
+Speaker 2: 验收标准
+Speaker 2: 定义清晰的验收标准；满足全部验收标准；对照验收标准逐项验证
+Speaker 1: define clear acceptance criteria; meet all acceptance criteria; verify against acceptance criteria
+Speaker 2: 你在 IT 工作中怎么用“acceptance criteria”？ / 定义清晰的验收标准。
+Speaker 1: How do we apply acceptance criteria here?
+Speaker 1: We define clear acceptance criteria.
+Speaker 1: [edʒ keɪs]
+Speaker 1: "edge case"
+Speaker 2: 边界情况；极端异常场景
+Speaker 2: 处理边界情况；发现一个极端边界场景；边界场景测试
+Speaker 1: handle edge cases; uncover an edge case; edge-case testing
+Speaker 2: 你在 IT 工作中怎么用“edge case”？ / 处理边界情况。
+Speaker 1: How do we apply edge case here?
+Speaker 1: We handle edge cases.
+Speaker 1: [rɪˈvɪʒ.ən]
+Speaker 1: "revision"
+Speaker 2: 修订版本；修改版（文档/配置/镜像）
+Speaker 2: 修订历史；回滚到上一个修订版本；小幅修订
+Speaker 1: revision history; roll back to a previous revision; minor revision
+Speaker 2: 你在 IT 工作中怎么用“revision”？ / 修订历史。
+Speaker 1: How do we apply revision here?
+Speaker 1: We revision history.
+Speaker 1: [əˈmend.mənt]
+Speaker 1: "amendment"
+Speaker 2: 正式修正案；条款变更补充
+Speaker 2: 合同补充修正条款；提议一项正式修订条款；安全/合规政策修订
+Speaker 1: contract amendment; propose an amendment; policy amendment
+Speaker 2: 你在 IT 工作中怎么用“amendment”？ / 合同补充修正条款。
+Speaker 1: How do we apply amendment here?
+Speaker 1: We contract amendment.

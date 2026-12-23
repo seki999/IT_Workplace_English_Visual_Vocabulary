@@ -1,0 +1,250 @@
+Speaker 1: /prəˈfɪʃ.ən.si/ ,/prəˈfɪʃ.ən.si/
+Speaker 1: "proficiency","proficiency","proficiency"
+Speaker 2: n.，精通；熟练程度。常用搭配：demonstrate proficiency in（展现出在……方面的熟练度）；technical proficiency（技术熟练度）。
+Speaker 2: 主动回忆请用英文表达：在过去二十多年里，我在 Java、Spring Boot 和云原生架构方面积累了深厚的熟练度。
+Speaker 1: Over the past two decades, I have built strong proficiency in Java, Spring Boot, and cloud-native architecture.
+Speaker 1: /əˈkʌm.plɪʃ.mənt/ ,/əˈkɑːm.plɪʃ.mənt/
+Speaker 1: "accomplishment","accomplishment","accomplishment"
+Speaker 2: n.，成就；实际交付成果。常用搭配：key accomplishment（核心成就）；proudest accomplishment（最引以为傲的成果）。
+Speaker 2: 主动回忆请用英文表达：一项核心成果是将老旧的监控栈迁移到了基于 Lambda 和 DynamoDB 的事件驱动流水线。
+Speaker 1: One key accomplishment was migrating our legacy monitoring stack to an event-driven Lambda and DynamoDB pipeline.
+Speaker 1: /ˈəʊ.nə.ʃɪp/ ,/ˈoʊ.nɚ.ʃɪp/
+Speaker 1: "ownership","ownership","ownership"
+Speaker 2: n.，主人翁意识；端到端负责。常用搭配：take ownership of（对……承担端到端责任）；end-to-end ownership（端到端负责）。
+Speaker 2: 主动回忆请用英文表达：我端到端负责了 SNMP 与 Syslog 采集服务，从架构设计一直到值班运维手册。
+Speaker 1: I took end-to-end ownership of the SNMP and Syslog ingestion service from architecture design to on-call runbooks.
+Speaker 1: /ɪˈnɪʃ.ə.tɪv/ ,/ɪˈnɪʃ.ə.tɪv/
+Speaker 1: "initiative","initiative","initiative"
+Speaker 2: n.，主动性；专项倡议/改进计划。常用搭配：take the initiative（采取主动；率先行动）；cost-saving initiative（降本专项计划）。
+Speaker 2: 主动回忆请用英文表达：在没人要求的情况下，我主动在 GitHub Actions 里自动化了 Terraform plan 检查。
+Speaker 1: I took the initiative to automate our Terraform plan checks in GitHub Actions before anyone requested it.
+Speaker 1: /ˈtræk ˌrek.ɔːd/ ,/ˈtræk ˌrek.ɚd/
+Speaker 1: "track record","track record","track record"
+Speaker 2: n. phr.，过往实绩；长期履历记录。常用搭配：proven track record（经过验证的过往实绩）；strong track record of delivering（强大的按期交付履历）。
+Speaker 2: 主动回忆请用英文表达：我拥有使用 Java、Go 和 Python 交付企业级后端系统的成熟实绩。
+Speaker 1: I bring a proven track record of delivering enterprise backend systems in Java, Go, and Python.
+Speaker 1: /trænsˈfɜː.rə.bəl skɪlz/ ,/trænsˈfɝː.ə.bəl skɪlz/
+Speaker 1: "transferable skills","transferable skills","transferable skills"
+Speaker 2: n. phr.，可迁移技能。常用搭配：apply transferable skills（运用可迁移技能）；core transferable skills（核心可迁移技能）。
+Speaker 2: 主动回忆请用英文表达：即使团队用 Azure 而不是 AWS，我的 VPC 网络设计和 Terraform 架构能力都是可以直接迁移的技能。
+Speaker 1: Even if a team uses Azure instead of AWS, my VPC networking and Terraform design are directly transferable skills.
+Speaker 1: /əˌdæp.təˈbɪl.ə.ti/ ,/əˌdæp.təˈbɪl.ə.t̬i/
+Speaker 1: "adaptability","adaptability","adaptability"
+Speaker 2: n.，适应能力；快速应变力。常用搭配：demonstrate adaptability（展现出适应能力）；adaptability to changing requirements（对需求变化的适应力）。
+Speaker 2: 主动回忆请用英文表达：从 Java Spring Boot 服务平稳切换到 Go 微服务体现了我的技术适应能力。
+Speaker 1: Moving smoothly from Java Spring Boot services to Go microservices demonstrated my technical adaptability.
+Speaker 1: /əˈkʌm.plɪʃ/ ,/əˈkɑːm.plɪʃ/
+Speaker 1: "accomplish","accomplish","accomplish"
+Speaker 2: v.，完成；实现（有难度的目标）。常用搭配：accomplish a goal（实现目标）；accomplish the migration（完成迁移任务）。
+Speaker 2: 主动回忆请用英文表达：我们通过蓝绿路由实现了东京与大阪集群之间的零停机切换。
+Speaker 1: We accomplished a zero-downtime cutover between Tokyo and Osaka clusters using blue-green routing.
+Speaker 1: /ˈliː.vər.ɪdʒ/ ,/ˈlev.ɚ.ɪdʒ/
+Speaker 1: "leverage","leverage","leverage"
+Speaker 2: v. / n.，充分利用；发挥……的杠杆优势。常用搭配：leverage managed services（充分利用托管服务）；leverage existing infrastructure（复用现有基础设施）。
+Speaker 2: 主动回忆请用英文表达：我们充分利用 AWS EventBridge 和 Lambda 将告警富化逻辑与核心 SNMP 采集器解耦。
+Speaker 1: We leveraged AWS EventBridge and Lambda to decouple alert enrichment from the core SNMP collector.
+Speaker 1: /dɪˈlɪv.ər/ ,/dɪˈlɪv.ɚ/
+Speaker 1: "deliver","deliver","deliver"
+Speaker 2: v.，交付；如期兑现成果。常用搭配：deliver on time（按期交付）；deliver business value（交付业务价值）。
+Speaker 2: 主动回忆请用英文表达：作为技术负责人，我专注于帮助团队稳定交付高质量版本，同时避免过度消耗。
+Speaker 1: As a technical lead, I focus on helping the team deliver reliable releases without burning out.
+Speaker 1: /teɪk ðə liːd/ ,/teɪk ðə liːd/
+Speaker 1: "take the lead","take the lead","take the lead"
+Speaker 2: v. phr.，牵头主导；带头推进。常用搭配：take the lead on（牵头负责某项任务）；take the lead in resolving（带头推动解决……）。
+Speaker 2: 主动回忆请用英文表达：当午夜生产 VPN 隧道抖动时，我牵头协调 AWS 和 OCI 网络工程师排查。
+Speaker 1: When the production VPN tunnel flapped at midnight, I took the lead on coordinating the AWS and OCI network engineers.
+Speaker 1: /əˌtenˈdiː/ ,/əˌtenˈdiː/
+Speaker 1: "attendee","attendee","attendee"
+Speaker 2: n.，参会人员；出席者。常用搭配：meeting attendees（与会人员）；optional attendee（可选参会人）。
+Speaker 2: 主动回忆请用英文表达：请确保来自 OCI 网络团队的每位参会人员都收到更新后的架构幻灯片。
+Speaker 1: Please make sure every attendee from the OCI networking team receives the updated architecture slides.
+Speaker 1: /ˈmɪn.ɪts/ ,/ˈmɪn.ɪts/
+Speaker 1: "minutes","minutes","minutes"
+Speaker 2: n. (pl.)，会议纪要。常用搭配：take minutes（做会议纪要）；circulate the minutes（分发会议纪要）。
+Speaker 2: 主动回忆请用英文表达：今天的架构评审我来做会议纪要，会后马上发到 Confluence。
+Speaker 1: I will take minutes during today's architecture review and post them in Confluence right after.
+Speaker 1: /ˈbriː.fɪŋ/ ,/ˈbriː.fɪŋ/
+Speaker 1: "briefing","briefing","briefing"
+Speaker 2: n.，情况简报；会前通气会。常用搭配：executive briefing（管理层简报）；incident briefing（故障情况简报）。
+Speaker 2: 主动回忆请用英文表达：在迁移窗口开启前，发布经理将召开十分钟的技术通气简报会。
+Speaker 1: Before the migration window opens, the release manager will hold a ten-minute technical briefing.
+Speaker 1: /ˈstænd.ʌp ˈmiː.tɪŋ/ ,/ˈstænd.ʌp ˈmiː.t̬ɪŋ/
+Speaker 1: "stand-up meeting","stand-up meeting","stand-up meeting"
+Speaker 2: n. phr.，每日站会（敏捷短会）。常用搭配：daily stand-up meeting（每日站会）；run the stand-up meeting（主持每日站会）。
+Speaker 2: 主动回忆请用英文表达：在我们的每日站会中，每位工程师同步昨日进展、今日计划以及阻塞项。
+Speaker 1: In our daily stand-up meeting, each engineer shares yesterday's progress, today's plan, and any blockers.
+Speaker 1: /ˈsteɪ.təs ˈʌp.deɪt/ ,/ˈstæt̬.əs ˈʌp.deɪt/
+Speaker 1: "status update","status update","status update"
+Speaker 2: n. phr.，进度更新；状态同步。常用搭配：give a quick status update（做一次简短进度更新）；hourly status update（每小时状态通告）。
+Speaker 2: 主动回忆请用英文表达：汇报一下 OKE 集群升级的进度更新：预发环境今早已通过全部冒烟测试。
+Speaker 1: Here is a quick status update on the OKE cluster upgrade: staging passed all smoke tests this morning.
+Speaker 1: /ˈæk.ʃən ˈaɪ.təm/ ,/ˈæk.ʃən ˈaɪ.təm/
+Speaker 1: "action item","action item","action item"
+Speaker 2: n. phr.，待办行动项。常用搭配：assign an action item（指派待办行动项）；follow up on action items（跟进行动项）。
+Speaker 2: 主动回忆请用英文表达：我们最后回顾一下各项待办行动项，并确认每项 Terraform 变更的负责人。
+Speaker 1: Let us wrap up by reviewing our action items and confirming the owner for each Terraform change.
+Speaker 1: /ˈblɒk.ər/ ,/ˈblɑː.kɚ/
+Speaker 1: "blocker","blocker","blocker"
+Speaker 2: n.，阻塞项；卡点问题。常用搭配：hit a blocker（遇到阻塞卡点）；remove a blocker（清除阻塞项）。
+Speaker 2: 主动回忆请用英文表达：我今天有一个阻塞项：正在等待在预发账号里创建 KMS 密钥的 IAM 权限。
+Speaker 1: I have one blocker today: I am waiting for IAM permissions to create the KMS key in the staging account.
+Speaker 1: /dɪˈpen.dən.si/ ,/dɪˈpen.dən.si/
+Speaker 1: "dependency","dependency","dependency"
+Speaker 2: n.，依赖项；前置依赖关系。常用搭配：cross-team dependency（跨团队依赖）；external dependency（外部依赖）。
+Speaker 2: 主动回忆请用英文表达：我们的 Kubernetes 部署对 OCI FastConnect 专线的先期开通有硬性依赖。
+Speaker 1: Our Kubernetes deployment has a hard dependency on the OCI FastConnect circuit being provisioned first.
+Speaker 1: /ˌaʊtˈstæn.dɪŋ/ ,/ˌaʊtˈstæn.dɪŋ/
+Speaker 1: "outstanding","outstanding","outstanding"
+Speaker 2: adj.，未解决的；待处理的（职场会议高频义，也指杰出的）。常用搭配：outstanding issues（未解决的问题）；outstanding tasks（遗留待办任务）。
+Speaker 2: 主动回忆请用英文表达：在申请生产签核前，我们还有两张未解决的安全工单需要关闭。
+Speaker 1: Before we request production sign-off, we still have two outstanding security tickets to close.
+Speaker 1: /ɒn træk/ ,/ɑːn træk/
+Speaker 1: "on track","on track","on track"
+Speaker 2: adj. phr.，按计划推进；在正轨上。常用搭配：stay on track（保持按计划推进）；on track for release（按计划准备发布）。
+Speaker 2: 主动回忆请用英文表达：好消息：东京区域的 Terraform 部署正按计划推进，周五可进行预发切换。
+Speaker 1: Good news: the Tokyo Terraform deployment is on track for Friday's staging cutover.
+Speaker 1: /bɪˈhaɪnd ˈʃedʒ.uːl/ ,/bɪˈhaɪnd ˈskedʒ.uːl/
+Speaker 1: "behind schedule","behind schedule","behind schedule"
+Speaker 2: adj. phr.，落后于计划；进度延期。常用搭配：fall behind schedule（进度落后于计划）；two days behind schedule（比计划晚了两天）。
+Speaker 2: 主动回忆请用英文表达：由于合作方防火墙规则延期，我们的 VPN 隧道测试比计划落后了两天。
+Speaker 1: We are two days behind schedule on the VPN tunnel tests because the partner firewall rules were delayed.
+Speaker 1: /əˈhed əv ˈʃedʒ.uːl/ ,/əˈhed əv ˈskedʒ.uːl/
+Speaker 1: "ahead of schedule","ahead of schedule","ahead of schedule"
+Speaker 2: adj. phr.，提前于计划；超前完成。常用搭配：finish ahead of schedule（提前完成）；deliver ahead of schedule（提前交付）。
+Speaker 2: 主动回忆请用英文表达：得益于可复用的 Terraform 模块，我们提前完成了大阪容灾 VPC 的开通。
+Speaker 1: Thanks to reusable Terraform modules, we provisioned the Osaka disaster-recovery VPC ahead of schedule.
+Speaker 1: /brɪŋ ʌp/ ,/brɪŋ ʌp/
+Speaker 1: "bring up","bring up","bring up"
+Speaker 2: v. phr.，提出（话题/问题）；拉起（服务/节点）。常用搭配：bring up a concern（提出一项担忧）；bring up a topic in the meeting（在会上提出某个话题）。
+Speaker 2: 主动回忆请用英文表达：我想提出我们在东京到大阪复制链路上观察到的延迟隐忧。
+Speaker 1: I want to bring up a latency concern we observed on the Tokyo-to-Osaka replication link.
+Speaker 1: /wɔːk θruː/ ,/wɑːk θruː/
+Speaker 1: "walk through","walk through","walk through"
+Speaker 2: v. phr.，逐步讲解；带着过一遍流程/代码。常用搭配：walk someone through the architecture（带某人逐步过一遍架构）；walk through the deployment steps（逐步演示部署步骤）。
+Speaker 2: 主动回忆请用英文表达：让我一步步带你们过一遍 AWS Direct Connect 与 OCI FastConnect 的路由图。
+Speaker 1: Let me walk you through the AWS Direct Connect and OCI FastConnect routing diagram step by step.
+Speaker 1: /ɡəʊ ˈəʊ.vər/ ,/ɡoʊ ˈoʊ.vɚ/
+Speaker 1: "go over","go over","go over"
+Speaker 2: v. phr.，复核；逐项过一遍。常用搭配：go over the checklist（过一遍检查清单）；go over the pull request（复核代码合并请求）。
+Speaker 2: 主动回忆请用英文表达：在批准生产部署前，我们一起过一遍回滚检查清单。
+Speaker 1: Before we approve the production deployment, let us go over the rollback checklist together.
+Speaker 1: /ræp ʌp/ ,/ræp ʌp/
+Speaker 1: "wrap up","wrap up","wrap up"
+Speaker 2: v. phr.，结束收尾；总结散会。常用搭配：wrap up the meeting（结束会议）；wrap up a task（收尾一项任务）。
+Speaker 2: 主动回忆请用英文表达：我们还剩两分钟，让我们确认一下谁负责 Syslog 告警规则，然后收尾散会。
+Speaker 1: We have two minutes left, so let us wrap up by confirming who owns the Syslog alerting rule.
+Speaker 1: /ˈklær.ə.faɪ/ ,/ˈkler.ə.faɪ/
+Speaker 1: "clarify","clarify","clarify"
+Speaker 2: v.，澄清；把模糊点说清楚。常用搭配：clarify the requirements（澄清需求）；clarify a point（澄清某个要点）。
+Speaker 2: 主动回忆请用英文表达：我确认澄清一下，DynamoDB 表里的原始 Syslog 事件应该保留三十天还是九十天？
+Speaker 1: Just to clarify, should the DynamoDB table retain raw Syslog events for thirty days or ninety days?
+Speaker 1: /ɪˈlæb.ə.reɪt/ ,/ɪˈlæb.ə.reɪt/
+Speaker 1: "elaborate","elaborate","elaborate"
+Speaker 2: v.，详细阐述；展开说明。常用搭配：elaborate on a point（就某一点展开详述）；could you elaborate on（能否请你详细说明一下……）。
+Speaker 2: 主动回忆请用英文表达：你能详细阐述一下你们团队是如何处理 Direct Connect 与 VPN 之间的 BGP 路由切换的吗？
+Speaker 1: Could you elaborate on how your team handled BGP route failover between Direct Connect and VPN?
+Speaker 1: /əkˈnɒl.ɪdʒ/ ,/əkˈnɑː.lɪdʒ/
+Speaker 1: "acknowledge","acknowledge","acknowledge"
+Speaker 2: v.，确认收到；承认；响应确认（如 ACK）。常用搭配：acknowledge an alert（确认响应一条告警）；acknowledge a risk（正视/承认一项风险）。
+Speaker 2: 主动回忆请用英文表达：值班工程师在两分钟内确认响应了 PagerDuty 告警并拉起了故障处理频道。
+Speaker 1: The on-call engineer acknowledged the PagerDuty alert within two minutes and opened the incident channel.
+Speaker 1: /əˈlaɪn/ ,/əˈlaɪn/
+Speaker 1: "align","align","align"
+Speaker 2: v.，对齐；达成一致；使协调同步。常用搭配：align on the approach（就技术方案达成对齐）；align with stakeholders（与干系人对齐）。
+Speaker 2: 主动回忆请用英文表达：我们今天先把 EventBridge 事件结构对齐，免得 Java 和 Python 服务各自走偏。
+Speaker 1: Let us align on the EventBridge event schema today so the Java and Python services do not diverge.
+Speaker 1: /kəʊˈɔː.dɪ.neɪt/ ,/koʊˈɔːr.dən.eɪt/
+Speaker 1: "coordinate","coordinate","coordinate"
+Speaker 2: v.，协调；统筹安排。常用搭配：coordinate across teams（跨团队协调）；coordinate a maintenance window（统筹协调维护窗口）。
+Speaker 2: 主动回忆请用英文表达：我统筹协调了 AWS 支持团队、OCI 网络团队以及大阪运维中心的割接窗口。
+Speaker 1: I coordinated the cutover window with AWS support, the OCI network team, and our Osaka operations center.
+Speaker 1: /kəˈlæb.ə.reɪt/ ,/kəˈlæb.ə.reɪt/
+Speaker 1: "collaborate","collaborate","collaborate"
+Speaker 2: v.，协作；共同合作完成。常用搭配：collaborate closely with（与……紧密协作）；collaborate on the design（共同合作设计方案）。
+Speaker 2: 主动回忆请用英文表达：我与前端 React 工程师紧密协作，优化了 GraphQL 分页并降低了延迟。
+Speaker 1: I collaborated closely with frontend React engineers to optimize GraphQL pagination and cut latency.
+Speaker 1: /fəˈsɪl.ɪ.teɪt/ ,/fəˈsɪl.ə.teɪt/
+Speaker 1: "facilitate","facilitate","facilitate"
+Speaker 2: v.，主持引导；促进；使……更顺畅。常用搭配：facilitate a retrospective（主持复盘会）；facilitate technical discussions（引导技术讨论）。
+Speaker 2: 主动回忆请用英文表达：作为技术负责人，我主持引导了架构评审会，让后端和网络团队的意见都得到充分表达。
+Speaker 1: As the technical lead, I facilitated the architecture design review so both backend and network voices were heard.
+Speaker 1: /ˈdel.ɪ.ɡeɪt/ ,/ˈdel.ə.ɡeɪt/
+Speaker 1: "delegate","delegate","delegate"
+Speaker 2: v.，委派；合理授权分配任务。常用搭配：delegate tasks effectively（高效委派任务）；delegate ownership to（将负责权授权给……）。
+Speaker 2: 主动回忆请用英文表达：我把 Terraform 标签清理任务委派给了一名中级工程师，自己则专注于 Direct Connect 割接。
+Speaker 1: I delegated the Terraform tagging cleanup to a mid-level engineer while I focused on the Direct Connect cutover.
+Speaker 1: /reɪz ə kənˈsɜːn/ ,/reɪz ə kənˈsɝːn/
+Speaker 1: "raise a concern","raise a concern","raise a concern"
+Speaker 2: v. phr.，提出担忧；指出潜在风险。常用搭配：raise a valid concern（提出一个有道理的担忧）；raise a concern about（就……提出担忧）。
+Speaker 2: 主动回忆请用英文表达：我想就未做备用 DNS 检查便执行数据库故障切换提出一点担忧。
+Speaker 1: I would like to raise a concern about running the database failover without a secondary DNS check.
+Speaker 1: /siːk ˌklær.ə.fɪˈkeɪ.ʃən/ ,/siːk ˌkler.ə.fəˈkeɪ.ʃən/
+Speaker 1: "seek clarification","seek clarification","seek clarification"
+Speaker 2: v. phr.，请求澄清；寻求明确说明。常用搭配：seek clarification on（就……请求澄清）；seek clarification from the client（向客户寻求澄清）。
+Speaker 2: 主动回忆请用英文表达：当验收标准看起来自相矛盾时，我立即向产品负责人请求了澄清。
+Speaker 1: When the acceptance criteria looked contradictory, I sought clarification from the product owner immediately.
+Speaker 1: /ɡet bæk tuː ˈsʌm.wʌn/ ,/ɡet bæk tuː ˈsʌm.wʌn/
+Speaker 1: "get back to someone","get back to someone","get back to someone"
+Speaker 2: v. phr.，稍后回复某人；查清楚后再给某人答复。常用搭配：get back to you by EOD（今天下班前回复你）；get back to someone with an answer（带着结论回复某人）。
+Speaker 2: 主动回忆请用英文表达：我手头没有确切的 DynamoDB 读容量数字，我查一下下午三点前回复你。
+Speaker 1: I do not have the exact DynamoDB read capacity figure in front of me, so let me check and get back to you by 3 p.m.
+Speaker 1: /tʌtʃ beɪs/ ,/tʌtʃ beɪs/
+Speaker 1: "touch base","touch base","touch base"
+Speaker 2: v. phr.，简短碰个头；联系同步一下近况。常用搭配：touch base with someone（和某人简短碰头沟通）；touch base quickly（快速同步一下）。
+Speaker 2: 主动回忆请用英文表达：我们站会后马上简短碰个头，核对一下 Kubernetes 节点亲和性规则。
+Speaker 1: Let us touch base right after stand-up to review the Kubernetes node affinity rules.
+Speaker 1: /riːtʃ aʊt/ ,/riːtʃ aʊt/
+Speaker 1: "reach out","reach out","reach out"
+Speaker 2: v. phr.，主动联系；向……求助或对接。常用搭配：reach out to someone（主动联系某人）；reach out for help（主动求助）。
+Speaker 2: 主动回忆请用英文表达：我主动联系了 AWS 企业支持团队，确认 Direct Connect 的 BGP 维护窗口。
+Speaker 1: I reached out to AWS Enterprise Support to confirm the Direct Connect BGP maintenance window.
+Speaker 1: /lʊk ˈɪn.tuː/ ,/lʊk ˈɪn.tuː/
+Speaker 1: "look into","look into","look into"
+Speaker 2: v. phr.，深入调查；排查研究。常用搭配：look into the root cause（排查根本原因）；look into the issue（调查这个问题）。
+Speaker 2: 主动回忆请用英文表达：我正在排查为什么 Java 升级后 Kubernetes 就绪探针会间歇性超时。
+Speaker 1: I am looking into why the Kubernetes readiness probe timed out intermittently after the Java upgrade.
+Speaker 1: /teɪk ˈɪn.tuː əˈkaʊnt/ ,/teɪk ˈɪn.tuː əˈkaʊnt/
+Speaker 1: "take into account","take into account","take into account"
+Speaker 2: v. phr.，将……考虑在内；纳入考量。常用搭配：take latency into account（将延迟纳入考量）；take cost optimization into account（把成本优化考虑在内）。
+Speaker 2: 主动回忆请用英文表达：我们的容灾方案将跨区域数据传输费用和 KMS 密钥复制都考虑在内了。
+Speaker 1: Our disaster-recovery plan takes cross-region data transfer fees and KMS key replication into account.
+Speaker 1: /ˈwɜːk.ə.raʊnd/ ,/ˈwɝːk.ə.raʊnd/
+Speaker 1: "workaround","workaround","workaround"
+Speaker 2: n.，临时变通方案；应急绕行方案。常用搭配：temporary workaround（临时变通方案）；put a workaround in place（部署临时绕行方案）。
+Speaker 2: 主动回忆请用英文表达：作为临时变通方案，我们在排查 FastConnect 期间先把 Syslog 流量切到了备用 IPSec VPN。
+Speaker 1: As a temporary workaround, we routed Syslog traffic over the backup IPSec VPN while investigating FastConnect.
+Speaker 1: /ˌpriːˈrek.wɪ.zɪt/ ,/ˌpriːˈrek.wə.zɪt/
+Speaker 1: "prerequisite","prerequisite","prerequisite"
+Speaker 2: n. / adj.，先决条件；前置要求。常用搭配：meet all prerequisites（满足所有先决条件）；deployment prerequisite（部署前置条件）。
+Speaker 2: 主动回忆请用英文表达：在部署私有 EKS 端点之前，开启 VPC DNS 主机名是一项强制性先决条件。
+Speaker 1: Enabling VPC DNS hostnames is a mandatory prerequisite before deploying our private EKS endpoints.
+Speaker 1: /əˈsʌmp.ʃən/ ,/əˈsʌmp.ʃən/
+Speaker 1: "assumption","assumption","assumption"
+Speaker 2: n.，假设前提；默认假定。常用搭配：validate an assumption（验证某项假设）；key design assumptions（关键设计假设）。
+Speaker 2: 主动回忆请用英文表达：我们的容量模型基于一个假设：峰值 SNMP 轮询维持在每秒五千条事件以下。
+Speaker 1: Our capacity model relied on the assumption that peak SNMP polling stays below five thousand events per second.
+Speaker 1: /kənˈstreɪnt/ ,/kənˈstreɪnt/
+Speaker 1: "constraint","constraint","constraint"
+Speaker 2: n.，约束条件；硬性限制。常用搭配：technical constraint（技术约束）；budget constraint（预算限制）。
+Speaker 2: 主动回忆请用英文表达：我们最核心的合规约束是客户遥测数据不能离开日本区域。
+Speaker 1: Our primary regulatory constraint is that customer telemetry data cannot leave the Japan region.
+Speaker 1: /əkˈsep.təns kraɪˈtɪə.ri.ə/ ,/əkˈsep.təns kraɪˈtɪr.i.ə/
+Speaker 1: "acceptance criteria","acceptance criteria","acceptance criteria"
+Speaker 2: n. phr. (pl.)，验收标准。常用搭配：define clear acceptance criteria（定义清晰的验收标准）；meet all acceptance criteria（满足全部验收标准）。
+Speaker 2: 主动回忆请用英文表达：每张 Jira 需求卡在进入迭代规划前都必须包含可量化的验收标准。
+Speaker 1: Every Jira story must include measurable acceptance criteria before it enters sprint planning.
+Speaker 1: /edʒ keɪs/ ,/edʒ keɪs/
+Speaker 1: "edge case","edge case","edge case"
+Speaker 2: n. phr.，边界情况；极端异常场景。常用搭配：handle edge cases（处理边界情况）；uncover an edge case（发现一个极端边界场景）。
+Speaker 2: 主动回忆请用英文表达：我们的单元测试覆盖了正常 Syslog 报文，但漏掉了截断的 UTF-8 多字节字符串这种边界情况。
+Speaker 1: Our unit tests covered normal Syslog payloads, but we missed the edge case of truncated UTF-8 multibyte strings.
+Speaker 1: /rɪˈvɪʒ.ən/ ,/rɪˈvɪʒ.ən/
+Speaker 1: "revision","revision","revision"
+Speaker 2: n.，修订版本；修改版（文档/配置/镜像）。常用搭配：revision history（修订历史）；roll back to a previous revision（回滚到上一个修订版本）。
+Speaker 2: 主动回忆请用英文表达：请查看接口规格书里的修订历史表，看看 v2.3 修改了哪些字段。
+Speaker 1: Please check the revision history table in the API spec to see which fields changed in v2.3.
+Speaker 1: /əˈmend.mənt/ ,/əˈmend.mənt/
+Speaker 1: "amendment","amendment","amendment"
+Speaker 2: n.，正式修正案；条款变更补充。常用搭配：contract amendment（合同补充修正条款）；propose an amendment（提议一项正式修订条款）。
+Speaker 2: 主动回忆请用英文表达：把 Azure 监控纳入当前阶段需要由 PMO 签署一份正式的范围变更修正案。
+Speaker 1: Adding Azure monitoring to the current phase requires a formal scope amendment signed by the PMO.

@@ -1,0 +1,1307 @@
+{
+  "id": "list01",
+  "title": "List 01 · 面试、会议与协作核心 (50词)",
+  "description": "IT Interview, Daily Meeting, Team Collaboration & Requirements Core",
+  "items": [
+    {
+      "id": "v000001",
+      "sourceKey": "6b8733e9fc1d39f20e102504057cfad872e0259a701e7fa27527f8aba592d511",
+      "word": "proficiency",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/prəˈfɪʃ.ən.si/",
+        "us": "/prəˈfɪʃ.ən.si/"
+      },
+      "meaning": "精通；熟练程度",
+      "collocation": {
+        "en": "demonstrate proficiency in",
+        "zh": "展现出在……方面的熟练度"
+      },
+      "example": {
+        "en": "Over the past two decades, I have built strong proficiency in Java, Spring Boot, and cloud-native architecture.",
+        "zh": "在过去二十多年里，我在 Java、Spring Boot 和云原生架构方面积累了深厚的熟练度。"
+      },
+      "images": [],
+      "notes": "在英文技术面试中，面试官经常区分 familiarity（了解）、working knowledge（能上手用）与 proficiency（精通并能独立排障和带人）。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000002",
+      "sourceKey": "8a1cace9acef4e4936c3f968d78140fa0e188ca436e43cb1041257a4a59b716c",
+      "word": "accomplishment",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/əˈkʌm.plɪʃ.mənt/",
+        "us": "/əˈkɑːm.plɪʃ.mənt/"
+      },
+      "meaning": "成就；实际交付成果",
+      "collocation": {
+        "en": "key accomplishment",
+        "zh": "核心成就"
+      },
+      "example": {
+        "en": "One key accomplishment was migrating our legacy monitoring stack to an event-driven Lambda and DynamoDB pipeline.",
+        "zh": "一项核心成果是将老旧的监控栈迁移到了基于 Lambda 和 DynamoDB 的事件驱动流水线。"
+      },
+      "images": [],
+      "notes": "外企技术面试必考题 'What is your proudest technical accomplishment?'，通常用 STAR 结构（Situation, Task, Action, Result）回答。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000003",
+      "sourceKey": "32db5e025eb3d7fa99d7522519ae4ece848caa60218dc89e802c8ec66d408254",
+      "word": "ownership",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈəʊ.nə.ʃɪp/",
+        "us": "/ˈoʊ.nɚ.ʃɪp/"
+      },
+      "meaning": "主人翁意识；端到端负责",
+      "collocation": {
+        "en": "take ownership of",
+        "zh": "对……承担端到端责任"
+      },
+      "example": {
+        "en": "I took end-to-end ownership of the SNMP and Syslog ingestion service from architecture design to on-call runbooks.",
+        "zh": "我端到端负责了 SNMP 与 Syslog 采集服务，从架构设计一直到值班运维手册。"
+      },
+      "images": [],
+      "notes": "Ownership 是 AWS/外企资深工程师（Senior/Staff/Tech Lead）的核心考察维度：不仅写代码，更对 SLA、成本、安全、运维负责。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000004",
+      "sourceKey": "31d0cb6545ca70317ad9646ff619c4c03db50ff30edcf8eb854c34d5c9ff0c26",
+      "word": "initiative",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɪˈnɪʃ.ə.tɪv/",
+        "us": "/ɪˈnɪʃ.ə.tɪv/"
+      },
+      "meaning": "主动性；专项倡议/改进计划",
+      "collocation": {
+        "en": "take the initiative",
+        "zh": "采取主动；率先行动"
+      },
+      "example": {
+        "en": "I took the initiative to automate our Terraform plan checks in GitHub Actions before anyone requested it.",
+        "zh": "在没人要求的情况下，我主动在 GitHub Actions 里自动化了 Terraform plan 检查。"
+      },
+      "images": [],
+      "notes": "在 Tech Lead / PL 面试中，经常需要同时展示 personal initiative（个人主动性）和 cross-team technical initiatives（跨团队技术专项）。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000005",
+      "sourceKey": "3faf14617db0d39af2a03d46eceb3b8961f34cab33e707f4050ccf04e34f1060",
+      "word": "track record",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈtræk ˌrek.ɔːd/",
+        "us": "/ˈtræk ˌrek.ɚd/"
+      },
+      "meaning": "过往实绩；长期履历记录",
+      "collocation": {
+        "en": "proven track record",
+        "zh": "经过验证的过往实绩"
+      },
+      "example": {
+        "en": "I bring a proven track record of delivering enterprise backend systems in Java, Go, and Python.",
+        "zh": "我拥有使用 Java、Go 和 Python 交付企业级后端系统的成熟实绩。"
+      },
+      "images": [],
+      "notes": "外企 JD 中高频出现 'proven track record of...'，用来区分“只听说过概念”和“在生产环境真正扛过压力并交付过”。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000006",
+      "sourceKey": "6ed36e020325484c91389964f675a33c976464130ee594e1b2f18717b2cb38de",
+      "word": "transferable skills",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/trænsˈfɜː.rə.bəl skɪlz/",
+        "us": "/trænsˈfɝː.ə.bəl skɪlz/"
+      },
+      "meaning": "可迁移技能",
+      "collocation": {
+        "en": "apply transferable skills",
+        "zh": "运用可迁移技能"
+      },
+      "example": {
+        "en": "Even if a team uses Azure instead of AWS, my VPC networking and Terraform design are directly transferable skills.",
+        "zh": "即使团队用 Azure 而不是 AWS，我的 VPC 网络设计和 Terraform 架构能力都是可以直接迁移的技能。"
+      },
+      "images": [],
+      "notes": "20年以上资深工程师面试新栈岗位时，用 transferable skills 说明“我不靠死背某家云厂商菜单，而是掌握底层 TCP/IP、分布式系统与工程管理规律”。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000007",
+      "sourceKey": "40d8bb2a35888da9b09d9c945aa7ed7d180491bf222c6a5f749e013acf712589",
+      "word": "adaptability",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/əˌdæp.təˈbɪl.ə.ti/",
+        "us": "/əˌdæp.təˈbɪl.ə.t̬i/"
+      },
+      "meaning": "适应能力；快速应变力",
+      "collocation": {
+        "en": "demonstrate adaptability",
+        "zh": "展现出适应能力"
+      },
+      "example": {
+        "en": "Moving smoothly from Java Spring Boot services to Go microservices demonstrated my technical adaptability.",
+        "zh": "从 Java Spring Boot 服务平稳切换到 Go 微服务体现了我的技术适应能力。"
+      },
+      "images": [],
+      "notes": "面对外企面试官担心“资深工程师是否固守旧技术栈”的隐忧，adaptability 是证明持续学习与跨云上手速度的关键词。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000008",
+      "sourceKey": "a670b3a31c12900c263c093afdc50ec0f6d89cb6450448457a405ed6ec6f1e2a",
+      "word": "accomplish",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/əˈkʌm.plɪʃ/",
+        "us": "/əˈkɑːm.plɪʃ/"
+      },
+      "meaning": "完成；实现（有难度的目标）",
+      "collocation": {
+        "en": "accomplish a goal",
+        "zh": "实现目标"
+      },
+      "example": {
+        "en": "We accomplished a zero-downtime cutover between Tokyo and Osaka clusters using blue-green routing.",
+        "zh": "我们通过蓝绿路由实现了东京与大阪集群之间的零停机切换。"
+      },
+      "images": [],
+      "notes": "面试中用 accomplished 替代平淡的 did 或 finished，能立刻提升高级工程师表达的专业感。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000009",
+      "sourceKey": "ae75c978537f2bb8dc4917c67e076045701226d5ba97b652603d45725412f829",
+      "word": "leverage",
+      "partOfSpeech": "v. / n.",
+      "ipa": {
+        "uk": "/ˈliː.vər.ɪdʒ/",
+        "us": "/ˈlev.ɚ.ɪdʒ/"
+      },
+      "meaning": "充分利用；发挥……的杠杆优势",
+      "collocation": {
+        "en": "leverage managed services",
+        "zh": "充分利用托管服务"
+      },
+      "example": {
+        "en": "We leveraged AWS EventBridge and Lambda to decouple alert enrichment from the core SNMP collector.",
+        "zh": "我们充分利用 AWS EventBridge 和 Lambda 将告警富化逻辑与核心 SNMP 采集器解耦。"
+      },
+      "images": [],
+      "notes": "英美发音差异明显：英式读 /ˈliː.vər.ɪdʒ/，美式常读 /ˈlev.ɚ.ɪdʒ/。外企架构评审和面试中极高频。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000010",
+      "sourceKey": "8f221142233877f35f8d29ad4af810f415b2f7298fd9b5388a88a6aecf319cad",
+      "word": "deliver",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/dɪˈlɪv.ər/",
+        "us": "/dɪˈlɪv.ɚ/"
+      },
+      "meaning": "交付；如期兑现成果",
+      "collocation": {
+        "en": "deliver on time",
+        "zh": "按期交付"
+      },
+      "example": {
+        "en": "As a technical lead, I focus on helping the team deliver reliable releases without burning out.",
+        "zh": "作为技术负责人，我专注于帮助团队稳定交付高质量版本，同时避免过度消耗。"
+      },
+      "images": [],
+      "notes": "Amazon 领导力准则 'Deliver Results' 的核心词，外企工程管理中 delivery excellence 指持续稳定交付的能力。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000011",
+      "sourceKey": "b6714321d59ef2e52817a16b106a2b2eaaa3d2160c81f8811730bc5040fdaaa5",
+      "word": "take the lead",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/teɪk ðə liːd/",
+        "us": "/teɪk ðə liːd/"
+      },
+      "meaning": "牵头主导；带头推进",
+      "collocation": {
+        "en": "take the lead on",
+        "zh": "牵头负责某项任务"
+      },
+      "example": {
+        "en": "When the production VPN tunnel flapped at midnight, I took the lead on coordinating the AWS and OCI network engineers.",
+        "zh": "当午夜生产 VPN 隧道抖动时，我牵头协调 AWS 和 OCI 网络工程师排查。"
+      },
+      "images": [],
+      "notes": "非常适合 BSE、PL、Tech Lead 在面试中描述自己如何跨部门牵头推进复杂技术任务，而不显得居高临下。",
+      "tags": [
+        "cat01",
+        "IT Interview",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000012",
+      "sourceKey": "b044550d7b07ab404083a6a76332be3b62a1de9c2053bd198ab20aa267a948b3",
+      "word": "attendee",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/əˌtenˈdiː/",
+        "us": "/əˌtenˈdiː/"
+      },
+      "meaning": "参会人员；出席者",
+      "collocation": {
+        "en": "meeting attendees",
+        "zh": "与会人员"
+      },
+      "example": {
+        "en": "Please make sure every attendee from the OCI networking team receives the updated architecture slides.",
+        "zh": "请确保来自 OCI 网络团队的每位参会人员都收到更新后的架构幻灯片。"
+      },
+      "images": [],
+      "notes": "Outlook、Google Calendar、Teams 会议邀请界面中 Required attendees / Optional attendees 就是这个词。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000013",
+      "sourceKey": "55ef57dc235e879830a6cff65f53d302ee1b4962c705675903ad36d2d7c717ce",
+      "word": "minutes",
+      "partOfSpeech": "n. (pl.)",
+      "ipa": {
+        "uk": "/ˈmɪn.ɪts/",
+        "us": "/ˈmɪn.ɪts/"
+      },
+      "meaning": "会议纪要",
+      "collocation": {
+        "en": "take minutes",
+        "zh": "做会议纪要"
+      },
+      "example": {
+        "en": "I will take minutes during today's architecture review and post them in Confluence right after.",
+        "zh": "今天的架构评审我来做会议纪要，会后马上发到 Confluence。"
+      },
+      "images": [],
+      "notes": "在外企和跨国项目（尤其是日企/外企 BSE、PL、PMO 场景）中，MoM（Minutes of Meeting）是保障跨时区对齐的关键交付物。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000014",
+      "sourceKey": "edcc38beac045fe872acaf5f0cb2ce8b9cdca5f680930633a5c7bbee8e6fbd53",
+      "word": "briefing",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbriː.fɪŋ/",
+        "us": "/ˈbriː.fɪŋ/"
+      },
+      "meaning": "情况简报；会前通气会",
+      "collocation": {
+        "en": "executive briefing",
+        "zh": "管理层简报"
+      },
+      "example": {
+        "en": "Before the migration window opens, the release manager will hold a ten-minute technical briefing.",
+        "zh": "在迁移窗口开启前，发布经理将召开十分钟的技术通气简报会。"
+      },
+      "images": [],
+      "notes": "在 P1 故障响应或大型割接前，Incident Commander 会做 5–10 分钟的 briefing 同步现状、影响面与分工。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000015",
+      "sourceKey": "c394809d56e1716dc4bf3881a94e76e0c9e90272f3d4e83816e5d81fc9b54b7a",
+      "word": "stand-up meeting",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈstænd.ʌp ˈmiː.tɪŋ/",
+        "us": "/ˈstænd.ʌp ˈmiː.t̬ɪŋ/"
+      },
+      "meaning": "每日站会（敏捷短会）",
+      "collocation": {
+        "en": "daily stand-up meeting",
+        "zh": "每日站会"
+      },
+      "example": {
+        "en": "In our daily stand-up meeting, each engineer shares yesterday's progress, today's plan, and any blockers.",
+        "zh": "在我们的每日站会中，每位工程师同步昨日进展、今日计划以及阻塞项。"
+      },
+      "images": [],
+      "notes": "外企 IT 团队每天早上的第一场英文实战就是 daily stand-up，核心结构是 Yesterday / Today / Blockers。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000016",
+      "sourceKey": "e35eb2d37c14fd8a54e1723592e52e7b0088190647e0b83313f66914ef660ed0",
+      "word": "status update",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈsteɪ.təs ˈʌp.deɪt/",
+        "us": "/ˈstæt̬.əs ˈʌp.deɪt/"
+      },
+      "meaning": "进度更新；状态同步",
+      "collocation": {
+        "en": "give a quick status update",
+        "zh": "做一次简短进度更新"
+      },
+      "example": {
+        "en": "Here is a quick status update on the OKE cluster upgrade: staging passed all smoke tests this morning.",
+        "zh": "汇报一下 OKE 集群升级的进度更新：预发环境今早已通过全部冒烟测试。"
+      },
+      "images": [],
+      "notes": "无论早会发言、Jira 评论还是 P1 故障群播报，清晰的结构化 status update（已完成 + 进行中 + 风险）是资深工程师的标配。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000017",
+      "sourceKey": "1554decd8bd8582e9953fcc405cc9a281fcbc6556443dcd7aa72372c9192bd78",
+      "word": "action item",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈæk.ʃən ˈaɪ.təm/",
+        "us": "/ˈæk.ʃən ˈaɪ.təm/"
+      },
+      "meaning": "待办行动项",
+      "collocation": {
+        "en": "assign an action item",
+        "zh": "指派待办行动项"
+      },
+      "example": {
+        "en": "Let us wrap up by reviewing our action items and confirming the owner for each Terraform change.",
+        "zh": "我们最后回顾一下各项待办行动项，并确认每项 Terraform 变更的负责人。"
+      },
+      "images": [],
+      "notes": "在英文会议结尾用 'Let me recap the action items...' 是技术负责人掌控会议节奏的黄金句式。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000018",
+      "sourceKey": "d55f3a97f417f7d00e36415397db1a4048771410c974ea98c0872ed7a137552e",
+      "word": "blocker",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈblɒk.ər/",
+        "us": "/ˈblɑː.kɚ/"
+      },
+      "meaning": "阻塞项；卡点问题",
+      "collocation": {
+        "en": "hit a blocker",
+        "zh": "遇到阻塞卡点"
+      },
+      "example": {
+        "en": "I have one blocker today: I am waiting for IAM permissions to create the KMS key in the staging account.",
+        "zh": "我今天有一个阻塞项：正在等待在预发账号里创建 KMS 密钥的 IAM 权限。"
+      },
+      "images": [],
+      "notes": "站会必备高频词：'No blockers on my side.'（我这边没有阻塞项）或 'My main blocker is...'。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000019",
+      "sourceKey": "ac4b3846ab1f9f325ed1211382b14ccc0f65e68531290924868ec488b9ab2cf2",
+      "word": "dependency",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/dɪˈpen.dən.si/",
+        "us": "/dɪˈpen.dən.si/"
+      },
+      "meaning": "依赖项；前置依赖关系",
+      "collocation": {
+        "en": "cross-team dependency",
+        "zh": "跨团队依赖"
+      },
+      "example": {
+        "en": "Our Kubernetes deployment has a hard dependency on the OCI FastConnect circuit being provisioned first.",
+        "zh": "我们的 Kubernetes 部署对 OCI FastConnect 专线的先期开通有硬性依赖。"
+      },
+      "images": [],
+      "notes": "在微服架构、Terraform 资源图和项目管理甘特图中，识别并解耦 dependency 是控制交付风险的核心。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000020",
+      "sourceKey": "f4bd6b2349ea57bf85c39edb361b48b59b67eb1224fcb2343902ecaa3a4c154c",
+      "word": "outstanding",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˌaʊtˈstæn.dɪŋ/",
+        "us": "/ˌaʊtˈstæn.dɪŋ/"
+      },
+      "meaning": "未解决的；待处理的（职场会议高频义，也指杰出的）",
+      "collocation": {
+        "en": "outstanding issues",
+        "zh": "未解决的问题"
+      },
+      "example": {
+        "en": "Before we request production sign-off, we still have two outstanding security tickets to close.",
+        "zh": "在申请生产签核前，我们还有两张未解决的安全工单需要关闭。"
+      },
+      "images": [],
+      "notes": "极易踩坑的一词多义！外企 PM 说 'Let's review the outstanding items' 指的是排查遗留未关闭项。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000021",
+      "sourceKey": "0c48417ba0bad7b364c40f3adc4bb9e001bfd4fa544b4429c6cb7a9dd8ee282c",
+      "word": "on track",
+      "partOfSpeech": "adj. phr.",
+      "ipa": {
+        "uk": "/ɒn træk/",
+        "us": "/ɑːn træk/"
+      },
+      "meaning": "按计划推进；在正轨上",
+      "collocation": {
+        "en": "stay on track",
+        "zh": "保持按计划推进"
+      },
+      "example": {
+        "en": "Good news: the Tokyo Terraform deployment is on track for Friday's staging cutover.",
+        "zh": "好消息：东京区域的 Terraform 部署正按计划推进，周五可进行预发切换。"
+      },
+      "images": [],
+      "notes": "在 PMO 红黄绿（RAG）项目健康度汇报中，Green 状态通常口头汇报为 'We are on track.'。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000022",
+      "sourceKey": "63dd820683d809cdf391a1aa239ced79dbbee89f3583173c23fdd84b78e3c2ba",
+      "word": "behind schedule",
+      "partOfSpeech": "adj. phr.",
+      "ipa": {
+        "uk": "/bɪˈhaɪnd ˈʃedʒ.uːl/",
+        "us": "/bɪˈhaɪnd ˈskedʒ.uːl/"
+      },
+      "meaning": "落后于计划；进度延期",
+      "collocation": {
+        "en": "fall behind schedule",
+        "zh": "进度落后于计划"
+      },
+      "example": {
+        "en": "We are two days behind schedule on the VPN tunnel tests because the partner firewall rules were delayed.",
+        "zh": "由于合作方防火墙规则延期，我们的 VPN 隧道测试比计划落后了两天。"
+      },
+      "images": [],
+      "notes": "在外企管理文化中，尽早透明汇报 behind schedule 并附上恢复方案（mitigation plan），远比瞒到最后一刻爆雷更专业。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000023",
+      "sourceKey": "10e4dc36e498d6c72b270d69d3dc6aa62ec88693009de38e6aa6365953204ed3",
+      "word": "ahead of schedule",
+      "partOfSpeech": "adj. phr.",
+      "ipa": {
+        "uk": "/əˈhed əv ˈʃedʒ.uːl/",
+        "us": "/əˈhed əv ˈskedʒ.uːl/"
+      },
+      "meaning": "提前于计划；超前完成",
+      "collocation": {
+        "en": "finish ahead of schedule",
+        "zh": "提前完成"
+      },
+      "example": {
+        "en": "Thanks to reusable Terraform modules, we provisioned the Osaka disaster-recovery VPC ahead of schedule.",
+        "zh": "得益于可复用的 Terraform 模块，我们提前完成了大阪容灾 VPC 的开通。"
+      },
+      "images": [],
+      "notes": "项目汇报中说 'We are ahead of schedule, so we can pull in one backlog item or expand soak testing' 非常加分。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000024",
+      "sourceKey": "a795d9e2fa2df164d6697cc9dfb07d8eb4c347322e60c4a83209a02ba0b47a16",
+      "word": "bring up",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/brɪŋ ʌp/",
+        "us": "/brɪŋ ʌp/"
+      },
+      "meaning": "提出（话题/问题）；拉起（服务/节点）",
+      "collocation": {
+        "en": "bring up a concern",
+        "zh": "提出一项担忧"
+      },
+      "example": {
+        "en": "I want to bring up a latency concern we observed on the Tokyo-to-Osaka replication link.",
+        "zh": "我想提出我们在东京到大阪复制链路上观察到的延迟隐忧。"
+      },
+      "images": [],
+      "notes": "IT 职场双栖高频短语：开会说 'Can I bring up one quick point?'；网络运维说 'bring up the BGP interface'。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000025",
+      "sourceKey": "5a560695dfe68ae420a6d29cfc551a73724e09384a92c5842acd0d6c3a73e6e8",
+      "word": "walk through",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/wɔːk θruː/",
+        "us": "/wɑːk θruː/"
+      },
+      "meaning": "逐步讲解；带着过一遍流程/代码",
+      "collocation": {
+        "en": "walk someone through the architecture",
+        "zh": "带某人逐步过一遍架构"
+      },
+      "example": {
+        "en": "Let me walk you through the AWS Direct Connect and OCI FastConnect routing diagram step by step.",
+        "zh": "让我一步步带你们过一遍 AWS Direct Connect 与 OCI FastConnect 的路由图。"
+      },
+      "images": [],
+      "notes": "英文技术分享与系统设计面试的开场神句：'Let me share my screen and walk you through the high-level architecture.'",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000026",
+      "sourceKey": "35f4ecb2b0a240c6c0ee1fa34bbd613a5fb051012e428c01d674866bff5f486f",
+      "word": "go over",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/ɡəʊ ˈəʊ.vər/",
+        "us": "/ɡoʊ ˈoʊ.vɚ/"
+      },
+      "meaning": "复核；逐项过一遍",
+      "collocation": {
+        "en": "go over the checklist",
+        "zh": "过一遍检查清单"
+      },
+      "example": {
+        "en": "Before we approve the production deployment, let us go over the rollback checklist together.",
+        "zh": "在批准生产部署前，我们一起过一遍回滚检查清单。"
+      },
+      "images": [],
+      "notes": "会议开场与发布评审高频句：'Let's quickly go over today's agenda.' / 'Let's go over the pre-flight checklist.'",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000027",
+      "sourceKey": "ce445b7640ab2c95bbb287788d7fc66b61f3e628aff238e12414ff75f736fb35",
+      "word": "wrap up",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/ræp ʌp/",
+        "us": "/ræp ʌp/"
+      },
+      "meaning": "结束收尾；总结散会",
+      "collocation": {
+        "en": "wrap up the meeting",
+        "zh": "结束会议"
+      },
+      "example": {
+        "en": "We have two minutes left, so let us wrap up by confirming who owns the Syslog alerting rule.",
+        "zh": "我们还剩两分钟，让我们确认一下谁负责 Syslog 告警规则，然后收尾散会。"
+      },
+      "images": [],
+      "notes": "作为 PL/Tech Lead 主持英文会议控制时间时，'Let's wrap up here and give everyone five minutes back' 是极地道的高情商收尾。",
+      "tags": [
+        "cat02",
+        "Daily Meeting",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000028",
+      "sourceKey": "ffe887a2772dc5886af01d7aa688c6bf7fdfc65d3c36f29515431e06aef844d6",
+      "word": "clarify",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈklær.ə.faɪ/",
+        "us": "/ˈkler.ə.faɪ/"
+      },
+      "meaning": "澄清；把模糊点说清楚",
+      "collocation": {
+        "en": "clarify the requirements",
+        "zh": "澄清需求"
+      },
+      "example": {
+        "en": "Just to clarify, should the DynamoDB table retain raw Syslog events for thirty days or ninety days?",
+        "zh": "我确认澄清一下，DynamoDB 表里的原始 Syslog 事件应该保留三十天还是九十天？"
+      },
+      "images": [],
+      "notes": "跨国团队英文开会时，'Just to clarify, do you mean...?' 是避免需求返工的最强句型。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000029",
+      "sourceKey": "e808c06163e71721abbd59ef82e1de2f95c9dc746d761b3e0dcb815c0fc71ece",
+      "word": "elaborate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɪˈlæb.ə.reɪt/",
+        "us": "/ɪˈlæb.ə.reɪt/"
+      },
+      "meaning": "详细阐述；展开说明",
+      "collocation": {
+        "en": "elaborate on a point",
+        "zh": "就某一点展开详述"
+      },
+      "example": {
+        "en": "Could you elaborate on how your team handled BGP route failover between Direct Connect and VPN?",
+        "zh": "你能详细阐述一下你们团队是如何处理 Direct Connect 与 VPN 之间的 BGP 路由切换的吗？"
+      },
+      "images": [],
+      "notes": "英文面试中面试官追问高频句：'Could you elaborate on that?'；你自己主动展开时也可以说 'Let me elaborate on that point.'。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000030",
+      "sourceKey": "23990acbc20379629e35be3e0c696fece53c832f413c2969ec1d13feea0b2542",
+      "word": "acknowledge",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/əkˈnɒl.ɪdʒ/",
+        "us": "/əkˈnɑː.lɪdʒ/"
+      },
+      "meaning": "确认收到；承认；响应确认（如 ACK）",
+      "collocation": {
+        "en": "acknowledge an alert",
+        "zh": "确认响应一条告警"
+      },
+      "example": {
+        "en": "The on-call engineer acknowledged the PagerDuty alert within two minutes and opened the incident channel.",
+        "zh": "值班工程师在两分钟内确认响应了 PagerDuty 告警并拉起了故障处理频道。"
+      },
+      "images": [],
+      "notes": "IT 双重高频词：技术上指 TCP ACK / 消息队列消息确认 / 告警认领；沟通上用于在反驳前先礼貌肯定对方观点（'I acknowledge that..., however...'）。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000031",
+      "sourceKey": "e7b718bc045c57c6e3862e1a58364cb138daf48d680bb2720d42fa81556d0323",
+      "word": "align",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/əˈlaɪn/",
+        "us": "/əˈlaɪn/"
+      },
+      "meaning": "对齐；达成一致；使协调同步",
+      "collocation": {
+        "en": "align on the approach",
+        "zh": "就技术方案达成对齐"
+      },
+      "example": {
+        "en": "Let us align on the EventBridge event schema today so the Java and Python services do not diverge.",
+        "zh": "我们今天先把 EventBridge 事件结构对齐，免得 Java 和 Python 服务各自走偏。"
+      },
+      "images": [],
+      "notes": "外企会议最高频词之一：'Are we all aligned on the next steps?'（关于下一步大家是否都已对齐？）",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000032",
+      "sourceKey": "5a131568060591a643d4c05e80e2c670b1b11eefa473c127cd53f938f05c5072",
+      "word": "coordinate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/kəʊˈɔː.dɪ.neɪt/",
+        "us": "/koʊˈɔːr.dən.eɪt/"
+      },
+      "meaning": "协调；统筹安排",
+      "collocation": {
+        "en": "coordinate across teams",
+        "zh": "跨团队协调"
+      },
+      "example": {
+        "en": "I coordinated the cutover window with AWS support, the OCI network team, and our Osaka operations center.",
+        "zh": "我统筹协调了 AWS 支持团队、OCI 网络团队以及大阪运维中心的割接窗口。"
+      },
+      "images": [],
+      "notes": "BSE、PL 和 PMO 每天都在做 coordination：协调割接窗口、安全审批、跨云专线联调。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000033",
+      "sourceKey": "5abb9891f31ba0399cf138f3239e96edb0937550545662d88f2974783beaaf45",
+      "word": "collaborate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/kəˈlæb.ə.reɪt/",
+        "us": "/kəˈlæb.ə.reɪt/"
+      },
+      "meaning": "协作；共同合作完成",
+      "collocation": {
+        "en": "collaborate closely with",
+        "zh": "与……紧密协作"
+      },
+      "example": {
+        "en": "I collaborated closely with frontend React engineers to optimize GraphQL pagination and cut latency.",
+        "zh": "我与前端 React 工程师紧密协作，优化了 GraphQL 分页并降低了延迟。"
+      },
+      "images": [],
+      "notes": "行为面试高频问题 'Tell me about a time you collaborated across teams' 的标准核心动词。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000034",
+      "sourceKey": "57bf0363ada68dee553731d7a15557b418bc3e80abbddd305179996cbe89843d",
+      "word": "facilitate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/fəˈsɪl.ɪ.teɪt/",
+        "us": "/fəˈsɪl.ə.teɪt/"
+      },
+      "meaning": "主持引导；促进；使……更顺畅",
+      "collocation": {
+        "en": "facilitate a retrospective",
+        "zh": "主持复盘会"
+      },
+      "example": {
+        "en": "As the technical lead, I facilitated the architecture design review so both backend and network voices were heard.",
+        "zh": "作为技术负责人，我主持引导了架构评审会，让后端和网络团队的意见都得到充分表达。"
+      },
+      "images": [],
+      "notes": "Tech Lead、Scrum Master、BSE 主持跨国技术评审或复盘时，用 facilitate 体现中性、高效的引导力。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000035",
+      "sourceKey": "137e76f1cbe9680bb0d4f62a32915e7e6c18f73bed7afef38c89eeaf552887d5",
+      "word": "delegate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈdel.ɪ.ɡeɪt/",
+        "us": "/ˈdel.ə.ɡeɪt/"
+      },
+      "meaning": "委派；合理授权分配任务",
+      "collocation": {
+        "en": "delegate tasks effectively",
+        "zh": "高效委派任务"
+      },
+      "example": {
+        "en": "I delegated the Terraform tagging cleanup to a mid-level engineer while I focused on the Direct Connect cutover.",
+        "zh": "我把 Terraform 标签清理任务委派给了一名中级工程师，自己则专注于 Direct Connect 割接。"
+      },
+      "images": [],
+      "notes": "既是 Tech Lead / PL 管理面试核心词，也是 DNS Zone Delegation 和设计模式 Delegation Pattern 的专业术语。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000036",
+      "sourceKey": "4823e6054027d948db4471ed2ea2494dbe47603cd3dd11450ce4fd724f299184",
+      "word": "raise a concern",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/reɪz ə kənˈsɜːn/",
+        "us": "/reɪz ə kənˈsɝːn/"
+      },
+      "meaning": "提出担忧；指出潜在风险",
+      "collocation": {
+        "en": "raise a valid concern",
+        "zh": "提出一个有道理的担忧"
+      },
+      "example": {
+        "en": "I would like to raise a concern about running the database failover without a secondary DNS check.",
+        "zh": "我想就未做备用 DNS 检查便执行数据库故障切换提出一点担忧。"
+      },
+      "images": [],
+      "notes": "在英文架构评审中不同意方案时，用 'I'd like to raise a concern regarding...' 比直接说 'Your design is wrong' 专业十倍。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000037",
+      "sourceKey": "bd84778310a2194ee778b29513ff99a53287232cf9c7eedde660d0f6b0c80d1c",
+      "word": "seek clarification",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/siːk ˌklær.ə.fɪˈkeɪ.ʃən/",
+        "us": "/siːk ˌkler.ə.fəˈkeɪ.ʃən/"
+      },
+      "meaning": "请求澄清；寻求明确说明",
+      "collocation": {
+        "en": "seek clarification on",
+        "zh": "就……请求澄清"
+      },
+      "example": {
+        "en": "When the acceptance criteria looked contradictory, I sought clarification from the product owner immediately.",
+        "zh": "当验收标准看起来自相矛盾时，我立即向产品负责人请求了澄清。"
+      },
+      "images": [],
+      "notes": "在日企/外企 BSE 与海外客户对接中，'I am writing to seek clarification on two points...' 是顶级专业邮件开场白。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000038",
+      "sourceKey": "323ca375385c620ed73a86d37709e4a392a8d28e37f34ac77eed39af2bfa9ccf",
+      "word": "get back to someone",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/ɡet bæk tuː ˈsʌm.wʌn/",
+        "us": "/ɡet bæk tuː ˈsʌm.wʌn/"
+      },
+      "meaning": "稍后回复某人；查清楚后再给某人答复",
+      "collocation": {
+        "en": "get back to you by EOD",
+        "zh": "今天下班前回复你"
+      },
+      "example": {
+        "en": "I do not have the exact DynamoDB read capacity figure in front of me, so let me check and get back to you by 3 p.m.",
+        "zh": "我手头没有确切的 DynamoDB 读容量数字，我查一下下午三点前回复你。"
+      },
+      "images": [],
+      "notes": "英文会议被问到拿不准的细节时，与其瞎猜，不如大方说 'Let me verify that and get back to you by end of day.'，既诚实又靠谱。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000039",
+      "sourceKey": "df0ceba24ad92cd67bd4d597f1e3241c189b54aef45dc31bd567500fed59b1a9",
+      "word": "touch base",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/tʌtʃ beɪs/",
+        "us": "/tʌtʃ beɪs/"
+      },
+      "meaning": "简短碰个头；联系同步一下近况",
+      "collocation": {
+        "en": "touch base with someone",
+        "zh": "和某人简短碰头沟通"
+      },
+      "example": {
+        "en": "Let us touch base right after stand-up to review the Kubernetes node affinity rules.",
+        "zh": "我们站会后马上简短碰个头，核对一下 Kubernetes 节点亲和性规则。"
+      },
+      "images": [],
+      "notes": "Slack 和邮件里非常友好自然的短语：'Just touching base on...' 显得既跟进紧密又不具压迫感。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000040",
+      "sourceKey": "13917c00c2ad851f1effda17a82f5937df7edd1786464f21319627cae93eaaca",
+      "word": "reach out",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/riːtʃ aʊt/",
+        "us": "/riːtʃ aʊt/"
+      },
+      "meaning": "主动联系；向……求助或对接",
+      "collocation": {
+        "en": "reach out to someone",
+        "zh": "主动联系某人"
+      },
+      "example": {
+        "en": "I reached out to AWS Enterprise Support to confirm the Direct Connect BGP maintenance window.",
+        "zh": "我主动联系了 AWS 企业支持团队，确认 Direct Connect 的 BGP 维护窗口。"
+      },
+      "images": [],
+      "notes": "邮件和入职自我介绍的万能暖心结尾：'Feel free to reach out anytime on Slack.'",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000041",
+      "sourceKey": "e4aaf15869bd4da24906d194aaea901f2dd68c0926af4433e3592dfffea12ab5",
+      "word": "look into",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/lʊk ˈɪn.tuː/",
+        "us": "/lʊk ˈɪn.tuː/"
+      },
+      "meaning": "深入调查；排查研究",
+      "collocation": {
+        "en": "look into the root cause",
+        "zh": "排查根本原因"
+      },
+      "example": {
+        "en": "I am looking into why the Kubernetes readiness probe timed out intermittently after the Java upgrade.",
+        "zh": "我正在排查为什么 Java 升级后 Kubernetes 就绪探针会间歇性超时。"
+      },
+      "images": [],
+      "notes": "值班群最常用回复之一：'Ack, looking into the CloudWatch logs now.'",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000042",
+      "sourceKey": "9f062a6a6493d0c45c35455ea461edb4781c36aecff9f7bd724c6b84be379f68",
+      "word": "take into account",
+      "partOfSpeech": "v. phr.",
+      "ipa": {
+        "uk": "/teɪk ˈɪn.tuː əˈkaʊnt/",
+        "us": "/teɪk ˈɪn.tuː əˈkaʊnt/"
+      },
+      "meaning": "将……考虑在内；纳入考量",
+      "collocation": {
+        "en": "take latency into account",
+        "zh": "将延迟纳入考量"
+      },
+      "example": {
+        "en": "Our disaster-recovery plan takes cross-region data transfer fees and KMS key replication into account.",
+        "zh": "我们的容灾方案将跨区域数据传输费用和 KMS 密钥复制都考虑在内了。"
+      },
+      "images": [],
+      "notes": "架构评审展示资深工程师全局观的利器：说明自己不仅写了 happy path，还把合规、成本、容灾都算进去了。",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000043",
+      "sourceKey": "7951086b9d94d7c63f91db22a0f68aa20a91ae1e22991e37e1ac3de91bbcac0c",
+      "word": "workaround",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈwɜːk.ə.raʊnd/",
+        "us": "/ˈwɝːk.ə.raʊnd/"
+      },
+      "meaning": "临时变通方案；应急绕行方案",
+      "collocation": {
+        "en": "temporary workaround",
+        "zh": "临时变通方案"
+      },
+      "example": {
+        "en": "As a temporary workaround, we routed Syslog traffic over the backup IPSec VPN while investigating FastConnect.",
+        "zh": "作为临时变通方案，我们在排查 FastConnect 期间先把 Syslog 流量切到了备用 IPSec VPN。"
+      },
+      "images": [],
+      "notes": "生产救火的黄金原则：'Restore service first with a safe workaround, then schedule the permanent root-cause fix.'",
+      "tags": [
+        "cat03",
+        "Team Collaboration",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000044",
+      "sourceKey": "4d131f0466572d29b2ec7fae9c40247763f0b51fa1a6501c0e2688924ca70649",
+      "word": "prerequisite",
+      "partOfSpeech": "n. / adj.",
+      "ipa": {
+        "uk": "/ˌpriːˈrek.wɪ.zɪt/",
+        "us": "/ˌpriːˈrek.wə.zɪt/"
+      },
+      "meaning": "先决条件；前置要求",
+      "collocation": {
+        "en": "meet all prerequisites",
+        "zh": "满足所有先决条件"
+      },
+      "example": {
+        "en": "Enabling VPC DNS hostnames is a mandatory prerequisite before deploying our private EKS endpoints.",
+        "zh": "在部署私有 EKS 端点之前，开启 VPC DNS 主机名是一项强制性先决条件。"
+      },
+      "images": [],
+      "notes": "几乎所有英文安装文档、AWS/OCI 官方指南和 Runbook 的第一节标题都是 Prerequisites。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000045",
+      "sourceKey": "440d752e6d29e7905865f5989f84835989d705fafcea9c0056ff2e3dc2e04c52",
+      "word": "assumption",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/əˈsʌmp.ʃən/",
+        "us": "/əˈsʌmp.ʃən/"
+      },
+      "meaning": "假设前提；默认假定",
+      "collocation": {
+        "en": "validate an assumption",
+        "zh": "验证某项假设"
+      },
+      "example": {
+        "en": "Our capacity model relied on the assumption that peak SNMP polling stays below five thousand events per second.",
+        "zh": "我们的容量模型基于一个假设：峰值 SNMP 轮询维持在每秒五千条事件以下。"
+      },
+      "images": [],
+      "notes": "系统架构设计文档（Design Doc / RFC）标准章节必有 Assumptions & Constraints。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000046",
+      "sourceKey": "edfdbbc51bfd239fe40e6a14d2138235654f9079811381d7cfda4826c3f2cafb",
+      "word": "constraint",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kənˈstreɪnt/",
+        "us": "/kənˈstreɪnt/"
+      },
+      "meaning": "约束条件；硬性限制",
+      "collocation": {
+        "en": "technical constraint",
+        "zh": "技术约束"
+      },
+      "example": {
+        "en": "Our primary regulatory constraint is that customer telemetry data cannot leave the Japan region.",
+        "zh": "我们最核心的合规约束是客户遥测数据不能离开日本区域。"
+      },
+      "images": [],
+      "notes": "系统设计面试一开始先问清楚 constraints（QPS、延迟、合规、预算），是区分资深架构师与初级开发的关键动作。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000047",
+      "sourceKey": "710d1b225f4cbcaefc81224b34adb3ab2e941afc068c4a8a718d96502d57e00f",
+      "word": "acceptance criteria",
+      "partOfSpeech": "n. phr. (pl.)",
+      "ipa": {
+        "uk": "/əkˈsep.təns kraɪˈtɪə.ri.ə/",
+        "us": "/əkˈsep.təns kraɪˈtɪr.i.ə/"
+      },
+      "meaning": "验收标准",
+      "collocation": {
+        "en": "define clear acceptance criteria",
+        "zh": "定义清晰的验收标准"
+      },
+      "example": {
+        "en": "Every Jira story must include measurable acceptance criteria before it enters sprint planning.",
+        "zh": "每张 Jira 需求卡在进入迭代规划前都必须包含可量化的验收标准。"
+      },
+      "images": [],
+      "notes": "敏捷开发和外企 BSE/PMO 交付中，把模糊口头需求写成可测试的 Acceptance Criteria（Given/When/Then）能杜绝 80% 扯皮。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000048",
+      "sourceKey": "f97272c10f20e2e225e17fbad950bfbe1fe4897e6c6026d959e543ec43b4d772",
+      "word": "edge case",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/edʒ keɪs/",
+        "us": "/edʒ keɪs/"
+      },
+      "meaning": "边界情况；极端异常场景",
+      "collocation": {
+        "en": "handle edge cases",
+        "zh": "处理边界情况"
+      },
+      "example": {
+        "en": "Our unit tests covered normal Syslog payloads, but we missed the edge case of truncated UTF-8 multibyte strings.",
+        "zh": "我们的单元测试覆盖了正常 Syslog 报文，但漏掉了截断的 UTF-8 多字节字符串这种边界情况。"
+      },
+      "images": [],
+      "notes": "资深工程师与初级开发在 Code Review 和系统设计面试里的分水岭，就是能否主动预判 edge cases。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000049",
+      "sourceKey": "7d98af8a2c2be235e21d7f99d382e73a96a41e6625bb85523582d97d819967ed",
+      "word": "revision",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/rɪˈvɪʒ.ən/",
+        "us": "/rɪˈvɪʒ.ən/"
+      },
+      "meaning": "修订版本；修改版（文档/配置/镜像）",
+      "collocation": {
+        "en": "revision history",
+        "zh": "修订历史"
+      },
+      "example": {
+        "en": "Please check the revision history table in the API spec to see which fields changed in v2.3.",
+        "zh": "请查看接口规格书里的修订历史表，看看 v2.3 修改了哪些字段。"
+      },
+      "images": [],
+      "notes": "Kubernetes `kubectl rollout history` 中每一版部署就叫 REVISION，Confluence 和技术规格书首页也有 Revision History。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000050",
+      "sourceKey": "621715ad97b0d8aacbec94f950a2eae4d26c412c407fe9a3599880de481f79d8",
+      "word": "amendment",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/əˈmend.mənt/",
+        "us": "/əˈmend.mənt/"
+      },
+      "meaning": "正式修正案；条款变更补充",
+      "collocation": {
+        "en": "contract amendment",
+        "zh": "合同补充修正条款"
+      },
+      "example": {
+        "en": "Adding Azure monitoring to the current phase requires a formal scope amendment signed by the PMO.",
+        "zh": "把 Azure 监控纳入当前阶段需要由 PMO 签署一份正式的范围变更修正案。"
+      },
+      "images": [],
+      "notes": "在外企 PMO、供应商 SOW（Statement of Work）及安全合规文档中高频出现。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P1"
+      ]
+    }
+  ]
+}

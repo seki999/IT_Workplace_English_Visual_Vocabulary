@@ -1,0 +1,400 @@
+Speaker 1: [ˈæp.lɪ.kə.bəl]
+Speaker 1: "applicable"
+Speaker 2: 适用的；符合当前条件的
+Speaker 2: 在适用情况下；不适用；适用于生产环境
+Speaker 1: where applicable; not applicable (N/A); applicable to production
+Speaker 2: 你在 IT 工作中怎么用“applicable”？ / 在适用情况下。
+Speaker 1: How do we apply applicable here?
+Speaker 1: Focus on where applicable.
+Speaker 1: [kənˈsɪs.tənt]
+Speaker 1: "consistent"
+Speaker 2: 一致的；稳定连贯的
+Speaker 2: 与……保持一致；最终一致性；统一的命名规范
+Speaker 1: consistent with; eventual consistency; consistent naming convention
+Speaker 2: 你在 IT 工作中怎么用“consistent”？ / 与……保持一致。
+Speaker 1: How do we apply consistent here?
+Speaker 1: We consistent with.
+Speaker 1: [ɪkˈsplɪs.ɪt]
+Speaker 1: "explicit"
+Speaker 2: 明确的；显式声明的
+Speaker 2: 显式 IAM 拒绝策略；显式错误处理；明确指出
+Speaker 1: explicit IAM deny; explicit error handling; state explicitly
+Speaker 2: 你在 IT 工作中怎么用“explicit”？ / 显式 IAM 拒绝策略。
+Speaker 1: How do we apply explicit here?
+Speaker 1: Focus on explicit IAM deny.
+Speaker 1: [ɪmˈplɪs.ɪt]
+Speaker 1: "implicit"
+Speaker 2: 隐式的；未明言的；默认的
+Speaker 2: 隐式依赖；默认隐式拒绝；未言明的隐藏假设
+Speaker 1: implicit dependency; implicit deny; implicit assumption
+Speaker 2: 你在 IT 工作中怎么用“implicit”？ / 隐式依赖。
+Speaker 1: How do we apply implicit here?
+Speaker 1: Focus on implicit dependency.
+Speaker 1: [ˈdep.rə.keɪ.t̬ɪd]
+Speaker 1: "deprecated"
+Speaker 2: 已弃用的；即将下线不推荐使用的
+Speaker 2: 已弃用的 API 端点；标记为已弃用；弃用下线通告
+Speaker 1: deprecated API endpoint; mark as deprecated; deprecation notice
+Speaker 2: 你在 IT 工作中怎么用“deprecated”？ / 已弃用的 API 端点。
+Speaker 1: How do we apply deprecated here?
+Speaker 1: Focus on deprecated API endpoint.
+Speaker 1: [ˌmɑː.dʒəˈler.ə.t̬i]
+Speaker 1: "modularity"
+Speaker 2: 模块化；模块化程度
+Speaker 2: 提升模块化程度；高度模块化；Terraform 代码的模块化设计
+Speaker 1: improve modularity; high modularity; Terraform module modularity
+Speaker 2: 你在 IT 工作中怎么用“modularity”？ / 提升模块化程度。
+Speaker 1: How do we apply modularity here?
+Speaker 1: We improve modularity.
+Speaker 1: [ˈkʌp.lɪŋ]
+Speaker 1: "coupling"
+Speaker 2: 耦合；模块间依赖紧密度
+Speaker 2: 紧耦合；降低耦合度；高内聚、低耦合
+Speaker 1: tight coupling; reduce coupling; high cohesion, low coupling
+Speaker 2: 你在 IT 工作中怎么用“coupling”？ / 紧耦合。
+Speaker 1: How do we apply coupling here?
+Speaker 1: We tight coupling.
+Speaker 1: [koʊˈhiː.ʒən]
+Speaker 1: "cohesion"
+Speaker 2: 内聚性；模块职责聚焦度
+Speaker 2: 高内聚；功能内聚；团队凝聚力
+Speaker 1: high cohesion; functional cohesion; team cohesion
+Speaker 2: 你在 IT 工作中怎么用“cohesion”？ / 高内聚。
+Speaker 1: How do we apply cohesion here?
+Speaker 1: Focus on high cohesion.
+Speaker 1: [ˌskeɪ.ləˈbɪl.ə.t̬i]
+Speaker 1: "scalability"
+Speaker 2: 可扩展性；随负载增长的伸缩能力
+Speaker 2: 水平扩展能力；面向可扩展性进行架构设计；扩展性瓶颈
+Speaker 1: horizontal scalability; design for scalability; scalability bottleneck
+Speaker 2: 你在 IT 工作中怎么用“scalability”？ / 水平扩展能力。
+Speaker 1: How do we apply scalability here?
+Speaker 1: Focus on horizontal scalability.
+Speaker 1: [rɪˈzɪl.jəns]
+Speaker 1: "resilience"
+Speaker 2: 韧性；抗故障与快速自愈能力
+Speaker 2: 容错韧性；在架构中内建韧性；跨区域韧性
+Speaker 1: fault resilience; build resilience into the architecture; cross-region resilience
+Speaker 2: 你在 IT 工作中怎么用“resilience”？ / 容错韧性。
+Speaker 1: How do we apply resilience here?
+Speaker 1: We fault resilience.
+Speaker 1: [rɪˈdʌn.dən.si]
+Speaker 1: "redundancy"
+Speaker 2: 冗余备份（高可用架构关键机制）
+Speaker 2: 网络冗余；N+1 冗余架构；通过冗余消除单点故障
+Speaker 1: network redundancy; N+1 redundancy; eliminate single points of failure with redundancy
+Speaker 2: 你在 IT 工作中怎么用“redundancy”？ / 网络冗余。
+Speaker 1: How do we apply redundancy here?
+Speaker 1: Focus on network redundancy.
+Speaker 1: [meɪnˌteɪ.nəˈbɪl.ə.t̬i]
+Speaker 1: "maintainability"
+Speaker 2: 可维护性
+Speaker 2: 长期可维护性；提升代码可维护性；在性能与可维护性之间做权衡
+Speaker 1: long-term maintainability; improve code maintainability; trade off performance for maintainability
+Speaker 2: 你在 IT 工作中怎么用“maintainability”？ / 长期可维护性。
+Speaker 1: How do we apply maintainability here?
+Speaker 1: Focus on long-term maintainability.
+Speaker 1: [kəmˌpæt̬.əˈbɪl.ə.t̬i]
+Speaker 1: "compatibility"
+Speaker 2: 兼容性
+Speaker 2: 向后兼容性；兼容性矩阵；验证版本兼容性
+Speaker 1: backward compatibility; compatibility matrix; verify version compatibility
+Speaker 2: 你在 IT 工作中怎么用“compatibility”？ / 向后兼容性。
+Speaker 1: How do we apply compatibility here?
+Speaker 1: Focus on backward compatibility.
+Speaker 1: [ˌɪn.t̬ɚˌɑː.pɚ.əˈbɪl.ə.t̬i]
+Speaker 1: "interoperability"
+Speaker 2: 互操作性；跨系统互通能力
+Speaker 2: 跨云互操作性；协议互操作性；基于开放标准的互操作性
+Speaker 1: cross-cloud interoperability; protocol interoperability; standards-based interoperability
+Speaker 2: 你在 IT 工作中怎么用“interoperability”？ / 跨云互操作性。
+Speaker 1: How do we apply interoperability here?
+Speaker 1: Focus on cross-cloud interoperability.
+Speaker 1: [ɪkˌsten.səˈbɪl.ə.t̬i]
+Speaker 1: "extensibility"
+Speaker 2: 可扩展性（功能/插件延展能力）
+Speaker 2: 插件扩展能力；面向功能延展性设计；高功能延展性
+Speaker 1: plugin extensibility; design for extensibility; high extensibility
+Speaker 2: 你在 IT 工作中怎么用“extensibility”？ / 插件扩展能力。
+Speaker 1: How do we apply extensibility here?
+Speaker 1: Focus on plugin extensibility.
+Speaker 1: [ˈθruː.pʊt]
+Speaker 1: "throughput"
+Speaker 2: 吞吐量；单位时间处理能力
+Speaker 2: 峰值吞吐量；提升吞吐量；持续稳定吞吐量
+Speaker 1: peak throughput; increase throughput; sustained throughput
+Speaker 2: 你在 IT 工作中怎么用“throughput”？ / 峰值吞吐量。
+Speaker 1: How do we apply throughput here?
+Speaker 1: Focus on peak throughput.
+Speaker 1: [ˈleɪ.tən.si]
+Speaker 1: "latency"
+Speaker 2: 延迟；端到端响应耗时
+Speaker 2: P99 尾延迟；往返延迟（RTT）；低延迟架构
+Speaker 1: p99 latency; round-trip latency; low-latency architecture
+Speaker 2: 你在 IT 工作中怎么用“latency”？ / P99 尾延迟。
+Speaker 1: How do we apply latency here?
+Speaker 1: Focus on p99 latency.
+Speaker 1: [ˈbɑː.t̬əl.nek]
+Speaker 1: "bottleneck"
+Speaker 2: 瓶颈；拖慢全局的狭窄环节
+Speaker 2: 定位性能瓶颈；数据库瓶颈；消除瓶颈
+Speaker 1: identify a bottleneck; database bottleneck; eliminate the bottleneck
+Speaker 2: 你在 IT 工作中怎么用“bottleneck”？ / 定位性能瓶颈。
+Speaker 1: How do we apply bottleneck here?
+Speaker 1: We identify a bottleneck.
+Speaker 1: [ˈtreɪd.ɑːf]
+Speaker 1: "trade-off"
+Speaker 2: 权衡取舍；利弊折中
+Speaker 2: 权衡利弊；成本与性能的权衡；做出明确的架构取舍
+Speaker 1: weigh the trade-offs; cost-performance trade-off; make an explicit trade-off
+Speaker 2: 你在 IT 工作中怎么用“trade-off”？ / 权衡利弊。
+Speaker 1: How do we apply trade-off here?
+Speaker 1: We weigh the trade-offs.
+Speaker 1: [ˌluːs.li ˈkʌp.əld]
+Speaker 1: "loosely coupled"
+Speaker 2: 松耦合的
+Speaker 2: 松耦合微服务；松耦合架构；保持服务之间松耦合
+Speaker 1: loosely coupled microservices; loosely coupled architecture; keep services loosely coupled
+Speaker 2: 你在 IT 工作中怎么用“loosely coupled”？ / 松耦合微服务。
+Speaker 1: How do we apply loosely coupled here?
+Speaker 1: Focus on loosely coupled microservices.
+Speaker 1: [dɪˈstrɪb.jə.t̬ɪd ˈsɪs.təm]
+Speaker 1: "distributed system"
+Speaker 2: 分布式系统
+Speaker 2: 设计分布式系统；分布式系统排障；分布式系统中的局部故障
+Speaker 1: design a distributed system; distributed systems troubleshooting; partial failure in a distributed system
+Speaker 2: 你在 IT 工作中怎么用“distributed system”？ / 设计分布式系统。
+Speaker 1: How do we apply distributed system here?
+Speaker 1: We design a distributed system.
+Speaker 1: [ˌhɔːr.əˈzɑːn.t̬əl ˈskeɪ.lɪŋ]
+Speaker 1: "horizontal scaling"
+Speaker 2: 水平扩展（横向加节点 / Scale Out）
+Speaker 2: 支持水平扩展；Kubernetes Pod 水平自动扩缩器（HPA）；水平扩展与垂直扩展对比
+Speaker 1: enable horizontal scaling; Kubernetes Horizontal Pod Autoscaler; horizontal scaling vs vertical scaling
+Speaker 2: 你在 IT 工作中怎么用“horizontal scaling”？ / 支持水平扩展。
+Speaker 1: How do we apply horizontal scaling here?
+Speaker 1: We enable horizontal scaling.
+Speaker 1: [prəˈvɪʒ.ən]
+Speaker 1: "provision"
+Speaker 2: 开通配置；自动化制备（云资源）
+Speaker 2: 用 Terraform 制备基础设施；自动化资源开通；预置吞吐容量
+Speaker 1: provision infrastructure with Terraform; automated provisioning; provisioned throughput
+Speaker 2: 你在 IT 工作中怎么用“provision”？ / 用 Terraform 制备基础设施。
+Speaker 1: How do we apply provision here?
+Speaker 1: We provision infrastructure with Terraform.
+Speaker 1: [ˈwɝːk.loʊd]
+Speaker 1: "workload"
+Speaker 2: 工作负载（运行在云/集群上的应用及任务）
+Speaker 2: 生产工作负载；容器化工作负载；将工作负载迁移上云
+Speaker 1: production workload; containerized workload; migrate workloads to the cloud
+Speaker 2: 你在 IT 工作中怎么用“workload”？ / 生产工作负载。
+Speaker 1: How do we apply workload here?
+Speaker 1: Focus on production workload.
+Speaker 1: [ˈriː.sɔːrs ˌæl.əˈkeɪ.ʃən]
+Speaker 1: "resource allocation"
+Speaker 2: 资源分配（算力/内存/人力配额）
+Speaker 2: 优化资源分配；CPU 与内存资源分配；预算与人力分配
+Speaker 1: optimize resource allocation; CPU and memory resource allocation; budget and resource allocation
+Speaker 2: 你在 IT 工作中怎么用“resource allocation”？ / 优化资源分配。
+Speaker 1: How do we apply resource allocation here?
+Speaker 1: We optimize resource allocation.
+Speaker 1: [ˈmæn.ɪdʒd ˈsɝː.vɪs]
+Speaker 1: "managed service"
+Speaker 2: 云托管服务
+Speaker 2: 采用云托管服务；全托管服务；托管 Kubernetes 服务（如 EKS/OKE/AKS）
+Speaker 1: adopt a managed service; fully managed service; managed Kubernetes service
+Speaker 2: 你在 IT 工作中怎么用“managed service”？ / 采用云托管服务。
+Speaker 1: How do we apply managed service here?
+Speaker 1: We adopt a managed service.
+Speaker 1: [ˌjuː.t̬əl.əˈzeɪ.ʃən]
+Speaker 1: "utilization"
+Speaker 2: 利用率；资源使用率
+Speaker 2: CPU 利用率；高内存使用率；利用率偏低的实例
+Speaker 1: CPU utilization; high memory utilization; underutilized instances
+Speaker 2: 你在 IT 工作中怎么用“utilization”？ / CPU 利用率。
+Speaker 1: How do we apply utilization here?
+Speaker 1: We CPU utilization.
+Speaker 1: [ˌɪ.læsˈtɪs.ə.t̬i]
+Speaker 1: "elasticity"
+Speaker 2: 弹性伸缩能力（能扩也能自动缩）
+Speaker 2: 云弹性；自动弹性伸缩；弹性伸缩与成本优化
+Speaker 1: cloud elasticity; automatic elasticity; elasticity and cost optimization
+Speaker 2: 你在 IT 工作中怎么用“elasticity”？ / 云弹性。
+Speaker 1: How do we apply elasticity here?
+Speaker 1: Focus on cloud elasticity.
+Speaker 1: [ˈfeɪlˌoʊ.vɚ]
+Speaker 1: "failover"
+Speaker 2: 故障切换；主备自动倒换
+Speaker 2: 自动故障切换；故障切换演练；跨区域容灾切换
+Speaker 1: automatic failover; failover drill; cross-region failover
+Speaker 2: 你在 IT 工作中怎么用“failover”？ / 自动故障切换。
+Speaker 1: How do we apply failover here?
+Speaker 1: Focus on automatic failover.
+Speaker 1: [ˌrep.ləˈkeɪ.ʃən]
+Speaker 1: "replication"
+Speaker 2: 数据复制；多节点副本同步
+Speaker 2: 跨区域复制；异步复制；复制延迟
+Speaker 1: cross-region replication; asynchronous replication; replication lag
+Speaker 2: 你在 IT 工作中怎么用“replication”？ / 跨区域复制。
+Speaker 1: How do we apply replication here?
+Speaker 1: Focus on cross-region replication.
+Speaker 1: [ˈbæk.ʌp rɪˈten.ʃən]
+Speaker 1: "backup retention"
+Speaker 2: 备份保留策略/周期
+Speaker 2: 备份保留周期；配置备份保留策略；合规备份留存要求
+Speaker 1: backup retention period; configure backup retention; compliance backup retention
+Speaker 2: 你在 IT 工作中怎么用“backup retention”？ / 备份保留周期。
+Speaker 1: How do we apply backup retention here?
+Speaker 1: We backup retention period.
+Speaker 1: [kɑːst ˌɑːp.tə.məˈzeɪ.ʃən]
+Speaker 1: "cost optimization"
+Speaker 2: 成本优化（云 FinOps 核心支柱）
+Speaker 2: 云成本优化；成本优化专项；平衡性能与成本优化
+Speaker 1: cloud cost optimization; cost optimization initiative; balance performance and cost optimization
+Speaker 2: 你在 IT 工作中怎么用“cost optimization”？ / 云成本优化。
+Speaker 1: How do we apply cost optimization here?
+Speaker 1: Focus on cloud cost optimization.
+Speaker 1: [ˌdiː.kəˈmɪʃ.ən]
+Speaker 1: "decommission"
+Speaker 2: 正式下线退役；拆除停用（旧系统/资源）
+Speaker 2: 下线退役老旧服务器；系统退网下线计划；安全有序地拆除退役
+Speaker 1: decommission legacy servers; decommissioning plan; safely decommission
+Speaker 2: 你在 IT 工作中怎么用“decommission”？ / 下线退役老旧服务器。
+Speaker 1: How do we apply decommission here?
+Speaker 1: We decommission legacy servers.
+Speaker 1: [ˈhænd.ʃeɪk]
+Speaker 1: "handshake"
+Speaker 2: 协议握手（TCP 三次握手 / TLS 握手）
+Speaker 2: TCP 三次握手；TLS 握手失败；握手超时
+Speaker 1: TCP three-way handshake; TLS handshake failure; handshake timeout
+Speaker 2: 你在 IT 工作中怎么用“handshake”？ / TCP 三次握手。
+Speaker 1: How do we apply handshake here?
+Speaker 1: We TCP three-way handshake.
+Speaker 1: [ˈbænd.wɪdθ]
+Speaker 1: "bandwidth"
+Speaker 2: 网络带宽；（职场引申）个人/团队精力与时间余量
+Speaker 2: 专用带宽；带宽打满饱和；有精力/时间余量去做……
+Speaker 1: dedicated bandwidth; bandwidth saturation; have the bandwidth to
+Speaker 2: 你在 IT 工作中怎么用“bandwidth”？ / 专用带宽。
+Speaker 1: How do we apply bandwidth here?
+Speaker 1: Focus on dedicated bandwidth.
+Speaker 1: [ˈdʒɪt̬.ɚ]
+Speaker 1: "jitter"
+Speaker 2: 网络抖动；（重试策略中的）随机退避抖动
+Speaker 2: 网络延迟抖动；带随机抖动的指数退避；高抖动
+Speaker 1: network jitter; exponential backoff with jitter; high jitter
+Speaker 2: 你在 IT 工作中怎么用“jitter”？ / 网络延迟抖动。
+Speaker 1: How do we apply jitter here?
+Speaker 1: Focus on network jitter.
+Speaker 1: [raʊt ˌprɑː.pəˈɡeɪ.ʃən]
+Speaker 1: "route propagation"
+Speaker 2: 路由传播（VPC 路由表自动学习动态路由）
+Speaker 2: 开启路由传播；BGP 路由传播；路由传播延迟
+Speaker 1: enable route propagation; BGP route propagation; route propagation delay
+Speaker 2: 你在 IT 工作中怎么用“route propagation”？ / 开启路由传播。
+Speaker 1: How do we apply route propagation here?
+Speaker 1: We enable route propagation.
+Speaker 1: [raʊt ˌæd.vɚˈtaɪz.mənt]
+Speaker 1: "route advertisement"
+Speaker 2: 路由宣告（BGP 对等体向外通告网段）
+Speaker 2: BGP 路由宣告；过滤路由宣告；网段前缀路由宣告
+Speaker 1: BGP route advertisement; filter route advertisements; prefix route advertisement
+Speaker 2: 你在 IT 工作中怎么用“route advertisement”？ / BGP 路由宣告。
+Speaker 1: How do we apply route advertisement here?
+Speaker 1: We BGP route advertisement.
+Speaker 1: [ɪnˌkæp.səˈleɪ.ʃən]
+Speaker 1: "encapsulation"
+Speaker 2: 封装（网络报文封装 / 面向对象封装）
+Speaker 2: 数据包封装；VXLAN 封装开销；封装引发的 MTU 分片
+Speaker 1: packet encapsulation; VXLAN encapsulation overhead; MTU fragmentation from encapsulation
+Speaker 2: 你在 IT 工作中怎么用“encapsulation”？ / 数据包封装。
+Speaker 1: How do we apply encapsulation here?
+Speaker 1: We packet encapsulation.
+Speaker 1: [ˌrez.əˈluː.ʃən]
+Speaker 1: "resolution"
+Speaker 2: 域名解析（DNS）；故障解决闭环
+Speaker 2: DNS 域名解析；故障解决闭环；平均故障解决时间
+Speaker 1: DNS resolution; incident resolution; mean time to resolution (MTTR)
+Speaker 2: 你在 IT 工作中怎么用“resolution”？ / DNS 域名解析。
+Speaker 1: How do we apply resolution here?
+Speaker 1: We DNS resolution.
+Speaker 1: [ˈtræf.ɪk floʊ]
+Speaker 1: "traffic flow"
+Speaker 2: 网络流量路径；数据流向
+Speaker 2: 追踪网络流量路径；东西向内部流量；南北向进出流量
+Speaker 1: trace the traffic flow; east-west traffic flow; north-south traffic flow
+Speaker 2: 你在 IT 工作中怎么用“traffic flow”？ / 追踪网络流量路径。
+Speaker 1: How do we apply traffic flow here?
+Speaker 1: We trace the traffic flow.
+Speaker 1: [ˌbaɪ.dəˈrek.ʃən.əl]
+Speaker 1: "bidirectional"
+Speaker 2: 双向的（双工通信/双向同步）
+Speaker 2: 双向连通性；双向数据复制；gRPC 双向流通信
+Speaker 1: bidirectional connectivity; bidirectional replication; bidirectional gRPC streaming
+Speaker 2: 你在 IT 工作中怎么用“bidirectional”？ / 双向连通性。
+Speaker 1: How do we apply bidirectional here?
+Speaker 1: We bidirectional connectivity.
+Speaker 1: [ˌɔːr.kəˈstreɪ.ʃən]
+Speaker 1: "orchestration"
+Speaker 2: 容器编排；自动化协同调度
+Speaker 2: 容器编排；工作流编排；Kubernetes 编排层
+Speaker 1: container orchestration; workflow orchestration; Kubernetes orchestration layer
+Speaker 2: 你在 IT 工作中怎么用“orchestration”？ / 容器编排。
+Speaker 1: How do we apply orchestration here?
+Speaker 1: Focus on container orchestration.
+Speaker 1: [ˈrep.lə.kə]
+Speaker 1: "replica"
+Speaker 2: 副本（Pod 副本 / 数据库只读副本）
+Speaker 2: Pod 副本；数据库只读副本；将副本数扩缩至……
+Speaker 1: pod replica; read replica; scale replicas to
+Speaker 2: 你在 IT 工作中怎么用“replica”？ / Pod 副本。
+Speaker 1: How do we apply replica here?
+Speaker 1: Focus on pod replica.
+Speaker 1: [noʊd əˈfɪn.ə.t̬i]
+Speaker 1: "node affinity"
+Speaker 2: 节点亲和性（K8s 调度约束规则）
+Speaker 2: 配置节点亲和性；硬性节点亲和性（requiredDuringScheduling）；软性节点亲和性（preferredDuringScheduling）
+Speaker 1: configure node affinity; required node affinity; preferred node affinity
+Speaker 2: 你在 IT 工作中怎么用“node affinity”？ / 配置节点亲和性。
+Speaker 1: How do we apply node affinity here?
+Speaker 1: We configure node affinity.
+Speaker 1: [ˈred.i.nəs proʊb]
+Speaker 1: "readiness probe"
+Speaker 2: 就绪探针（K8s 流量接入健康检查）
+Speaker 2: 就绪探针检查失败；HTTP 就绪探针；调优就绪探针阈值
+Speaker 1: fail a readiness probe; HTTP readiness probe; tune readiness probe thresholds
+Speaker 2: 你在 IT 工作中怎么用“readiness probe”？ / 就绪探针检查失败。
+Speaker 1: How do we apply readiness probe here?
+Speaker 1: We fail a readiness probe.
+Speaker 1: [ˈlaɪv.nəs proʊb]
+Speaker 1: "liveness probe"
+Speaker 2: 存活探针（K8s 进程僵死自愈检测）
+Speaker 2: 存活探针失败；通过存活探针触发容器重启；过于激进的存活探针超时设置
+Speaker 1: liveness probe failure; trigger a restart via liveness probe; aggressive liveness probe timeout
+Speaker 2: 你在 IT 工作中怎么用“liveness probe”？ / 存活探针失败。
+Speaker 1: How do we apply liveness probe here?
+Speaker 1: We liveness probe failure.
+Speaker 1: [ɪˈvɪk.ʃən]
+Speaker 1: "eviction"
+Speaker 2: Pod 驱逐（节点资源告急或排空时踢出容器）
+Speaker 2: Pod 驱逐；磁盘压力引发的驱逐；驱逐触发阈值
+Speaker 1: pod eviction; disk-pressure eviction; eviction threshold
+Speaker 2: 你在 IT 工作中怎么用“eviction”？ / Pod 驱逐。
+Speaker 1: How do we apply eviction here?
+Speaker 1: Focus on pod eviction.
+Speaker 1: [dɪˈzaɪɚd steɪt]
+Speaker 1: "desired state"
+Speaker 2: 期望状态（声明式系统与 IaC 核心概念）
+Speaker 2: 声明期望状态；向期望状态收敛；期望状态与实际状态对比
+Speaker 1: declare the desired state; converge toward the desired state; desired state vs actual state
+Speaker 2: 你在 IT 工作中怎么用“desired state”？ / 声明期望状态。
+Speaker 1: How do we apply desired state here?
+Speaker 1: We declare the desired state.
+Speaker 1: [ˌrek.ənˌsɪl.iˈeɪ.ʃən]
+Speaker 1: "reconciliation"
+Speaker 2: 状态调谐；对账对齐（K8s 控制循环核心）
+Speaker 2: 状态调谐循环；控制器调谐；数据对账校验任务
+Speaker 1: reconciliation loop; controller reconciliation; data reconciliation job
+Speaker 2: 你在 IT 工作中怎么用“reconciliation”？ / 状态调谐循环。
+Speaker 1: How do we apply reconciliation here?
+Speaker 1: Focus on reconciliation loop.

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IT 28-Day Study Plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "totalDays", "dailyMinutes", "reviewIntervals", "baselineSelfTest", "weeks", "days"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "totalDays": { "const": 28 },
+    "dailyMinutes": { "const": 45 },
+    "reviewIntervals": { "type": "array", "minItems": 6, "items": { "type": "integer", "minimum": 1 } },
+    "baselineSelfTest": {
+      "type": "object",
+      "required": ["tested", "total", "activeUsable", "passiveRecognized", "unknown", "targetFocusCount", "defaultWordStatus", "note"],
+      "properties": {
+        "tested": { "const": 298 },
+        "total": { "const": 300 },
+        "activeUsable": { "const": 163 },
+        "passiveRecognized": { "const": 42 },
+        "unknown": { "const": 93 },
+        "targetFocusCount": { "const": 135 },
+        "defaultWordStatus": { "const": "unclassified" },
+        "note": { "type": "string", "minLength": 10 }
+      }
+    },
+    "weeks": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["week", "title", "categories", "wordCount", "wordIds"],
+        "properties": {
+          "week": { "type": "integer", "minimum": 1, "maximum": 4 },
+          "title": { "type": "string", "minLength": 2 },
+          "categories": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "wordCount": { "type": "integer", "minimum": 1 },
+          "wordIds": { "type": "array", "items": { "type": "string", "pattern": "^v[0-9]{6}$" } }
+        }
+      }
+    },
+    "days": {
+      "type": "array",
+      "minItems": 28,
+      "maxItems": 28,
+      "items": {
+        "type": "object",
+        "required": ["day", "week", "dayOfWeek", "type", "title", "minutes", "focusCategories", "wordIds", "tasks"],
+        "properties": {
+          "day": { "type": "integer", "minimum": 1, "maximum": 28 },
+          "week": { "type": "integer", "minimum": 1, "maximum": 4 },
+          "dayOfWeek": { "type": "integer", "minimum": 1, "maximum": 7 },
+          "type": { "enum": ["new_words", "scenario_integration", "review_test"] },
+          "title": { "type": "string", "minLength": 2 },
+          "minutes": { "type": "integer", "minimum": 15 },
+          "focusCategories": { "type": "array", "items": { "type": "string" } },
+          "wordIds": { "type": "array", "items": { "type": "string", "pattern": "^v[0-9]{6}$" } },
+          "tasks": { "type": "array", "minItems": 2, "items": { "type": "string", "minLength": 4 } }
+        }
+      }
+    }
+  }
+}

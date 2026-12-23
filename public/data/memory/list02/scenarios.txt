@@ -1,0 +1,700 @@
+Speaker 1: "applicable"
+Speaker 2: adj. 适用的；符合当前条件的。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: This IAM hardening guide is applicable to both AWS commercial regions and dedicated VPC endpoints.
+Speaker 2: 这份 IAM 加固指南同时适用于 AWS 商业区域和专用 VPC 端点。
+Speaker 1: This IAM hardening guide is applicable to both AWS commercial regions and dedicated VPC endpoints.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Mark any legacy Solaris checks as not applicable in the cloud migration audit sheet.
+Speaker 2: 在云迁移审计表中，将所有老旧 Solaris 检查项标记为不适用（N/A）。
+Speaker 1: Mark any legacy Solaris checks as not applicable in the cloud migration audit sheet.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Where applicable, use managed services such as DynamoDB and EventBridge to reduce operational overhead.
+Speaker 2: 在适用场景下，优先使用 DynamoDB 和 EventBridge 等托管服务以降低运维负担。
+Speaker 1: Where applicable, use managed services such as DynamoDB and EventBridge to reduce operational overhead.
+Speaker 1: "consistent"
+Speaker 2: adj. 一致的；稳定连贯的。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Using Terraform ensures our dev, staging, and production VPC layouts remain completely consistent.
+Speaker 2: 使用 Terraform 可以确保开发、预发和生产环境的 VPC 拓扑完全一致。
+Speaker 1: Using Terraform ensures our dev, staging, and production VPC layouts remain completely consistent.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: DynamoDB lets us choose between eventually consistent reads and strongly consistent reads per query.
+Speaker 2: DynamoDB 允许我们按每次查询灵活选择最终一致性读或强一致性读。
+Speaker 1: DynamoDB lets us choose between eventually consistent reads and strongly consistent reads per query.
+Speaker 2: 场景三：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: The API error codes in the Spring Boot service must stay consistent with the OpenAPI specification.
+Speaker 2: Spring Boot 服务中的接口错误码必须与 OpenAPI 规格文档保持一致。
+Speaker 1: The API error codes in the Spring Boot service must stay consistent with the OpenAPI specification.
+Speaker 1: "explicit"
+Speaker 2: adj. 明确的；显式声明的。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: In AWS IAM, an explicit deny rule always overrides any allow policy attached to a role.
+Speaker 2: 在 AWS IAM 中，显式拒绝规则永远优先于附加在角色上的任何允许策略。
+Speaker 1: In AWS IAM, an explicit deny rule always overrides any allow policy attached to a role.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Go encourages explicit error checking instead of relying on hidden exception propagation.
+Speaker 2: Go 语言提倡显式错误检查，而不是依赖隐式的异常传播。
+Speaker 1: Go encourages explicit error checking instead of relying on hidden exception propagation.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Please add an explicit timeout value to the Kubernetes HTTP readiness probe instead of relying on defaults.
+Speaker 2: 请为 Kubernetes HTTP 就绪探针配置明确的超时值，不要依赖默认值。
+Speaker 1: Please add an explicit timeout value to the Kubernetes HTTP readiness probe instead of relying on defaults.
+Speaker 1: "implicit"
+Speaker 2: adj. 隐式的；未明言的；默认的。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: AWS IAM enforces an implicit deny for every API call that is not explicitly permitted.
+Speaker 2: AWS IAM 对所有未显式允许的 API 调用都执行默认隐式拒绝。
+Speaker 1: AWS IAM enforces an implicit deny for every API call that is not explicitly permitted.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Hidden implicit dependencies between Terraform modules caused unexpected destroy operations in staging.
+Speaker 2: Terraform 模块之间隐藏的隐式依赖导致预发环境出现了意外的资源销毁操作。
+Speaker 1: Hidden implicit dependencies between Terraform modules caused unexpected destroy operations in staging.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: During requirement reviews, our job as senior engineers is to turn implicit expectations into explicit specs.
+Speaker 2: 在需求评审中，资深工程师的职责就是把隐藏的默认期望转化为明确的规格说明。
+Speaker 1: During requirement reviews, our job as senior engineers is to turn implicit expectations into explicit specs.
+Speaker 1: "deprecated"
+Speaker 2: adj. 已弃用的；即将下线不推荐使用的。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Before upgrading Kubernetes to 1.31, we scanned all manifests for deprecated Ingress and PodSecurity APIs.
+Speaker 2: 在将 Kubernetes 升级到 1.31 之前，我们扫描了全部清单文件以排查已弃用的 Ingress 和 PodSecurity API。
+Speaker 1: Before upgrading Kubernetes to 1.31, we scanned all manifests for deprecated Ingress and PodSecurity APIs.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: The legacy SNMP v2c endpoint is now deprecated and will be decommissioned next quarter.
+Speaker 2: 旧版 SNMP v2c 端点现已标记为弃用，将于下个季度正式下线退役。
+Speaker 1: The legacy SNMP v2c endpoint is now deprecated and will be decommissioned next quarter.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Always publish a clear migration guide alongside any deprecation notice for internal SDKs.
+Speaker 2: 发布内部 SDK 的弃用通告时，务必同步提供清晰的迁移指南。
+Speaker 1: Always publish a clear migration guide alongside any deprecation notice for internal SDKs.
+Speaker 1: "modularity"
+Speaker 2: n. 模块化；模块化程度。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Designing our Terraform codebase with high modularity let us reuse the same VPC module across Tokyo and Osaka.
+Speaker 2: 以高模块化思路设计 Terraform 代码库，让我们在东京和大阪复用了同一套 VPC 模块。
+Speaker 1: Designing our Terraform codebase with high modularity let us reuse the same VPC module across Tokyo and Osaka.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Strong modularity in our Spring Boot backend allowed teams to swap the alert sink without touching ingestion code.
+Speaker 2: Spring Boot 后端良好的模块化设计让团队无需修改采集代码就能替换告警输出端。
+Speaker 1: Strong modularity in our Spring Boot backend allowed teams to swap the alert sink without touching ingestion code.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: During system design interviews, emphasize modularity when explaining how multiple teams can ship in parallel.
+Speaker 2: 在系统设计面试中，解释多个团队如何并行交付时要重点强调模块化。
+Speaker 1: During system design interviews, emphasize modularity when explaining how multiple teams can ship in parallel.
+Speaker 1: "coupling"
+Speaker 2: n. 耦合；模块间依赖紧密度。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Direct database sharing between microservices created tight coupling and slowed down schema migrations.
+Speaker 2: 微服务之间直接共享数据库造成了紧耦合，拖慢了表结构迁移。
+Speaker 1: Direct database sharing between microservices created tight coupling and slowed down schema migrations.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: Introducing EventBridge between the SNMP collector and notification workers significantly reduced coupling.
+Speaker 2: 在 SNMP 采集器和通知工作节点之间引入 EventBridge 显著降低了耦合度。
+Speaker 1: Introducing EventBridge between the SNMP collector and notification workers significantly reduced coupling.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: We follow the classic principle of high cohesion within each Go package and low coupling across services.
+Speaker 2: 我们遵循经典的架构原则：每个 Go 包内部高内聚，服务之间低耦合。
+Speaker 1: We follow the classic principle of high cohesion within each Go package and low coupling across services.
+Speaker 1: "cohesion"
+Speaker 2: n. 内聚性；模块职责聚焦度。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Splitting the giant utility class into focused domain packages dramatically improved code cohesion.
+Speaker 2: 把庞大的工具类拆分为聚焦业务域的包之后，代码内聚性大幅提升。
+Speaker 1: Splitting the giant utility class into focused domain packages dramatically improved code cohesion.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: High cohesion makes a microservice easier to understand, test, and hand over to a new engineer.
+Speaker 2: 高内聚让微服务更易于理解、测试以及交接给新工程师。
+Speaker 1: High cohesion makes a microservice easier to understand, test, and hand over to a new engineer.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Clear coding guidelines and blameless reviews also strengthen cohesion across distributed engineering teams.
+Speaker 2: 清晰的代码规范和对事不对人的评审也能增强分布式研发团队的凝聚力。
+Speaker 1: Clear coding guidelines and blameless reviews also strengthen cohesion across distributed engineering teams.
+Speaker 1: "scalability"
+Speaker 2: n. 可扩展性；随负载增长的伸缩能力。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: We chose stateless Go API pods behind an Application Load Balancer to achieve seamless scalability.
+Speaker 2: 我们在应用负载均衡器后采用无状态 Go 接口 Pod，以实现平滑的可扩展性。
+Speaker 1: We chose stateless Go API pods behind an Application Load Balancer to achieve seamless scalability.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: DynamoDB on-demand capacity gave our monitoring pipeline predictable scalability during incident alert storms.
+Speaker 2: DynamoDB 按需容量模式让我们的监控流水线在故障告警风暴期间具备可预期的扩展能力。
+Speaker 1: DynamoDB on-demand capacity gave our monitoring pipeline predictable scalability during incident alert storms.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Caching hot lookup tables in Redis removed the primary scalability bottleneck on our PostgreSQL instance.
+Speaker 2: 把热点查询表缓存到 Redis 消除了 PostgreSQL 实例上最主要的扩展性瓶颈。
+Speaker 1: Caching hot lookup tables in Redis removed the primary scalability bottleneck on our PostgreSQL instance.
+Speaker 1: "resilience"
+Speaker 2: n. 韧性；抗故障与快速自愈能力。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Deploying active-standby clusters across Tokyo and Osaka significantly strengthened our disaster resilience.
+Speaker 2: 在东京和大阪部署主备集群显著增强了我们的灾备韧性。
+Speaker 1: Deploying active-standby clusters across Tokyo and Osaka significantly strengthened our disaster resilience.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: Circuit breakers, exponential backoff, and dead-letter queues are essential patterns for microservice resilience.
+Speaker 2: 熔断器、指数退避和死信队列是构建微服务韧性的核心模式。
+Speaker 1: Circuit breakers, exponential backoff, and dead-letter queues are essential patterns for microservice resilience.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Chaos testing helped us verify Kubernetes pod resilience when an entire availability zone became unreachable.
+Speaker 2: 混沌测试帮助我们验证了在单个可用区不可达时 Kubernetes Pod 的自愈韧性。
+Speaker 1: Chaos testing helped us verify Kubernetes pod resilience when an entire availability zone became unreachable.
+Speaker 1: "redundancy"
+Speaker 2: n. 冗余备份（高可用架构关键机制）。
+Speaker 2: 场景一：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: We paired AWS Direct Connect with an IPSec VPN tunnel to guarantee network redundancy for production traffic.
+Speaker 2: 我们将 AWS Direct Connect 与 IPSec VPN 隧道配对，以保障生产流量的网络冗余。
+Speaker 1: We paired AWS Direct Connect with an IPSec VPN tunnel to guarantee network redundancy for production traffic.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Multi-AZ database redundancy ensures an automatic failover if one data center loses power.
+Speaker 2: 多可用区数据库冗余确保在单个机房断电时能够自动故障切换。
+Speaker 1: Multi-AZ database redundancy ensures an automatic failover if one data center loses power.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: During the architecture review, we verified power, gateway, and control-plane redundancy across both clouds.
+Speaker 2: 在架构评审中，我们核查了双云环境下的电源、网关和控制面冗余。
+Speaker 1: During the architecture review, we verified power, gateway, and control-plane redundancy across both clouds.
+Speaker 1: "maintainability"
+Speaker 2: n. 可维护性。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Strong TypeScript types and automated Vitest suites dramatically improved our frontend maintainability.
+Speaker 2: 严格的 TypeScript 类型和自动化 Vitest 测试套件大幅提升了前端可维护性。
+Speaker 1: Strong TypeScript types and automated Vitest suites dramatically improved our frontend maintainability.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: We chose readable, boring Java code over overly clever tricks to prioritize long-term maintainability.
+Speaker 2: 为了优先保障长期可维护性，我们选择清晰朴实的 Java 代码，而非过度炫技的写法。
+Speaker 1: We chose readable, boring Java code over overly clever tricks to prioritize long-term maintainability.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Consistent Terraform directory structures improve maintainability when multiple SREs manage dozens of accounts.
+Speaker 2: 当多名 SRE 管理数十个云账号时，统一的 Terraform 目录结构能大幅提升可维护性。
+Speaker 1: Consistent Terraform directory structures improve maintainability when multiple SREs manage dozens of accounts.
+Speaker 1: "compatibility"
+Speaker 2: n. 兼容性。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: We preserved backward compatibility in the v2 REST API so older Vue clients would not break during rollout.
+Speaker 2: 我们在 v2 REST API 中保留了向后兼容性，确保旧版 Vue 客户端在发布期间不会中断。
+Speaker 1: We preserved backward compatibility in the v2 REST API so older Vue clients would not break during rollout.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Always check the Kubernetes and Terraform provider compatibility matrix before upgrading cluster nodes.
+Speaker 2: 升级集群节点之前，务必核对 Kubernetes 与 Terraform Provider 的兼容性矩阵。
+Speaker 1: Always check the Kubernetes and Terraform provider compatibility matrix before upgrading cluster nodes.
+Speaker 2: 场景三：Software Testing，IT 职场实战语境。
+Speaker 1: Cross-browser compatibility testing caught a Web Speech API quirk on Safari mobile.
+Speaker 2: 跨浏览器兼容性测试发现了移动端 Safari 上 Web Speech API 的一个怪异表现。
+Speaker 1: Cross-browser compatibility testing caught a Web Speech API quirk on Safari mobile.
+Speaker 1: "interoperability"
+Speaker 2: n. 互操作性；跨系统互通能力。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Using standard BGP and OpenTelemetry ensured clean interoperability between AWS, OCI, and Azure workloads.
+Speaker 2: 采用标准 BGP 和 OpenTelemetry 确保了 AWS、OCI 和 Azure 工作负载之间的顺畅互操作性。
+Speaker 1: Using standard BGP and OpenTelemetry ensured clean interoperability between AWS, OCI, and Azure workloads.
+Speaker 2: 场景二：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: We tested IPSec cipher interoperability carefully because AWS and OCI use different default Phase 2 timers.
+Speaker 2: 我们仔细测试了 IPSec 加密套件互操作性，因为 AWS 和 OCI 的默认 Phase 2 计时器不同。
+Speaker 1: We tested IPSec cipher interoperability carefully because AWS and OCI use different default Phase 2 timers.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: OpenAPI schemas improve interoperability between our Java backend and external partner integrations.
+Speaker 2: OpenAPI 规范提升了我们 Java 后端与外部合作伙伴集成的互操作性。
+Speaker 1: OpenAPI schemas improve interoperability between our Java backend and external partner integrations.
+Speaker 1: "extensibility"
+Speaker 2: n. 可扩展性（功能/插件延展能力）。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: We designed a provider adapter interface for extensibility so adding Azure monitors requires zero core rewrites.
+Speaker 2: 我们为功能延展性设计了云厂商适配器接口，因此新增 Azure 监控无需重写核心代码。
+Speaker 1: We designed a provider adapter interface for extensibility so adding Azure monitors requires zero core rewrites.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Kubernetes Custom Resource Definitions provide remarkable extensibility for platform engineering teams.
+Speaker 2: Kubernetes 自定义资源定义（CRD）为平台工程团队提供了极强的扩展能力。
+Speaker 1: Kubernetes Custom Resource Definitions provide remarkable extensibility for platform engineering teams.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: Balance extensibility against simplicity—over-engineering unused hooks adds unnecessary complexity.
+Speaker 2: 要在功能延展性与简洁性之间做好平衡——过度设计用不上的扩展点只会增加无谓复杂度。
+Speaker 1: Balance extensibility against simplicity—over-engineering unused hooks adds unnecessary complexity.
+Speaker 1: "throughput"
+Speaker 2: n. 吞吐量；单位时间处理能力。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Batching DynamoDB writes doubled our Syslog ingestion throughput without raising compute costs.
+Speaker 2: 批量写入 DynamoDB 使我们的 Syslog 采集吞吐量翻倍，且未增加计算成本。
+Speaker 1: Batching DynamoDB writes doubled our Syslog ingestion throughput without raising compute costs.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: Load testing confirmed our Go API sustains twenty thousand requests per second in peak throughput.
+Speaker 2: 压力测试确认我们的 Go 接口在峰值吞吐量下可稳定承载每秒两万次请求。
+Speaker 1: Load testing confirmed our Go API sustains twenty thousand requests per second in peak throughput.
+Speaker 2: 场景三：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Packet loss over the WAN link throttled TCP throughput far below the provisioned Direct Connect bandwidth.
+Speaker 2: 广域网链路上的丢包将 TCP 吞吐量压制得远低于开通的 Direct Connect 带宽。
+Speaker 1: Packet loss over the WAN link throttled TCP throughput far below the provisioned Direct Connect bandwidth.
+Speaker 1: "latency"
+Speaker 2: n. 延迟；端到端响应耗时。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Moving the Redis cache into the same availability zone cut p99 API latency from 180 ms to 28 ms.
+Speaker 2: 把 Redis 缓存迁到同一可用区后，接口 P99 延迟从 180 毫秒降到了 28 毫秒。
+Speaker 1: Moving the Redis cache into the same availability zone cut p99 API latency from 180 ms to 28 ms.
+Speaker 2: 场景二：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Tokyo-to-Osaka Direct Connect round-trip latency stays consistently around 9 milliseconds.
+Speaker 2: 东京到大阪的 Direct Connect 往返延迟稳定维持在 9 毫秒左右。
+Speaker 1: Tokyo-to-Osaka Direct Connect round-trip latency stays consistently around 9 milliseconds.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: When tail latency spiked, distributed traces pointed straight to an unindexed DynamoDB scan.
+Speaker 2: 当尾延迟飙升时，分布式追踪直接定位到了一次未走索引的 DynamoDB 全表扫描。
+Speaker 1: When tail latency spiked, distributed traces pointed straight to an unindexed DynamoDB scan.
+Speaker 1: "bottleneck"
+Speaker 2: n. 瓶颈；拖慢全局的狭窄环节。
+Speaker 2: 场景一：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Profiling showed that single-threaded JSON serialization in Python was our main CPU bottleneck.
+Speaker 2: 性能剖析显示，Python 中单线程的 JSON 序列化是我们主要的 CPU 瓶颈。
+Speaker 1: Profiling showed that single-threaded JSON serialization in Python was our main CPU bottleneck.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Manual firewall ticket approvals became the biggest delivery bottleneck for our multi-cloud releases.
+Speaker 2: 手工审批防火墙工单成了我们多云发布最大的交付瓶颈。
+Speaker 1: Manual firewall ticket approvals became the biggest delivery bottleneck for our multi-cloud releases.
+Speaker 2: 场景三：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Scaling web pods did not help because the NAT gateway connection table was the real bottleneck.
+Speaker 2: 扩容 Web Pod 没起作用，因为真正的瓶颈在 NAT 网关的连接数表。
+Speaker 1: Scaling web pods did not help because the NAT gateway connection table was the real bottleneck.
+Speaker 1: "trade-off"
+Speaker 2: n. 权衡取舍；利弊折中。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: Every distributed architecture involves trade-offs between strong consistency, availability, and latency.
+Speaker 2: 每套分布式架构都涉及强一致性、可用性与延迟之间的权衡取舍。
+Speaker 1: Every distributed architecture involves trade-offs between strong consistency, availability, and latency.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Let us document the trade-offs between AWS Direct Connect and IPSec VPN in our ADR so leadership can decide.
+Speaker 2: 我们在架构决策记录（ADR）中写清 AWS Direct Connect 与 IPSec VPN 的利弊权衡，方便管理层决策。
+Speaker 1: Let us document the trade-offs between AWS Direct Connect and IPSec VPN in our ADR so leadership can decide.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Choosing a managed Kubernetes service like OKE is a pragmatic trade-off between control-plane customization and faster operations.
+Speaker 2: 选择 OKE 这样的托管 Kubernetes 服务，是在控制面定制自由与更高运维效率之间做出的务实权衡。
+Speaker 1: Choosing a managed Kubernetes service like OKE is a pragmatic trade-off between control-plane customization and faster operations.
+Speaker 1: "loosely coupled"
+Speaker 2: adj. phr. 松耦合的。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: By publishing alerts to AWS EventBridge, our ingestion and ticketing services remain loosely coupled.
+Speaker 2: 通过把告警发布到 AWS EventBridge，我们的采集服务和工单服务保持了松耦合。
+Speaker 1: By publishing alerts to AWS EventBridge, our ingestion and ticketing services remain loosely coupled.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: Loosely coupled services allow the React frontend and Go backend to deploy on independent release cycles.
+Speaker 2: 松耦合服务让 React 前端和 Go 后端能够按各自独立的发布周期上线。
+Speaker 1: Loosely coupled services allow the React frontend and Go backend to deploy on independent release cycles.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Even in a loosely coupled system, versioned event schemas are critical to prevent silent consumer failures.
+Speaker 2: 即便在松耦合系统中，带版本控制的事件数据结构也至关重要，能防止消费端静默失败。
+Speaker 1: Even in a loosely coupled system, versioned event schemas are critical to prevent silent consumer failures.
+Speaker 1: "distributed system"
+Speaker 2: n. phr. 分布式系统。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: In a distributed system spanning AWS and OCI, network partitions and clock skew are inevitable.
+Speaker 2: 在横跨 AWS 和 OCI 的分布式系统中，网络分区和时钟偏移是不可避免的。
+Speaker 1: In a distributed system spanning AWS and OCI, network partitions and clock skew are inevitable.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Distributed tracing is indispensable when debugging latency across a multi-hop distributed system.
+Speaker 2: 在排查多跳分布式系统的延迟时，分布式链路追踪不可或缺。
+Speaker 1: Distributed tracing is indispensable when debugging latency across a multi-hop distributed system.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: My background spans over twenty years of building and operating distributed systems in production.
+Speaker 2: 我的职业背景涵盖二十多年生产级分布式系统的构建与运维经验。
+Speaker 1: My background spans over twenty years of building and operating distributed systems in production.
+Speaker 1: "horizontal scaling"
+Speaker 2: n. phr. 水平扩展（横向加节点 / Scale Out）。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Storing session state in DynamoDB instead of local memory unlocked clean horizontal scaling for our Spring Boot pods.
+Speaker 2: 将会话状态存入 DynamoDB 而非本地内存，为我们的 Spring Boot Pod 解锁了干净的水平扩展能力。
+Speaker 1: Storing session state in DynamoDB instead of local memory unlocked clean horizontal scaling for our Spring Boot pods.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Kubernetes Horizontal Pod Autoscaler automates horizontal scaling whenever CPU utilization exceeds seventy percent.
+Speaker 2: 当 CPU 利用率超过百分之七十时，Kubernetes HPA 会自动执行水平扩展。
+Speaker 1: Kubernetes Horizontal Pod Autoscaler automates horizontal scaling whenever CPU utilization exceeds seventy percent.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: Unlike vertical scaling, horizontal scaling removes hardware ceiling limits and improves fault tolerance.
+Speaker 2: 与垂直扩展不同，水平扩展突破了单机硬件上限，同时提升了容错能力。
+Speaker 1: Unlike vertical scaling, horizontal scaling removes hardware ceiling limits and improves fault tolerance.
+Speaker 1: "provision"
+Speaker 2: v. 开通配置；自动化制备（云资源）。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: We use Terraform and GitHub Actions to provision identical AWS VPCs and OCI VCNs across environments.
+Speaker 2: 我们使用 Terraform 和 GitHub Actions 在各环境自动化制备完全一致的 AWS VPC 和 OCI VCN。
+Speaker 1: We use Terraform and GitHub Actions to provision identical AWS VPCs and OCI VCNs across environments.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: How long does it take your pipeline to provision a brand-new Kubernetes staging cluster from scratch?
+Speaker 2: 你们的流水线从零开通一套全新的 Kubernetes 预发集群需要多长时间？
+Speaker 1: How long does it take your pipeline to provision a brand-new Kubernetes staging cluster from scratch?
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Switching DynamoDB from provisioned capacity to on-demand avoided throttling during sudden alert bursts.
+Speaker 2: 将 DynamoDB 从预置容量切换到按需模式，避免了突发告警风暴时的限流。
+Speaker 1: Switching DynamoDB from provisioned capacity to on-demand avoided throttling during sudden alert bursts.
+Speaker 1: "workload"
+Speaker 2: n. 工作负载（运行在云/集群上的应用及任务）。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: We isolate latency-sensitive monitoring workloads onto dedicated Kubernetes worker nodes using node affinity.
+Speaker 2: 我们使用节点亲和性将对延迟敏感的监控工作负载隔离到专用 Kubernetes 工作节点上。
+Speaker 1: We isolate latency-sensitive monitoring workloads onto dedicated Kubernetes worker nodes using node affinity.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Stateless HTTP workloads run cleanly on AWS Lambda, whereas long-lived SNMP pollers fit better on OKE.
+Speaker 2: 无状态 HTTP 工作负载非常适合跑在 AWS Lambda 上，而长连接 SNMP 轮询器更适合跑在 OKE 上。
+Speaker 1: Stateless HTTP workloads run cleanly on AWS Lambda, whereas long-lived SNMP pollers fit better on OKE.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: Before migrating enterprise workloads across clouds, map every stateful dependency and backup window.
+Speaker 2: 在跨云迁移企业级工作负载之前，务必梳理清每个有状态依赖和备份窗口。
+Speaker 1: Before migrating enterprise workloads across clouds, map every stateful dependency and backup window.
+Speaker 1: "resource allocation"
+Speaker 2: n. phr. 资源分配（算力/内存/人力配额）。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Right-sizing Kubernetes requests and limits improved our cluster resource allocation by thirty percent.
+Speaker 2: 合理调优 Kubernetes 的 requests 和 limits 将我们的集群资源分配效率提升了百分之三十。
+Speaker 1: Right-sizing Kubernetes requests and limits improved our cluster resource allocation by thirty percent.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Poor memory resource allocation caused the Java container to be OOM-killed under peak Syslog ingestion.
+Speaker 2: 不合理的内存资源分配导致 Java 容器在 Syslog 采集高峰期被 OOM 杀掉。
+Speaker 1: Poor memory resource allocation caused the Java container to be OOM-killed under peak Syslog ingestion.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: During quarterly PMO planning, we adjusted engineering resource allocation to support the Azure integration.
+Speaker 2: 在季度 PMO 规划中，我们调整了研发人力分配以支持 Azure 集成项目。
+Speaker 1: During quarterly PMO planning, we adjusted engineering resource allocation to support the Azure integration.
+Speaker 1: "managed service"
+Speaker 2: n. phr. 云托管服务。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Choosing a fully managed service like DynamoDB freed our small SRE team from manual cluster patching.
+Speaker 2: 选择 DynamoDB 这样的全托管服务，让我们精干的 SRE 团队摆脱了手工打补丁的负担。
+Speaker 1: Choosing a fully managed service like DynamoDB freed our small SRE team from manual cluster patching.
+Speaker 2: 场景二：IT技术面试，IT 职场实战语境。
+Speaker 1: We migrated self-hosted Kubernetes on EC2 to managed services—EKS on AWS and OKE on OCI.
+Speaker 2: 我们将 EC2 上自建的 Kubernetes 迁移到了托管服务——AWS 上的 EKS 和 OCI 上的 OKE。
+Speaker 1: We migrated self-hosted Kubernetes on EC2 to managed services—EKS on AWS and OKE on OCI.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: When evaluating a managed service, weigh vendor lock-in against reduced operational toil.
+Speaker 2: 评估云托管服务时，要在厂商锁定风险与运维工作量降低之间做好权衡。
+Speaker 1: When evaluating a managed service, weigh vendor lock-in against reduced operational toil.
+Speaker 1: "utilization"
+Speaker 2: n. 利用率；资源使用率。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Our HPA scales out Go collector pods whenever average CPU utilization stays above sixty-five percent.
+Speaker 2: 只要平均 CPU 利用率持续超过百分之六十五，我们的 HPA 就会横向扩容 Go 采集器 Pod。
+Speaker 1: Our HPA scales out Go collector pods whenever average CPU utilization stays above sixty-five percent.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Auditing monthly CloudWatch metrics revealed dozens of staging EC2 instances with under five percent utilization.
+Speaker 2: 审计月度 CloudWatch 指标后，我们发现了几十台利用率不到百分之五的预发 EC2 实例。
+Speaker 1: Auditing monthly CloudWatch metrics revealed dozens of staging EC2 instances with under five percent utilization.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Sustained disk I/O utilization near one hundred percent explains why Syslog writes began queuing.
+Speaker 2: 磁盘 I/O 利用率持续接近百分百，这解释了为什么 Syslog 写入开始排队。
+Speaker 1: Sustained disk I/O utilization near one hundred percent explains why Syslog writes began queuing.
+Speaker 1: "elasticity"
+Speaker 2: n. 弹性伸缩能力（能扩也能自动缩）。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: True cloud elasticity means scaling down test clusters every night, not just scaling up during traffic peaks.
+Speaker 2: 真正的云弹性意味着每天晚上自动缩容测试集群，而不仅仅是在高峰期扩容。
+Speaker 1: True cloud elasticity means scaling down test clusters every night, not just scaling up during traffic peaks.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: AWS Lambda provides near-instant elasticity for bursty EventBridge webhook alerts.
+Speaker 2: AWS Lambda 为突发性的 EventBridge webhook 告警提供了近乎即时的弹性。
+Speaker 1: AWS Lambda provides near-instant elasticity for bursty EventBridge webhook alerts.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: Combining cluster autoscaler with spot worker nodes gave our batch analytics pipeline both elasticity and savings.
+Speaker 2: 将集群自动扩缩器与竞价工作节点结合，使我们的批处理分析流水线兼具弹性与成本优势。
+Speaker 1: Combining cluster autoscaler with spot worker nodes gave our batch analytics pipeline both elasticity and savings.
+Speaker 1: "failover"
+Speaker 2: n. 故障切换；主备自动倒换。
+Speaker 2: 场景一：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: When the Tokyo primary database froze, RDS completed an automatic failover to the standby AZ in forty seconds.
+Speaker 2: 当东京主库卡死时，RDS 在四十秒内完成了向备用可用区的自动故障切换。
+Speaker 1: When the Tokyo primary database froze, RDS completed an automatic failover to the standby AZ in forty seconds.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: We run a scheduled failover drill every quarter to verify our Osaka disaster-recovery routing actually works.
+Speaker 2: 我们每季度执行一次计划内故障切换演练，以验证大阪容灾路由确实有效。
+Speaker 1: We run a scheduled failover drill every quarter to verify our Osaka disaster-recovery routing actually works.
+Speaker 2: 场景三：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: BGP health checks triggered a seamless failover from Direct Connect to the backup VPN tunnel.
+Speaker 2: BGP 健康检查触发了从 Direct Connect 到备用 VPN 隧道的无缝故障切换。
+Speaker 1: BGP health checks triggered a seamless failover from Direct Connect to the backup VPN tunnel.
+Speaker 1: "replication"
+Speaker 2: n. 数据复制；多节点副本同步。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: DynamoDB Global Tables handle multi-region replication automatically between Tokyo and Osaka.
+Speaker 2: DynamoDB 全局表自动处理东京与大阪之间的多区域数据复制。
+Speaker 1: DynamoDB Global Tables handle multi-region replication automatically between Tokyo and Osaka.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: During heavy batch imports, database replication lag climbed to twelve seconds on the read replica.
+Speaker 2: 在批量导入高峰期间，只读副本上的数据库复制延迟攀升到了十二秒。
+Speaker 1: During heavy batch imports, database replication lag climbed to twelve seconds on the read replica.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Choosing synchronous replication eliminates data loss but increases write latency across distant regions.
+Speaker 2: 选择同步复制可消除数据丢失，但会增加远距离跨区域的写入延迟。
+Speaker 1: Choosing synchronous replication eliminates data loss but increases write latency across distant regions.
+Speaker 1: "backup retention"
+Speaker 2: n. phr. 备份保留策略/周期。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: We configured a thirty-five-day backup retention window for DynamoDB point-in-time recovery.
+Speaker 2: 我们为 DynamoDB 时间点恢复配置了三十五天的备份保留窗口。
+Speaker 1: We configured a thirty-five-day backup retention window for DynamoDB point-in-time recovery.
+Speaker 2: 场景二：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Financial audit rules require seven-year backup retention for encrypted Syslog archives in S3 Glacier.
+Speaker 2: 金融审计法规要求将加密后的 Syslog 归档在 S3 Glacier 中保留七年。
+Speaker 1: Financial audit rules require seven-year backup retention for encrypted Syslog archives in S3 Glacier.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Reviewing our backup retention settings uncovered orphaned EBS snapshots that were inflating monthly bills.
+Speaker 2: 审查备份保留配置时，我们发现了大量推高月度账单的孤儿 EBS 快照。
+Speaker 1: Reviewing our backup retention settings uncovered orphaned EBS snapshots that were inflating monthly bills.
+Speaker 1: "cost optimization"
+Speaker 2: n. phr. 成本优化（云 FinOps 核心支柱）。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: Our cloud cost optimization effort cut monthly AWS spend by eliminating idle NAT gateways and oversized nodes.
+Speaker 2: 我们的云成本优化工作通过清理闲置 NAT 网关和过大规格节点，显著降低了 AWS 月度支出。
+Speaker 1: Our cloud cost optimization effort cut monthly AWS spend by eliminating idle NAT gateways and oversized nodes.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Moving cold Syslog logs to S3 Infrequent Access was a quick win for cost optimization.
+Speaker 2: 把冷门 Syslog 日志转存到 S3 低频访问层是一项见效很快的成本优化举措。
+Speaker 1: Moving cold Syslog logs to S3 Infrequent Access was a quick win for cost optimization.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Cost optimization is not just about spending less—it is about maximizing value per dollar without hurting reliability.
+Speaker 2: 成本优化不只是单纯省钱，而是在不牺牲可靠性的前提下让每一分预算产出最大价值。
+Speaker 1: Cost optimization is not just about spending less—it is about maximizing value per dollar without hurting reliability.
+Speaker 1: "decommission"
+Speaker 2: v. 正式下线退役；拆除停用（旧系统/资源）。
+Speaker 2: 场景一：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Once zero traffic remained on the legacy VPN concentrator for fourteen days, we safely decommissioned it.
+Speaker 2: 当旧版 VPN 汇聚设备连续十四天零流量后，我们安全地将其下线退役。
+Speaker 1: Once zero traffic remained on the legacy VPN concentrator for fourteen days, we safely decommissioned it.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Every decommissioning plan must include final backups, DNS cleanup, and IAM role revocation.
+Speaker 2: 每份系统下线计划都必须包含最终备份、DNS 清理和 IAM 角色吊销。
+Speaker 1: Every decommissioning plan must include final backups, DNS cleanup, and IAM role revocation.
+Speaker 2: 场景三：Project Management and Retrospective，IT 职场实战语境。
+Speaker 1: Decommissioning duplicate staging environments saved significant monthly cloud spend.
+Speaker 2: 下线冗余的预发环境节省了可观的月度云支出。
+Speaker 1: Decommissioning duplicate staging environments saved significant monthly cloud spend.
+Speaker 1: "handshake"
+Speaker 2: n. 协议握手（TCP 三次握手 / TLS 握手）。
+Speaker 2: 场景一：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Packet captures showed the TCP three-way handshake succeeded, but the TLS handshake failed due to an expired certificate.
+Speaker 2: 抓包显示 TCP 三次握手成功了，但 TLS 握手因证书过期而失败。
+Speaker 1: Packet captures showed the TCP three-way handshake succeeded, but the TLS handshake failed due to an expired certificate.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Cross-region TLS handshakes add extra round trips unless we enable HTTP keep-alive and connection pooling.
+Speaker 2: 除非开启 HTTP 长连接和连接池，否则跨区域 TLS 握手会增加额外的往返耗时。
+Speaker 1: Cross-region TLS handshakes add extra round trips unless we enable HTTP keep-alive and connection pooling.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Security group rules blocked return traffic, preventing the database client from completing its TCP handshake.
+Speaker 2: 安全组规则拦住了回程流量，导致数据库客户端无法完成 TCP 握手。
+Speaker 1: Security group rules blocked return traffic, preventing the database client from completing its TCP handshake.
+Speaker 1: "bandwidth"
+Speaker 2: n. 网络带宽；（职场引申）个人/团队精力与时间余量。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: We provisioned a 1 Gbps AWS Direct Connect circuit to guarantee dedicated bandwidth for cross-cloud telemetry.
+Speaker 2: 我们开通了一条 1 Gbps 的 AWS Direct Connect 专线，为跨云遥测保障专用带宽。
+Speaker 1: We provisioned a 1 Gbps AWS Direct Connect circuit to guarantee dedicated bandwidth for cross-cloud telemetry.
+Speaker 2: 场景二：Daily Stand-up Meeting，IT 职场实战语境。
+Speaker 1: I would love to help review the Vue dashboard PR, but I do not have the bandwidth until after Thursday's release.
+Speaker 2: 我很乐意帮忙评审 Vue 仪表盘 PR，但在周四发布之前我实在抽不出精力。
+Speaker 1: I would love to help review the Vue dashboard PR, but I do not have the bandwidth until after Thursday's release.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Compressing Syslog batches cut our inter-region bandwidth consumption by nearly sixty percent.
+Speaker 2: 对 Syslog 批次进行压缩后，我们的跨区域带宽消耗降低了近百分之六十。
+Speaker 1: Compressing Syslog batches cut our inter-region bandwidth consumption by nearly sixty percent.
+Speaker 1: "jitter"
+Speaker 2: n. 网络抖动；（重试策略中的）随机退避抖动。
+Speaker 2: 场景一：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Average latency looked acceptable at 25 ms, but high jitter over the public VPN disrupted real-time telemetry streams.
+Speaker 2: 平均延迟 25 毫秒看起来还行，但公网 VPN 上的高抖动打乱了实时遥测数据流。
+Speaker 1: Average latency looked acceptable at 25 ms, but high jitter over the public VPN disrupted real-time telemetry streams.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Always add random jitter to exponential backoff retries so thousands of Lambda functions do not hammer DynamoDB simultaneously.
+Speaker 2: 在指数退避重试中务必加入随机抖动，防止成千上万个 Lambda 同时冲击 DynamoDB。
+Speaker 1: Always add random jitter to exponential backoff retries so thousands of Lambda functions do not hammer DynamoDB simultaneously.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Switching to dedicated OCI FastConnect reduced packet jitter to less than one millisecond.
+Speaker 2: 切换到专用 OCI FastConnect 后，数据包抖动降到了不到一毫秒。
+Speaker 1: Switching to dedicated OCI FastConnect reduced packet jitter to less than one millisecond.
+Speaker 1: "route propagation"
+Speaker 2: n. phr. 路由传播（VPC 路由表自动学习动态路由）。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: After enabling route propagation on the private subnet route tables, AWS learned the OCI CIDR blocks automatically.
+Speaker 2: 在私有子网路由表上开启路由传播后，AWS 自动学到了 OCI 的 CIDR 网段。
+Speaker 1: After enabling route propagation on the private subnet route tables, AWS learned the OCI CIDR blocks automatically.
+Speaker 2: 场景二：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Our connectivity test failed simply because route propagation was enabled on the public subnet but forgotten on the app subnet.
+Speaker 2: 连通性测试失败仅仅是因为公有子网开了路由传播，却忘了给应用子网开。
+Speaker 1: Our connectivity test failed simply because route propagation was enabled on the public subnet but forgotten on the app subnet.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Terraform manages our Transit Gateway route propagation rules so manual console clicks cannot cause drift.
+Speaker 2: Terraform 统一管理我们的 Transit Gateway 路由传播规则，防止控制台手工点击引发配置漂移。
+Speaker 1: Terraform manages our Transit Gateway route propagation rules so manual console clicks cannot cause drift.
+Speaker 1: "route advertisement"
+Speaker 2: n. phr. 路由宣告（BGP 对等体向外通告网段）。
+Speaker 2: 场景一：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: We checked the BGP session on OCI DRG and discovered the new /24 subnet was missing from our route advertisement.
+Speaker 2: 我们检查了 OCI DRG 上的 BGP 会话，发现新建的 /24 子网漏在了路由宣告之外。
+Speaker 1: We checked the BGP session on OCI DRG and discovered the new /24 subnet was missing from our route advertisement.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: To stay below the AWS Direct Connect 100-prefix limit, we summarized our CIDR blocks before route advertisement.
+Speaker 2: 为了不超过 AWS Direct Connect 的 100 条前缀上限，我们在路由宣告前对 CIDR 网段做了聚合汇总。
+Speaker 1: To stay below the AWS Direct Connect 100-prefix limit, we summarized our CIDR blocks before route advertisement.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Incorrect AS-PATH prepending in our route advertisement caused return traffic to take the slower VPN link.
+Speaker 2: 路由宣告中错误的 AS-PATH 填充导致回程流量走了较慢的 VPN 链路。
+Speaker 1: Incorrect AS-PATH prepending in our route advertisement caused return traffic to take the slower VPN link.
+Speaker 1: "encapsulation"
+Speaker 2: n. 封装（网络报文封装 / 面向对象封装）。
+Speaker 2: 场景一：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: IPSec VPN encapsulation adds header bytes, so we lowered the tunnel interface MTU to 1400 to avoid packet fragmentation.
+Speaker 2: IPSec VPN 封装会增加头部字节，因此我们将隧道接口 MTU 降到 1400 以避免数据包分片。
+Speaker 1: IPSec VPN encapsulation adds header bytes, so we lowered the tunnel interface MTU to 1400 to avoid packet fragmentation.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Kubernetes CNI plugins like Flannel and Calico can use VXLAN encapsulation to route pod traffic across nodes.
+Speaker 2: Flannel 和 Calico 等 Kubernetes CNI 插件可使用 VXLAN 封装跨节点路由 Pod 流量。
+Speaker 1: Kubernetes CNI plugins like Flannel and Calico can use VXLAN encapsulation to route pod traffic across nodes.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Strong encapsulation in our Java domain models prevents callers from mutating internal state directly.
+Speaker 2: Java 领域模型中严谨的封装可以防止调用方直接篡改内部状态。
+Speaker 1: Strong encapsulation in our Java domain models prevents callers from mutating internal state directly.
+Speaker 1: "resolution"
+Speaker 2: n. 域名解析（DNS）；故障解决闭环。
+Speaker 2: 场景一：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Private DNS resolution between AWS Route 53 and OCI Private DNS required configuring conditional forwarding rules.
+Speaker 2: AWS Route 53 与 OCI 私有 DNS 之间的跨云域名解析需要配置条件转发规则。
+Speaker 1: Private DNS resolution between AWS Route 53 and OCI Private DNS required configuring conditional forwarding rules.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Automating runbook diagnostics cut our mean time to resolution for Kubernetes node issues in half.
+Speaker 2: 自动化运维手册诊断将我们处理 Kubernetes 节点故障的平均解决时间缩短了一半。
+Speaker 1: Automating runbook diagnostics cut our mean time to resolution for Kubernetes node issues in half.
+Speaker 2: 场景三：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: CoreDNS caching reduced external DNS resolution timeouts inside our high-throughput Go pods.
+Speaker 2: CoreDNS 缓存减少了高吞吐 Go Pod 内部的外部域名解析超时。
+Speaker 1: CoreDNS caching reduced external DNS resolution timeouts inside our high-throughput Go pods.
+Speaker 1: "traffic flow"
+Speaker 2: n. phr. 网络流量路径；数据流向。
+Speaker 2: 场景一：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: Before changing firewall rules, always draw the complete traffic flow including both request and return paths.
+Speaker 2: 修改防火墙规则前，务必画出包含请求路径和回程路径的完整流量流向图。
+Speaker 1: Before changing firewall rules, always draw the complete traffic flow including both request and return paths.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: VPC Flow Logs helped us inspect anomalous outbound traffic flows from a misconfigured container.
+Speaker 2: VPC 流日志帮助我们排查出了一个配置错误的容器发出的异常出站流量。
+Speaker 1: VPC Flow Logs helped us inspect anomalous outbound traffic flows from a misconfigured container.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: We segmented east-west traffic flows between Kubernetes namespaces using strict NetworkPolicies.
+Speaker 2: 我们使用严格的 NetworkPolicy 对 Kubernetes 命名空间之间的东西向流量做了隔离。
+Speaker 1: We segmented east-west traffic flows between Kubernetes namespaces using strict NetworkPolicies.
+Speaker 1: "bidirectional"
+Speaker 2: adj. 双向的（双工通信/双向同步）。
+Speaker 2: 场景一：Network Troubleshooting，IT 职场实战语境。
+Speaker 1: We verified bidirectional ping and TCP connectivity between the AWS Tokyo VPC and OCI Osaka VCN.
+Speaker 2: 我们验证了 AWS 东京 VPC 与 OCI 大阪 VCN 之间的双向 ping 和 TCP 连通性。
+Speaker 1: We verified bidirectional ping and TCP connectivity between the AWS Tokyo VPC and OCI Osaka VCN.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: gRPC bidirectional streaming lets our Go agent push metrics and receive config updates over one connection.
+Speaker 2: gRPC 双向流允许我们的 Go 代理在一条连接上同时推送指标并接收配置更新。
+Speaker 1: gRPC bidirectional streaming lets our Go agent push metrics and receive config updates over one connection.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Asymmetric firewalls broke bidirectional traffic because outbound packets passed while return packets were dropped.
+Speaker 2: 非对称防火墙破坏了双向流量，因为出站包通过了而回程包被丢弃。
+Speaker 1: Asymmetric firewalls broke bidirectional traffic because outbound packets passed while return packets were dropped.
+Speaker 1: "orchestration"
+Speaker 2: n. 容器编排；自动化协同调度。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Kubernetes handles container orchestration across our AWS EKS and OCI OKE production clusters.
+Speaker 2: Kubernetes 负责我们 AWS EKS 和 OCI OKE 生产集群的容器编排。
+Speaker 1: Kubernetes handles container orchestration across our AWS EKS and OCI OKE production clusters.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: For serverless incident workflows, AWS Step Functions provides clean state-machine orchestration.
+Speaker 2: 对于无服务器故障处理工作流，AWS Step Functions 提供了清晰的状态机编排能力。
+Speaker 1: For serverless incident workflows, AWS Step Functions provides clean state-machine orchestration.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: Moving from manual Docker scripts to full container orchestration dramatically improved deployment consistency.
+Speaker 2: 从手工 Docker 脚本升级到完整的容器编排，大幅提升了部署一致性。
+Speaker 1: Moving from manual Docker scripts to full container orchestration dramatically improved deployment consistency.
+Speaker 1: "replica"
+Speaker 2: n. 副本（Pod 副本 / 数据库只读副本）。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: We run at least three replicas of our Go alert gateway spread across separate availability zones.
+Speaker 2: 我们将 Go 告警网关至少运行三个副本，分散部署在不同的可用区。
+Speaker 1: We run at least three replicas of our Go alert gateway spread across separate availability zones.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Offloading analytics queries to a PostgreSQL read replica kept primary write latency flat.
+Speaker 2: 把分析查询分流到 PostgreSQL 只读副本后，主库写入延迟保持平稳。
+Speaker 1: Offloading analytics queries to a PostgreSQL read replica kept primary write latency flat.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: When one replica crashed with an OOM error, the ReplicaSet controller launched a replacement within seconds.
+Speaker 2: 当一个副本因 OOM 崩溃时，ReplicaSet 控制器在几秒内就拉起了替代副本。
+Speaker 1: When one replica crashed with an OOM error, the ReplicaSet controller launched a replacement within seconds.
+Speaker 1: "node affinity"
+Speaker 2: n. phr. 节点亲和性（K8s 调度约束规则）。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: We applied node affinity rules so memory-intensive Java collectors only schedule onto high-RAM worker pools.
+Speaker 2: 我们配置了节点亲和性规则，使内存密集型 Java 采集器只调度到大内存工作节点池。
+Speaker 1: We applied node affinity rules so memory-intensive Java collectors only schedule onto high-RAM worker pools.
+Speaker 2: 场景二：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Combining node affinity with pod anti-affinity ensures two replicas never land on the same physical host.
+Speaker 2: 将节点亲和性与 Pod 反亲和性结合，能确保两个副本不会落到同一台物理宿主机上。
+Speaker 1: Combining node affinity with pod anti-affinity ensures two replicas never land on the same physical host.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: A typo in the node affinity label left our new deployment stuck in Pending state.
+Speaker 2: 节点亲和性标签里的一个拼写错误导致新部署一直卡在 Pending 状态。
+Speaker 1: A typo in the node affinity label left our new deployment stuck in Pending state.
+Speaker 1: "readiness probe"
+Speaker 2: n. phr. 就绪探针（K8s 流量接入健康检查）。
+Speaker 2: 场景一：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Because Spring Boot takes twenty seconds to warm up, our readiness probe holds back traffic until `/actuator/health/readiness` returns 200.
+Speaker 2: 由于 Spring Boot 预热需要二十秒，我们的就绪探针会暂缓接入流量，直到 `/actuator/health/readiness` 返回 200。
+Speaker 1: Because Spring Boot takes twenty seconds to warm up, our readiness probe holds back traffic until `/actuator/health/readiness` returns 200.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: When the downstream database slowed down, failing the readiness probe cleanly removed overloaded pods from the Service endpoints.
+Speaker 2: 当下游数据库变慢时，就绪探针失败后干净地将过载 Pod 从 Service 端点中摘除。
+Speaker 1: When the downstream database slowed down, failing the readiness probe cleanly removed overloaded pods from the Service endpoints.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: Unlike a liveness probe, a failing readiness probe stops traffic without restarting the container.
+Speaker 2: 与存活探针不同，就绪探针失败只会切断流量，不会重启容器。
+Speaker 1: Unlike a liveness probe, a failing readiness probe stops traffic without restarting the container.
+Speaker 1: "liveness probe"
+Speaker 2: n. phr. 存活探针（K8s 进程僵死自愈检测）。
+Speaker 2: 场景一：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Our liveness probe caught a deadlocked Go worker thread and automatically restarted the container to restore processing.
+Speaker 2: 我们的存活探针捕获了一个死锁的 Go 工作线程，并自动重启容器恢复了处理。
+Speaker 1: Our liveness probe caught a deadlocked Go worker thread and automatically restarted the container to restore processing.
+Speaker 2: 场景二：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Setting an overly aggressive liveness probe timeout caused CrashLoopBackOff during heavy Java garbage collection pauses.
+Speaker 2: 把存活探针超时设得过于激进，导致 Java 重度垃圾回收停顿期间频繁触发 CrashLoopBackOff。
+Speaker 1: Setting an overly aggressive liveness probe timeout caused CrashLoopBackOff during heavy Java garbage collection pauses.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: In Kubernetes interviews, be ready to explain the operational difference between readiness probes and liveness probes.
+Speaker 2: 在 Kubernetes 面试中，要随时能讲清就绪探针与存活探针在运维行为上的区别。
+Speaker 1: In Kubernetes interviews, be ready to explain the operational difference between readiness probes and liveness probes.
+Speaker 1: "eviction"
+Speaker 2: n. Pod 驱逐（节点资源告急或排空时踢出容器）。
+Speaker 2: 场景一：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Unrotated debug logs filled ephemeral storage and triggered kubelet pod eviction on two worker nodes.
+Speaker 2: 未轮转的调试日志塞满了临时存储，触发了两个工作节点上的 kubelet Pod 驱逐。
+Speaker 1: Unrotated debug logs filled ephemeral storage and triggered kubelet pod eviction on two worker nodes.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Setting a PodDisruptionBudget protects critical monitoring services from simultaneous eviction during node upgrades.
+Speaker 2: 配置 PodDisruptionBudget 可以保护关键监控服务在节点升级排空期间不被同时驱逐。
+Speaker 1: Setting a PodDisruptionBudget protects critical monitoring services from simultaneous eviction during node upgrades.
+Speaker 2: 场景三：Incident Response Meeting，IT 职场实战语境。
+Speaker 1: Inspecting `kubectl get events` quickly confirmed memory pressure caused the unexpected pod evictions.
+Speaker 2: 查看 `kubectl get events` 后，我们很快确认是内存压力引发了意外的 Pod 驱逐。
+Speaker 1: Inspecting `kubectl get events` quickly confirmed memory pressure caused the unexpected pod evictions.
+Speaker 1: "desired state"
+Speaker 2: n. phr. 期望状态（声明式系统与 IaC 核心概念）。
+Speaker 2: 场景一：IT技术面试，IT 职场实战语境。
+Speaker 1: Both Kubernetes and Terraform operate on a declarative model: you define the desired state, and the engine reconciles drift.
+Speaker 2: Kubernetes 和 Terraform 都基于声明式模型：你定义期望状态，引擎负责消除漂移。
+Speaker 1: Both Kubernetes and Terraform operate on a declarative model: you define the desired state, and the engine reconciles drift.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: Our GitOps repository serves as the single source of truth for the cluster's desired state.
+Speaker 2: 我们的 GitOps 代码仓库是集群期望状态的唯一事实来源。
+Speaker 1: Our GitOps repository serves as the single source of truth for the cluster's desired state.
+Speaker 2: 场景三：Architecture Design Review，IT 职场实战语境。
+Speaker 1: Whenever an engineer edits a security group manually, `terraform plan` highlights the gap from our desired state.
+Speaker 2: 每当有工程师手工修改安全组时，`terraform plan` 就会标出与期望状态之间的偏差。
+Speaker 1: Whenever an engineer edits a security group manually, `terraform plan` highlights the gap from our desired state.
+Speaker 1: "reconciliation"
+Speaker 2: n. 状态调谐；对账对齐（K8s 控制循环核心）。
+Speaker 2: 场景一：Architecture Design Review，IT 职场实战语境。
+Speaker 1: If a worker node dies, the Kubernetes reconciliation loop automatically schedules missing pods elsewhere.
+Speaker 2: 如果某个工作节点宕机，Kubernetes 调谐循环会自动在其他节点重新调度缺失的 Pod。
+Speaker 1: If a worker node dies, the Kubernetes reconciliation loop automatically schedules missing pods elsewhere.
+Speaker 2: 场景二：Cloud Infrastructure Deployment，IT 职场实战语境。
+Speaker 1: ArgoCD runs a continuous reconciliation loop to detect and heal manual drift in our OKE namespaces.
+Speaker 2: ArgoCD 运行持续调谐循环，以检测并自愈 OKE 命名空间中的手工配置漂移。
+Speaker 1: ArgoCD runs a continuous reconciliation loop to detect and heal manual drift in our OKE namespaces.
+Speaker 2: 场景三：IT技术面试，IT 职场实战语境。
+Speaker 1: In billing pipelines, a nightly reconciliation batch verifies that DynamoDB totals match our audit ledger.
+Speaker 2: 在计费流水线中，每晚的对账批处理会核实 DynamoDB 汇总数与审计账本完全一致。
+Speaker 1: In billing pipelines, a nightly reconciliation batch verifies that DynamoDB totals match our audit ledger.

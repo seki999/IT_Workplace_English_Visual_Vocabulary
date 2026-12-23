@@ -1,0 +1,4098 @@
+{
+  "schemaVersion": 1,
+  "episodeCount": 10,
+  "totalLines": 420,
+  "episodes": [
+    {
+      "id": "ep01",
+      "episode": 1,
+      "listId": "list01",
+      "title": "Episode 01: 英文技术面试 — Joining CloudPulse Global",
+      "setting": "Online technical panel interview for Principal Cloud Engineer at CloudPulse Global (Tokyo / Singapore).",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Elena Vance",
+          "role": "Principal Architect (Interviewer)"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Senior Cloud Engineer (Candidate)"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep01-l01",
+          "speaker": "1",
+          "en": "Good morning, Kenji. Thanks for joining us today. To kick off, could you summarize your technical background and areas of strongest proficiency?",
+          "zh": "早上好，健二。感谢今天参加面试。首先，你能概述一下你的技术背景以及最精通的领域吗？",
+          "wordIds": [
+            "v000001"
+          ]
+        },
+        {
+          "id": "ep01-l02",
+          "speaker": "2",
+          "en": "Good morning, Elena. I have spent over twenty years building enterprise backend and cloud systems, with deep proficiency in Java, Spring Boot, Go, Python, AWS, and Kubernetes.",
+          "zh": "早上好，埃琳娜。我深耕企业级后端和云系统超过二十年，熟练掌握 Java、Spring Boot、Go、Python、AWS 和 Kubernetes。",
+          "wordIds": [
+            "v000001"
+          ]
+        },
+        {
+          "id": "ep01-l03",
+          "speaker": "1",
+          "en": "That is an impressive span. What would you highlight as one key accomplishment from your recent cross-cloud work?",
+          "zh": "这履历跨度很扎实。在你近期的跨云项目里，你会重点介绍哪一项核心成就？",
+          "wordIds": [
+            "v000002"
+          ]
+        },
+        {
+          "id": "ep01-l04",
+          "speaker": "2",
+          "en": "One major accomplishment was designing a unified SNMP and Syslog monitoring backbone connecting AWS Tokyo and OCI Osaka with zero customer-facing downtime.",
+          "zh": "一项核心成就是设计了连接 AWS 东京与 OCI 大阪的统一 SNMP 和 Syslog 监控主干网，全程对客户零停机。",
+          "wordIds": [
+            "v000002"
+          ]
+        },
+        {
+          "id": "ep01-l05",
+          "speaker": "1",
+          "en": "What made that project challenging, and how did you take ownership when unexpected issues appeared?",
+          "zh": "那个项目的难点在哪里？遇到突发问题时你是如何承担端到端责任的？",
+          "wordIds": [
+            "v000003"
+          ]
+        },
+        {
+          "id": "ep01-l06",
+          "speaker": "2",
+          "en": "Initially, network and backend teams blamed each other for dropped alerts. I took end-to-end ownership of tracing the traffic flow from the border gateway down to DynamoDB.",
+          "zh": "最初网络团队和后端团队互相指责丢告警。我端到端扛起责任，把流量从边界网关一路追查到 DynamoDB。",
+          "wordIds": [
+            "v000003",
+            "v000091",
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep01-l07",
+          "speaker": "1",
+          "en": "I like that approach. Did you wait for leadership to assign you that coordination role, or did you take the initiative?",
+          "zh": "我很欣赏这种做法。你是等领导指派这个协调角色，还是自己主动站出来的？",
+          "wordIds": [
+            "v000004",
+            "v000032"
+          ]
+        },
+        {
+          "id": "ep01-l08",
+          "speaker": "2",
+          "en": "I took the initiative immediately. Leaving an outage unowned costs trust, so I opened a shared incident bridge and pulled both teams together.",
+          "zh": "我立刻采取了主动。让故障无人认领会消耗信任，所以我马上拉起了共享故障会议桥把两个团队聚到一起。",
+          "wordIds": [
+            "v000004"
+          ]
+        },
+        {
+          "id": "ep01-l09",
+          "speaker": "1",
+          "en": "Tell me about your track record with Infrastructure as Code. Our platform relies heavily on Terraform and GitHub Actions.",
+          "zh": "谈谈你在基础设施即代码方面的过往实绩吧。我们的平台非常依赖 Terraform 和 GitHub Actions。",
+          "wordIds": [
+            "v000005"
+          ]
+        },
+        {
+          "id": "ep01-l10",
+          "speaker": "2",
+          "en": "I have a solid track record of standardizing multi-region Terraform modules and CI pipelines so teams can provision VPCs safely in minutes.",
+          "zh": "我在标准化多区域 Terraform 模块和 CI 流水线方面有扎实的实绩，团队几分钟就能安全开通 VPC。",
+          "wordIds": [
+            "v000005",
+            "v000013",
+            "v000073"
+          ]
+        },
+        {
+          "id": "ep01-l11",
+          "speaker": "1",
+          "en": "We are also expanding into Azure next year. How do your transferable skills help when adopting a cloud provider you use less frequently?",
+          "zh": "我们明年还要扩展到 Azure。面对平时用得少一点的云平台，你的可迁移技能能怎么帮上忙？",
+          "wordIds": [
+            "v000006"
+          ]
+        },
+        {
+          "id": "ep01-l12",
+          "speaker": "2",
+          "en": "Networking fundamentals, BGP routing, IAM least privilege, and Kubernetes operations are highly transferable skills across AWS, OCI, and Azure.",
+          "zh": "网络底层原理、BGP 路由、IAM 最小权限和 Kubernetes 运维在 AWS、OCI 和 Azure 之间都是高度可迁移的技能。",
+          "wordIds": [
+            "v000006"
+          ]
+        },
+        {
+          "id": "ep01-l13",
+          "speaker": "1",
+          "en": "Technology stacks evolve quickly here—our dashboards run Vue and React with TypeScript. How have you shown adaptability in your career?",
+          "zh": "我们这里技术栈演进很快，面板用 Vue 和 React 加 TypeScript。你在职业生涯中是如何展现适应能力的？",
+          "wordIds": [
+            "v000007"
+          ]
+        },
+        {
+          "id": "ep01-l14",
+          "speaker": "2",
+          "en": "Adaptability has been essential for twenty years. When a team needed faster telemetry collectors, I shifted smoothly from Java to Go and learned React TypeScript for internal ops tools.",
+          "zh": "二十年来适应能力一直至关重要。当团队需要更快的遥测采集器时，我平稳从 Java 切到 Go，还学会了用 React TypeScript 写内部运维工具。",
+          "wordIds": [
+            "v000007"
+          ]
+        },
+        {
+          "id": "ep01-l15",
+          "speaker": "1",
+          "en": "Walk me through a time you had to accomplish an ambitious migration under tight deadlines.",
+          "zh": "给我讲一次你在紧张工期内完成高难度迁移的经历吧。",
+          "wordIds": [
+            "v000008",
+            "v000025"
+          ]
+        },
+        {
+          "id": "ep01-l16",
+          "speaker": "2",
+          "en": "We had to accomplish a legacy data-center exit before a lease expired. I broke the migration into phased waves and automated verification checks.",
+          "zh": "我们必须在机房租约到期前完成老旧数据中心退网。我把迁移拆分成多个批次，并把校验检查全面自动化。",
+          "wordIds": [
+            "v000008"
+          ]
+        },
+        {
+          "id": "ep01-l17",
+          "speaker": "1",
+          "en": "How did you leverage cloud-native tools instead of building everything from scratch?",
+          "zh": "当时你是如何充分利用云原生工具，而不是从零造轮子的？",
+          "wordIds": [
+            "v000009"
+          ]
+        },
+        {
+          "id": "ep01-l18",
+          "speaker": "2",
+          "en": "We leveraged AWS EventBridge, Lambda, and KMS for alert routing and encryption, which saved months of custom plumbing.",
+          "zh": "我们充分利用了 AWS EventBridge、Lambda 和 KMS 处理告警路由与加密，省下了数月的自研底座工作。",
+          "wordIds": [
+            "v000009"
+          ]
+        },
+        {
+          "id": "ep01-l19",
+          "speaker": "1",
+          "en": "And were you able to deliver the full scope on time?",
+          "zh": "那你们最后如期交付全部范围了吗？",
+          "wordIds": [
+            "v000010"
+          ]
+        },
+        {
+          "id": "ep01-l20",
+          "speaker": "2",
+          "en": "Yes, we delivered every production workload two weeks ahead of schedule with full audit documentation.",
+          "zh": "是的，我们提前两周交付了全部生产工作负载，并附带了完整的审计文档。",
+          "wordIds": [
+            "v000010",
+            "v000023",
+            "v000074"
+          ]
+        },
+        {
+          "id": "ep01-l21",
+          "speaker": "1",
+          "en": "In our team, principal engineers often take the lead on ambiguous cross-team projects without formal management authority. Are you comfortable with that?",
+          "zh": "在我们团队，首席工程师经常要在没有正式行政头衔的情况下牵头推进模糊的跨团队项目。你适应吗？",
+          "wordIds": [
+            "v000011"
+          ]
+        },
+        {
+          "id": "ep01-l22",
+          "speaker": "2",
+          "en": "Very comfortable. Having served as a BSE, PL, and technical lead, I naturally take the lead by building clarity, writing clear specs, and aligning stakeholders.",
+          "zh": "非常适应。我做过 BSE、PL 和技术负责人，习惯通过厘清边界、写出清晰文档和对齐干系人来带头推进。",
+          "wordIds": [
+            "v000011",
+            "v000031"
+          ]
+        },
+        {
+          "id": "ep01-l23",
+          "speaker": "1",
+          "en": "Let us shift to system architecture for a few minutes. How do you design for scalability when alert volumes jump tenfold during a major outage?",
+          "zh": "我们聊几分钟系统架构。当重大故障导致告警量暴增十倍时，你如何设计可扩展性？",
+          "wordIds": [
+            "v000013",
+            "v000059"
+          ]
+        },
+        {
+          "id": "ep01-l24",
+          "speaker": "2",
+          "en": "First, I keep ingestion workers stateless to support horizontal scaling behind a load balancer, and decouple processing with EventBridge and queues.",
+          "zh": "首先让采集工作节点保持无状态以在负载均衡器后实现水平扩展，并用 EventBridge 和队列把处理链路解耦。",
+          "wordIds": [
+            "v000057",
+            "v000059",
+            "v000072"
+          ]
+        },
+        {
+          "id": "ep01-l25",
+          "speaker": "1",
+          "en": "What trade-offs do you consider between DynamoDB and relational databases for alert metadata?",
+          "zh": "在告警元数据存储上，你如何权衡 DynamoDB 和关系型数据库的利弊？",
+          "wordIds": [
+            "v000069"
+          ]
+        },
+        {
+          "id": "ep01-l26",
+          "speaker": "2",
+          "en": "The core trade-off is predictable low latency and massive throughput versus complex ad-hoc SQL joins. For time-series alert indexing, DynamoDB wins easily.",
+          "zh": "核心权衡是可预期的低延迟和高吞吐，对比复杂临时 SQL 联表查询。对于时序告警索引，DynamoDB 优势明显。",
+          "wordIds": [
+            "v000066",
+            "v000067",
+            "v000069"
+          ]
+        },
+        {
+          "id": "ep01-l27",
+          "speaker": "1",
+          "en": "Could you elaborate on how you verify resilience before going live?",
+          "zh": "你能详细阐述一下上线前你如何验证系统韧性吗？",
+          "wordIds": [
+            "v000029",
+            "v000060"
+          ]
+        },
+        {
+          "id": "ep01-l28",
+          "speaker": "2",
+          "en": "Certainly. We run multi-AZ failover drills, inject packet latency in staging, and confirm that circuit breakers degrade gracefully instead of crashing.",
+          "zh": "当然。我们会做多可用区故障切换演练，在预发注入网络延迟，并确认熔断器能优雅降级而非直接崩溃。",
+          "wordIds": [
+            "v000067",
+            "v000079"
+          ]
+        },
+        {
+          "id": "ep01-l29",
+          "speaker": "1",
+          "en": "How do you balance feature velocity against technical debt when PMO pushes hard for a launch date?",
+          "zh": "当 PMO 紧盯上线日期时，你如何平衡新功能交付速度与技术债？",
+          "wordIds": [
+            "v000127"
+          ]
+        },
+        {
+          "id": "ep01-l30",
+          "speaker": "2",
+          "en": "I make technical debt visible in business terms—like slower releases or outage risk—and negotiate dedicated capacity every sprint to pay it down.",
+          "zh": "我会把技术债翻译成业务语言——比如发布变慢或宕机风险——并在每个迭代里争取固定比例产能来偿还。",
+          "wordIds": [
+            "v000127"
+          ]
+        },
+        {
+          "id": "ep01-l31",
+          "speaker": "1",
+          "en": "What if you disagree with a peer architect during a design review?",
+          "zh": "如果在架构评审中你和另一位架构师意见不合，你会怎么处理？",
+          "wordIds": []
+        },
+        {
+          "id": "ep01-l32",
+          "speaker": "2",
+          "en": "I acknowledge their constraints first, raise a concern backed by metrics or prototypes, and align on objective acceptance criteria.",
+          "zh": "我会先认可对方的约束条件，用压测指标或原型数据理性提出担忧，然后基于客观验收标准达成对齐。",
+          "wordIds": [
+            "v000030",
+            "v000031",
+            "v000036",
+            "v000046",
+            "v000047",
+            "v000118"
+          ]
+        },
+        {
+          "id": "ep01-l33",
+          "speaker": "1",
+          "en": "Have you worked with distributed teams across different time zones and languages?",
+          "zh": "你有过跨时区、跨语言分布式团队的协作经验吗？",
+          "wordIds": []
+        },
+        {
+          "id": "ep01-l34",
+          "speaker": "2",
+          "en": "Yes, extensively. Written minutes, explicit assumptions, and clear handover notes keep Tokyo, Osaka, and overseas engineers synchronized.",
+          "zh": "有，非常丰富。书面会议纪要、明确写出的假设前提和清晰的交接文档能让东京、大阪和海外工程师保持同步。",
+          "wordIds": [
+            "v000013",
+            "v000045",
+            "v000053",
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep01-l35",
+          "speaker": "1",
+          "en": "Let me clarify one point about the role: we are launching PulseWatch, a brand-new cross-cloud monitoring platform spanning AWS and OCI.",
+          "zh": "我澄清一下这个岗位的背景：我们正在启动全新的跨云监控平台 PulseWatch，横跨 AWS 和 OCI。",
+          "wordIds": [
+            "v000028"
+          ]
+        },
+        {
+          "id": "ep01-l36",
+          "speaker": "2",
+          "en": "That aligns closely with my background. Could I ask what the biggest technical bottleneck is on the current prototype?",
+          "zh": "这和我的背景高度契合。我能问一下目前原型阶段最大的技术瓶颈是什么吗？",
+          "wordIds": [
+            "v000031",
+            "v000068"
+          ]
+        },
+        {
+          "id": "ep01-l37",
+          "speaker": "1",
+          "en": "Right now, cross-cloud network latency and intermittent Syslog drops between our AWS Tokyo VPC and OCI Osaka VCN are our top challenges.",
+          "zh": "目前最大的挑战是 AWS 东京 VPC 与 OCI 大阪 VCN 之间的跨云网络延迟和间歇性 Syslog 丢包。",
+          "wordIds": [
+            "v000067",
+            "v000115"
+          ]
+        },
+        {
+          "id": "ep01-l38",
+          "speaker": "2",
+          "en": "I would love to look into that topology—checking route propagation, BGP advertisements, and VPN MTU encapsulation is right in my wheelhouse.",
+          "zh": "我很想深入排查这套拓扑——检查路由传播、BGP 路由宣告和 VPN MTU 封装正是我的拿手领域。",
+          "wordIds": [
+            "v000041",
+            "v000087",
+            "v000089"
+          ]
+        },
+        {
+          "id": "ep01-l39",
+          "speaker": "1",
+          "en": "Fantastic. Do you have any other questions before we wrap up today's interview?",
+          "zh": "太棒了。今天面试收尾前你还有其他问题吗？",
+          "wordIds": [
+            "v000027"
+          ]
+        },
+        {
+          "id": "ep01-l40",
+          "speaker": "2",
+          "en": "Just one: what does success look like for this role during the first ninety days?",
+          "zh": "还有一个问题：在这个岗位入职前九十天，什么样的成果算成功？",
+          "wordIds": []
+        },
+        {
+          "id": "ep01-l41",
+          "speaker": "1",
+          "en": "Stabilizing the Tokyo-Osaka network interconnect, hardening our Kubernetes deployments, and mentoring two mid-level engineers.",
+          "zh": "稳固东京到大阪的网络互联，加固 Kubernetes 部署，并辅导两名中级工程师。",
+          "wordIds": []
+        },
+        {
+          "id": "ep01-l42",
+          "speaker": "2",
+          "en": "That sounds exciting and crystal clear. Thank you so much for your time today, Elena.",
+          "zh": "听起来既清晰又令人兴奋。今天非常感谢你的时间，埃琳娜。",
+          "wordIds": []
+        }
+      ]
+    },
+    {
+      "id": "ep02",
+      "episode": 2,
+      "listId": "list01",
+      "title": "Episode 02: 入职及团队介绍 — Onboarding to PulseWatch",
+      "setting": "Day 1 onboarding session at CloudPulse Global Tokyo office with Engineering Manager Hannah Kim.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Hannah Kim",
+          "role": "Engineering Manager / PMO Lead"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep02-l01",
+          "speaker": "1",
+          "en": "Welcome aboard, Kenji! We are thrilled you accepted the offer and joined the PulseWatch platform team.",
+          "zh": "欢迎加入，健二！我们非常高兴你接受录用并加入 PulseWatch 平台团队。",
+          "wordIds": []
+        },
+        {
+          "id": "ep02-l02",
+          "speaker": "2",
+          "en": "Thank you, Hannah. I am excited to get started and collaborate closely with everyone across Tokyo, Osaka, and Singapore.",
+          "zh": "谢谢你，汉娜。我非常期待马上投入工作，和东京、大阪、新加坡的各位紧密协作。",
+          "wordIds": [
+            "v000033"
+          ]
+        },
+        {
+          "id": "ep02-l03",
+          "speaker": "1",
+          "en": "Let me give you a quick briefing on our team structure, key repositories, and upcoming Q2 milestones.",
+          "zh": "让我给你做一次简短通气简报，介绍团队架构、核心代码库以及即将到来的第二季度里程碑。",
+          "wordIds": [
+            "v000014"
+          ]
+        },
+        {
+          "id": "ep02-l04",
+          "speaker": "2",
+          "en": "Sounds great. I already reviewed the onboarding prerequisites in Confluence and set up my laptop SSH and AWS SSO credentials.",
+          "zh": "太好了。我已经核对完 Confluence 里的入职前置条件，并配好了笔记本 SSH 和 AWS SSO 凭证。",
+          "wordIds": [
+            "v000044"
+          ]
+        },
+        {
+          "id": "ep02-l05",
+          "speaker": "1",
+          "en": "That was fast! Our core squad has eight attendees in daily stand-up: three backend Go and Java engineers, two Vue/React developers, two SREs, and Priya from networking.",
+          "zh": "效率真高！我们核心小组每日站会有八名参会人员：三名 Go 和 Java 后端工程师、两名 Vue/React 前端、两名 SRE，还有网络架构师普里娅。",
+          "wordIds": [
+            "v000012",
+            "v000015"
+          ]
+        },
+        {
+          "id": "ep02-l06",
+          "speaker": "2",
+          "en": "Who handles cross-team coordination with the security compliance group and our Osaka operations center?",
+          "zh": "谁负责与安全合规组和大阪运维中心的跨团队协调？",
+          "wordIds": [
+            "v000032",
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep02-l07",
+          "speaker": "1",
+          "en": "I coordinate the PMO schedule and governance reviews, while you and Elena facilitate technical design discussions across teams.",
+          "zh": "我统筹协调 PMO 排期和治理评审，你和埃琳娜负责主持引导跨团队的技术设计讨论。",
+          "wordIds": [
+            "v000032",
+            "v000034",
+            "v000133"
+          ]
+        },
+        {
+          "id": "ep02-l08",
+          "speaker": "2",
+          "en": "Understood. Let me clarify our immediate priority for the next two weeks—should I focus first on the architecture spec or the network lab?",
+          "zh": "明白了。我确认澄清一下未来两周的当务之急——我应该先聚焦架构规格书，还是先看网络联调环境？",
+          "wordIds": [
+            "v000028"
+          ]
+        },
+        {
+          "id": "ep02-l09",
+          "speaker": "1",
+          "en": "Start by reading the v1.2 architecture revision and touching base with Marcus and Priya so you have full context.",
+          "zh": "先读一下 v1.2 版架构修订文档，然后和马库斯、普里娅简短碰个头掌握完整背景。",
+          "wordIds": [
+            "v000039",
+            "v000049"
+          ]
+        },
+        {
+          "id": "ep02-l10",
+          "speaker": "2",
+          "en": "I will reach out to both of them right after this session to schedule quick thirty-minute walkthroughs.",
+          "zh": "本次会议后我立刻主动联系他们俩，约个三十分钟的快速讲解。",
+          "wordIds": [
+            "v000040"
+          ]
+        },
+        {
+          "id": "ep02-l11",
+          "speaker": "1",
+          "en": "Great. Let me walk you through our documentation conventions first so everything stays consistent across repos.",
+          "zh": "很好。我先带你过一遍我们的文档规范，确保各代码库风格保持一致。",
+          "wordIds": [
+            "v000025",
+            "v000052"
+          ]
+        },
+        {
+          "id": "ep02-l12",
+          "speaker": "2",
+          "en": "Please go ahead. Having consistent runbooks and explicit ownership makes distributed collaboration much smoother.",
+          "zh": "请讲。统一的运维手册和明确的责任归属能让分布式协作顺畅得多。",
+          "wordIds": [
+            "v000003",
+            "v000033",
+            "v000052",
+            "v000053"
+          ]
+        },
+        {
+          "id": "ep02-l13",
+          "speaker": "1",
+          "en": "Every technical RFC must list its explicit assumptions, constraints, and measurable acceptance criteria before review.",
+          "zh": "每份技术 RFC 在评审前都必须写清明确的假设前提、约束条件和可量化的验收标准。",
+          "wordIds": [
+            "v000045",
+            "v000046",
+            "v000047",
+            "v000053"
+          ]
+        },
+        {
+          "id": "ep02-l14",
+          "speaker": "2",
+          "en": "I love that rigor. Too many teams leave critical security or latency constraints implicit until staging fails.",
+          "zh": "我非常赞赏这种严谨。太多团队把关键安全或延迟约束藏成隐式默认，直到预发翻车才发现。",
+          "wordIds": [
+            "v000046",
+            "v000054",
+            "v000067"
+          ]
+        },
+        {
+          "id": "ep02-l15",
+          "speaker": "1",
+          "en": "Exactly. Also watch out for one deprecated wiki space—the old Jenkins docs are deprecated since we moved everything to GitHub Actions.",
+          "zh": "没错。另外留意一个已弃用的维基空间——旧版 Jenkins 文档已经弃用，因为我们已全面迁到 GitHub Actions。",
+          "wordIds": [
+            "v000055"
+          ]
+        },
+        {
+          "id": "ep02-l16",
+          "speaker": "2",
+          "en": "Good catch. Should we archive or add a clear deprecation banner so new hires do not follow outdated steps?",
+          "zh": "提醒得很及时。我们要不要归档或者加个明显的弃用横幅，避免新人照着过时步骤操作？",
+          "wordIds": [
+            "v000055"
+          ]
+        },
+        {
+          "id": "ep02-l17",
+          "speaker": "1",
+          "en": "Yes! Feel free to delegate that cleanup ticket to our junior DevOps engineer once you have Jira access.",
+          "zh": "好主意！等你拿到 Jira 权限后，可以直接把那个清理工单委派给我们的初级 DevOps 工程师。",
+          "wordIds": [
+            "v000035"
+          ]
+        },
+        {
+          "id": "ep02-l18",
+          "speaker": "2",
+          "en": "Speaking of Jira, where is the prioritized backlog stored for the Tokyo and Osaka rollout?",
+          "zh": "说到 Jira，东京和大阪上线的优先级待办列表存在哪里？",
+          "wordIds": [
+            "v000128"
+          ]
+        },
+        {
+          "id": "ep02-l19",
+          "speaker": "1",
+          "en": "It lives under the PW-CORE board. Right now our biggest project risk is resource constraints on the OCI network side.",
+          "zh": "在 PW-CORE 看板下。目前我们最大的项目风险是 OCI 网络侧的人力资源受限。",
+          "wordIds": [
+            "v000046",
+            "v000125"
+          ]
+        },
+        {
+          "id": "ep02-l20",
+          "speaker": "2",
+          "en": "Are we still on track for the end-of-quarter pilot launch, or already running behind schedule?",
+          "zh": "那季度末试点上线目前还是按计划推进，还是已经落后于计划了？",
+          "wordIds": [
+            "v000021",
+            "v000022"
+          ]
+        },
+        {
+          "id": "ep02-l21",
+          "speaker": "1",
+          "en": "Honestly, we are about four days behind schedule on the cross-cloud tunnel, but the Go ingestion service is slightly ahead of schedule.",
+          "zh": "老实说，跨云隧道落后了大约四天，不过 Go 采集服务略微提前于计划。",
+          "wordIds": [
+            "v000022",
+            "v000023"
+          ]
+        },
+        {
+          "id": "ep02-l22",
+          "speaker": "2",
+          "en": "That gives us room to rebalance. Once I inspect the tunnel blocker, I will get back to you with a realistic recovery estimate.",
+          "zh": "那我们还有调配空间。等我查完隧道阻塞项后，再带着切合实际的恢复预估回复你。",
+          "wordIds": [
+            "v000018",
+            "v000038"
+          ]
+        },
+        {
+          "id": "ep02-l23",
+          "speaker": "1",
+          "en": "I appreciate that transparency. Our executives expect realistic dates rather than overly optimistic promises.",
+          "zh": "我很欣赏你的透明务实。公司高管看重的是靠谱的日期，而不是盲目乐观的口头承诺。",
+          "wordIds": []
+        },
+        {
+          "id": "ep02-l24",
+          "speaker": "2",
+          "en": "Totally agree. How does the team handle formal meeting minutes and action items?",
+          "zh": "完全赞同。团队通常怎么管理正式会议纪要和待办行动项？",
+          "wordIds": [
+            "v000013",
+            "v000017"
+          ]
+        },
+        {
+          "id": "ep02-l25",
+          "speaker": "1",
+          "en": "Whoever facilitates a meeting posts the minutes in Slack and tags every owner on their action items.",
+          "zh": "谁主持会议，谁就在 Slack 发布会议纪要，并在行动项里 @ 对应的负责人。",
+          "wordIds": [
+            "v000013",
+            "v000017",
+            "v000034"
+          ]
+        },
+        {
+          "id": "ep02-l26",
+          "speaker": "2",
+          "en": "And what about compliance and cloud governance rules for Japan financial customers?",
+          "zh": "那面向日本金融客户的合规和云治理规则有哪些特别要求？",
+          "wordIds": [
+            "v000132",
+            "v000133"
+          ]
+        },
+        {
+          "id": "ep02-l27",
+          "speaker": "1",
+          "en": "All customer telemetry must remain in Tokyo or Osaka, encrypted with customer-managed KMS keys, with a thirty-five-day backup retention minimum.",
+          "zh": "所有客户遥测数据必须留在东京或大阪，使用客户托管 KMS 密钥加密，且备份保留周期至少三十五天。",
+          "wordIds": [
+            "v000081"
+          ]
+        },
+        {
+          "id": "ep02-l28",
+          "speaker": "2",
+          "en": "Clear. I will take those compliance and backup retention constraints into account during every architecture review.",
+          "zh": "清楚了。在每次架构评审中我都会把这些合规和备份保留约束纳入考量。",
+          "wordIds": [
+            "v000042",
+            "v000046",
+            "v000081",
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep02-l29",
+          "speaker": "1",
+          "en": "Let us also go over your access tickets—there are two outstanding IAM requests waiting for security sign-off.",
+          "zh": "我们也顺便过一遍你的权限工单——还有两张未解决的 IAM 申请在等安全团队签核。",
+          "wordIds": [
+            "v000020",
+            "v000026",
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep02-l30",
+          "speaker": "2",
+          "en": "I noticed those outstanding tickets this morning. Should I seek clarification from security on the KMS role scope?",
+          "zh": "今早我看到了那两张遗留工单。我需要向安全团队澄清一下 KMS 角色权限范围吗？",
+          "wordIds": [
+            "v000020",
+            "v000028",
+            "v000037"
+          ]
+        },
+        {
+          "id": "ep02-l31",
+          "speaker": "1",
+          "en": "Yes, please seek clarification on whether read-only KMS metadata access is sufficient for staging debugging.",
+          "zh": "是的，麻烦你去澄清一下预发排障时只读 KMS 元数据权限是否足够。",
+          "wordIds": [
+            "v000028",
+            "v000037"
+          ]
+        },
+        {
+          "id": "ep02-l32",
+          "speaker": "2",
+          "en": "Will do. By the way, is there a formal handover scheduled from the outgoing contractor who wrote the initial SNMP collector?",
+          "zh": "好的。顺便问一下，编写初版 SNMP 采集器的外包工程师离场前，安排了正式交接吗？",
+          "wordIds": [
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep02-l33",
+          "speaker": "1",
+          "en": "Good question! His handover session is this Thursday afternoon. I added you as a required attendee.",
+          "zh": "问得好！他的交接会定在本周四下午。我已经把你加为必选参会人了。",
+          "wordIds": [
+            "v000012",
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep02-l34",
+          "speaker": "2",
+          "en": "Perfect. I will prepare a checklist covering test fixtures, deployment manifests, and known workarounds before Thursday.",
+          "zh": "太好了。周四前我会准备好一份涵盖测试夹具、部署清单和已知临时变通方案的检查清单。",
+          "wordIds": [
+            "v000043",
+            "v000102",
+            "v000109"
+          ]
+        },
+        {
+          "id": "ep02-l35",
+          "speaker": "1",
+          "en": "You are already bringing awesome structure to the team. Let us introduce you to Marcus and Priya before lunch.",
+          "zh": "你一来就给团队带来了非常好的条理性。午饭前我们去认识一下马库斯和普里娅吧。",
+          "wordIds": []
+        },
+        {
+          "id": "ep02-l36",
+          "speaker": "2",
+          "en": "Wait—before we wrap up, is there any contingency plan documented if the Osaka pilot circuit slips past next month?",
+          "zh": "等等——收尾前问一句，如果大阪试点专线拖到下个月之后，有书面应急预案吗？",
+          "wordIds": [
+            "v000027",
+            "v000126"
+          ]
+        },
+        {
+          "id": "ep02-l37",
+          "speaker": "1",
+          "en": "Not yet, and that is exactly why Elena wanted you here—we need a rock-solid IPSec VPN contingency plan.",
+          "zh": "还没有，这正是埃琳娜急着邀你加入的原因——我们需要一份稳如磐石的 IPSec VPN 应急预案。",
+          "wordIds": [
+            "v000126"
+          ]
+        },
+        {
+          "id": "ep02-l38",
+          "speaker": "2",
+          "en": "Understood. I will draft an amendment to the cutover plan and share it with you and Elena early next week.",
+          "zh": "明白。下周初我会起草一份割接方案补充修正条款，发给你和埃琳娜评审。",
+          "wordIds": [
+            "v000050"
+          ]
+        },
+        {
+          "id": "ep02-l39",
+          "speaker": "1",
+          "en": "Brilliant. Welcome again to CloudPulse Global, Kenji—let us go grab coffee and meet the crew.",
+          "zh": "太棒了。再次欢迎加入 CloudPulse Global，健二——咱们去喝杯咖啡见见大家吧。",
+          "wordIds": []
+        },
+        {
+          "id": "ep02-l40",
+          "speaker": "2",
+          "en": "Lead the way, Hannah. Looking forward to building PulseWatch together!",
+          "zh": "你带路吧，汉娜。期待一起打造 PulseWatch！",
+          "wordIds": []
+        },
+        {
+          "id": "ep02-l41",
+          "speaker": "1",
+          "en": "Oh, one last quick note: daily stand-up starts sharply at 10:00 JST in Room Fuji or Zoom.",
+          "zh": "哦，最后补一句：每日站会日本时间上午十点准时在富士会议室和 Zoom 同步开始。",
+          "wordIds": [
+            "v000015"
+          ]
+        },
+        {
+          "id": "ep02-l42",
+          "speaker": "2",
+          "en": "Got it—I will be there five minutes early tomorrow morning.",
+          "zh": "收到，明早我提前五分钟到。",
+          "wordIds": [
+            "v000013"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep03",
+      "episode": 3,
+      "listId": "list01",
+      "title": "Episode 03: 每日早会与任务分配 — Daily Stand-up & Sprint Sync",
+      "setting": "10:00 JST Daily Stand-up Meeting for the PulseWatch engineering squad.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer (Facilitator)"
+        },
+        {
+          "speaker": "2",
+          "name": "Marcus Chen",
+          "role": "Senior SRE / DevOps Engineer"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep03-l01",
+          "speaker": "1",
+          "en": "Good morning, everyone! Welcome to Wednesday's daily stand-up meeting. Let us keep our updates crisp so we finish within fifteen minutes.",
+          "zh": "大家早上好！欢迎参加周三的每日站会。让我们把汇报保持精炼，十五分钟内结束。",
+          "wordIds": [
+            "v000013",
+            "v000015"
+          ]
+        },
+        {
+          "id": "ep03-l02",
+          "speaker": "2",
+          "en": "Morning, Kenji. Happy to go first with my status update on the Tokyo Kubernetes cluster.",
+          "zh": "早安，健二。我先来汇报东京 Kubernetes 集群的进度更新。",
+          "wordIds": [
+            "v000016"
+          ]
+        },
+        {
+          "id": "ep03-l03",
+          "speaker": "1",
+          "en": "Go ahead, Marcus. What did you accomplish yesterday, and what is your focus today?",
+          "zh": "请讲，马库斯。你昨天完成了什么，今天重点做什么？",
+          "wordIds": [
+            "v000008"
+          ]
+        },
+        {
+          "id": "ep03-l04",
+          "speaker": "2",
+          "en": "Yesterday I finalized the EKS node group Terraform changes and ran automated regression testing in staging—all checks passed.",
+          "zh": "昨天我完成了 EKS 节点组的 Terraform 变更，并在预发环境跑完了自动化回归测试，全部通过。",
+          "wordIds": [
+            "v000108"
+          ]
+        },
+        {
+          "id": "ep03-l05",
+          "speaker": "1",
+          "en": "Nice work. Today are you moving on to the OKE staging cluster, or do you have any blockers?",
+          "zh": "干得漂亮。今天你要推进 OKE 预发集群吗，还是有什么阻塞项？",
+          "wordIds": [
+            "v000018"
+          ]
+        },
+        {
+          "id": "ep03-l06",
+          "speaker": "2",
+          "en": "I actually hit a blocker this morning. My IAM role lacks KMS key creation permissions, so `terraform apply` is blocked.",
+          "zh": "我今早确实遇到一个阻塞项。我的 IAM 角色缺少 KMS 密钥创建权限，导致 `terraform apply` 卡住了。",
+          "wordIds": [
+            "v000018"
+          ]
+        },
+        {
+          "id": "ep03-l07",
+          "speaker": "1",
+          "en": "Thanks for flagging that blocker right away. I will reach out to Security right after stand-up to get your role updated.",
+          "zh": "感谢第一时间暴露这个阻塞项。站会一结束我就去联系安全团队帮你更新角色。",
+          "wordIds": [
+            "v000015",
+            "v000018",
+            "v000040"
+          ]
+        },
+        {
+          "id": "ep03-l08",
+          "speaker": "2",
+          "en": "Appreciate it. While waiting, I have enough bandwidth to review Priya's VPC routing pull request.",
+          "zh": "多谢。等待期间我有足够精力去评审普里娅的 VPC 路由 PR。",
+          "wordIds": [
+            "v000085"
+          ]
+        },
+        {
+          "id": "ep03-l09",
+          "speaker": "1",
+          "en": "Great use of time. Let me also bring up one dependency between our Go collector and the frontend React team.",
+          "zh": "安排很合理。我也顺便提出一个 Go 采集器和前端 React 团队之间的依赖项。",
+          "wordIds": [
+            "v000019",
+            "v000024"
+          ]
+        },
+        {
+          "id": "ep03-l10",
+          "speaker": "2",
+          "en": "Is that about the new timestamp format in the alert payload?",
+          "zh": "是关于告警报文里新的时间戳格式吗？",
+          "wordIds": []
+        },
+        {
+          "id": "ep03-l11",
+          "speaker": "1",
+          "en": "Yes. We need to align with the frontend engineers today so the TypeScript dashboard stays backward compatible with v1 alerts.",
+          "zh": "是的。我们今天需要和前端工程师对齐，确保 TypeScript 面板对 v1 告警保持向后兼容。",
+          "wordIds": [
+            "v000031",
+            "v000063"
+          ]
+        },
+        {
+          "id": "ep03-l12",
+          "speaker": "2",
+          "en": "Wait—I saw a discrepancy between the OpenAPI doc and the actual JSON output during staging tests yesterday.",
+          "zh": "等等——我昨天在预发测试时发现 OpenAPI 文档和实际 JSON 输出之间有一处差异。",
+          "wordIds": [
+            "v000111"
+          ]
+        },
+        {
+          "id": "ep03-l13",
+          "speaker": "1",
+          "en": "Good catch! Let us look into that discrepancy immediately after stand-up so QA does not waste time testing the wrong schema.",
+          "zh": "发现得太及时了！站会后我们立刻排查这处差异，免得 QA 拿错误数据结构白测。",
+          "wordIds": [
+            "v000015",
+            "v000041",
+            "v000111"
+          ]
+        },
+        {
+          "id": "ep03-l14",
+          "speaker": "2",
+          "en": "Should I also bring up the flaky integration test we noticed in GitHub Actions?",
+          "zh": "需要顺便提一下我们在 GitHub Actions 里看到的那个偶发抖动集成测试吗？",
+          "wordIds": [
+            "v000024"
+          ]
+        },
+        {
+          "id": "ep03-l15",
+          "speaker": "1",
+          "en": "Yes, please elaborate briefly—is it a test fixture issue or a real backend race condition?",
+          "zh": "请简短展开说一下——是测试夹具的问题，还是后端真正的竞态条件？",
+          "wordIds": [
+            "v000029",
+            "v000109"
+          ]
+        },
+        {
+          "id": "ep03-l16",
+          "speaker": "2",
+          "en": "It looks like two parallel test jobs shared the same DynamoDB test fixture table and overwrote each other's rows.",
+          "zh": "看起来是两个并行的测试任务共用了同一张 DynamoDB 测试夹具表，互相覆盖了数据行。",
+          "wordIds": [
+            "v000109"
+          ]
+        },
+        {
+          "id": "ep03-l17",
+          "speaker": "1",
+          "en": "Classic isolation issue. Let us assign an action item to isolate each CI run with a unique table prefix.",
+          "zh": "典型的隔离问题。我们指派一条待办行动项，给每次 CI 运行分配唯一表前缀做隔离。",
+          "wordIds": [
+            "v000017"
+          ]
+        },
+        {
+          "id": "ep03-l18",
+          "speaker": "2",
+          "en": "I can own that action item once my IAM blocker clears. Should we keep it in this sprint or push it to the backlog?",
+          "zh": "我的 IAM 阻塞项解除后我可以负责这条行动项。我们把它放进本次迭代，还是放回待办池？",
+          "wordIds": [
+            "v000017",
+            "v000018",
+            "v000128"
+          ]
+        },
+        {
+          "id": "ep03-l19",
+          "speaker": "1",
+          "en": "Keep it in this sprint—unreliable CI slows down every single developer. Let us take the implementation details offline after stand-up.",
+          "zh": "留在本次迭代——不稳定的 CI 会拖慢每一位开发者。具体实现细节我们站会后线下细聊。",
+          "wordIds": [
+            "v000015"
+          ]
+        },
+        {
+          "id": "ep03-l20",
+          "speaker": "2",
+          "en": "Sounds good. What is your status update, Kenji? Are we on track for Friday's architecture review?",
+          "zh": "好的。健二，你这边进度更新如何？周五的架构评审我们按计划推进吗？",
+          "wordIds": [
+            "v000016",
+            "v000021"
+          ]
+        },
+        {
+          "id": "ep03-l21",
+          "speaker": "1",
+          "en": "Yes, we are on track. Yesterday I walked through the legacy SNMP collector code with the outgoing engineer and documented three edge cases.",
+          "zh": "是的，按计划推进。昨天我和即将离场的工程师一步步过完了旧版 SNMP 采集器代码，记录了三个边界情况。",
+          "wordIds": [
+            "v000021",
+            "v000025",
+            "v000048"
+          ]
+        },
+        {
+          "id": "ep03-l22",
+          "speaker": "2",
+          "en": "What kind of edge cases did you uncover?",
+          "zh": "你发现了哪类边界情况？",
+          "wordIds": [
+            "v000048"
+          ]
+        },
+        {
+          "id": "ep03-l23",
+          "speaker": "1",
+          "en": "First, malformed UDP packets crash the parser; second, burst traffic exceeds our single-pod memory limit; third, retries lacked idempotency.",
+          "zh": "第一，畸形 UDP 报文会让解析器崩溃；第二，突发流量会冲破单 Pod 内存限制；第三，重试缺少幂等性。",
+          "wordIds": [
+            "v000104"
+          ]
+        },
+        {
+          "id": "ep03-l24",
+          "speaker": "2",
+          "en": "Whoa, finding those before production saves us a painful postmortem later.",
+          "zh": "哇，在上线前揪出这些，省得以后写痛苦的故障复盘了。",
+          "wordIds": [
+            "v000123"
+          ]
+        },
+        {
+          "id": "ep03-l25",
+          "speaker": "1",
+          "en": "Definitely. Today I will go over the Terraform state locking design and touch base with Hannah on our Q2 resource allocation.",
+          "zh": "确实。今天我会复核 Terraform 状态锁设计，并和汉娜简短碰头确认第二季度资源分配。",
+          "wordIds": [
+            "v000026",
+            "v000039",
+            "v000075"
+          ]
+        },
+        {
+          "id": "ep03-l26",
+          "speaker": "2",
+          "en": "One quick question: did the Osaka operations team acknowledge our maintenance window request for next week?",
+          "zh": "快速问一句：大阪运维团队确认收到我们下周的维护窗口申请了吗？",
+          "wordIds": [
+            "v000030",
+            "v000062"
+          ]
+        },
+        {
+          "id": "ep03-l27",
+          "speaker": "1",
+          "en": "Not yet—that request is still outstanding. I will follow up with them before noon and get back to everyone in Slack.",
+          "zh": "还没有——那个申请还悬而未决。中午前我会跟进催一下，然后在 Slack 里回复大家。",
+          "wordIds": [
+            "v000020",
+            "v000038"
+          ]
+        },
+        {
+          "id": "ep03-l28",
+          "speaker": "2",
+          "en": "Thanks. Also, the frontend team asked if we can add CSV export to the alert view this week.",
+          "zh": "谢谢。另外前端团队问这周能不能顺手给告警视图加一个 CSV 导出功能。",
+          "wordIds": []
+        },
+        {
+          "id": "ep03-l29",
+          "speaker": "1",
+          "en": "Hold on—let us guard against scope creep. CSV export is not in our current acceptance criteria, so let us log it in the backlog for Sprint 4.",
+          "zh": "先等等——我们要防范需求蔓延。CSV 导出不在当前验收标准内，先记进待办池排到第四迭代。",
+          "wordIds": [
+            "v000047",
+            "v000128",
+            "v000130"
+          ]
+        },
+        {
+          "id": "ep03-l30",
+          "speaker": "2",
+          "en": "Fair point! I will let them know politely so expectations stay aligned.",
+          "zh": "有道理！我会礼貌地告知他们，让各方预期保持对齐。",
+          "wordIds": [
+            "v000031"
+          ]
+        },
+        {
+          "id": "ep03-l31",
+          "speaker": "1",
+          "en": "Before we close, could you share if there are any other outstanding blockers on the Docker base images?",
+          "zh": "结束前问一下，Docker 基础镜像那边还有其他未解决的阻塞项吗？",
+          "wordIds": [
+            "v000018",
+            "v000020"
+          ]
+        },
+        {
+          "id": "ep03-l32",
+          "speaker": "2",
+          "en": "No blockers there—the new immutable Alpine images passed vulnerability scans with zero high-severity CVEs.",
+          "zh": "那边没有阻塞项——新的不可变 Alpine 镜像通过了漏洞扫描，零高危 CVE。",
+          "wordIds": [
+            "v000018",
+            "v000105",
+            "v000112"
+          ]
+        },
+        {
+          "id": "ep03-l33",
+          "speaker": "1",
+          "en": "Awesome. And just to clarify, we are still keeping the backup VPN workaround available until FastConnect passes soak testing, right?",
+          "zh": "太棒了。再确认澄清一下，在 FastConnect 通过稳定性烤机测试前，我们还是保留备用 VPN 临时变通方案，对吧？",
+          "wordIds": [
+            "v000028",
+            "v000043"
+          ]
+        },
+        {
+          "id": "ep03-l34",
+          "speaker": "2",
+          "en": "Correct. We will not decommission the VPN tunnel until Direct Connect and FastConnect both run clean for fourteen days.",
+          "zh": "没错。在 Direct Connect 和 FastConnect 都连续稳定运行十四天之前，我们绝不下线退役 VPN 隧道。",
+          "wordIds": [
+            "v000083"
+          ]
+        },
+        {
+          "id": "ep03-l35",
+          "speaker": "1",
+          "en": "Excellent discipline. Let me recap today's action items before we wrap up.",
+          "zh": "非常严谨。收尾散会前我快速复述一下今天的待办行动项。",
+          "wordIds": [
+            "v000017",
+            "v000027"
+          ]
+        },
+        {
+          "id": "ep03-l36",
+          "speaker": "2",
+          "en": "Go ahead—I am taking brief minutes in our team Slack thread.",
+          "zh": "请讲，我正在团队 Slack 讨论串里顺手记简短会议纪要。",
+          "wordIds": [
+            "v000013",
+            "v000014"
+          ]
+        },
+        {
+          "id": "ep03-l37",
+          "speaker": "1",
+          "en": "First, I will escalate Marcus's KMS IAM ticket and follow up with Osaka Ops on the maintenance window.",
+          "zh": "第一，我升级跟进马库斯的 KMS IAM 工单，并向大阪运维跟进维护窗口。",
+          "wordIds": [
+            "v000062",
+            "v000122"
+          ]
+        },
+        {
+          "id": "ep03-l38",
+          "speaker": "2",
+          "en": "Second, we will inspect the OpenAPI schema discrepancy together right after this call.",
+          "zh": "第二，会后我们立刻一起排查 OpenAPI 规格差异。",
+          "wordIds": [
+            "v000111"
+          ]
+        },
+        {
+          "id": "ep03-l39",
+          "speaker": "1",
+          "en": "Third, Marcus will isolate the DynamoDB test fixture tables in GitHub Actions once unblocked.",
+          "zh": "第三，马库斯解除阻塞后在 GitHub Actions 里隔离 DynamoDB 测试夹具表。",
+          "wordIds": [
+            "v000109"
+          ]
+        },
+        {
+          "id": "ep03-l40",
+          "speaker": "2",
+          "en": "Everything is captured and owners are tagged. Anything else to bring up?",
+          "zh": "全都记录并标好负责人了。还有其他要提出的吗？",
+          "wordIds": [
+            "v000024"
+          ]
+        },
+        {
+          "id": "ep03-l41",
+          "speaker": "1",
+          "en": "Nothing else from me. Let us wrap up and give everyone four minutes back!",
+          "zh": "我这边没有了。让我们收尾散会，把四分钟还给大家！",
+          "wordIds": [
+            "v000013",
+            "v000027"
+          ]
+        },
+        {
+          "id": "ep03-l42",
+          "speaker": "2",
+          "en": "Thanks, Kenji! See you in the schema sync in two minutes.",
+          "zh": "谢谢健二！两分钟后接口同步会见。",
+          "wordIds": [
+            "v000013"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep04",
+      "episode": 4,
+      "listId": "list02",
+      "title": "Episode 04: AWS 系统架构设计评审 — Architecture Design Review",
+      "setting": "Formal Architecture Design Review for PulseWatch v2 AWS Tokyo/Osaka ingestion & alerting pipeline.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Elena Vance",
+          "role": "Principal Architect (Reviewer)"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer (Author)"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep04-l01",
+          "speaker": "1",
+          "en": "Thanks for circulating the RFC early, Kenji. Please share your screen and walk us through the PulseWatch v2 AWS architecture.",
+          "zh": "感谢提前分发 RFC 文档，健二。请共享屏幕，带我们一步步过一遍 PulseWatch v2 的 AWS 架构。",
+          "wordIds": [
+            "v000025"
+          ]
+        },
+        {
+          "id": "ep04-l02",
+          "speaker": "2",
+          "en": "Gladly. Our goal is a resilient, loosely coupled distributed system capable of ingesting fifty thousand telemetry events per second across AWS and OCI.",
+          "zh": "乐意效劳。我们的目标是构建一套高韧性、松耦合的分布式系统，能够横跨 AWS 和 OCI 每秒采集五万条遥测事件。",
+          "wordIds": [
+            "v000057",
+            "v000060",
+            "v000070",
+            "v000071"
+          ]
+        },
+        {
+          "id": "ep04-l03",
+          "speaker": "1",
+          "en": "Let us start with high-level modularity. How did you separate the ingestion, enrichment, and notification layers?",
+          "zh": "我们先从高层模块化说起。你是如何划分采集、富化和通知三层的？",
+          "wordIds": [
+            "v000056"
+          ]
+        },
+        {
+          "id": "ep04-l04",
+          "speaker": "2",
+          "en": "Each layer runs as an independent service with high cohesion and low coupling: Go collectors write raw events to EventBridge, Lambda enriches metadata, and DynamoDB stores active alerts.",
+          "zh": "每一层都作为高内聚、低耦合的独立服务运行：Go 采集器将原始事件写入 EventBridge，Lambda 负责富化元数据，DynamoDB 存储活跃告警。",
+          "wordIds": [
+            "v000057",
+            "v000058"
+          ]
+        },
+        {
+          "id": "ep04-l05",
+          "speaker": "1",
+          "en": "Why introduce EventBridge instead of letting the Go collector write directly to the ticketing API?",
+          "zh": "为什么引入 EventBridge，而不是让 Go 采集器直接调用工单接口？",
+          "wordIds": []
+        },
+        {
+          "id": "ep04-l06",
+          "speaker": "2",
+          "en": "Direct calls would create tight coupling—if the external ticketing API slows down, backpressure would stall alert ingestion. EventBridge keeps consumers loosely coupled.",
+          "zh": "直接调用会造成紧耦合——一旦外部工单接口变慢，背压就会拖垮告警采集。EventBridge 能让消费端保持松耦合。",
+          "wordIds": [
+            "v000057",
+            "v000070"
+          ]
+        },
+        {
+          "id": "ep04-l07",
+          "speaker": "1",
+          "en": "Makes total sense. What about extensibility when we onboard Azure Monitor next quarter?",
+          "zh": "非常有道理。下季度接入 Azure Monitor 时，功能延展性怎么保证？",
+          "wordIds": [
+            "v000065"
+          ]
+        },
+        {
+          "id": "ep04-l08",
+          "speaker": "2",
+          "en": "We defined a clean CloudEvent adapter interface for extensibility. Adding Azure only requires one new adapter without touching core alerting logic.",
+          "zh": "我们为了功能延展性定义了清晰的 CloudEvent 适配器接口。接入 Azure 只需新增一个适配器，完全不动核心告警逻辑。",
+          "wordIds": [
+            "v000065"
+          ]
+        },
+        {
+          "id": "ep04-l09",
+          "speaker": "1",
+          "en": "Let me raise a concern about throughput and tail latency. What happens to p99 latency during a regional alert storm?",
+          "zh": "我对吞吐量和尾延迟提一点担忧。发生区域级告警风暴时，P99 延迟会怎样？",
+          "wordIds": [
+            "v000036",
+            "v000066",
+            "v000067"
+          ]
+        },
+        {
+          "id": "ep04-l10",
+          "speaker": "2",
+          "en": "Great question. We benchmarked peak throughput at sixty thousand events per second, keeping p99 latency under 85 milliseconds using DynamoDB batch writes.",
+          "zh": "问得好。我们在压测中验证过每秒六万事件的峰值吞吐量，借助 DynamoDB 批量写入将 P99 延迟控制在 85 毫秒以内。",
+          "wordIds": [
+            "v000066",
+            "v000067"
+          ]
+        },
+        {
+          "id": "ep04-l11",
+          "speaker": "1",
+          "en": "Where is the next bottleneck if traffic doubles beyond sixty thousand?",
+          "zh": "如果流量翻倍突破六万，下一个瓶颈会出现在哪里？",
+          "wordIds": [
+            "v000068"
+          ]
+        },
+        {
+          "id": "ep04-l12",
+          "speaker": "2",
+          "en": "Our bottleneck analysis showed that KMS decrypt API rate limits would become the bottleneck first, so we enabled DynamoDB local data-key caching.",
+          "zh": "我们的瓶颈分析显示 KMS 解密接口速率上限会最先成为瓶颈，因此我们开启了 DynamoDB 本地数据密钥缓存。",
+          "wordIds": [
+            "v000068",
+            "v000129"
+          ]
+        },
+        {
+          "id": "ep04-l13",
+          "speaker": "1",
+          "en": "Smart optimization. Let us talk about scalability versus elasticity—how does the compute layer behave overnight when traffic drops?",
+          "zh": "很聪明的优化。再聊聊可扩展性与弹性——夜间流量回落时计算层怎么表现？",
+          "wordIds": [
+            "v000059",
+            "v000078"
+          ]
+        },
+        {
+          "id": "ep04-l14",
+          "speaker": "2",
+          "en": "Our EKS Go pods use Kubernetes Horizontal Pod Autoscaler for horizontal scaling, while Lambda gives instant elasticity that scales right down to zero idle cost.",
+          "zh": "EKS 上的 Go Pod 通过 Kubernetes HPA 实现水平扩展，而 Lambda 提供即时弹性，空闲时直接缩到零成本。",
+          "wordIds": [
+            "v000059",
+            "v000072",
+            "v000078"
+          ]
+        },
+        {
+          "id": "ep04-l15",
+          "speaker": "1",
+          "en": "You chose managed services almost everywhere—EKS, EventBridge, Lambda, DynamoDB, KMS. Could you discuss the trade-offs?",
+          "zh": "你几乎处处选了云托管服务——EKS、EventBridge、Lambda、DynamoDB、KMS。能谈谈背后的权衡取舍吗？",
+          "wordIds": [
+            "v000069",
+            "v000076"
+          ]
+        },
+        {
+          "id": "ep04-l16",
+          "speaker": "2",
+          "en": "Certainly. Managed services reduce operational toil and improve maintainability for a small SRE team; the trade-off is moderate vendor coupling, which we mitigate via OpenTelemetry standards.",
+          "zh": "当然。托管服务大幅减轻了精干 SRE 团队的运维负担并提升了可维护性；权衡代价是一定程度的厂商绑定，我们通过 OpenTelemetry 开放标准来缓解。",
+          "wordIds": [
+            "v000057",
+            "v000062",
+            "v000069",
+            "v000076"
+          ]
+        },
+        {
+          "id": "ep04-l17",
+          "speaker": "1",
+          "en": "How about cross-cloud interoperability with our OCI Osaka workloads?",
+          "zh": "那与 OCI 大阪工作负载之间的跨云互操作性如何保障？",
+          "wordIds": [
+            "v000064",
+            "v000074"
+          ]
+        },
+        {
+          "id": "ep04-l18",
+          "speaker": "2",
+          "en": "Every metric and trace adheres to OpenTelemetry OTLP over gRPC, guaranteeing clean interoperability between AWS, OCI, and future Azure services.",
+          "zh": "所有指标和追踪都遵循基于 gRPC 的 OpenTelemetry OTLP 协议，确保 AWS、OCI 以及未来 Azure 服务之间顺畅互操作。",
+          "wordIds": [
+            "v000064",
+            "v000118",
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep04-l19",
+          "speaker": "1",
+          "en": "Let us examine data durability and redundancy. What happens if the entire AWS Tokyo region experiences an outage?",
+          "zh": "我们来审视数据持久性和冗余备份。如果整个 AWS 东京区域发生故障怎么办？",
+          "wordIds": [
+            "v000061"
+          ]
+        },
+        {
+          "id": "ep04-l20",
+          "speaker": "2",
+          "en": "DynamoDB Global Tables provide continuous cross-region replication to Osaka, and Route 53 health checks orchestrate automatic failover to our Osaka standby cluster.",
+          "zh": "DynamoDB 全局表提供到大阪的持续跨区域数据复制，Route 53 健康检查负责编排向大阪备用集群的自动故障切换。",
+          "wordIds": [
+            "v000079",
+            "v000080",
+            "v000093"
+          ]
+        },
+        {
+          "id": "ep04-l21",
+          "speaker": "1",
+          "en": "Wait—does replication handle accidental table corruption or ransomware?",
+          "zh": "等等——数据复制能防误删表或勒索软件吗？",
+          "wordIds": [
+            "v000080"
+          ]
+        },
+        {
+          "id": "ep04-l22",
+          "speaker": "2",
+          "en": "No, because bad deletes replicate immediately. That is why we pair replication with immutable AWS Backup vaults and a thirty-five-day backup retention policy.",
+          "zh": "不能，因为误删操作也会立刻同步过去。所以我们把数据复制与不可变 AWS Backup 保险库及三十五天备份保留策略结合使用。",
+          "wordIds": [
+            "v000080",
+            "v000081",
+            "v000105"
+          ]
+        },
+        {
+          "id": "ep04-l23",
+          "speaker": "1",
+          "en": "Glad you called that out explicitly. What consistency trade-off did you choose for DynamoDB reads?",
+          "zh": "很高兴你明确指出了这一点。DynamoDB 读取你选了什么一致性权衡？",
+          "wordIds": [
+            "v000052",
+            "v000053",
+            "v000069"
+          ]
+        },
+        {
+          "id": "ep04-l24",
+          "speaker": "2",
+          "en": "Dashboard summaries use eventually consistent reads to halve read cost, while alert deduplication uses strongly consistent conditional writes.",
+          "zh": "仪表盘汇总视图采用最终一致性读将读成本减半，而告警去重采用强一致性条件写入。",
+          "wordIds": [
+            "v000052"
+          ]
+        },
+        {
+          "id": "ep04-l25",
+          "speaker": "1",
+          "en": "Since EventBridge delivers at least once, how do you guarantee the Lambda alert handler is idempotent?",
+          "zh": "既然 EventBridge 是至少一次投递，你怎么保证 Lambda 告警处理器是幂等的？",
+          "wordIds": [
+            "v000010",
+            "v000104"
+          ]
+        },
+        {
+          "id": "ep04-l26",
+          "speaker": "2",
+          "en": "Every alert carries a deterministic event hash used as a DynamoDB idempotency key with a conditional `attribute_not_exists` check.",
+          "zh": "每条告警都携带确定性事件哈希作为 DynamoDB 幂等键，并配合条件写入 `attribute_not_exists` 校验。",
+          "wordIds": [
+            "v000104"
+          ]
+        },
+        {
+          "id": "ep04-l27",
+          "speaker": "1",
+          "en": "What about backward compatibility for our existing Vue and React clients during the rollout?",
+          "zh": "发布期间如何保证现有 Vue 和 React 客户端的向后兼容性？",
+          "wordIds": [
+            "v000063"
+          ]
+        },
+        {
+          "id": "ep04-l28",
+          "speaker": "2",
+          "en": "We versioned our REST endpoints under `/api/v2` and kept `/api/v1` active for two sprints with a clear deprecation header before removing it.",
+          "zh": "我们在 `/api/v2` 下做了接口版本化，并保留 `/api/v1` 两个迭代，同时返回明确的弃用提示头后再下线。",
+          "wordIds": [
+            "v000055"
+          ]
+        },
+        {
+          "id": "ep04-l29",
+          "speaker": "1",
+          "en": "Let us check cost optimization. Have you modeled monthly AWS spend under steady and burst loads?",
+          "zh": "再看看成本优化。你测算过平稳负载和突发负载下的 AWS 月度开销吗？",
+          "wordIds": [
+            "v000082"
+          ]
+        },
+        {
+          "id": "ep04-l30",
+          "speaker": "2",
+          "en": "Yes. Moving cold Syslog archives to S3 Infrequent Access and right-sizing EKS node utilization keeps monthly spend twenty-eight percent below budget.",
+          "zh": "测算过了。将冷门 Syslog 归档转入 S3 低频层，并调优 EKS 节点利用率，使月度支出比预算低百分之二十八。",
+          "wordIds": [
+            "v000077"
+          ]
+        },
+        {
+          "id": "ep04-l31",
+          "speaker": "1",
+          "en": "Are all IAM policies adhering to explicit deny guardrails for non-Japan regions?",
+          "zh": "所有 IAM 策略是否都遵守针对非日本区域的显式拒绝护栏？",
+          "wordIds": [
+            "v000053"
+          ]
+        },
+        {
+          "id": "ep04-l32",
+          "speaker": "2",
+          "en": "Yes. An AWS Organizations SCP places an explicit deny on every region outside `ap-northeast-1` and `ap-northeast-3`, reinforcing our compliance governance.",
+          "zh": "是的。AWS Organizations 的 SCP 对 `ap-northeast-1` 和 `ap-northeast-3` 之外的所有区域施加了显式拒绝，强化合规治理。",
+          "wordIds": [
+            "v000053",
+            "v000132",
+            "v000133"
+          ]
+        },
+        {
+          "id": "ep04-l33",
+          "speaker": "1",
+          "en": "Let us check our key assumptions one more time. Are we assuming SNMP v3 credentials are rotated via KMS Secrets Manager?",
+          "zh": "我们再核对一遍关键假设。我们是不是假设 SNMP v3 凭证通过 KMS Secrets Manager 自动轮换？",
+          "wordIds": [
+            "v000045"
+          ]
+        },
+        {
+          "id": "ep04-l34",
+          "speaker": "2",
+          "en": "Correct—that prerequisite is documented in Section 2, and our security team already confirmed the rotation Lambda is applicable to both regions.",
+          "zh": "没错——这项先决条件已写在第二节，安全团队也确认轮换 Lambda 同时适用于两个区域。",
+          "wordIds": [
+            "v000044",
+            "v000051"
+          ]
+        },
+        {
+          "id": "ep04-l35",
+          "speaker": "1",
+          "en": "One minor suggestion: add a dedicated section detailing graceful shutdown for the Go SNMP workers during Kubernetes rolling updates.",
+          "zh": "一个小建议：补一个小节详细说明 Go SNMP 工作进程在 Kubernetes 滚动升级时的优雅停机机制。",
+          "wordIds": [
+            "v000103"
+          ]
+        },
+        {
+          "id": "ep04-l36",
+          "speaker": "2",
+          "en": "Great point—I will add the SIGTERM flush behavior and readiness probe timings into Revision 1.3 tonight.",
+          "zh": "极好的建议——今晚我就把 SIGTERM 刷盘逻辑和就绪探针时序补进 1.3 修订版。",
+          "wordIds": [
+            "v000049",
+            "v000096"
+          ]
+        },
+        {
+          "id": "ep04-l37",
+          "speaker": "1",
+          "en": "Once you add that section, I am ready to give full architecture sign-off.",
+          "zh": "补完那一节，我就可以给出正式架构签核了。",
+          "wordIds": [
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep04-l38",
+          "speaker": "2",
+          "en": "Thank you, Elena! I will post the updated RFC and meeting minutes in Confluence before 6 p.m.",
+          "zh": "谢谢你，埃琳娜！下午六点前我会把更新后的 RFC 和会议纪要发到 Confluence。",
+          "wordIds": [
+            "v000013"
+          ]
+        },
+        {
+          "id": "ep04-l39",
+          "speaker": "1",
+          "en": "Awesome work, Kenji. This is one of the cleanest, most maintainable cloud designs we have reviewed all year.",
+          "zh": "干得漂亮，健二。这是我们今年评审过最清晰、最具可维护性的云架构设计之一。",
+          "wordIds": [
+            "v000062"
+          ]
+        },
+        {
+          "id": "ep04-l40",
+          "speaker": "2",
+          "en": "Appreciate the thoughtful review—let us kick off the Tokyo and Osaka Terraform rollout tomorrow!",
+          "zh": "感谢深入的评审——明天我们就启动东京和大阪的 Terraform 部署！",
+          "wordIds": []
+        },
+        {
+          "id": "ep04-l41",
+          "speaker": "1",
+          "en": "Agreed. Ping Marcus once Revision 1.3 is merged so he can unlock the staging pipeline.",
+          "zh": "同意。1.3 修订版一合并就通知马库斯解锁预发流水线。",
+          "wordIds": [
+            "v000049"
+          ]
+        },
+        {
+          "id": "ep04-l42",
+          "speaker": "2",
+          "en": "Will do right away.",
+          "zh": "马上安排。",
+          "wordIds": []
+        }
+      ]
+    },
+    {
+      "id": "ep05",
+      "episode": 5,
+      "listId": "list02",
+      "title": "Episode 05: Terraform 东京、大阪区域部署 — Multi-Region IaC Rollout",
+      "setting": "Pairing session deploying AWS Tokyo (ap-northeast-1) and Osaka (ap-northeast-3) infrastructure via Terraform & GitHub Actions.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Marcus Chen",
+          "role": "Senior SRE / DevOps Engineer"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep05-l01",
+          "speaker": "1",
+          "en": "Morning, Kenji! Elena signed off on Revision 1.3, so we are cleared to provision the Tokyo and Osaka staging VPCs with Terraform.",
+          "zh": "早安，健二！埃琳娜已经签核了 1.3 修订版，我们可以用 Terraform 开通东京和大阪的预发 VPC 了。",
+          "wordIds": [
+            "v000049",
+            "v000073",
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep05-l02",
+          "speaker": "2",
+          "en": "Awesome. Before we run `terraform apply`, let us go over our pre-flight checklist and confirm our remote state locking is active.",
+          "zh": "太棒了。执行 `terraform apply` 前，我们先过一遍部署前检查清单，确认远程状态锁已启用。",
+          "wordIds": [
+            "v000026"
+          ]
+        },
+        {
+          "id": "ep05-l03",
+          "speaker": "1",
+          "en": "Checked—our S3 backend has encryption enabled via KMS, versioning turned on, and a DynamoDB lock table preventing concurrent runs.",
+          "zh": "查过了——S3 后端已通过 KMS 开启加密、打开了版本控制，DynamoDB 锁表也在防止并发冲突。",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l04",
+          "speaker": "2",
+          "en": "Great. Remember our core DevOps rule: every module must be completely idempotent and reproducible across GitHub Actions runners.",
+          "zh": "很好。记住我们的 DevOps 核心铁律：每个模块在 GitHub Actions 执行机上都必须完全幂等且可复现。",
+          "wordIds": [
+            "v000056",
+            "v000104",
+            "v000106"
+          ]
+        },
+        {
+          "id": "ep05-l05",
+          "speaker": "1",
+          "en": "That is why we committed `.terraform.lock.hcl` and pinned exact AWS and OCI provider versions—zero surprise upgrades.",
+          "zh": "所以我们提交了 `.terraform.lock.hcl` 并锁定了精确的 AWS 和 OCI Provider 版本，杜绝意外升级。",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l06",
+          "speaker": "2",
+          "en": "Let us inspect the `terraform plan` output for Tokyo first. How many resources are being provisioned?",
+          "zh": "先看东京区域的 `terraform plan` 输出。一共要开通多少资源？",
+          "wordIds": [
+            "v000073"
+          ]
+        },
+        {
+          "id": "ep05-l07",
+          "speaker": "1",
+          "en": "Forty-eight resources: VPC, six subnets across three AZs, NAT gateways, EKS cluster, KMS key, DynamoDB table, and EventBridge bus.",
+          "zh": "四十八个资源：VPC、跨三个可用区的六个子网、NAT 网关、EKS 集群、KMS 密钥、DynamoDB 表和 EventBridge 总线。",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l08",
+          "speaker": "2",
+          "en": "Hold on—look closely at line 142 of the plan. Why is Terraform planning to create three NAT gateways in staging?",
+          "zh": "等等——仔细看计划的第 142 行。为什么 Terraform 打算在预发环境建三个 NAT 网关？",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l09",
+          "speaker": "1",
+          "en": "Oops, the staging variable file inherited the production default! In staging, one shared NAT gateway is plenty for cost optimization.",
+          "zh": "哎呀，预发变量文件继承了生产默认值！预发环境一个共享 NAT 网关就够了，能省不少成本。",
+          "wordIds": [
+            "v000082"
+          ]
+        },
+        {
+          "id": "ep05-l10",
+          "speaker": "2",
+          "en": "Good catch! Catching over-provisioning during plan review is a textbook cost optimization win.",
+          "zh": "抓得好！在 plan 评审阶段拦下过度配置是教科书级的成本优化。",
+          "wordIds": [
+            "v000073",
+            "v000082"
+          ]
+        },
+        {
+          "id": "ep05-l11",
+          "speaker": "1",
+          "en": "Fixed and pushed. GitHub Actions is re-running `terraform fmt`, `validate`, `tflint`, and `checkov` compliance checks now.",
+          "zh": "改好推送了。GitHub Actions 正在重跑 `terraform fmt`、`validate`、`tflint` 和 `checkov` 合规检查。",
+          "wordIds": [
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep05-l12",
+          "speaker": "2",
+          "en": "Wait—`checkov` just flagged one failure on the S3 archive bucket. What did it catch?",
+          "zh": "等等——`checkov` 刚在 S3 归档桶上报了一条失败。它拦住了什么？",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l13",
+          "speaker": "1",
+          "en": "It caught a missing lifecycle expiration rule matching our backup retention policy and an implicit public ACL risk.",
+          "zh": "它捕获到缺少匹配我们备份保留策略的生命周期规则，以及一个隐式公网 ACL 风险。",
+          "wordIds": [
+            "v000054",
+            "v000081"
+          ]
+        },
+        {
+          "id": "ep05-l14",
+          "speaker": "2",
+          "en": "Automated compliance guardrails paid for themselves immediately! Let us add explicit `block_public_acls` and the lifecycle rule.",
+          "zh": "自动化合规护栏立刻回本了！我们加上显式的 `block_public_acls` 和生命周期规则。",
+          "wordIds": [
+            "v000053",
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep05-l15",
+          "speaker": "1",
+          "en": "Done! The compliance pipeline is now all green. Ready to approve the Tokyo staging apply in GitHub Actions?",
+          "zh": "搞定！合规流水线全绿了。准备好在 GitHub Actions 里批准东京预发 apply 了吗？",
+          "wordIds": [
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep05-l16",
+          "speaker": "2",
+          "en": "Yes, let us apply Tokyo first and verify the VPC CIDR allocation does not overlap with Osaka or OCI.",
+          "zh": "是的，先部署东京，并核对 VPC CIDR 分配不与大阪或 OCI 网段重叠。",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l17",
+          "speaker": "1",
+          "en": "Tokyo uses `10.10.0.0/16`, Osaka uses `10.20.0.0/16`, and OCI Osaka uses `10.30.0.0/16`—zero CIDR collisions.",
+          "zh": "东京用 `10.10.0.0/16`，大阪用 `10.20.0.0/16`，OCI 大阪用 `10.30.0.0/16`——零网段冲突。",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l18",
+          "speaker": "2",
+          "en": "Clean planning. While Tokyo EKS provisions, let us double-check our Kubernetes node group resource allocation.",
+          "zh": "规划得很干净。趁东京 EKS 开通的工夫，我们复核一下 Kubernetes 节点组的资源分配。",
+          "wordIds": [
+            "v000073",
+            "v000075"
+          ]
+        },
+        {
+          "id": "ep05-l19",
+          "speaker": "1",
+          "en": "We configured managed node groups with `m6i.large` instances, cluster autoscaler enabled, and immutable Bottlerocket AMIs.",
+          "zh": "我们配了 `m6i.large` 托管节点组，开启了集群自动扩缩器，并使用不可变 Bottlerocket 镜像。",
+          "wordIds": [
+            "v000105"
+          ]
+        },
+        {
+          "id": "ep05-l20",
+          "speaker": "2",
+          "en": "I love immutable node images—nobody can SSH in and drift package versions manually.",
+          "zh": "我非常赞同不可变节点镜像——没人能 SSH 进去手工把包版本改漂移。",
+          "wordIds": [
+            "v000105"
+          ]
+        },
+        {
+          "id": "ep05-l21",
+          "speaker": "1",
+          "en": "Tokyo apply just completed cleanly in nine minutes! Let us run `terraform plan` again right away to verify zero drift.",
+          "zh": "东京 apply 九分钟干净跑完了！我们立刻再跑一次 `terraform plan` 验证零漂移。",
+          "wordIds": [
+            "v000013"
+          ]
+        },
+        {
+          "id": "ep05-l22",
+          "speaker": "2",
+          "en": "Zero changes—that proves our module is genuinely idempotent and matches the desired state.",
+          "zh": "零变更——这证明我们的模块真正幂等，且完全符合期望状态。",
+          "wordIds": [
+            "v000056",
+            "v000099",
+            "v000104"
+          ]
+        },
+        {
+          "id": "ep05-l23",
+          "speaker": "1",
+          "en": "Now switching workspaces to Osaka (`ap-northeast-3`). Thanks to our module's modularity, we only swap one tfvars file.",
+          "zh": "现在切到大阪（`ap-northeast-3`）工作区。得益于模块的模块化设计，我们只需换一个 tfvars 文件。",
+          "wordIds": [
+            "v000056"
+          ]
+        },
+        {
+          "id": "ep05-l24",
+          "speaker": "2",
+          "en": "Wait—before applying Osaka, remember one AWS regional constraint: does Osaka support the exact same instance family and EventBridge features?",
+          "zh": "等等——部署大阪前记住一个 AWS 区域约束：大阪支持完全相同的实例族和 EventBridge 特性吗？",
+          "wordIds": [
+            "v000046"
+          ]
+        },
+        {
+          "id": "ep05-l25",
+          "speaker": "1",
+          "en": "I checked the regional availability matrix yesterday—`m6i.large` and EventBridge are both applicable in Osaka, and only one AZ name differed.",
+          "zh": "昨天我查过区域可用性矩阵了——`m6i.large` 和 EventBridge 在大阪都适用，只有可用区名称略有差异。",
+          "wordIds": [
+            "v000051"
+          ]
+        },
+        {
+          "id": "ep05-l26",
+          "speaker": "2",
+          "en": "Nice thoroughness. Let us trigger the Osaka apply and monitor the DynamoDB Global Table replication status.",
+          "zh": "查得很细。我们触发大阪 apply，同时盯一下 DynamoDB 全局表的复制状态。",
+          "wordIds": [
+            "v000080"
+          ]
+        },
+        {
+          "id": "ep05-l27",
+          "speaker": "1",
+          "en": "Osaka VPC and subnets are up, and DynamoDB just linked the Osaka replica to the Tokyo primary table.",
+          "zh": "大阪 VPC 和子网起来了，DynamoDB 刚刚把大阪副本挂载到了东京主表。",
+          "wordIds": [
+            "v000094"
+          ]
+        },
+        {
+          "id": "ep05-l28",
+          "speaker": "2",
+          "en": "Let us write a test alert item in Tokyo and confirm replication reaches Osaka in under two seconds.",
+          "zh": "我们在东京写一条测试告警记录，确认两秒内复制到大阪。",
+          "wordIds": [
+            "v000080"
+          ]
+        },
+        {
+          "id": "ep05-l29",
+          "speaker": "1",
+          "en": "Just queried Osaka—the item appeared in 640 milliseconds! Cross-region replication is rock solid.",
+          "zh": "刚查了大阪——记录在 640 毫秒内就出现了！跨区域复制稳如磐石。",
+          "wordIds": [
+            "v000080"
+          ]
+        },
+        {
+          "id": "ep05-l30",
+          "speaker": "2",
+          "en": "Wait—look at the Osaka EKS Terraform output. Why did the worker node pool fail to join the cluster?",
+          "zh": "等等——看大阪 EKS 的 Terraform 输出。工作节点池为什么没加入集群？",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l31",
+          "speaker": "1",
+          "en": "Aha! Look at the error: route table association missed the private NAT route, so worker nodes could not reach the EKS API endpoint.",
+          "zh": "啊哈！看报错：路由表关联漏了私有 NAT 路由，导致工作节点连不上 EKS API 端点。",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l32",
+          "speaker": "2",
+          "en": "Do not patch it manually in the console! Fix the Terraform subnet association, or we will introduce drift from our desired state.",
+          "zh": "千万别去控制台手工补！修 Terraform 子网关联代码，免得和期望状态产生漂移。",
+          "wordIds": [
+            "v000099"
+          ]
+        },
+        {
+          "id": "ep05-l33",
+          "speaker": "1",
+          "en": "Good reminder. Fixing the route loop in `modules/vpc/main.tf` and pushing a clean commit now.",
+          "zh": "提醒得好。现在修复 `modules/vpc/main.tf` 里的路由循环并提交干净代码。",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l34",
+          "speaker": "2",
+          "en": "If this had happened in production, we could revert the bad commit cleanly in GitHub Actions.",
+          "zh": "要是这事发生在生产环境，我们就能在 GitHub Actions 里干净回退这次异常提交。",
+          "wordIds": [
+            "v000107"
+          ]
+        },
+        {
+          "id": "ep05-l35",
+          "speaker": "1",
+          "en": "Re-applied Osaka—all three worker nodes just transitioned to Ready state!",
+          "zh": "大阪重新应用完成——三个工作节点刚刚全部变成 Ready 状态！",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l36",
+          "speaker": "2",
+          "en": "Let us run our smoke test workload on both Tokyo and Osaka clusters to confirm healthy utilization and readiness probes.",
+          "zh": "我们在东京和大阪两个集群上都跑一遍冒烟测试负载，确认利用率和就绪探针都健康。",
+          "wordIds": [
+            "v000074",
+            "v000077",
+            "v000096"
+          ]
+        },
+        {
+          "id": "ep05-l37",
+          "speaker": "1",
+          "en": "Smoke tests passed in both regions! We actually finished the dual-region Terraform deployment ahead of schedule.",
+          "zh": "两个区域的冒烟测试全部通过！我们居然提前于计划完成了双区域 Terraform 部署。",
+          "wordIds": [
+            "v000023"
+          ]
+        },
+        {
+          "id": "ep05-l38",
+          "speaker": "2",
+          "en": "Fantastic teamwork, Marcus. Let us update the Jira tickets and tag Priya so she can start the AWS-to-OCI interconnect tomorrow.",
+          "zh": "配合太默契了，马库斯。我们更新一下 Jira 工单并 @ 普里娅，明天她就可以启动 AWS 到 OCI 跨云互联了。",
+          "wordIds": []
+        },
+        {
+          "id": "ep05-l39",
+          "speaker": "1",
+          "en": "I will also schedule our automated nightly teardown for non-prod workloads to keep our elasticity and cloud budget sharp.",
+          "zh": "我也会把非生产负载的夜间自动缩容定时任务配上，保持云弹性并管好预算。",
+          "wordIds": [
+            "v000074",
+            "v000078"
+          ]
+        },
+        {
+          "id": "ep05-l40",
+          "speaker": "2",
+          "en": "Smart move. Let us document today's Osaka route lesson in our team wiki before wrapping up.",
+          "zh": "高招。收尾前我们把今天大阪路由这个小坑记进团队维基里。",
+          "wordIds": [
+            "v000027"
+          ]
+        },
+        {
+          "id": "ep05-l41",
+          "speaker": "1",
+          "en": "Already drafted! See you tomorrow morning for the cross-cloud network bring-up.",
+          "zh": "已经起草好了！明早跨云网络拉起联调见。",
+          "wordIds": [
+            "v000024"
+          ]
+        },
+        {
+          "id": "ep05-l42",
+          "speaker": "2",
+          "en": "See you tomorrow, Marcus!",
+          "zh": "明天见，马库斯！",
+          "wordIds": []
+        }
+      ]
+    },
+    {
+      "id": "ep06",
+      "episode": 6,
+      "listId": "list02",
+      "title": "Episode 06: AWS 与 OCI 跨云网络联调 — Cross-Cloud Networking Bring-Up",
+      "setting": "Live network integration bridge between AWS Tokyo Direct Connect, OCI Osaka FastConnect, and backup IPSec VPN.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Priya Nair",
+          "role": "Senior Cloud Network Architect"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep06-l01",
+          "speaker": "1",
+          "en": "Hey Kenji, thanks for hopping on the network bridge. Our physical AWS Direct Connect and OCI FastConnect circuits are up, and we are ready to verify end-to-end traffic flow.",
+          "zh": "嗨健二，感谢上线网络联调桥。AWS Direct Connect 和 OCI FastConnect 的物理专线已经拉起，我们准备验证端到端流量路径了。",
+          "wordIds": [
+            "v000091"
+          ]
+        },
+        {
+          "id": "ep06-l02",
+          "speaker": "2",
+          "en": "Exciting milestone, Priya! Let us check the BGP peering status first before testing application traffic.",
+          "zh": "激动人心的里程碑，普里娅！测应用流量前，我们先核查 BGP 对等体状态。",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l03",
+          "speaker": "1",
+          "en": "Both BGP sessions on the AWS Direct Connect Gateway and OCI DRG show Established, and dedicated bandwidth is provisioned at 1 Gbps.",
+          "zh": "AWS Direct Connect 网关和 OCI DRG 上的两个 BGP 会话都显示 Established，专用带宽已开通 1 Gbps。",
+          "wordIds": [
+            "v000073",
+            "v000085"
+          ]
+        },
+        {
+          "id": "ep06-l04",
+          "speaker": "2",
+          "en": "Great. Let me run a ping and TCP test from our Tokyo EKS debug pod to the OCI Osaka OKE service subnet.",
+          "zh": "太好了。我从东京 EKS 调试 Pod 向 OCI 大阪 OKE 服务子网跑一次 ping 和 TCP 测试。",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l05",
+          "speaker": "1",
+          "en": "Any response yet?",
+          "zh": "有回包吗？",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l06",
+          "speaker": "2",
+          "en": "Hmm, total timeout—zero packets returned. Let us trace the traffic flow hop by hop from AWS to OCI.",
+          "zh": "嗯，完全超时——零回包。我们一跳一跳地从 AWS 往 OCI 追踪流量路径。",
+          "wordIds": [
+            "v000091",
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep06-l07",
+          "speaker": "1",
+          "en": "Checking the AWS Transit Gateway route table now... wait! I see `10.30.0.0/16` in Transit Gateway, but not inside the private EKS subnet route table.",
+          "zh": "正在查 AWS Transit Gateway 路由表……等等！我在 Transit Gateway 里看到了 `10.30.0.0/16`，但 EKS 私有子网路由表里没有。",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l08",
+          "speaker": "2",
+          "en": "Aha! Did we forget to enable route propagation on the EKS private subnet route table in Terraform?",
+          "zh": "啊哈！我们是不是在 Terraform 里忘了给 EKS 私有子网路由表开启路由传播？",
+          "wordIds": [
+            "v000087"
+          ]
+        },
+        {
+          "id": "ep06-l09",
+          "speaker": "1",
+          "en": "Spot on! Route propagation was enabled on the database subnet but missed on the worker subnet. Adding the Terraform association now.",
+          "zh": "一针见血！数据库子网开了路由传播，但工作节点子网漏了。现在补上 Terraform 关联。",
+          "wordIds": [
+            "v000087"
+          ]
+        },
+        {
+          "id": "ep06-l10",
+          "speaker": "2",
+          "en": "Awesome. Let me re-test once Terraform finishes applying... wait, outbound packets now reach OCI, yet I still see no reply!",
+          "zh": "好。等 Terraform 应用完我再测……等等，出站包现在到达 OCI 了，但我还是收不到回包！",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l11",
+          "speaker": "1",
+          "en": "Let me check OCI DRG route advertisements—aha! AWS is advertising `10.10.0.0/16`, wait no, only `10.10.1.0/24` is in our route advertisement prefix list!",
+          "zh": "我查一下 OCI DRG 的路由宣告——啊哈！AWS 宣告列表里只有 `10.10.1.0/24`，漏了整个 `10.10.0.0/16`！",
+          "wordIds": [
+            "v000088"
+          ]
+        },
+        {
+          "id": "ep06-l12",
+          "speaker": "2",
+          "en": "That explains why OCI dropped return traffic—without the right route advertisement, OCI had no return path back to the EKS pod CIDR.",
+          "zh": "这就解释了为什么 OCI 丢弃了回程流量——没有正确的路由宣告，OCI 找不到回到 EKS Pod 网段的路径。",
+          "wordIds": [
+            "v000088"
+          ]
+        },
+        {
+          "id": "ep06-l13",
+          "speaker": "1",
+          "en": "Updating the Direct Connect Gateway allowed-prefixes list to summarize `10.10.0.0/16` now.",
+          "zh": "正在更新 Direct Connect 网关允许前缀列表，汇总宣告 `10.10.0.0/16`。",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l14",
+          "speaker": "2",
+          "en": "Boom! ICMP ping just lit up—9.2 ms round-trip latency and under 0.4 ms jitter! Now let us verify bidirectional connectivity.",
+          "zh": "成了！ICMP ping 立刻通了——往返延迟 9.2 毫秒，抖动不到 0.4 毫秒！现在我们来验证双向连通性。",
+          "wordIds": [
+            "v000067",
+            "v000086",
+            "v000092"
+          ]
+        },
+        {
+          "id": "ep06-l15",
+          "speaker": "1",
+          "en": "Running a curl test from OCI OKE back to our AWS Tokyo ALB endpoint... wait, TCP SYN goes out, SYN-ACK comes back, then TLS fails!",
+          "zh": "正在从 OCI OKE 反向 curl 我们的 AWS 东京 ALB 端点……等等，TCP SYN 发出去了，SYN-ACK 回来了，但 TLS 失败了！",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l16",
+          "speaker": "2",
+          "en": "Let us inspect the packet capture. The TCP three-way handshake succeeded, so routing is bidirectional—why is the TLS handshake stalling?",
+          "zh": "我们看下抓包。TCP 三次握手成功了，说明路由是双向畅通的——为什么 TLS 握手会卡住？",
+          "wordIds": [
+            "v000084",
+            "v000092"
+          ]
+        },
+        {
+          "id": "ep06-l17",
+          "speaker": "1",
+          "en": "Look at the packet size during the server certificate exchange: 1500-byte packets are getting silently dropped on our backup IPSec VPN test path!",
+          "zh": "看服务端证书交换阶段的数据包大小：1500 字节的大包在我们的备用 IPSec VPN 测试路径上被静默丢弃了！",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l18",
+          "speaker": "2",
+          "en": "Classic MTU fragmentation from IPSec encapsulation! Encapsulation adds header bytes, so we must clamp TCP MSS and lower the VPN tunnel MTU to 1400.",
+          "zh": "经典的 IPSec 封装引发的 MTU 分片问题！封装会增加头部字节，我们必须做 TCP MSS 钳制并把 VPN 隧道 MTU 降到 1400。",
+          "wordIds": [
+            "v000089"
+          ]
+        },
+        {
+          "id": "ep06-l19",
+          "speaker": "1",
+          "en": "Adjusting MSS clamping on both gateways right now. Let us re-run the TLS handshake test over both Direct Connect and the backup VPN.",
+          "zh": "正在两边网关调整 MSS 钳制。我们同时在 Direct Connect 和备用 VPN 上重跑 TLS 握手测试。",
+          "wordIds": [
+            "v000084"
+          ]
+        },
+        {
+          "id": "ep06-l20",
+          "speaker": "2",
+          "en": "TLS handshake completed cleanly in 18 milliseconds on Direct Connect and 31 milliseconds on the backup VPN!",
+          "zh": "TLS 握手在 Direct Connect 上 18 毫秒干净完成，在备用 VPN 上 31 毫秒完成！",
+          "wordIds": [
+            "v000084"
+          ]
+        },
+        {
+          "id": "ep06-l21",
+          "speaker": "1",
+          "en": "Next up: private DNS resolution. Can an AWS Lambda resolve `collector.osaka.oci.internal`?",
+          "zh": "下一项：私有 DNS 域名解析。AWS Lambda 能解析 `collector.osaka.oci.internal` 吗？",
+          "wordIds": [
+            "v000090"
+          ]
+        },
+        {
+          "id": "ep06-l22",
+          "speaker": "2",
+          "en": "Testing with `dig` now... `NXDOMAIN`. Route 53 does not know where to forward the OCI private zone yet.",
+          "zh": "正在用 `dig` 测试……返回 `NXDOMAIN`。Route 53 还不知道把 OCI 私有域名转发到哪里。",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l23",
+          "speaker": "1",
+          "en": "Let me verify the Route 53 Outbound Resolver forwarding rule—ah, the target IP pointed to the old staging OCI DNS listener.",
+          "zh": "我核对一下 Route 53 出站解析器转发规则——啊，目标 IP 指到了旧的预发 OCI DNS 监听地址。",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l24",
+          "speaker": "2",
+          "en": "Updating that resolver IP in Terraform... retrying DNS resolution now... resolved cleanly to `10.30.12.45`!",
+          "zh": "在 Terraform 里更新解析器 IP……重新测试域名解析……干净解析到了 `10.30.12.45`！",
+          "wordIds": [
+            "v000090"
+          ]
+        },
+        {
+          "id": "ep06-l25",
+          "speaker": "1",
+          "en": "Now let us test network redundancy by simulating a hard failure on the primary Direct Connect link.",
+          "zh": "现在我们来测试网络冗余，模拟主 Direct Connect 链路硬中断。",
+          "wordIds": [
+            "v000061"
+          ]
+        },
+        {
+          "id": "ep06-l26",
+          "speaker": "2",
+          "en": "Great idea—never trust failover until you pull the virtual plug in a controlled drill.",
+          "zh": "好主意——在受控演练里亲自拔掉虚拟网线之前，绝不要轻信故障切换。",
+          "wordIds": [
+            "v000079"
+          ]
+        },
+        {
+          "id": "ep06-l27",
+          "speaker": "1",
+          "en": "Dropping BGP on the Direct Connect VIF now... starting stopwatch.",
+          "zh": "现在断开 Direct Connect VIF 上的 BGP……开始计时。",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l28",
+          "speaker": "2",
+          "en": "Watch the metrics: BFD detected the link loss in 1.2 seconds, and traffic failed over cleanly to the IPSec VPN tunnel!",
+          "zh": "看监控指标：BFD 在 1.2 秒内检测到链路断开，流量干净切换到了 IPSec VPN 隧道！",
+          "wordIds": [
+            "v000079",
+            "v000118"
+          ]
+        },
+        {
+          "id": "ep06-l29",
+          "speaker": "1",
+          "en": "Throughput dipped slightly during the switchover, and latency shifted from 9 ms to 24 ms, with zero dropped SNMP alerts!",
+          "zh": "切换瞬间吞吐量略微抖动，延迟从 9 毫秒切到 24 毫秒，零条 SNMP 告警丢失！",
+          "wordIds": [
+            "v000066",
+            "v000067"
+          ]
+        },
+        {
+          "id": "ep06-l30",
+          "speaker": "2",
+          "en": "That proves our redundancy and contingency plan actually work under real packet load.",
+          "zh": "这证明我们的网络冗余和应急预案在真实流量负载下确实管用。",
+          "wordIds": [
+            "v000061",
+            "v000126"
+          ]
+        },
+        {
+          "id": "ep06-l31",
+          "speaker": "1",
+          "en": "Restoring the primary Direct Connect BGP session now... traffic smoothly shifted back to the low-jitter fiber circuit.",
+          "zh": "现在恢复主 Direct Connect BGP 会话……流量平滑切回了低抖动光纤专线。",
+          "wordIds": [
+            "v000086"
+          ]
+        },
+        {
+          "id": "ep06-l32",
+          "speaker": "2",
+          "en": "Before we finish, let us run an iperf3 sustained throughput test for five minutes to make sure there is no hidden policing bottleneck.",
+          "zh": "结束前，我们用 iperf3 跑五分钟持续吞吐测试，确保没有隐藏的限速瓶颈。",
+          "wordIds": [
+            "v000013",
+            "v000066",
+            "v000068"
+          ]
+        },
+        {
+          "id": "ep06-l33",
+          "speaker": "1",
+          "en": "Running iperf3 now: holding steady at 940 Mbps with zero packet loss and 0.3 ms jitter.",
+          "zh": "iperf3 运行中：稳定维持在 940 Mbps，零丢包，抖动 0.3 毫秒。",
+          "wordIds": [
+            "v000086"
+          ]
+        },
+        {
+          "id": "ep06-l34",
+          "speaker": "2",
+          "en": "Spectacular numbers. And look at VPC Flow Logs—all bidirectional traffic flows match our zero-trust security group rules.",
+          "zh": "非常漂亮的数据。再看 VPC 流日志——所有双向流量路径都严格符合零信任安全组规则。",
+          "wordIds": [
+            "v000091",
+            "v000092"
+          ]
+        },
+        {
+          "id": "ep06-l35",
+          "speaker": "1",
+          "en": "Let us also verify that unauthorized lateral ports between non-prod and prod VPCs remain explicitly blocked.",
+          "zh": "我们也验证一下非生产与生产 VPC 之间未授权的横向端口依然处于显式阻断状态。",
+          "wordIds": [
+            "v000018",
+            "v000053"
+          ]
+        },
+        {
+          "id": "ep06-l36",
+          "speaker": "2",
+          "en": "Confirmed—port scan from staging returned immediate drops, keeping our compliance boundary intact.",
+          "zh": "已确认——来自预发环境的端口扫描全部立即丢弃，合规边界完好无损。",
+          "wordIds": [
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep06-l37",
+          "speaker": "1",
+          "en": "What a productive session! Every single cross-cloud networking acceptance criterion is now green.",
+          "zh": "多高效的一次联调！跨云网络的每一项验收标准现在全部亮绿灯了。",
+          "wordIds": [
+            "v000047"
+          ]
+        },
+        {
+          "id": "ep06-l38",
+          "speaker": "2",
+          "en": "I will capture today's BGP prefix summary, MTU tuning, and DNS forwarding details in the network architecture revision.",
+          "zh": "我会把今天的 BGP 前缀汇总、MTU 调优和 DNS 转发细节记录进网络架构修订文档。",
+          "wordIds": [
+            "v000049"
+          ]
+        },
+        {
+          "id": "ep06-l39",
+          "speaker": "1",
+          "en": "Thanks, Kenji! Let us share a quick status update in Slack so Hannah knows we are back on track.",
+          "zh": "谢谢健二！我们在 Slack 发一条简短进度更新，让汉娜知道我们重新回到正轨了。",
+          "wordIds": [
+            "v000016",
+            "v000021"
+          ]
+        },
+        {
+          "id": "ep06-l40",
+          "speaker": "2",
+          "en": "Already typing it up—next stop is deploying our containerized workloads onto EKS and OKE!",
+          "zh": "已经在写了——下一站就是把容器化工作负载部署到 EKS 和 OKE！",
+          "wordIds": [
+            "v000074"
+          ]
+        },
+        {
+          "id": "ep06-l41",
+          "speaker": "1",
+          "en": "Ping me anytime if Kubernetes CNI routing throws any surprises.",
+          "zh": "如果 Kubernetes CNI 路由出任何意外，随时叫我。",
+          "wordIds": []
+        },
+        {
+          "id": "ep06-l42",
+          "speaker": "2",
+          "en": "Will do, Priya. Appreciate your sharp eyes on that MTU bug!",
+          "zh": "一定，普里娅。多亏你火眼金睛抓出那个 MTU 坑！",
+          "wordIds": []
+        }
+      ]
+    },
+    {
+      "id": "ep07",
+      "episode": 7,
+      "listId": "list03",
+      "title": "Episode 07: Kubernetes 容器运行异常 — Troubleshooting OKE & EKS Pods",
+      "setting": "Staging stress test where PulseWatch Kubernetes pods experience CrashLoopBackOff, Pending, and Evicted states.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Marcus Chen",
+          "role": "Senior SRE / DevOps Engineer"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep07-l01",
+          "speaker": "1",
+          "en": "Kenji, good thing we ran a soak test before go-live—our PulseWatch Kubernetes deployment in staging is acting up badly.",
+          "zh": "健二，幸好上线前跑了烤机测试——预发环境的 PulseWatch Kubernetes 部署闹出大状况了。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l02",
+          "speaker": "2",
+          "en": "Walk me through the observed symptoms first. What does `kubectl get pods` show?",
+          "zh": "先带我过一遍观察到的表象。`kubectl get pods` 显示什么？",
+          "wordIds": [
+            "v000025",
+            "v000114"
+          ]
+        },
+        {
+          "id": "ep07-l03",
+          "speaker": "1",
+          "en": "We have three different failures at once: two Java alert-processor pods are in CrashLoopBackOff, one Go collector pod is stuck Pending, and another pod shows Evicted!",
+          "zh": "我们同时撞上了三种不同故障：两个 Java 告警处理 Pod 处于 CrashLoopBackOff，一个 Go 采集 Pod 卡在 Pending，还有一个 Pod 显示 Evicted！",
+          "wordIds": [
+            "v000098"
+          ]
+        },
+        {
+          "id": "ep07-l04",
+          "speaker": "2",
+          "en": "Let us tackle them methodically instead of guessing. Start with the Pending Go pod—run `kubectl describe pod`.",
+          "zh": "别瞎猜，我们逐个系统排查。先看 Pending 的 Go Pod——执行 `kubectl describe pod`。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l05",
+          "speaker": "1",
+          "en": "Look at the scheduler event: `0/6 nodes are available: 6 node(s) didn't match Pod's node affinity`.",
+          "zh": "看调度器事件：`0/6 nodes are available: 6 node(s) didn't match Pod's node affinity`。",
+          "wordIds": [
+            "v000095"
+          ]
+        },
+        {
+          "id": "ep07-l06",
+          "speaker": "2",
+          "en": "Aha! Check the Deployment manifest. I bet there is a label mismatch in our node affinity selector.",
+          "zh": "啊哈！查一下 Deployment 清单文件。我敢打赌节点亲和性选择器里的标签写错了。",
+          "wordIds": [
+            "v000095",
+            "v000102"
+          ]
+        },
+        {
+          "id": "ep07-l07",
+          "speaker": "1",
+          "en": "Found it! The manifest asks for `workload-tier: telemetry-highmem`, while Terraform labeled the OKE nodes `workload-tier: highmem`.",
+          "zh": "找到了！清单里要求 `workload-tier: telemetry-highmem`，而 Terraform 给 OKE 节点打的标签是 `workload-tier: highmem`。",
+          "wordIds": [
+            "v000074",
+            "v000102"
+          ]
+        },
+        {
+          "id": "ep07-l08",
+          "speaker": "2",
+          "en": "Clean fix—align the label in Git so the Kubernetes reconciliation loop schedules the pod cleanly.",
+          "zh": "干净的修复——在 Git 里把标签对齐，让 Kubernetes 调谐循环自动把 Pod 调度起来。",
+          "wordIds": [
+            "v000031",
+            "v000100"
+          ]
+        },
+        {
+          "id": "ep07-l09",
+          "speaker": "1",
+          "en": "Now onto the second issue: why did `syslog-collector-7f9b` get hit with eviction?",
+          "zh": "接着看第二个问题：为什么 `syslog-collector-7f9b` 遭遇了驱逐？",
+          "wordIds": [
+            "v000098"
+          ]
+        },
+        {
+          "id": "ep07-l10",
+          "speaker": "2",
+          "en": "Check the node conditions and kubelet events. Eviction almost always points to memory pressure or ephemeral disk pressure.",
+          "zh": "查节点状态和 kubelet 事件。Pod 驱逐几乎总是指向内存压力或临时磁盘压力。",
+          "wordIds": [
+            "v000098"
+          ]
+        },
+        {
+          "id": "ep07-l11",
+          "speaker": "1",
+          "en": "Bingo! `The node had condition: [DiskPressure]`. Wait—why did our container fill up 20 GB of local ephemeral storage?",
+          "zh": "中了！`The node had condition: [DiskPressure]`。等等——我们的容器怎么写满了 20 GB 本地临时存储？",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l12",
+          "speaker": "2",
+          "en": "Look at the Fluent Bit sidecar container config—is debug verbosity turned on, writing uncompressed Syslog dumps to `/tmp`?",
+          "zh": "看 Fluent Bit 边车容器的配置——是不是开了 debug 日志级别，把未压缩的 Syslog 报文全写进 `/tmp` 了？",
+          "wordIds": [
+            "v000101"
+          ]
+        },
+        {
+          "id": "ep07-l13",
+          "speaker": "1",
+          "en": "Yes! Someone left `Log_Level debug` in the staging sidecar manifest, filling the node disk in forty minutes.",
+          "zh": "是的！有人在预发边车清单里留着 `Log_Level debug`，四十分钟就把节点磁盘撑爆了。",
+          "wordIds": [
+            "v000013",
+            "v000101",
+            "v000102"
+          ]
+        },
+        {
+          "id": "ep07-l14",
+          "speaker": "2",
+          "en": "Setting `Log_Level info` and adding explicit ephemeral-storage limits will prevent future disk-pressure evictions.",
+          "zh": "把级别改成 `info` 并加上明确的临时存储上限，就能杜绝未来的磁盘压力驱逐。",
+          "wordIds": [
+            "v000053",
+            "v000098"
+          ]
+        },
+        {
+          "id": "ep07-l15",
+          "speaker": "1",
+          "en": "Okay, now the trickiest one: why are the Spring Boot replicas cycling in CrashLoopBackOff under load?",
+          "zh": "好，现在看最棘手的：为什么 Spring Boot 副本在加压后反复 CrashLoopBackOff？",
+          "wordIds": [
+            "v000094"
+          ]
+        },
+        {
+          "id": "ep07-l16",
+          "speaker": "2",
+          "en": "Let us inspect `kubectl logs --previous` and the probe events. Is it OOMKilled or a failing liveness probe?",
+          "zh": "看 `kubectl logs --previous` 和探针事件。是被 OOM 杀掉了，还是存活探针失败？",
+          "wordIds": [
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l17",
+          "speaker": "1",
+          "en": "Exit code 143, not 137—so kubelet sent SIGTERM! Look at the event: `Liveness probe failed: HTTP probe failed with statuscode: 503`.",
+          "zh": "退出码是 143 而不是 137——说明是 kubelet 发了 SIGTERM！看事件：`Liveness probe failed: HTTP probe failed with statuscode: 503`。",
+          "wordIds": [
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l18",
+          "speaker": "2",
+          "en": "Hold everything! Why is our liveness probe returning 503 under load? Check what endpoint it hits!",
+          "zh": "全员暂停！为什么存活探针在加压时返回 503？快查它打的是哪个接口！",
+          "wordIds": [
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l19",
+          "speaker": "1",
+          "en": "Oh no... both the readiness probe and the liveness probe are pointing at `/actuator/health`, which checks the downstream DynamoDB connection!",
+          "zh": "糟了……就绪探针和存活探针全都指向 `/actuator/health`，而这个端点会检查下游 DynamoDB 连接！",
+          "wordIds": [
+            "v000096",
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l20",
+          "speaker": "2",
+          "en": "Classic Kubernetes anti-pattern! When DynamoDB throttled briefly, the liveness probe killed healthy Spring Boot containers, triggering a cascading restart storm.",
+          "zh": "经典的 Kubernetes 反模式！当 DynamoDB 短暂限流时，存活探针把健康的 Spring Boot 容器全杀掉了，引发级联重启风暴。",
+          "wordIds": [
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l21",
+          "speaker": "1",
+          "en": "So the readiness probe should guard traffic using `/actuator/health/readiness`, while the liveness probe should only check internal JVM liveness?",
+          "zh": "也就是说，就绪探针应该用 `/actuator/health/readiness` 守住流量，而存活探针只检查 JVM 内部是否存活？",
+          "wordIds": [
+            "v000096",
+            "v000097"
+          ]
+        },
+        {
+          "id": "ep07-l22",
+          "speaker": "2",
+          "en": "Exactly! Also give Spring Boot a dedicated `startupProbe` and raise `initialDelaySeconds` so slow JVM warmups never get killed prematurely.",
+          "zh": "完全正确！再给 Spring Boot 配上专属 `startupProbe` 并调大启动宽限，避免 JVM 预热慢被误杀。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l23",
+          "speaker": "1",
+          "en": "Wait—we also saw intermittent 502 errors during rolling updates just before the crash. Why did active connections drop?",
+          "zh": "等等——崩溃前滚动更新时我们还看到偶发 502 错误。为什么活跃连接断了？",
+          "wordIds": [
+            "v000115"
+          ]
+        },
+        {
+          "id": "ep07-l24",
+          "speaker": "2",
+          "en": "Check our graceful shutdown setup. When Kubernetes sends SIGTERM, kube-proxy takes a few seconds to remove the pod IP from Service endpoints.",
+          "zh": "查一下我们的优雅停机配置。Kubernetes 发出 SIGTERM 时，kube-proxy 需要几秒才能把 Pod IP 从 Service 端点里摘干净。",
+          "wordIds": [
+            "v000103"
+          ]
+        },
+        {
+          "id": "ep07-l25",
+          "speaker": "1",
+          "en": "And our Spring Boot container exited immediately without a `preStop` sleep hook, dropping in-flight requests!",
+          "zh": "而我们的 Spring Boot 容器没有 `preStop` 延迟钩子，立刻退出把在途请求全断掉了！",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l26",
+          "speaker": "2",
+          "en": "Add a ten-second `preStop` hook, enable `server.shutdown=graceful` in Spring Boot, and set `terminationGracePeriodSeconds` to 45.",
+          "zh": "加上十秒的 `preStop` 钩子，在 Spring Boot 开启 `server.shutdown=graceful`，并把 `terminationGracePeriodSeconds` 设为 45。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l27",
+          "speaker": "1",
+          "en": "Let us also add a PodDisruptionBudget so at least two replicas remain available during cluster orchestration upgrades.",
+          "zh": "我们也加上 PodDisruptionBudget，保证集群编排升级期间至少有两个副本在线。",
+          "wordIds": [
+            "v000093",
+            "v000094"
+          ]
+        },
+        {
+          "id": "ep07-l28",
+          "speaker": "2",
+          "en": "Agreed. Push those four manifest fixes via PR so ArgoCD reconciles the staging cluster back to our clean desired state.",
+          "zh": "同意。把这四处清单修复通过 PR 推上去，让 ArgoCD 把预发集群调谐回干净的期望状态。",
+          "wordIds": [
+            "v000099",
+            "v000100",
+            "v000102"
+          ]
+        },
+        {
+          "id": "ep07-l29",
+          "speaker": "1",
+          "en": "PR merged and ArgoCD synced! Watch `kubectl get pods`—all three Go replicas and three Spring Boot replicas just turned Running and Ready!",
+          "zh": "PR 合并且 ArgoCD 同步完了！看 `kubectl get pods`——三个 Go 副本和三个 Spring Boot 副本全变成 Running 且 Ready 了！",
+          "wordIds": [
+            "v000094"
+          ]
+        },
+        {
+          "id": "ep07-l30",
+          "speaker": "2",
+          "en": "Now let us trigger a rolling deployment right in the middle of a live load test to verify zero 502s.",
+          "zh": "现在我们在实时压测中途触发一次滚动发布，验证零 502 报错。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l31",
+          "speaker": "1",
+          "en": "Load generator pushing 15,000 requests per second... rolling update in progress... zero 5xx errors! Graceful shutdown worked like magic.",
+          "zh": "压测机正推送每秒 15,000 请求……滚动升级进行中……零 5xx 报错！优雅停机像魔法一样丝滑。",
+          "wordIds": [
+            "v000103"
+          ]
+        },
+        {
+          "id": "ep07-l32",
+          "speaker": "2",
+          "en": "Let us also test killing one pod manually to verify Kubernetes orchestration self-healing and HPA scaling.",
+          "zh": "我们也手动删掉一个 Pod，验证 Kubernetes 编排自愈和 HPA 自动扩缩。",
+          "wordIds": [
+            "v000059",
+            "v000093"
+          ]
+        },
+        {
+          "id": "ep07-l33",
+          "speaker": "1",
+          "en": "Deleted `alert-processor-2`—within four seconds the controller spawned a fresh replica and the readiness probe held traffic until JVM warmup completed.",
+          "zh": "删掉了 `alert-processor-2`——四秒内控制器拉起了全新副本，且就绪探针一直等到 JVM 预热完成才放进流量。",
+          "wordIds": [
+            "v000094",
+            "v000096"
+          ]
+        },
+        {
+          "id": "ep07-l34",
+          "speaker": "2",
+          "en": "Check the sidecar disk usage too—is Fluent Bit staying flat?",
+          "zh": "再看下边车磁盘占用——Fluent Bit 保持平稳吗？",
+          "wordIds": [
+            "v000101"
+          ]
+        },
+        {
+          "id": "ep07-l35",
+          "speaker": "1",
+          "en": "Flat at 18 MB with smooth Syslog forwarding to CloudWatch and S3.",
+          "zh": "稳在 18 MB，Syslog 平滑转发至 CloudWatch 和 S3。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l36",
+          "speaker": "2",
+          "en": "Let us add a CI manifest linter rule that rejects any Deployment missing separate readiness and liveness probes.",
+          "zh": "我们在 CI 清单静态检查里加一条规则：凡是缺少独立就绪和存活探针的 Deployment 一律拦截。",
+          "wordIds": [
+            "v000097",
+            "v000102"
+          ]
+        },
+        {
+          "id": "ep07-l37",
+          "speaker": "1",
+          "en": "Smart! Turning staging bugs into automated CI rules is the best way to prevent recurrence.",
+          "zh": "聪明！把预发踩过的坑变成自动化 CI 规则，是防止复发的最好方式。",
+          "wordIds": [
+            "v000124"
+          ]
+        },
+        {
+          "id": "ep07-l38",
+          "speaker": "2",
+          "en": "Agreed. Let us attach the reproducible steps and verification metrics to our QA ticket so QA can reproduce the fix check and run full regression testing.",
+          "zh": "同意。我们把可复现步骤和验证指标附到 QA 工单上，方便 QA 复现核验并跑全量回归测试。",
+          "wordIds": [
+            "v000106",
+            "v000108",
+            "v000110",
+            "v000113",
+            "v000118"
+          ]
+        },
+        {
+          "id": "ep07-l39",
+          "speaker": "1",
+          "en": "Will do. Honestly, running this stress test before launch just saved us from a huge production headache.",
+          "zh": "马上办。说真的，上线前跑这场压测帮我们躲过了一场生产大灾难。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l40",
+          "speaker": "2",
+          "en": "That is why senior engineers love breaking things safely in staging first!",
+          "zh": "这就是资深工程师总爱先在预发安全“搞破坏”的原因！",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l41",
+          "speaker": "1",
+          "en": "Amen to that. Let me grab some lunch and prepare the production monitoring alerts next.",
+          "zh": "太对了。我去吃个午饭，接下来准备生产监控告警规则。",
+          "wordIds": []
+        },
+        {
+          "id": "ep07-l42",
+          "speaker": "2",
+          "en": "Sounds like a plan—ping me once the Prometheus alert thresholds are ready for review.",
+          "zh": "就这么办——Prometheus 告警阈值准备好评审时叫我。",
+          "wordIds": [
+            "v000117"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep08",
+      "episode": 8,
+      "listId": "list03",
+      "title": "Episode 08: 生产环境故障调查 — Sev-1 Incident Response Bridge",
+      "setting": "02:15 JST emergency Incident Response Bridge during the PulseWatch pilot after a sudden alert storm.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Kenji Sato",
+          "role": "Incident Commander (Principal Engineer)"
+        },
+        {
+          "speaker": "2",
+          "name": "Marcus Chen",
+          "role": "On-Call Senior SRE"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep08-l01",
+          "speaker": "1",
+          "en": "Thanks for jumping on so fast, Marcus. I acknowledged the PagerDuty page two minutes ago and declared a Severity 1 incident.",
+          "zh": "谢谢这么快上线，马库斯。我两分钟前确认响应了 PagerDuty 告警并宣布启动一级严重故障（Sev-1）。",
+          "wordIds": [
+            "v000013",
+            "v000030",
+            "v000112"
+          ]
+        },
+        {
+          "id": "ep08-l02",
+          "speaker": "2",
+          "en": "I am here, Kenji. First status update: our anomaly detection triggered on Tokyo alert ingestion—p99 latency crossed the 500 ms threshold and jumped to 4.2 seconds!",
+          "zh": "我到了，健二。第一条状态同步：东京告警采集触发了异常检测——P99 延迟冲破 500 毫秒阈值飙到了 4.2 秒！",
+          "wordIds": [
+            "v000016",
+            "v000067",
+            "v000116",
+            "v000117"
+          ]
+        },
+        {
+          "id": "ep08-l03",
+          "speaker": "1",
+          "en": "Let us stay calm and follow our incident playbook. First priority is mitigating customer impact; root cause comes second. What symptoms are pilot customers seeing?",
+          "zh": "保持冷静，按故障预案走。第一优先级是先止血减轻客户影响，根因排查排第二。试点客户看到的表象是什么？",
+          "wordIds": [
+            "v000114"
+          ]
+        },
+        {
+          "id": "ep08-l04",
+          "speaker": "2",
+          "en": "Delayed Slack notifications and intermittent 504 timeouts on the React alert dashboard. Error rate just hit 14 percent.",
+          "zh": "Slack 通知严重延迟，React 告警面板出现间歇性 504 超时。错误率刚冲到百分之十四。",
+          "wordIds": [
+            "v000115"
+          ]
+        },
+        {
+          "id": "ep08-l05",
+          "speaker": "1",
+          "en": "Did any deployment or Terraform change ship in the last two hours? Let us correlate our metrics with the GitHub Actions release timeline.",
+          "zh": "过去两小时内有代码发布或 Terraform 变更吗？我们把监控指标和 GitHub Actions 发布时间线关联比对一下。",
+          "wordIds": [
+            "v000118",
+            "v000120"
+          ]
+        },
+        {
+          "id": "ep08-l06",
+          "speaker": "2",
+          "en": "Checking now... yes! A minor Go collector release went out forty minutes ago, AND OCI reported scheduled optical maintenance in Osaka.",
+          "zh": "正在查……有！四十分钟前发了一个 Go 采集器小版本，同时 OCI 通报大阪有计划内光路维护。",
+          "wordIds": [
+            "v000013",
+            "v000062"
+          ]
+        },
+        {
+          "id": "ep08-l07",
+          "speaker": "1",
+          "en": "Two possible suspects—let us not jump to conclusions. Pull up OpenTelemetry distributed traces for the failing requests right now.",
+          "zh": "两个嫌疑目标——别急着下结论。立刻调出报错请求的 OpenTelemetry 分布式链路追踪。",
+          "wordIds": [
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep08-l08",
+          "speaker": "2",
+          "en": "Looking at three slow traces... interesting! The Go collector ingests packets in 5 milliseconds, so the new Go release looks clean. Eighty-five percent of the delay is inside the Lambda enrichment step!",
+          "zh": "看了三条慢追踪……有意思！Go 采集器 5 毫秒就收完包了，所以新 Go 版本看起来没问题。百分之八十五的耗时都卡在 Lambda 富化步骤里！",
+          "wordIds": [
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep08-l09",
+          "speaker": "1",
+          "en": "Drill into that Lambda trace span—what is Lambda waiting on?",
+          "zh": "钻取那条 Lambda 追踪跨度——Lambda 在等什么？",
+          "wordIds": [
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep08-l10",
+          "speaker": "2",
+          "en": "It is timing out on DNS resolution and HTTP calls to an external OCI inventory lookup service—every timeout triggers five aggressive retries without jitter!",
+          "zh": "它在等待调用外部 OCI 资产查询服务时的 DNS 解析和 HTTP 请求超时——而且每次超时都触发五次不带抖动的激进重试！",
+          "wordIds": [
+            "v000086",
+            "v000090"
+          ]
+        },
+        {
+          "id": "ep08-l11",
+          "speaker": "1",
+          "en": "There is our retry storm! Look at the DynamoDB and Lambda utilization metrics—concurrent Lambda executions just hit our account concurrency limit.",
+          "zh": "重试风暴现形了！看 DynamoDB 和 Lambda 利用率指标——Lambda 并发执行数刚打满我们账号的并发上限。",
+          "wordIds": [
+            "v000077",
+            "v000118"
+          ]
+        },
+        {
+          "id": "ep08-l12",
+          "speaker": "2",
+          "en": "And look at the OCI FastConnect telemetry: packet loss jumped to 18 percent right when their optical maintenance started, causing intermittent timeouts.",
+          "zh": "再看 OCI FastConnect 遥测：正好在他们光路维护开始时丢包率蹿到百分之十八，引发了间歇性超时。",
+          "wordIds": [
+            "v000062",
+            "v000115"
+          ]
+        },
+        {
+          "id": "ep08-l13",
+          "speaker": "1",
+          "en": "Everything correlates cleanly! Let us remediate immediately in two parallel steps.",
+          "zh": "所有线索严丝合缝关联上了！我们立刻分两路并行修复止血。",
+          "wordIds": [
+            "v000120",
+            "v000121"
+          ]
+        },
+        {
+          "id": "ep08-l14",
+          "speaker": "2",
+          "en": "Ready! Tell me what you want me to execute first.",
+          "zh": "就位！说吧，先让我执行哪一步。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l15",
+          "speaker": "1",
+          "en": "Step one: shift cross-cloud traffic off the degraded FastConnect circuit onto our healthy IPSec VPN workaround, and escalate a high-severity ticket to OCI Support.",
+          "zh": "第一步：把跨云流量从降级的 FastConnect 专线切到健康的 IPSec VPN 临时变通方案上，并向 OCI 原厂支持升级提一张高优工单。",
+          "wordIds": [
+            "v000043",
+            "v000112",
+            "v000122"
+          ]
+        },
+        {
+          "id": "ep08-l16",
+          "speaker": "2",
+          "en": "Executing the BGP local-preference change to fail over traffic to IPSec VPN now... done! Traffic shifted in three seconds.",
+          "zh": "正在调整 BGP local-preference 将流量故障切换到 IPSec VPN……完成！三秒完成切换。",
+          "wordIds": [
+            "v000079"
+          ]
+        },
+        {
+          "id": "ep08-l17",
+          "speaker": "1",
+          "en": "Step two: flip our feature flag to enable the cached inventory fallback in Lambda so enrichment stops blocking on live OCI lookups.",
+          "zh": "第二步：切开特性开关，开启 Lambda 里的本地缓存资产降级逻辑，让富化流程不再卡死在实时查 OCI 上。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l18",
+          "speaker": "2",
+          "en": "Feature flag flipped! Watch the dashboard... Lambda concurrency is dropping fast, and p99 latency just fell from 4.2 seconds down to 68 milliseconds!",
+          "zh": "特性开关切开了！看面板……Lambda 并发数迅速回落，P99 延迟刚从 4.2 秒掉回 68 毫秒！",
+          "wordIds": [
+            "v000067"
+          ]
+        },
+        {
+          "id": "ep08-l19",
+          "speaker": "1",
+          "en": "Awesome recovery! Error rate is back to 0.02 percent. Let us also check if any alert messages were lost or landed in the SQS dead-letter queue.",
+          "zh": "恢复得太棒了！错误率回到 0.02%。我们也查一下有没有告警消息丢失，或者进了 SQS 死信队列。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l20",
+          "speaker": "2",
+          "en": "Found 1,240 messages safely preserved in the dead-letter queue! Since our Lambda handler is idempotent, we can replay them cleanly.",
+          "zh": "在死信队列里找到 1,240 条完好保存的消息！因为我们的 Lambda 处理器是幂等的，我们可以安全重放。",
+          "wordIds": [
+            "v000104"
+          ]
+        },
+        {
+          "id": "ep08-l21",
+          "speaker": "1",
+          "en": "Trigger a throttled redrive from the dead-letter queue now so we do not create a second spike.",
+          "zh": "现在从死信队列触发限速重放，避免引发二次洪峰。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l22",
+          "speaker": "2",
+          "en": "Redrive running smoothly at 100 messages per second—zero duplicates in DynamoDB, and customer dashboards are fully caught up.",
+          "zh": "正以每秒 100 条平滑重放——DynamoDB 零重复记录，客户面板已完全追平。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l23",
+          "speaker": "1",
+          "en": "Let me post a clear thirty-minute status update to the stakeholder channel and Hannah confirming service restoration.",
+          "zh": "我这就给干系人频道和汉娜发一条清晰的三十分钟状态通告，确认服务已恢复。",
+          "wordIds": [
+            "v000016"
+          ]
+        },
+        {
+          "id": "ep08-l24",
+          "speaker": "2",
+          "en": "Wait—should we revert that Go collector release just in case?",
+          "zh": "等等——保险起见，我们要回退那个 Go 采集器版本吗？",
+          "wordIds": [
+            "v000107"
+          ]
+        },
+        {
+          "id": "ep08-l25",
+          "speaker": "1",
+          "en": "Good instinct to check, but our traces and metrics clearly exonerated the Go collector. Reverting unrelated code adds risk without helping.",
+          "zh": "谨慎检查的意识很好，但追踪和指标已经明确排除了 Go 采集器的嫌疑。回退无关代码只会徒增风险而无益。",
+          "wordIds": [
+            "v000107",
+            "v000118",
+            "v000119"
+          ]
+        },
+        {
+          "id": "ep08-l26",
+          "speaker": "2",
+          "en": "Fair point. OCI Support just acknowledged our escalated ticket and confirmed a faulty optical transceiver on their Osaka edge router.",
+          "zh": "有道理。OCI 支持团队刚确认响应了我们的升级工单，证实大阪边缘路由器上有一个光模块故障。",
+          "wordIds": [
+            "v000030",
+            "v000122"
+          ]
+        },
+        {
+          "id": "ep08-l27",
+          "speaker": "1",
+          "en": "Glad we escalated early. Let us keep traffic pinned to the IPSec VPN workaround until OCI replaces the transceiver and confirms clean metrics.",
+          "zh": "幸好我们及时升级上报。在 OCI 换完光模块并确认指标干净之前，我们把流量锁在 IPSec VPN 临时方案上。",
+          "wordIds": [
+            "v000043",
+            "v000118",
+            "v000122"
+          ]
+        },
+        {
+          "id": "ep08-l28",
+          "speaker": "2",
+          "en": "Agreed. I am already noting down the exact timestamps and trace IDs so our blameless postmortem tomorrow will be super accurate.",
+          "zh": "同意。我已经记下精确时间戳和 Trace ID，明天对事不对人的故障复盘会非常精准。",
+          "wordIds": [
+            "v000119",
+            "v000123"
+          ]
+        },
+        {
+          "id": "ep08-l29",
+          "speaker": "1",
+          "en": "Look at the two systemic gaps we must fix to prevent recurrence: first, add exponential backoff with jitter and strict circuit breakers to Lambda.",
+          "zh": "看我们要修复以防止复发的两个系统性缺口：第一，给 Lambda 加上带随机抖动的指数退避和严格熔断器。",
+          "wordIds": [
+            "v000086",
+            "v000124"
+          ]
+        },
+        {
+          "id": "ep08-l30",
+          "speaker": "2",
+          "en": "Second, automate BGP failover when packet loss exceeds two percent—not just when the link goes completely hard down!",
+          "zh": "第二，当丢包率超过百分之二时就自动触发 BGP 故障切换——不能只等到链路彻底断死才切！",
+          "wordIds": [
+            "v000079"
+          ]
+        },
+        {
+          "id": "ep08-l31",
+          "speaker": "1",
+          "en": "Brilliant insight! Partial degradation—a gray failure—is far sneakier than a hard outage.",
+          "zh": "绝妙的洞察！局部降级——也就是灰色故障——比彻底断网隐蔽得多。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l32",
+          "speaker": "2",
+          "en": "We should also tune our monitoring threshold to alert on FastConnect packet loss above 0.5 percent.",
+          "zh": "我们也应该调优监控阈值，只要 FastConnect 丢包率高于 0.5% 就提前告警。",
+          "wordIds": [
+            "v000117"
+          ]
+        },
+        {
+          "id": "ep08-l33",
+          "speaker": "1",
+          "en": "Spot on. Since service has been completely green for twenty minutes, I am officially downgrading the incident from Severity 1 to Monitoring.",
+          "zh": "说得太对。既然服务已经连续二十分钟全绿，我正式将故障从一级降级为持续观察状态。",
+          "wordIds": [
+            "v000013",
+            "v000112"
+          ]
+        },
+        {
+          "id": "ep08-l34",
+          "speaker": "2",
+          "en": "I will stay on shift until 08:00 JST and do a thorough handover to the morning engineer with all VPN status details.",
+          "zh": "我会继续值班到日本时间早八点，并带着全部 VPN 状态细节向早班工程师做好细致交接。",
+          "wordIds": [
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep08-l35",
+          "speaker": "1",
+          "en": "Thank you for staying razor sharp at 2 a.m., Marcus. Great incident response under pressure.",
+          "zh": "感谢你在凌晨两点依然思路清晰，马库斯。高压下的应急响应非常出色。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l36",
+          "speaker": "2",
+          "en": "Thanks for leading the bridge calmly, Kenji. Try to get a few hours of sleep before the postmortem!",
+          "zh": "谢谢你冷静指挥作战桥，健二。复盘前抓紧睡几个小时！",
+          "wordIds": [
+            "v000123"
+          ]
+        },
+        {
+          "id": "ep08-l37",
+          "speaker": "1",
+          "en": "Will do. Ping me immediately if any secondary anomaly appears.",
+          "zh": "好的。如果有任何次生异常立刻叫我。",
+          "wordIds": [
+            "v000116"
+          ]
+        },
+        {
+          "id": "ep08-l38",
+          "speaker": "2",
+          "en": "Count on it. Night, Kenji!",
+          "zh": "包在我身上。晚安，健二！",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l39",
+          "speaker": "1",
+          "en": "Oh, one quick thing—please confirm the status page reflects resolved status before you log off the bridge.",
+          "zh": "哦，快速确认一下——退桥前请确认对外状态页已经更新为已恢复状态。",
+          "wordIds": [
+            "v000090"
+          ]
+        },
+        {
+          "id": "ep08-l40",
+          "speaker": "2",
+          "en": "Just refreshed it—all regions show Operational.",
+          "zh": "刚刷新确认了——全部区域显示正常运行。",
+          "wordIds": []
+        },
+        {
+          "id": "ep08-l41",
+          "speaker": "1",
+          "en": "Perfect. Talk at 10:30 for the postmortem prep.",
+          "zh": "完美。十点半复盘准备会见。",
+          "wordIds": [
+            "v000123"
+          ]
+        },
+        {
+          "id": "ep08-l42",
+          "speaker": "2",
+          "en": "See you at 10:30!",
+          "zh": "十点半见！",
+          "wordIds": []
+        }
+      ]
+    },
+    {
+      "id": "ep09",
+      "episode": 9,
+      "listId": "list03",
+      "title": "Episode 09: 项目风险、需求变更及跨团队协调 — Scope, Risk & PMO Alignment",
+      "setting": "Weekly PMO & Cross-Team Steering Meeting two weeks before general availability launch.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Hannah Kim",
+          "role": "Engineering Manager / PMO Lead"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep09-l01",
+          "speaker": "1",
+          "en": "Thanks for joining the steering sync, Kenji. We are two weeks from general availability, and two major topics just landed on my desk.",
+          "zh": "感谢参加项目指导同步会，健二。距离全面正式上线还有两周，我桌上刚落下来两个大议题。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l02",
+          "speaker": "2",
+          "en": "Let us go over both openly. What is first?",
+          "zh": "我们摊开来逐项过一遍。第一个是什么？",
+          "wordIds": [
+            "v000026"
+          ]
+        },
+        {
+          "id": "ep09-l03",
+          "speaker": "1",
+          "en": "Our enterprise banking client just asked if we can add live Azure Sentinel ingestion before launch day.",
+          "zh": "我们的企业银行客户刚问，能不能在上线日前把实时 Azure Sentinel 采集也加进去。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l04",
+          "speaker": "2",
+          "en": "Whoa—let me raise a concern immediately. Adding a brand-new cloud provider two weeks before launch is classic scope creep.",
+          "zh": "哇——我必须立刻提出担忧。上线前两周塞进一个全新云厂商是典型的需求蔓延。",
+          "wordIds": [
+            "v000036",
+            "v000130"
+          ]
+        },
+        {
+          "id": "ep09-l05",
+          "speaker": "1",
+          "en": "I agree with you, Kenji. How should we frame our response so the client feels heard without jeopardizing production quality?",
+          "zh": "我同意你的判断，健二。我们该怎么措辞回复，既让客户感到被重视，又不拿生产质量冒险？",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l06",
+          "speaker": "2",
+          "en": "First, acknowledge the business value of Azure Sentinel. Then walk them through the concrete constraints: security sign-off, compliance audits, and regression testing take at least four weeks.",
+          "zh": "首先认可 Azure Sentinel 的业务价值。然后带他们过一遍具体硬约束：安全签核、合规审计和回归测试至少需要四周。",
+          "wordIds": [
+            "v000025",
+            "v000030",
+            "v000046",
+            "v000108",
+            "v000131",
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep09-l07",
+          "speaker": "1",
+          "en": "And instead of saying a flat no, we can propose a formal Phase 2 amendment with clear acceptance criteria and a dedicated timeline.",
+          "zh": "而且不说生硬的“不行”，我们可以提议一份正式的第二阶段范围修正案，附上清晰的验收标准和专属排期。",
+          "wordIds": [
+            "v000047",
+            "v000050"
+          ]
+        },
+        {
+          "id": "ep09-l08",
+          "speaker": "2",
+          "en": "Exactly. Plus, thanks to the modularity and extensibility of our EventBridge adapter, Phase 2 Azure onboarding will be fast once we allocate two engineers.",
+          "zh": "完全正确。况且得益于 EventBridge 适配器的模块化和功能延展性，只要配两名工程师，二期接入 Azure 会非常快。",
+          "wordIds": [
+            "v000056",
+            "v000065"
+          ]
+        },
+        {
+          "id": "ep09-l09",
+          "speaker": "1",
+          "en": "Brilliant—that turns a tense pushback into a structured roadmap win. Now for topic two: security compliance just flagged one outstanding finding.",
+          "zh": "太棒了——把紧张的拒绝转化成了有章法的路线图双赢。现在看第二个议题：安全合规团队刚标出一个遗留未决项。",
+          "wordIds": [
+            "v000020",
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep09-l10",
+          "speaker": "2",
+          "en": "Tell me more. What is the severity of the finding?",
+          "zh": "详细说说。这个发现项的严重级别是什么？",
+          "wordIds": [
+            "v000112"
+          ]
+        },
+        {
+          "id": "ep09-l11",
+          "speaker": "1",
+          "en": "Medium-high severity: our Terraform pipeline currently runs with a broad staging IAM policy, and Security wants stricter governance before signing off.",
+          "zh": "中高严重级别：我们的 Terraform 流水线目前在预发环境用的是较宽泛的 IAM 策略，安全团队在签核前要求更严格的治理。",
+          "wordIds": [
+            "v000112",
+            "v000131",
+            "v000133"
+          ]
+        },
+        {
+          "id": "ep09-l12",
+          "speaker": "2",
+          "en": "That is a completely fair concern. Let us remediate it properly rather than asking for a temporary exception.",
+          "zh": "这个担忧完全合理。我们踏实整改修复它，不要去申请临时豁免。",
+          "wordIds": [
+            "v000121"
+          ]
+        },
+        {
+          "id": "ep09-l13",
+          "speaker": "1",
+          "en": "Do we have the engineering bandwidth to narrow the IAM roles without slipping behind schedule?",
+          "zh": "我们有足够的研发精力收紧 IAM 角色而不落后于计划吗？",
+          "wordIds": [
+            "v000022",
+            "v000085"
+          ]
+        },
+        {
+          "id": "ep09-l14",
+          "speaker": "2",
+          "en": "Let us check our resource constraints honestly. Marcus is wrapping up the automated gray-failure failover rules from last week's postmortem.",
+          "zh": "我们坦诚盘一下资源约束。马库斯正在收尾上周复盘会定下的灰色故障自动切换规则。",
+          "wordIds": [
+            "v000027",
+            "v000046",
+            "v000079",
+            "v000123",
+            "v000125"
+          ]
+        },
+        {
+          "id": "ep09-l15",
+          "speaker": "1",
+          "en": "Can we delegate the IAM least-privilege refactoring to Elena's platform squad, or pause a lower-priority UI polish ticket?",
+          "zh": "我们能把 IAM 最小权限重构委派给埃琳娜的平台小组，或者暂停一张低优先级前端微调工单吗？",
+          "wordIds": [
+            "v000035"
+          ]
+        },
+        {
+          "id": "ep09-l16",
+          "speaker": "2",
+          "en": "Pausing the UI dark-theme animation ticket for one sprint frees two days of my time—I can take the lead on the IAM policy hardening directly.",
+          "zh": "把深色主题动效工单暂停一个迭代就能腾出我两天时间——我可以直接牵头负责 IAM 策略加固。",
+          "wordIds": [
+            "v000011"
+          ]
+        },
+        {
+          "id": "ep09-l17",
+          "speaker": "1",
+          "en": "That keeps our launch on track! Let us also review our bottleneck analysis across the release pipeline.",
+          "zh": "这样就能让上线保持按计划推进！我们也复盘一下整个发布流水线的瓶颈分析吧。",
+          "wordIds": [
+            "v000021",
+            "v000068",
+            "v000129"
+          ]
+        },
+        {
+          "id": "ep09-l18",
+          "speaker": "2",
+          "en": "Good timing. Our bottleneck analysis revealed that manual QA sign-off and cross-team firewall tickets accounted for sixty percent of our wait time.",
+          "zh": "正好。我们的瓶颈分析显示，手工 QA 签核和跨团队防火墙工单占了百分之六十的等待时间。",
+          "wordIds": [
+            "v000068",
+            "v000129",
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep09-l19",
+          "speaker": "1",
+          "en": "How can we coordinate with QA and Security to remove that delivery bottleneck?",
+          "zh": "我们该怎么和 QA、安全团队协调来消除这个交付瓶颈？",
+          "wordIds": [
+            "v000010",
+            "v000032",
+            "v000068"
+          ]
+        },
+        {
+          "id": "ep09-l20",
+          "speaker": "2",
+          "en": "Two steps: expand our automated Playwright regression testing suite so QA trusts CI green builds, and pre-approve Terraform firewall templates under cloud governance.",
+          "zh": "两步走：扩展自动化 Playwright 回归测试套件让 QA 信任 CI 绿灯构建，并在云治理框架下预审 Terraform 防火墙模板。",
+          "wordIds": [
+            "v000108",
+            "v000133"
+          ]
+        },
+        {
+          "id": "ep09-l21",
+          "speaker": "1",
+          "en": "Security will love pre-approved templates because they guarantee consistent compliance on every deployment.",
+          "zh": "安全团队肯定喜欢预审模板，因为它们保证每次部署都具备一致的合规性。",
+          "wordIds": [
+            "v000052",
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep09-l22",
+          "speaker": "2",
+          "en": "Let us also verify our go-live contingency plan. What are our explicit abort criteria during Saturday's launch window?",
+          "zh": "我们也核实一下正式上线的应急预案。周六发布窗口期间，我们明确的熔断中止标准是什么？",
+          "wordIds": [
+            "v000053",
+            "v000126"
+          ]
+        },
+        {
+          "id": "ep09-l23",
+          "speaker": "1",
+          "en": "If error rates exceed one percent for five minutes, or if cross-cloud replication lag exceeds ten seconds, we immediately trigger our rollback contingency plan.",
+          "zh": "如果错误率连续五分钟超过百分之一，或者跨云复制延迟超过十秒，我们立即触发回滚应急预案。",
+          "wordIds": [
+            "v000013",
+            "v000080",
+            "v000126"
+          ]
+        },
+        {
+          "id": "ep09-l24",
+          "speaker": "2",
+          "en": "Clear and objective. Have we coordinated the on-call handover roster across Tokyo, Osaka, and Singapore for launch weekend?",
+          "zh": "清晰客观。上线周末横跨东京、大阪和新加坡的值班交接排班表协调好了吗？",
+          "wordIds": [
+            "v000032",
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep09-l25",
+          "speaker": "1",
+          "en": "Almost—Singapore confirmed two SREs, and I am waiting for Osaka Ops to acknowledge the shift schedule. I will touch base with their lead today.",
+          "zh": "快好了——新加坡确认了两名 SRE，我正在等大阪运维确认排班。今天我会和他们负责人碰个头。",
+          "wordIds": [
+            "v000030",
+            "v000039"
+          ]
+        },
+        {
+          "id": "ep09-l26",
+          "speaker": "2",
+          "en": "Let us also run one final game-day drill on Thursday to validate every alert threshold, escalation path, and runbook step.",
+          "zh": "周四我们也做最后一次实战演练，验证每条告警阈值、升级路径和运维手册步骤。",
+          "wordIds": [
+            "v000117",
+            "v000122"
+          ]
+        },
+        {
+          "id": "ep09-l27",
+          "speaker": "1",
+          "en": "Great call. Speaking of runbooks, how is our technical debt backlog looking after the pilot?",
+          "zh": "好主意。说到运维手册，试点之后我们的技术债待办池情况怎么样？",
+          "wordIds": [
+            "v000127",
+            "v000128"
+          ]
+        },
+        {
+          "id": "ep09-l28",
+          "speaker": "2",
+          "en": "Manageable. We logged four clear technical debt items—mostly older Python helper scripts—and scheduled them right after launch.",
+          "zh": "可控。我们记录了四条清晰的技术债条目——主要是几段老旧 Python 辅助脚本——已经排在上线后立即清理。",
+          "wordIds": [
+            "v000127"
+          ]
+        },
+        {
+          "id": "ep09-l29",
+          "speaker": "1",
+          "en": "I love how disciplined our backlog stays now. Every item has explicit acceptance criteria and clear priority.",
+          "zh": "我非常欣赏我们现在待办池的严谨度。每条都有明确的验收标准和清晰优先级。",
+          "wordIds": [
+            "v000047",
+            "v000053",
+            "v000128"
+          ]
+        },
+        {
+          "id": "ep09-l30",
+          "speaker": "2",
+          "en": "One last dependency to check: has Finance approved the updated AWS and OCI cost optimization forecast?",
+          "zh": "最后核对一个依赖项：财务部门批准更新后的 AWS 和 OCI 成本优化预测了吗？",
+          "wordIds": [
+            "v000019",
+            "v000082"
+          ]
+        },
+        {
+          "id": "ep09-l31",
+          "speaker": "1",
+          "en": "Yes! They were thrilled that our right-sizing and S3 archival tiers brought projected run-rate costs well under budget.",
+          "zh": "批了！看到我们的规格调优和 S3 归档层把预计运行成本稳稳控制在预算之内，他们高兴极了。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l32",
+          "speaker": "2",
+          "en": "Awesome. Let me seek clarification on one small legal point: does our backup retention policy need written client sign-off before go-live?",
+          "zh": "太好了。我再就一个小法务细节请求澄清：我们的备份保留策略上线前需要客户书面签核吗？",
+          "wordIds": [
+            "v000028",
+            "v000037",
+            "v000081",
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep09-l33",
+          "speaker": "1",
+          "en": "Good thinking—I will check with Legal and get back to you before tomorrow's stand-up.",
+          "zh": "想得周到——我向法务核实一下，明天站会前回复你。",
+          "wordIds": [
+            "v000015",
+            "v000038"
+          ]
+        },
+        {
+          "id": "ep09-l34",
+          "speaker": "2",
+          "en": "Thanks, Hannah. I will draft the client Phase 2 Azure proposal and start tightening the Terraform IAM roles this afternoon.",
+          "zh": "谢谢汉娜。今天下午我起草客户二期 Azure 方案，并开始收紧 Terraform IAM 角色。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l35",
+          "speaker": "1",
+          "en": "Let us circulate today's minutes to all steering attendees so everyone stays aligned on scope, risks, and launch criteria.",
+          "zh": "我们把今天的会议纪要发给所有指导会参会人员，让各方在范围、风险和上线标准上保持完全对齐。",
+          "wordIds": [
+            "v000012",
+            "v000013",
+            "v000031"
+          ]
+        },
+        {
+          "id": "ep09-l36",
+          "speaker": "2",
+          "en": "Sounds solid. We are in great shape for Saturday's launch!",
+          "zh": "很稳妥。周六正式上线我们胜券在握！",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l37",
+          "speaker": "1",
+          "en": "Couldn't have gotten here without your calm technical leadership, Kenji.",
+          "zh": "没有你沉稳的技术引领，我们走不到今天，健二。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l38",
+          "speaker": "2",
+          "en": "It has truly been a whole-team collaboration across AWS, OCI, QA, and PMO.",
+          "zh": "这真是 AWS、OCI、QA 和 PMO 全员协作的结晶。",
+          "wordIds": [
+            "v000033"
+          ]
+        },
+        {
+          "id": "ep09-l39",
+          "speaker": "1",
+          "en": "Let us wrap up here—talk tomorrow at 10:00 JST!",
+          "zh": "我们就此收尾——明早日本时间十点见！",
+          "wordIds": [
+            "v000027"
+          ]
+        },
+        {
+          "id": "ep09-l40",
+          "speaker": "2",
+          "en": "See you tomorrow, Hannah!",
+          "zh": "明天见，汉娜！",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l41",
+          "speaker": "1",
+          "en": "Oh, please copy Elena on the IAM least-privilege PR so she can fast-track the security review.",
+          "zh": "哦，IAM 最小权限 PR 记得抄送埃琳娜，方便她加急推动安全评审。",
+          "wordIds": []
+        },
+        {
+          "id": "ep09-l42",
+          "speaker": "2",
+          "en": "Will tag her right when I open the PR.",
+          "zh": "提 PR 时马上 @ 她。",
+          "wordIds": []
+        }
+      ]
+    },
+    {
+      "id": "ep10",
+      "episode": 10,
+      "listId": "list03",
+      "title": "Episode 10: 正式上线与项目复盘 — Production Go-Live & Retrospective",
+      "setting": "Post-launch project retrospective and lessons learned session one week after PulseWatch production go-live.",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Elena Vance",
+          "role": "Principal Architect"
+        },
+        {
+          "speaker": "2",
+          "name": "Kenji Sato",
+          "role": "Principal Cloud Engineer"
+        }
+      ],
+      "lines": [
+        {
+          "id": "ep10-l01",
+          "speaker": "1",
+          "en": "Congratulations, Kenji and team! One full week in production, 99.99 percent availability, zero Sev-1 outages, and glowing client feedback!",
+          "zh": "恭喜你，健二和整个团队！生产环境满打满算平稳运行一周，可用性 99.99%，零一级故障，客户赞不绝口！",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l02",
+          "speaker": "2",
+          "en": "Thank you, Elena! It feels wonderful to see our AWS and OCI cross-cloud platform deliver real business value smoothly.",
+          "zh": "谢谢埃琳娜！看到我们的 AWS 和 OCI 跨云平台平稳交付真正的业务价值，感觉太棒了。",
+          "wordIds": [
+            "v000010"
+          ]
+        },
+        {
+          "id": "ep10-l03",
+          "speaker": "1",
+          "en": "Today let us facilitate our formal project retrospective and capture actionable lessons learned before we kick off Phase 2.",
+          "zh": "今天我们主持正式的项目复盘会，在启动第二阶段前沉淀出可落地的经验教训。",
+          "wordIds": [
+            "v000034",
+            "v000135"
+          ]
+        },
+        {
+          "id": "ep10-l04",
+          "speaker": "2",
+          "en": "Let us start with what went exceptionally well. First, our Terraform modularity and reproducible CI pipelines let us stand up production in Tokyo and Osaka without a single manual click.",
+          "zh": "我们先看做得格外好的地方。第一，Terraform 模块化和可复现 CI 流水线让我们零手工点击就建好了东京和大阪生产环境。",
+          "wordIds": [
+            "v000056",
+            "v000106"
+          ]
+        },
+        {
+          "id": "ep10-l05",
+          "speaker": "1",
+          "en": "Second, running real chaos and failover drills before go-live paid massive dividends—our automated VPN failover and Kubernetes graceful shutdown worked flawlessly.",
+          "zh": "第二，上线前做真实的混沌与故障切换演练回报巨大——自动 VPN 切换和 Kubernetes 优雅停机运行得天衣无缝。",
+          "wordIds": [
+            "v000079",
+            "v000103"
+          ]
+        },
+        {
+          "id": "ep10-l06",
+          "speaker": "2",
+          "en": "Third, our blameless postmortem culture turned the pilot gray-failure outage into lasting guardrails: jittered retries, packet-loss thresholds, and circuit breakers.",
+          "zh": "第三，对事不对人的复盘文化把试点期的灰色故障转化成了永久护栏：带抖动的重试、丢包告警阈值和熔断器。",
+          "wordIds": [
+            "v000117",
+            "v000123"
+          ]
+        },
+        {
+          "id": "ep10-l07",
+          "speaker": "1",
+          "en": "I also want to highlight how effectively we prevented scope creep by turning the late Azure request into a well-scoped Phase 2 amendment.",
+          "zh": "我还想特别表扬我们如何高效阻止了需求蔓延，把临门一脚的 Azure 需求转化成了边界清晰的二期修正案。",
+          "wordIds": [
+            "v000050",
+            "v000130"
+          ]
+        },
+        {
+          "id": "ep10-l08",
+          "speaker": "2",
+          "en": "Now let us be candid about what we can improve next time. What stood out to you, Elena?",
+          "zh": "现在我们坦诚复盘下次还能改进哪些地方。埃琳娜，你印象最深的是什么？",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l09",
+          "speaker": "1",
+          "en": "Early cross-cloud networking prerequisites. We underestimated how long vendor BGP route advertisements and firewall tickets take—next time we should start them in Week 1.",
+          "zh": "跨云网络前置条件准备得还不够早。我们低估了厂商 BGP 路由宣告和防火墙工单耗时——下次第一周就该启动。",
+          "wordIds": [
+            "v000044",
+            "v000088"
+          ]
+        },
+        {
+          "id": "ep10-l10",
+          "speaker": "2",
+          "en": "Agreed! Another lesson learned: we should enforce separate Kubernetes readiness and liveness probes in our CI manifest linter from day one, not after staging breaks.",
+          "zh": "完全赞同！另一条经验教训：我们从第一天就应该在 CI 清单检查里强制校验独立的就绪和存活探针，而不是等预发翻车再补。",
+          "wordIds": [
+            "v000097",
+            "v000102",
+            "v000135"
+          ]
+        },
+        {
+          "id": "ep10-l11",
+          "speaker": "1",
+          "en": "And let us not forget test fixture isolation—flaky shared DynamoDB test tables cost us almost two days of debugging.",
+          "zh": "也别忘了测试夹具隔离——偶发抖动的共享 DynamoDB 测试表白白耗了我们近两天排障时间。",
+          "wordIds": [
+            "v000109"
+          ]
+        },
+        {
+          "id": "ep10-l12",
+          "speaker": "2",
+          "en": "True. On the bright side, our Playwright and Vitest regression testing suites gave QA complete confidence for rapid production sign-off.",
+          "zh": "确实。积极的一面是，Playwright 和 Vitest 回归测试套件让 QA 对快速生产签核充满信心。",
+          "wordIds": [
+            "v000108",
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep10-l13",
+          "speaker": "1",
+          "en": "Let us check our final operational handover to the 24/7 SRE operations team. Is every runbook verified?",
+          "zh": "我们再核对一下向 7×24 小时 SRE 运维团队的最终交接。每份运维手册都验证过了吗？",
+          "wordIds": [
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep10-l14",
+          "speaker": "2",
+          "en": "Yes—we walked the SRE team through every dashboard metric, distributed trace filter, escalation path, and decommission checklist during our handover workshops.",
+          "zh": "是的——我们在交接工作坊里带着 SRE 团队逐项过完了每项面板指标、分布式追踪筛选、升级路径和资源退役清单。",
+          "wordIds": [
+            "v000025",
+            "v000083",
+            "v000118",
+            "v000119",
+            "v000122",
+            "v000134"
+          ]
+        },
+        {
+          "id": "ep10-l15",
+          "speaker": "1",
+          "en": "Speaking of decommission, did we safely decommission the legacy pilot VM cluster now that production traffic is fully migrated?",
+          "zh": "说到下线退役，既然生产流量已完全迁完，老旧的试点虚拟机集群安全退役了吗？",
+          "wordIds": [
+            "v000083"
+          ]
+        },
+        {
+          "id": "ep10-l16",
+          "speaker": "2",
+          "en": "Yes! After verifying zero inbound traffic for fourteen days and archiving encrypted snapshots under our backup retention policy, we decommissioned all legacy VMs yesterday.",
+          "zh": "是的！确认连续十四天零入站流量并按备份保留策略归档加密快照后，我们昨天把所有老旧虚拟机全部下线退役了。",
+          "wordIds": [
+            "v000081",
+            "v000083"
+          ]
+        },
+        {
+          "id": "ep10-l17",
+          "speaker": "1",
+          "en": "Our finance partner will be delighted—that completes our Q2 cost optimization target as well!",
+          "zh": "财务伙伴一定会非常开心——这连带把我们第二季度的成本优化目标也一并达成了！",
+          "wordIds": [
+            "v000082"
+          ]
+        },
+        {
+          "id": "ep10-l18",
+          "speaker": "2",
+          "en": "Let us review our technical debt plan for the next two sprints so nothing lingers silently.",
+          "zh": "我们也复核一下接下来两个迭代的技术债清理计划，确保没有隐患悄悄留存。",
+          "wordIds": [
+            "v000127"
+          ]
+        },
+        {
+          "id": "ep10-l19",
+          "speaker": "1",
+          "en": "All four technical debt items are prioritized in the backlog with explicit owners and acceptance criteria.",
+          "zh": "四项技术债全都排进了待办池优先级，配齐了明确负责人和验收标准。",
+          "wordIds": [
+            "v000047",
+            "v000053",
+            "v000127",
+            "v000128"
+          ]
+        },
+        {
+          "id": "ep10-l20",
+          "speaker": "2",
+          "en": "How are our compliance and cloud governance dashboards looking after a full week of production load?",
+          "zh": "满载运行一周后，我们的合规与云治理面板表现如何？",
+          "wordIds": [
+            "v000132",
+            "v000133"
+          ]
+        },
+        {
+          "id": "ep10-l21",
+          "speaker": "1",
+          "en": "One hundred percent compliant across AWS Config and OCI Cloud Guard—every KMS key, IAM policy, and S3 vault passed continuous checks.",
+          "zh": "AWS Config 和 OCI Cloud Guard 百分之百合规——每把 KMS 密钥、每条 IAM 策略和每个 S3 保险库都通过了持续检查。",
+          "wordIds": [
+            "v000132"
+          ]
+        },
+        {
+          "id": "ep10-l22",
+          "speaker": "2",
+          "en": "And look at the system telemetry: average CPU utilization sits comfortably around 42 percent, horizontal scaling handled Monday's peak effortlessly, and p99 latency stayed at 54 ms.",
+          "zh": "再看系统遥测：平均 CPU 利用率稳稳停在 42% 左右，水平扩展轻松扛住了周一高峰，P99 延迟稳在 54 毫秒。",
+          "wordIds": [
+            "v000059",
+            "v000067",
+            "v000072",
+            "v000077"
+          ]
+        },
+        {
+          "id": "ep10-l23",
+          "speaker": "1",
+          "en": "That is textbook distributed systems engineering—high throughput, low latency, tight cohesion, and loose coupling.",
+          "zh": "这就是教科书级别的分布式系统工程——高吞吐、低延迟、高内聚、松耦合。",
+          "wordIds": [
+            "v000057",
+            "v000058",
+            "v000066",
+            "v000067",
+            "v000071"
+          ]
+        },
+        {
+          "id": "ep10-l24",
+          "speaker": "2",
+          "en": "I have also documented all lessons learned in Confluence and updated our starter Terraform and Kubernetes templates so future squads benefit immediately.",
+          "zh": "我也把全部经验教训沉淀进了 Confluence，并更新了初始 Terraform 和 Kubernetes 模板，让后续团队开箱即用。",
+          "wordIds": [
+            "v000135"
+          ]
+        },
+        {
+          "id": "ep10-l25",
+          "speaker": "1",
+          "en": "That is how you truly prevent recurrence and scale engineering excellence across an organization.",
+          "zh": "这才叫真正做到防复发，并把工程卓越经验复制到整个组织。",
+          "wordIds": [
+            "v000059",
+            "v000124"
+          ]
+        },
+        {
+          "id": "ep10-l26",
+          "speaker": "2",
+          "en": "So, what comes next for Phase 2? Are we kicking off the Azure Sentinel integration next Monday?",
+          "zh": "那么第二阶段接下来怎么安排？下周一启动 Azure Sentinel 集成吗？",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l27",
+          "speaker": "1",
+          "en": "Yes! Hannah already got client sign-off on the Phase 2 amendment, and you have been nominated to take the lead on the multi-cloud Azure architecture.",
+          "zh": "是的！汉娜已经拿到了客户对二期修正案的签核，大家一致推举你牵头主导 Azure 多云架构设计。",
+          "wordIds": [
+            "v000011",
+            "v000050",
+            "v000131"
+          ]
+        },
+        {
+          "id": "ep10-l28",
+          "speaker": "2",
+          "en": "Honored to take the lead! Our transferable skills from AWS and OCI—plus our existing OpenTelemetry interoperability—will help us deliver Phase 2 even faster.",
+          "zh": "很荣幸牵头主导！我们在 AWS 和 OCI 上积累的可迁移技能，加上现有的 OpenTelemetry 互操作性，会帮我们更快交付第二阶段。",
+          "wordIds": [
+            "v000006",
+            "v000010",
+            "v000011",
+            "v000064"
+          ]
+        },
+        {
+          "id": "ep10-l29",
+          "speaker": "1",
+          "en": "Let us also mentor two mid-level engineers by delegating the Azure Terraform modules to them with close code reviews.",
+          "zh": "我们也通过把 Azure Terraform 模块委派给两名中级工程师并做好代码评审，顺带培养新人成长。",
+          "wordIds": [
+            "v000035"
+          ]
+        },
+        {
+          "id": "ep10-l30",
+          "speaker": "2",
+          "en": "Love that idea—growing team proficiency multiplies our collective delivery capacity far beyond any single architect.",
+          "zh": "非常赞成——提升整个团队的技术熟练度，能把集体交付能力放大到远超任何单个架构师。",
+          "wordIds": [
+            "v000001",
+            "v000010"
+          ]
+        },
+        {
+          "id": "ep10-l31",
+          "speaker": "1",
+          "en": "Before we wrap up this retrospective, is there any outstanding action item from the launch checklist?",
+          "zh": "在本次复盘收尾之前，上线检查清单里还有任何未解决的行动项吗？",
+          "wordIds": [
+            "v000017",
+            "v000020",
+            "v000027"
+          ]
+        },
+        {
+          "id": "ep10-l32",
+          "speaker": "2",
+          "en": "Zero outstanding items! Every single ticket is verified, closed, and linked in the final release minutes.",
+          "zh": "零遗留项！每一张工单都已验证关闭，并关联进了最终发布纪要。",
+          "wordIds": [
+            "v000013",
+            "v000020"
+          ]
+        },
+        {
+          "id": "ep10-l33",
+          "speaker": "1",
+          "en": "Kenji, looking back ninety days since your interview, you have exceeded every expectation we discussed.",
+          "zh": "健二，回顾从你面试到现在短短九十天，你超越了我们当初讨论的每一项期望。",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l34",
+          "speaker": "2",
+          "en": "Thank you, Elena. Joining a team that values open communication, clear ownership, and rigorous engineering has been a real joy.",
+          "zh": "谢谢埃琳娜。能加入一个崇尚坦诚沟通、明确担当和严谨工程文化的团队，真的非常愉快。",
+          "wordIds": [
+            "v000003"
+          ]
+        },
+        {
+          "id": "ep10-l35",
+          "speaker": "1",
+          "en": "Well earned! Let us publish the lessons learned summary and celebrate with the whole team tonight.",
+          "zh": "实至名归！我们发布这份经验教训总结，今晚和全队一起庆祝一下。",
+          "wordIds": [
+            "v000135"
+          ]
+        },
+        {
+          "id": "ep10-l36",
+          "speaker": "2",
+          "en": "Count me in! Let us wrap up and head over to the team celebration!",
+          "zh": "算我一个！收尾散会，去参加团队庆功吧！",
+          "wordIds": [
+            "v000027"
+          ]
+        },
+        {
+          "id": "ep10-l37",
+          "speaker": "1",
+          "en": "Wait—let me quickly double-check the zoom recording stopped cleanly so our Osaka teammates can watch the recap.",
+          "zh": "等等——我快速确认下 Zoom 录屏已干净结束，方便大阪队友回看复盘总结。",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l38",
+          "speaker": "2",
+          "en": "Confirmed, recording saved and linked to the retrospective minutes.",
+          "zh": "已确认，录屏已保存并挂到了复盘纪要里。",
+          "wordIds": [
+            "v000013"
+          ]
+        },
+        {
+          "id": "ep10-l39",
+          "speaker": "1",
+          "en": "Cheers to PulseWatch 1.0, Kenji—and onwards to Azure in Phase 2!",
+          "zh": "为 PulseWatch 1.0 干杯，健二——向二期 Azure 进发！",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l40",
+          "speaker": "2",
+          "en": "Cheers, Elena—onwards and upwards!",
+          "zh": "干杯，埃琳娜——更上一层楼！",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l41",
+          "speaker": "1",
+          "en": "Let us lock the v1.0 release tag in GitHub before we leave the room.",
+          "zh": "离开会议室前我们在 GitHub 上把 v1.0 发布标签锁上。",
+          "wordIds": []
+        },
+        {
+          "id": "ep10-l42",
+          "speaker": "2",
+          "en": "Tagged and verified—immutable `v1.0.0` is live!",
+          "zh": "已打标校验——不可变版本 `v1.0.0` 正式生效！",
+          "wordIds": [
+            "v000105"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1307 @@
+{
+  "id": "list02",
+  "title": "List 02 · 架构、云基建、网络与 K8s (50词)",
+  "description": "Requirements, System Architecture, Cloud Infrastructure, Networking & Kubernetes",
+  "items": [
+    {
+      "id": "v000051",
+      "sourceKey": "aec40c805d751ae8708342e243b3db76bb6426aeca60afcbca0e94d7a9ff4db3",
+      "word": "applicable",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/əˈplɪk.ə.bəl/",
+        "us": "/ˈæp.lɪ.kə.bəl/"
+      },
+      "meaning": "适用的；符合当前条件的",
+      "collocation": {
+        "en": "where applicable",
+        "zh": "在适用情况下"
+      },
+      "example": {
+        "en": "This IAM hardening guide is applicable to both AWS commercial regions and dedicated VPC endpoints.",
+        "zh": "这份 IAM 加固指南同时适用于 AWS 商业区域和专用 VPC 端点。"
+      },
+      "images": [],
+      "notes": "英文表格、安全清单和架构 RFC 中最常见缩写 N/A 就是 Not Applicable；句首常用 Where applicable, ...。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000052",
+      "sourceKey": "f6f15175a392ce3b564502e81f82671ed2da870334e450c643cb988835bb1f49",
+      "word": "consistent",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/kənˈsɪs.tənt/",
+        "us": "/kənˈsɪs.tənt/"
+      },
+      "meaning": "一致的；稳定连贯的",
+      "collocation": {
+        "en": "consistent with",
+        "zh": "与……保持一致"
+      },
+      "example": {
+        "en": "Using Terraform ensures our dev, staging, and production VPC layouts remain completely consistent.",
+        "zh": "使用 Terraform 可以确保开发、预发和生产环境的 VPC 拓扑完全一致。"
+      },
+      "images": [],
+      "notes": "分布式系统 CAP 理论中的 C 就是 Consistency；工程实践里 naming/tagging consistency 也是平台治理基石。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000053",
+      "sourceKey": "5a9d2b83c9fc682145ebae1b2d2e065a048d18fb3b477c6a9098a8c6ea2c7d8c",
+      "word": "explicit",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ɪkˈsplɪs.ɪt/",
+        "us": "/ɪkˈsplɪs.ɪt/"
+      },
+      "meaning": "明确的；显式声明的",
+      "collocation": {
+        "en": "explicit IAM deny",
+        "zh": "显式 IAM 拒绝策略"
+      },
+      "example": {
+        "en": "In AWS IAM, an explicit deny rule always overrides any allow policy attached to a role.",
+        "zh": "在 AWS IAM 中，显式拒绝规则永远优先于附加在角色上的任何允许策略。"
+      },
+      "images": [],
+      "notes": "Python 之禅名句 'Explicit is better than implicit'，以及 AWS IAM 里的 explicit deny vs implicit deny。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000054",
+      "sourceKey": "b74ca60e81cd4763c191449cd01844068fa56e28caaee7d29ec7f3366438e475",
+      "word": "implicit",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ɪmˈplɪs.ɪt/",
+        "us": "/ɪmˈplɪs.ɪt/"
+      },
+      "meaning": "隐式的；未明言的；默认的",
+      "collocation": {
+        "en": "implicit dependency",
+        "zh": "隐式依赖"
+      },
+      "example": {
+        "en": "AWS IAM enforces an implicit deny for every API call that is not explicitly permitted.",
+        "zh": "AWS IAM 对所有未显式允许的 API 调用都执行默认隐式拒绝。"
+      },
+      "images": [],
+      "notes": "在 TypeScript 严格模式（`noImplicitAny`）、Terraform 依赖图和 AWS IAM 安全模型中都是核心术语。",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000055",
+      "sourceKey": "52de1bd6b4b415a5b8a0acfdaec987cea9ca5b2838202b03e56ff12e08591016",
+      "word": "deprecated",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈdep.rə.keɪ.tɪd/",
+        "us": "/ˈdep.rə.keɪ.t̬ɪd/"
+      },
+      "meaning": "已弃用的；即将下线不推荐使用的",
+      "collocation": {
+        "en": "deprecated API endpoint",
+        "zh": "已弃用的 API 端点"
+      },
+      "example": {
+        "en": "Before upgrading Kubernetes to 1.31, we scanned all manifests for deprecated Ingress and PodSecurity APIs.",
+        "zh": "在将 Kubernetes 升级到 1.31 之前，我们扫描了全部清单文件以排查已弃用的 Ingress 和 PodSecurity API。"
+      },
+      "images": [],
+      "notes": "Java `@Deprecated`、Kubernetes API deprecation、AWS SDK deprecation notice 天天见；切忌拼成 depreciated！",
+      "tags": [
+        "cat04",
+        "Requirements and Documentation",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000056",
+      "sourceKey": "e5c86bbf10389c6cd4df4eb94ed62ec1134f21c4b03a3624244492ce738a1ec5",
+      "word": "modularity",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌmɒd.jʊˈlær.ə.ti/",
+        "us": "/ˌmɑː.dʒəˈler.ə.t̬i/"
+      },
+      "meaning": "模块化；模块化程度",
+      "collocation": {
+        "en": "improve modularity",
+        "zh": "提升模块化程度"
+      },
+      "example": {
+        "en": "Designing our Terraform codebase with high modularity let us reuse the same VPC module across Tokyo and Osaka.",
+        "zh": "以高模块化思路设计 Terraform 代码库，让我们在东京和大阪复用了同一套 VPC 模块。"
+      },
+      "images": [],
+      "notes": "从 Java/Go 分层架构、Vue/React 组件化到 Terraform Modules，modularity 是长期可维护系统的第一原则。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000057",
+      "sourceKey": "f46ee98fa3ffddc82af770acda695af0d91cf83176e99cab06056e73d6a046e8",
+      "word": "coupling",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkʌp.lɪŋ/",
+        "us": "/ˈkʌp.lɪŋ/"
+      },
+      "meaning": "耦合；模块间依赖紧密度",
+      "collocation": {
+        "en": "tight coupling",
+        "zh": "紧耦合"
+      },
+      "example": {
+        "en": "Direct database sharing between microservices created tight coupling and slowed down schema migrations.",
+        "zh": "微服务之间直接共享数据库造成了紧耦合，拖慢了表结构迁移。"
+      },
+      "images": [],
+      "notes": "软件工程核心准则 'High cohesion, low coupling'，事件驱动架构（EventBridge/Kafka/SQS）的核心价值就是 decouple。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000058",
+      "sourceKey": "b8c8c608f53548628704d11825fda473b278b4a197e4569767c2fca2f2c2a0a1",
+      "word": "cohesion",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kəʊˈhiː.ʒən/",
+        "us": "/koʊˈhiː.ʒən/"
+      },
+      "meaning": "内聚性；模块职责聚焦度",
+      "collocation": {
+        "en": "high cohesion",
+        "zh": "高内聚"
+      },
+      "example": {
+        "en": "Splitting the giant utility class into focused domain packages dramatically improved code cohesion.",
+        "zh": "把庞大的工具类拆分为聚焦业务域的包之后，代码内聚性大幅提升。"
+      },
+      "images": [],
+      "notes": "系统设计面试中解释微服务拆分边界（Bounded Context）时，用 high cohesion 说明为什么这些接口应该放在同一个服务里。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000059",
+      "sourceKey": "0b73110027db8b9e6849bc7b076d1ec9d71442a69dd919bf8a2e58395027e98d",
+      "word": "scalability",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌskeɪ.ləˈbɪl.ə.ti/",
+        "us": "/ˌskeɪ.ləˈbɪl.ə.t̬i/"
+      },
+      "meaning": "可扩展性；随负载增长的伸缩能力",
+      "collocation": {
+        "en": "horizontal scalability",
+        "zh": "水平扩展能力"
+      },
+      "example": {
+        "en": "We chose stateless Go API pods behind an Application Load Balancer to achieve seamless scalability.",
+        "zh": "我们在应用负载均衡器后采用无状态 Go 接口 Pod，以实现平滑的可扩展性。"
+      },
+      "images": [],
+      "notes": "系统设计面试第一高频词，通常从无状态计算、分库分表、缓存、异步队列和水平扩展五个维度展开。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000060",
+      "sourceKey": "6c560c0724ebde1dac23881299429d23ab524920dfea9540c0ec310738dee622",
+      "word": "resilience",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/rɪˈzɪl.jəns/",
+        "us": "/rɪˈzɪl.jəns/"
+      },
+      "meaning": "韧性；抗故障与快速自愈能力",
+      "collocation": {
+        "en": "fault resilience",
+        "zh": "容错韧性"
+      },
+      "example": {
+        "en": "Deploying active-standby clusters across Tokyo and Osaka significantly strengthened our disaster resilience.",
+        "zh": "在东京和大阪部署主备集群显著增强了我们的灾备韧性。"
+      },
+      "images": [],
+      "notes": "AWS Well-Architected Framework 核心支柱之一，SRE 面试必聊 timeouts, retries, circuit breakers, bulkheads, multi-AZ。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000061",
+      "sourceKey": "529ca9195f3c39a37439b5fdb18d62165a47796df9339156709cdb001fe65ac4",
+      "word": "redundancy",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/rɪˈdʌn.dən.si/",
+        "us": "/rɪˈdʌn.dən.si/"
+      },
+      "meaning": "冗余备份（高可用架构关键机制）",
+      "collocation": {
+        "en": "network redundancy",
+        "zh": "网络冗余"
+      },
+      "example": {
+        "en": "We paired AWS Direct Connect with an IPSec VPN tunnel to guarantee network redundancy for production traffic.",
+        "zh": "我们将 AWS Direct Connect 与 IPSec VPN 隧道配对，以保障生产流量的网络冗余。"
+      },
+      "images": [],
+      "notes": "跨云专线架构核心设计：Direct Connect 双线冗余 + FastConnect 双活 + VPN 兜底。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000062",
+      "sourceKey": "88dd0c16ac934da33e012072dfe98a46296e91b9ecf27ee470d51de7955a1df0",
+      "word": "maintainability",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/meɪnˌteɪ.nəˈbɪl.ə.ti/",
+        "us": "/meɪnˌteɪ.nəˈbɪl.ə.t̬i/"
+      },
+      "meaning": "可维护性",
+      "collocation": {
+        "en": "long-term maintainability",
+        "zh": "长期可维护性"
+      },
+      "example": {
+        "en": "Strong TypeScript types and automated Vitest suites dramatically improved our frontend maintainability.",
+        "zh": "严格的 TypeScript 类型和自动化 Vitest 测试套件大幅提升了前端可维护性。"
+      },
+      "images": [],
+      "notes": "20年以上资深工程师最有说服力的架构观点：软件生命周期里 80% 成本在维护，而不是首版开发。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000063",
+      "sourceKey": "404c8d069e298f7b3134fa9599d2ffb8101a52215f1517126acf3178fde22a77",
+      "word": "compatibility",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kəmˌpæt.əˈbɪl.ə.ti/",
+        "us": "/kəmˌpæt̬.əˈbɪl.ə.t̬i/"
+      },
+      "meaning": "兼容性",
+      "collocation": {
+        "en": "backward compatibility",
+        "zh": "向后兼容性"
+      },
+      "example": {
+        "en": "We preserved backward compatibility in the v2 REST API so older Vue clients would not break during rollout.",
+        "zh": "我们在 v2 REST API 中保留了向后兼容性，确保旧版 Vue 客户端在发布期间不会中断。"
+      },
+      "images": [],
+      "notes": "API 演化、数据库滚动升级和 Kubernetes 版本升级中，backward compatibility 是零停机发布的前提。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000064",
+      "sourceKey": "ac751ab086b8cdee36bff28c01523a5cf7ae6ade3eafd3f8c895d65caa024468",
+      "word": "interoperability",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌɪn.tərˌɒp.ər.əˈbɪl.ə.ti/",
+        "us": "/ˌɪn.t̬ɚˌɑː.pɚ.əˈbɪl.ə.t̬i/"
+      },
+      "meaning": "互操作性；跨系统互通能力",
+      "collocation": {
+        "en": "cross-cloud interoperability",
+        "zh": "跨云互操作性"
+      },
+      "example": {
+        "en": "Using standard BGP and OpenTelemetry ensured clean interoperability between AWS, OCI, and Azure workloads.",
+        "zh": "采用标准 BGP 和 OpenTelemetry 确保了 AWS、OCI 和 Azure 工作负载之间的顺畅互操作性。"
+      },
+      "images": [],
+      "notes": "跨云网络联调（AWS + OCI + Azure）与 OpenTelemetry/SNMP/Syslog 标准监控体系的灵魂词汇。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000065",
+      "sourceKey": "2284800b6452da18dee11af47bba4cf25724e38b8877c4c990b5f6c80197be08",
+      "word": "extensibility",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɪkˌsten.səˈbɪl.ə.ti/",
+        "us": "/ɪkˌsten.səˈbɪl.ə.t̬i/"
+      },
+      "meaning": "可扩展性（功能/插件延展能力）",
+      "collocation": {
+        "en": "plugin extensibility",
+        "zh": "插件扩展能力"
+      },
+      "example": {
+        "en": "We designed a provider adapter interface for extensibility so adding Azure monitors requires zero core rewrites.",
+        "zh": "我们为功能延展性设计了云厂商适配器接口，因此新增 Azure 监控无需重写核心代码。"
+      },
+      "images": [],
+      "notes": "面向对象开闭原则（Open for extension, closed for modification）以及 Kubernetes CRD/Operator 模式的核心价值。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000066",
+      "sourceKey": "86aa449f3fab369797cbe980abe7679bbd81ca22c5894705618a4e371e3ebf79",
+      "word": "throughput",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈθruː.pʊt/",
+        "us": "/ˈθruː.pʊt/"
+      },
+      "meaning": "吞吐量；单位时间处理能力",
+      "collocation": {
+        "en": "peak throughput",
+        "zh": "峰值吞吐量"
+      },
+      "example": {
+        "en": "Batching DynamoDB writes doubled our Syslog ingestion throughput without raising compute costs.",
+        "zh": "批量写入 DynamoDB 使我们的 Syslog 采集吞吐量翻倍，且未增加计算成本。"
+      },
+      "images": [],
+      "notes": "性能优化与网络排障必考三剑客：Bandwidth（理论带宽）、Throughput（实测吞吐）、Latency（单次延迟）。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000067",
+      "sourceKey": "e27374747a304d2800687662d06b314eeb73cf232f015989077aac4e00f82c81",
+      "word": "latency",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈleɪ.tən.si/",
+        "us": "/ˈleɪ.tən.si/"
+      },
+      "meaning": "延迟；端到端响应耗时",
+      "collocation": {
+        "en": "p99 latency",
+        "zh": "P99 尾延迟"
+      },
+      "example": {
+        "en": "Moving the Redis cache into the same availability zone cut p99 API latency from 180 ms to 28 ms.",
+        "zh": "把 Redis 缓存迁到同一可用区后，接口 P99 延迟从 180 毫秒降到了 28 毫秒。"
+      },
+      "images": [],
+      "notes": "SRE 监控黄金信号四要素（Latency, Traffic, Errors, Saturation）之首，外企面试常追问 p50/p95/p99 尾延迟。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000068",
+      "sourceKey": "092d35ca1dc3ae7578a078e7c3b849b7e2e7b64ca203b5da699f908f06f5279f",
+      "word": "bottleneck",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbɒt.əl.nek/",
+        "us": "/ˈbɑː.t̬əl.nek/"
+      },
+      "meaning": "瓶颈；拖慢全局的狭窄环节",
+      "collocation": {
+        "en": "identify a bottleneck",
+        "zh": "定位性能瓶颈"
+      },
+      "example": {
+        "en": "Profiling showed that single-threaded JSON serialization in Python was our main CPU bottleneck.",
+        "zh": "性能剖析显示，Python 中单线程的 JSON 序列化是我们主要的 CPU 瓶颈。"
+      },
+      "images": [],
+      "notes": "无论系统性能调优还是 DevOps 交付流水线优化，第一步永远是找到真正的 bottleneck（而非盲目扩容非瓶颈层）。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000069",
+      "sourceKey": "3313281232b30a7231a4344f554c3207c27b668984e7b8815a89e10796102f74",
+      "word": "trade-off",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈtreɪd.ɒf/",
+        "us": "/ˈtreɪd.ɑːf/"
+      },
+      "meaning": "权衡取舍；利弊折中",
+      "collocation": {
+        "en": "weigh the trade-offs",
+        "zh": "权衡利弊"
+      },
+      "example": {
+        "en": "Every distributed architecture involves trade-offs between strong consistency, availability, and latency.",
+        "zh": "每套分布式架构都涉及强一致性、可用性与延迟之间的权衡取舍。"
+      },
+      "images": [],
+      "notes": "外企 Staff/Senior Architect 面试最常问：'What are the trade-offs of this approach?'",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000070",
+      "sourceKey": "3ea9db3c742bdd76125cf341a0ddaafdbdc88ca3d77641bf6fea23d28171c3a2",
+      "word": "loosely coupled",
+      "partOfSpeech": "adj. phr.",
+      "ipa": {
+        "uk": "/ˌluːs.li ˈkʌp.əld/",
+        "us": "/ˌluːs.li ˈkʌp.əld/"
+      },
+      "meaning": "松耦合的",
+      "collocation": {
+        "en": "loosely coupled microservices",
+        "zh": "松耦合微服务"
+      },
+      "example": {
+        "en": "By publishing alerts to AWS EventBridge, our ingestion and ticketing services remain loosely coupled.",
+        "zh": "通过把告警发布到 AWS EventBridge，我们的采集服务和工单服务保持了松耦合。"
+      },
+      "images": [],
+      "notes": "AWS 架构最佳实践核心词，EventBridge、SQS、SNS、Kafka 的核心设计目标就是构建 loosely coupled workloads。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000071",
+      "sourceKey": "8f6640b59edb3fb593521918c3730270fca7f861f0f2cd317c88d5b283e7b5cc",
+      "word": "distributed system",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/dɪˈstrɪb.juː.tɪd ˈsɪs.təm/",
+        "us": "/dɪˈstrɪb.jə.t̬ɪd ˈsɪs.təm/"
+      },
+      "meaning": "分布式系统",
+      "collocation": {
+        "en": "design a distributed system",
+        "zh": "设计分布式系统"
+      },
+      "example": {
+        "en": "In a distributed system spanning AWS and OCI, network partitions and clock skew are inevitable.",
+        "zh": "在横跨 AWS 和 OCI 的分布式系统中，网络分区和时钟偏移是不可避免的。"
+      },
+      "images": [],
+      "notes": "外企 Senior/Staff 工程师核心能力标签：共识、幂等、重试、追踪、熔断、跨区域复制全围绕 distributed systems。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000072",
+      "sourceKey": "2a6399e757dd2eb94618ff75ed18b0bc83acfcbdd5dd85a030dce912f9fece9d",
+      "word": "horizontal scaling",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˌhɒr.ɪˈzɒn.təl ˈskeɪ.lɪŋ/",
+        "us": "/ˌhɔːr.əˈzɑːn.t̬əl ˈskeɪ.lɪŋ/"
+      },
+      "meaning": "水平扩展（横向加节点 / Scale Out）",
+      "collocation": {
+        "en": "enable horizontal scaling",
+        "zh": "支持水平扩展"
+      },
+      "example": {
+        "en": "Storing session state in DynamoDB instead of local memory unlocked clean horizontal scaling for our Spring Boot pods.",
+        "zh": "将会话状态存入 DynamoDB 而非本地内存，为我们的 Spring Boot Pod 解锁了干净的水平扩展能力。"
+      },
+      "images": [],
+      "notes": "Kubernetes HPA、AWS Auto Scaling Group、无状态微服务设计的核心基础概念。",
+      "tags": [
+        "cat05",
+        "System Architecture",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000073",
+      "sourceKey": "79b458357bafdec35bcfd846e20079650bb093fb52540c09b4e2babc2938cfa2",
+      "word": "provision",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/prəˈvɪʒ.ən/",
+        "us": "/prəˈvɪʒ.ən/"
+      },
+      "meaning": "开通配置；自动化制备（云资源）",
+      "collocation": {
+        "en": "provision infrastructure with Terraform",
+        "zh": "用 Terraform 制备基础设施"
+      },
+      "example": {
+        "en": "We use Terraform and GitHub Actions to provision identical AWS VPCs and OCI VCNs across environments.",
+        "zh": "我们使用 Terraform 和 GitHub Actions 在各环境自动化制备完全一致的 AWS VPC 和 OCI VCN。"
+      },
+      "images": [],
+      "notes": "Terraform、CloudFormation、Ansible 与 AWS/OCI 文档的头号动词；反义动作是 decommission 或 tear down。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000074",
+      "sourceKey": "ae89a900e6f8caff56e8e45b0aa194a96a18636b93ed7349047ec749789b9ece",
+      "word": "workload",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈwɜːk.ləʊd/",
+        "us": "/ˈwɝːk.loʊd/"
+      },
+      "meaning": "工作负载（运行在云/集群上的应用及任务）",
+      "collocation": {
+        "en": "production workload",
+        "zh": "生产工作负载"
+      },
+      "example": {
+        "en": "We isolate latency-sensitive monitoring workloads onto dedicated Kubernetes worker nodes using node affinity.",
+        "zh": "我们使用节点亲和性将对延迟敏感的监控工作负载隔离到专用 Kubernetes 工作节点上。"
+      },
+      "images": [],
+      "notes": "AWS Well-Architected、Kubernetes Workloads API（Deployment/StatefulSet/DaemonSet）及 OCI 文档的通用核心词。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000075",
+      "sourceKey": "3a9d0e53a3368018ca5debd669dc9e085484eb85cc5a5daf222f83010266dfe6",
+      "word": "resource allocation",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/rɪˈzɔːs ˌæl.əˈkeɪ.ʃən/",
+        "us": "/ˈriː.sɔːrs ˌæl.əˈkeɪ.ʃən/"
+      },
+      "meaning": "资源分配（算力/内存/人力配额）",
+      "collocation": {
+        "en": "optimize resource allocation",
+        "zh": "优化资源分配"
+      },
+      "example": {
+        "en": "Right-sizing Kubernetes requests and limits improved our cluster resource allocation by thirty percent.",
+        "zh": "合理调优 Kubernetes 的 requests 和 limits 将我们的集群资源分配效率提升了百分之三十。"
+      },
+      "images": [],
+      "notes": "兼跨 Kubernetes/云平台（CPU/RAM/CIDR 分配）和 PMO 项目管理（研发人力排布）的双料高频术语。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000076",
+      "sourceKey": "bbdab4afad971e964209dd53df60e5ad8c9a11ffa6449ae0af0c5741352ed352",
+      "word": "managed service",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈmæn.ɪdʒd ˈsɜː.vɪs/",
+        "us": "/ˈmæn.ɪdʒd ˈsɝː.vɪs/"
+      },
+      "meaning": "云托管服务",
+      "collocation": {
+        "en": "adopt a managed service",
+        "zh": "采用云托管服务"
+      },
+      "example": {
+        "en": "Choosing a fully managed service like DynamoDB freed our small SRE team from manual cluster patching.",
+        "zh": "选择 DynamoDB 这样的全托管服务，让我们精干的 SRE 团队摆脱了手工打补丁的负担。"
+      },
+      "images": [],
+      "notes": "AWS（RDS/DynamoDB/EventBridge/KMS/EKS）和 OCI（OKE/Autonomous DB）架构评审的经典选型论点：Build vs Buy / Self-hosted vs Managed。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000077",
+      "sourceKey": "7c7069e2d28ceb5bf1697b6a119f5f87c63ee4abf570f3e04a1157f94124cc22",
+      "word": "utilization",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌjuː.təl.aɪˈzeɪ.ʃən/",
+        "us": "/ˌjuː.t̬əl.əˈzeɪ.ʃən/"
+      },
+      "meaning": "利用率；资源使用率",
+      "collocation": {
+        "en": "CPU utilization",
+        "zh": "CPU 利用率"
+      },
+      "example": {
+        "en": "Our HPA scales out Go collector pods whenever average CPU utilization stays above sixty-five percent.",
+        "zh": "只要平均 CPU 利用率持续超过百分之六十五，我们的 HPA 就会横向扩容 Go 采集器 Pod。"
+      },
+      "images": [],
+      "notes": "CloudWatch、Prometheus 和 FinOps 成本治理面板最核心的指标词之一。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000078",
+      "sourceKey": "df0f092efbd09da0f6e46c2b9f4c6488e91b18f62b574086c6104732b7119c80",
+      "word": "elasticity",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌiː.læsˈtɪs.ə.ti/",
+        "us": "/ˌɪ.læsˈtɪs.ə.t̬i/"
+      },
+      "meaning": "弹性伸缩能力（能扩也能自动缩）",
+      "collocation": {
+        "en": "cloud elasticity",
+        "zh": "云弹性"
+      },
+      "example": {
+        "en": "True cloud elasticity means scaling down test clusters every night, not just scaling up during traffic peaks.",
+        "zh": "真正的云弹性意味着每天晚上自动缩容测试集群，而不仅仅是在高峰期扩容。"
+      },
+      "images": [],
+      "notes": "AWS EC2、EBS、ELB、ECS 名字里的 E 全都代表 Elastic，理解 elasticity 与 scalability 的区别是云架构师面试加分点。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000079",
+      "sourceKey": "eb00c6856b5aa7db1c9370c950cf7aed37840b8dbde7b5e819b8451c6b632924",
+      "word": "failover",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈfeɪlˌəʊ.vər/",
+        "us": "/ˈfeɪlˌoʊ.vɚ/"
+      },
+      "meaning": "故障切换；主备自动倒换",
+      "collocation": {
+        "en": "automatic failover",
+        "zh": "自动故障切换"
+      },
+      "example": {
+        "en": "When the Tokyo primary database froze, RDS completed an automatic failover to the standby AZ in forty seconds.",
+        "zh": "当东京主库卡死时，RDS 在四十秒内完成了向备用可用区的自动故障切换。"
+      },
+      "images": [],
+      "notes": "跨区域（东京↔大阪）和跨云高可用架构的灵魂机制，面试常与 RTO（恢复时间目标）、RPO（恢复点目标）一起考察。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000080",
+      "sourceKey": "e7cb72cfc4bff3631691cf713954be10155dd1aee273437756013cd62a6d0083",
+      "word": "replication",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌrep.lɪˈkeɪ.ʃən/",
+        "us": "/ˌrep.ləˈkeɪ.ʃən/"
+      },
+      "meaning": "数据复制；多节点副本同步",
+      "collocation": {
+        "en": "cross-region replication",
+        "zh": "跨区域复制"
+      },
+      "example": {
+        "en": "DynamoDB Global Tables handle multi-region replication automatically between Tokyo and Osaka.",
+        "zh": "DynamoDB 全局表自动处理东京与大阪之间的多区域数据复制。"
+      },
+      "images": [],
+      "notes": "S3 Cross-Region Replication (CRR)、DynamoDB Global Tables、RDS Read Replicas 全部围绕 replication lag 和 RPO 展开。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000081",
+      "sourceKey": "72aeebb1b7a87b025326c1b14afdff7ff844c1857e5bbe15f41316221ff4cf1c",
+      "word": "backup retention",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈbæk.ʌp rɪˈten.ʃən/",
+        "us": "/ˈbæk.ʌp rɪˈten.ʃən/"
+      },
+      "meaning": "备份保留策略/周期",
+      "collocation": {
+        "en": "backup retention period",
+        "zh": "备份保留周期"
+      },
+      "example": {
+        "en": "We configured a thirty-five-day backup retention window for DynamoDB point-in-time recovery.",
+        "zh": "我们为 DynamoDB 时间点恢复配置了三十五天的备份保留窗口。"
+      },
+      "images": [],
+      "notes": "AWS Backup、RDS Automated Backups、Terraform `backup_retention_period` 参数及 ISO/SOC2 审计必查项。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000082",
+      "sourceKey": "12dbbdaba06ea9a75c45048ee662c9894943f400f5ffa5ee8dbc34f9b2144542",
+      "word": "cost optimization",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/kɒst ˌɒp.tɪ.maɪˈzeɪ.ʃən/",
+        "us": "/kɑːst ˌɑːp.tə.məˈzeɪ.ʃən/"
+      },
+      "meaning": "成本优化（云 FinOps 核心支柱）",
+      "collocation": {
+        "en": "cloud cost optimization",
+        "zh": "云成本优化"
+      },
+      "example": {
+        "en": "Our cloud cost optimization effort cut monthly AWS spend by eliminating idle NAT gateways and oversized nodes.",
+        "zh": "我们的云成本优化工作通过清理闲置 NAT 网关和过大规格节点，显著降低了 AWS 月度支出。"
+      },
+      "images": [],
+      "notes": "AWS Well-Architected Framework 六大支柱之一，外企资深架构师和云工程师面试必问维度。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000083",
+      "sourceKey": "d7516a587b2d0ae683b3dac97af05e7388bb18dac13542328522b2487600f280",
+      "word": "decommission",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˌdiː.kəˈmɪʃ.ən/",
+        "us": "/ˌdiː.kəˈmɪʃ.ən/"
+      },
+      "meaning": "正式下线退役；拆除停用（旧系统/资源）",
+      "collocation": {
+        "en": "decommission legacy servers",
+        "zh": "下线退役老旧服务器"
+      },
+      "example": {
+        "en": "Once zero traffic remained on the legacy VPN concentrator for fourteen days, we safely decommissioned it.",
+        "zh": "当旧版 VPN 汇聚设备连续十四天零流量后，我们安全地将其下线退役。"
+      },
+      "images": [],
+      "notes": "云迁移项目收尾阶段常被忽视却至关重要的环节：如果只迁上云不 decommission 旧资源，就会长期背负双倍账单和安全漏洞。",
+      "tags": [
+        "cat06",
+        "Cloud Infrastructure",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000084",
+      "sourceKey": "6f161333908e25a64b3b388fec4c1400f6d94cdd7d54f49e785cd61794ea38af",
+      "word": "handshake",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈhænd.ʃeɪk/",
+        "us": "/ˈhænd.ʃeɪk/"
+      },
+      "meaning": "协议握手（TCP 三次握手 / TLS 握手）",
+      "collocation": {
+        "en": "TCP three-way handshake",
+        "zh": "TCP 三次握手"
+      },
+      "example": {
+        "en": "Packet captures showed the TCP three-way handshake succeeded, but the TLS handshake failed due to an expired certificate.",
+        "zh": "抓包显示 TCP 三次握手成功了，但 TLS 握手因证书过期而失败。"
+      },
+      "images": [],
+      "notes": "跨云网络排障（AWS ↔ OCI、VPN、Ingress TLS）每天都要看 TCP/TLS handshake 抓包定位到底是网络不通还是证书/加密套件不匹配。",
+      "tags": [
+        "cat07",
+        "Networking",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000085",
+      "sourceKey": "a9d78352cb5ca41fa38d446d5cb03bdbdbbed73aedf0c4b6a07acbd2dc45fa04",
+      "word": "bandwidth",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbænd.wɪdθ/",
+        "us": "/ˈbænd.wɪdθ/"
+      },
+      "meaning": "网络带宽；（职场引申）个人/团队精力与时间余量",
+      "collocation": {
+        "en": "dedicated bandwidth",
+        "zh": "专用带宽"
+      },
+      "example": {
+        "en": "We provisioned a 1 Gbps AWS Direct Connect circuit to guarantee dedicated bandwidth for cross-cloud telemetry.",
+        "zh": "我们开通了一条 1 Gbps 的 AWS Direct Connect 专线，为跨云遥测保障专用带宽。"
+      },
+      "images": [],
+      "notes": "极地道的外企双栖词！拒绝临时加塞任务时说 'I don't have the bandwidth this sprint, let's put it in the backlog' 既礼貌又专业。",
+      "tags": [
+        "cat07",
+        "Networking",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000086",
+      "sourceKey": "b239c51ad0c7d801f549b2d1fa93ee682a30634614a5fa8e7dedef7ac438ef0d",
+      "word": "jitter",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈdʒɪt.ər/",
+        "us": "/ˈdʒɪt̬.ɚ/"
+      },
+      "meaning": "网络抖动；（重试策略中的）随机退避抖动",
+      "collocation": {
+        "en": "network jitter",
+        "zh": "网络延迟抖动"
+      },
+      "example": {
+        "en": "Average latency looked acceptable at 25 ms, but high jitter over the public VPN disrupted real-time telemetry streams.",
+        "zh": "平均延迟 25 毫秒看起来还行，但公网 VPN 上的高抖动打乱了实时遥测数据流。"
+      },
+      "images": [],
+      "notes": "网络排障（VoIP/VPN/Direct Connect 质量指标）与分布式系统容错（AWS Architecture Blog 经典《Timeouts, retries, and backoff with jitter》）双重核心词。",
+      "tags": [
+        "cat07",
+        "Networking",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000087",
+      "sourceKey": "2e218ffb261e430295ff52c04b5233ce57e45c90ed4e15fbd077aaf039f7ecd2",
+      "word": "route propagation",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ruːt ˌprɒp.əˈɡeɪ.ʃən/",
+        "us": "/raʊt ˌprɑː.pəˈɡeɪ.ʃən/"
+      },
+      "meaning": "路由传播（VPC 路由表自动学习动态路由）",
+      "collocation": {
+        "en": "enable route propagation",
+        "zh": "开启路由传播"
+      },
+      "example": {
+        "en": "After enabling route propagation on the private subnet route tables, AWS learned the OCI CIDR blocks automatically.",
+        "zh": "在私有子网路由表上开启路由传播后，AWS 自动学到了 OCI 的 CIDR 网段。"
+      },
+      "images": [],
+      "notes": "AWS VPC Route Table 控制台里的核心开关 `Route propagation` 和 Terraform `aws_vpn_gateway_route_propagation` 资源，跨云专线联调必查点！",
+      "tags": [
+        "cat07",
+        "Networking",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000088",
+      "sourceKey": "030bb3c58c76e02d7c13066cf64c035230245f80aca0e3d8a79de76ee245d764",
+      "word": "route advertisement",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ruːt ˌæd.vəˈtaɪz.mənt/",
+        "us": "/raʊt ˌæd.vɚˈtaɪz.mənt/"
+      },
+      "meaning": "路由宣告（BGP 对等体向外通告网段）",
+      "collocation": {
+        "en": "BGP route advertisement",
+        "zh": "BGP 路由宣告"
+      },
+      "example": {
+        "en": "We checked the BGP session on OCI DRG and discovered the new /24 subnet was missing from our route advertisement.",
+        "zh": "我们检查了 OCI DRG 上的 BGP 会话，发现新建的 /24 子网漏在了路由宣告之外。"
+      },
+      "images": [],
+      "notes": "AWS Direct Connect + OCI FastConnect 跨云联调排障中最常排查的故障点：对端有没有把目标 CIDR prefix 宣告过来。",
+      "tags": [
+        "cat07",
+        "Networking",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000089",
+      "sourceKey": "06ffeeb9b849e28d7a0c227e6078098c42ddc577376b4d685e1c7ff5fd6d858e",
+      "word": "encapsulation",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɪnˌkæp.sjʊˈleɪ.ʃən/",
+        "us": "/ɪnˌkæp.səˈleɪ.ʃən/"
+      },
+      "meaning": "封装（网络报文封装 / 面向对象封装）",
+      "collocation": {
+        "en": "packet encapsulation",
+        "zh": "数据包封装"
+      },
+      "example": {
+        "en": "IPSec VPN encapsulation adds header bytes, so we lowered the tunnel interface MTU to 1400 to avoid packet fragmentation.",
+        "zh": "IPSec VPN 封装会增加头部字节，因此我们将隧道接口 MTU 降到 1400 以避免数据包分片。"
+      },
+      "images": [],
+      "notes": "兼跨网络工程（TCP/IP、IPSec、GRE、VXLAN、Kubernetes CNI）和 Java/OOP 面向对象设计的超级核心词。",
+      "tags": [
+        "cat07",
+        "Networking",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000090",
+      "sourceKey": "d76f89911dcb5f784b60d091c924cb6ce913090c5a190012bbee510ef6b63501",
+      "word": "resolution",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌrez.əˈluː.ʃən/",
+        "us": "/ˌrez.əˈluː.ʃən/"
+      },
+      "meaning": "域名解析（DNS）；故障解决闭环",
+      "collocation": {
+        "en": "DNS resolution",
+        "zh": "DNS 域名解析"
+      },
+      "example": {
+        "en": "Private DNS resolution between AWS Route 53 and OCI Private DNS required configuring conditional forwarding rules.",
+        "zh": "AWS Route 53 与 OCI 私有 DNS 之间的跨云域名解析需要配置条件转发规则。"
+      },
+      "images": [],
+      "notes": "IT 职场三栖高频词：DNS resolution（域名解析）、Incident resolution / MTTR（故障解决）、Conflict resolution（团队分歧化解）。",
+      "tags": [
+        "cat07",
+        "Networking",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000091",
+      "sourceKey": "1e353098c5ee06c23594367df5beb317dbccb6f8c5b224a39eb55535eccd4a0f",
+      "word": "traffic flow",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈtræf.ɪk fləʊ/",
+        "us": "/ˈtræf.ɪk floʊ/"
+      },
+      "meaning": "网络流量路径；数据流向",
+      "collocation": {
+        "en": "trace the traffic flow",
+        "zh": "追踪网络流量路径"
+      },
+      "example": {
+        "en": "Before changing firewall rules, always draw the complete traffic flow including both request and return paths.",
+        "zh": "修改防火墙规则前，务必画出包含请求路径和回程路径的完整流量流向图。"
+      },
+      "images": [],
+      "notes": "跨云网络架构评审必画图：Client → ALB → Ingress → Pod → Transit Gateway → Direct Connect → OCI DRG → Target。",
+      "tags": [
+        "cat07",
+        "Networking",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000092",
+      "sourceKey": "d1e036d65d2b06c5caad6558df3866e36063a6714ca6901a42f0b769b05021fd",
+      "word": "bidirectional",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˌbaɪ.daɪˈrek.ʃən.əl/",
+        "us": "/ˌbaɪ.dəˈrek.ʃən.əl/"
+      },
+      "meaning": "双向的（双工通信/双向同步）",
+      "collocation": {
+        "en": "bidirectional connectivity",
+        "zh": "双向连通性"
+      },
+      "example": {
+        "en": "We verified bidirectional ping and TCP connectivity between the AWS Tokyo VPC and OCI Osaka VCN.",
+        "zh": "我们验证了 AWS 东京 VPC 与 OCI 大阪 VCN 之间的双向 ping 和 TCP 连通性。"
+      },
+      "images": [],
+      "notes": "跨云专线验收核心检查项：必须双端互测验证 bidirectional reachability（避免单向路由或非对称防火墙陷阱），也是 BFD（Bidirectional Forwarding Detection）的首字母 B。",
+      "tags": [
+        "cat07",
+        "Networking",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000093",
+      "sourceKey": "7ceac07b684164616a3f3a2de7404a39067d2d364519747866a8e816c700109d",
+      "word": "orchestration",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌɔː.kɪˈstreɪ.ʃən/",
+        "us": "/ˌɔːr.kəˈstreɪ.ʃən/"
+      },
+      "meaning": "容器编排；自动化协同调度",
+      "collocation": {
+        "en": "container orchestration",
+        "zh": "容器编排"
+      },
+      "example": {
+        "en": "Kubernetes handles container orchestration across our AWS EKS and OCI OKE production clusters.",
+        "zh": "Kubernetes 负责我们 AWS EKS 和 OCI OKE 生产集群的容器编排。"
+      },
+      "images": [],
+      "notes": "Kubernetes 的官方定位就是 Container Orchestration；云原生架构面试常对比 Orchestration vs Choreography。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000094",
+      "sourceKey": "5030d8b7674387a8f00917bbc5ffd6f058935adca55597dbdb52c4e1548cc9d7",
+      "word": "replica",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈrep.lɪ.kə/",
+        "us": "/ˈrep.lə.kə/"
+      },
+      "meaning": "副本（Pod 副本 / 数据库只读副本）",
+      "collocation": {
+        "en": "pod replica",
+        "zh": "Pod 副本"
+      },
+      "example": {
+        "en": "We run at least three replicas of our Go alert gateway spread across separate availability zones.",
+        "zh": "我们将 Go 告警网关至少运行三个副本，分散部署在不同的可用区。"
+      },
+      "images": [],
+      "notes": "Kubernetes Deployment YAML 里最常见字段之一 `spec.replicas: 3`，以及 RDS Read Replica。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000095",
+      "sourceKey": "4c7f6b3d6c71386ba46371cd18f4bb3e04c8f910a2be1edc19b650a8a0e4807a",
+      "word": "node affinity",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/nəʊd əˈfɪn.ə.ti/",
+        "us": "/noʊd əˈfɪn.ə.t̬i/"
+      },
+      "meaning": "节点亲和性（K8s 调度约束规则）",
+      "collocation": {
+        "en": "configure node affinity",
+        "zh": "配置节点亲和性"
+      },
+      "example": {
+        "en": "We applied node affinity rules so memory-intensive Java collectors only schedule onto high-RAM worker pools.",
+        "zh": "我们配置了节点亲和性规则，使内存密集型 Java 采集器只调度到大内存工作节点池。"
+      },
+      "images": [],
+      "notes": "EKS 和 OKE 多节点池管理（GPU、高内存、ARM64 vs x86_64、可用区隔离）必备调度机制。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000096",
+      "sourceKey": "5305774d2e1479694cd70069f3f99bbaac4e87e362f6ee8eeafcabf253df6f8f",
+      "word": "readiness probe",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈred.i.nəs prəʊb/",
+        "us": "/ˈred.i.nəs proʊb/"
+      },
+      "meaning": "就绪探针（K8s 流量接入健康检查）",
+      "collocation": {
+        "en": "fail a readiness probe",
+        "zh": "就绪探针检查失败"
+      },
+      "example": {
+        "en": "Because Spring Boot takes twenty seconds to warm up, our readiness probe holds back traffic until `/actuator/health/readiness` returns 200.",
+        "zh": "由于 Spring Boot 预热需要二十秒，我们的就绪探针会暂缓接入流量，直到 `/actuator/health/readiness` 返回 200。"
+      },
+      "images": [],
+      "notes": "实现 Kubernetes 零停机滚动发布（Zero-Downtime Rolling Update）的基石配置。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000097",
+      "sourceKey": "9a184425fa914fc0c53b0caae4fff5d2f34cf074e95e631eab7d9bef5026628e",
+      "word": "liveness probe",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/ˈlaɪv.nəs prəʊb/",
+        "us": "/ˈlaɪv.nəs proʊb/"
+      },
+      "meaning": "存活探针（K8s 进程僵死自愈检测）",
+      "collocation": {
+        "en": "liveness probe failure",
+        "zh": "存活探针失败"
+      },
+      "example": {
+        "en": "Our liveness probe caught a deadlocked Go worker thread and automatically restarted the container to restore processing.",
+        "zh": "我们的存活探针捕获了一个死锁的 Go 工作线程，并自动重启容器恢复了处理。"
+      },
+      "images": [],
+      "notes": "Kubernetes 故障排障最常看事件之一：`Liveness probe failed: context deadline exceeded`。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000098",
+      "sourceKey": "f5c961ed54a5ebc801e3c7a42fc5c3421d8204bec65ab35cdfee03f541ead1f7",
+      "word": "eviction",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ɪˈvɪk.ʃən/",
+        "us": "/ɪˈvɪk.ʃən/"
+      },
+      "meaning": "Pod 驱逐（节点资源告急或排空时踢出容器）",
+      "collocation": {
+        "en": "pod eviction",
+        "zh": "Pod 驱逐"
+      },
+      "example": {
+        "en": "Unrotated debug logs filled ephemeral storage and triggered kubelet pod eviction on two worker nodes.",
+        "zh": "未轮转的调试日志塞满了临时存储，触发了两个工作节点上的 kubelet Pod 驱逐。"
+      },
+      "images": [],
+      "notes": "K8s 生产排障高频状态 `Status: Evicted`，常见诱因是内存压力、ephemeral-storage 写满或 `kubectl drain` 节点维护。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P1"
+      ]
+    },
+    {
+      "id": "v000099",
+      "sourceKey": "9b00afe9b013431d92d7df5cbacaa268b50975711c3ef96448b92b1d6f9f9059",
+      "word": "desired state",
+      "partOfSpeech": "n. phr.",
+      "ipa": {
+        "uk": "/dɪˈzaɪəd steɪt/",
+        "us": "/dɪˈzaɪɚd steɪt/"
+      },
+      "meaning": "期望状态（声明式系统与 IaC 核心概念）",
+      "collocation": {
+        "en": "declare the desired state",
+        "zh": "声明期望状态"
+      },
+      "example": {
+        "en": "Both Kubernetes and Terraform operate on a declarative model: you define the desired state, and the engine reconciles drift.",
+        "zh": "Kubernetes 和 Terraform 都基于声明式模型：你定义期望状态，引擎负责消除漂移。"
+      },
+      "images": [],
+      "notes": "Kubernetes 控制循环、ArgoCD GitOps 和 Terraform Infrastructure as Code 共同的哲学核心。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P0"
+      ]
+    },
+    {
+      "id": "v000100",
+      "sourceKey": "1af9c9c8073f991c29a8e6d04e2ab9d6351470899b427931f19ca0950502a655",
+      "word": "reconciliation",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌrek.ənˌsɪl.iˈeɪ.ʃən/",
+        "us": "/ˌrek.ənˌsɪl.iˈeɪ.ʃən/"
+      },
+      "meaning": "状态调谐；对账对齐（K8s 控制循环核心）",
+      "collocation": {
+        "en": "reconciliation loop",
+        "zh": "状态调谐循环"
+      },
+      "example": {
+        "en": "If a worker node dies, the Kubernetes reconciliation loop automatically schedules missing pods elsewhere.",
+        "zh": "如果某个工作节点宕机，Kubernetes 调谐循环会自动在其他节点重新调度缺失的 Pod。"
+      },
+      "images": [],
+      "notes": "Kubernetes Operator 开发里核心函数名就是 `Reconcile(ctx, req)`；金融/计费系统里也指“对账”。",
+      "tags": [
+        "cat08",
+        "Kubernetes",
+        "P0"
+      ]
+    }
+  ]
+}

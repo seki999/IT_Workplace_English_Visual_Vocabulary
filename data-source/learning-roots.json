@@ -1,0 +1,4943 @@
+[
+  {
+    "listId": "list01",
+    "word": "proficiency",
+    "wordId": "v000001",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "pro-",
+        "kind": "prefix",
+        "meaning": "向前"
+      },
+      {
+        "text": "fic",
+        "kind": "root",
+        "meaning": "做、完成（来自拉丁语 facere）"
+      },
+      {
+        "text": "-ency",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示性质或状态"
+      }
+    ],
+    "etymology": "源自拉丁语 proficere（向前推进、取得进展），由 pro-（向前）与 facere（做）构成。",
+    "mnemonic": "pro-（向前）+ fic（做，同 efficient/factory）+ -ency（名词后缀）→ 做事能一路向前推进，即熟练精通。",
+    "relatives": [
+      "proficient",
+      "efficient",
+      "sufficient",
+      "deficient"
+    ],
+    "synonyms": [
+      "competence",
+      "mastery",
+      "expertise"
+    ],
+    "antonyms": [
+      "inexperience",
+      "incompetence"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "accomplishment",
+    "wordId": "v000002",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "ac-",
+        "kind": "prefix",
+        "meaning": "朝向、加强（来自拉丁语 ad-）"
+      },
+      {
+        "text": "compl",
+        "kind": "root",
+        "meaning": "填满、完成（来自拉丁语 complere）"
+      },
+      {
+        "text": "-ishment",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示完成的结果"
+      }
+    ],
+    "etymology": "经由古法语 acomplir 源自通俗拉丁语 *accomplere（填满、完成），加上名词后缀 -ment。",
+    "mnemonic": "ac-（加强）+ compl（填满，同 complete）+ -ish + -ment → 把目标彻底填满完成，就是实打实的成就。",
+    "relatives": [
+      "accomplish",
+      "complete",
+      "complement",
+      "comply"
+    ],
+    "synonyms": [
+      "achievement",
+      "attainment",
+      "delivery"
+    ],
+    "antonyms": [
+      "failure",
+      "setback"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "ownership",
+    "wordId": "v000003",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "own",
+        "kind": "root",
+        "meaning": "拥有、自己的（古英语 āgen）"
+      },
+      {
+        "text": "-er",
+        "kind": "suffix",
+        "meaning": "表示人"
+      },
+      {
+        "text": "-ship",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示身份、状态或职责"
+      }
+    ],
+    "etymology": "源自古英语 āgen（自己的），派生出 owner（所有者），再加后缀 -ship 表示所有权或担当精神。",
+    "mnemonic": "own（自己的）+ -er（人）+ -ship（状态/职责）→ 把系统当成自己家的事来管到底。",
+    "relatives": [
+      "own",
+      "owner",
+      "leadership",
+      "partnership"
+    ],
+    "synonyms": [
+      "accountability",
+      "stewardship",
+      "responsibility"
+    ],
+    "antonyms": [
+      "neglect",
+      "indifference"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "initiative",
+    "wordId": "v000004",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "in-",
+        "kind": "prefix",
+        "meaning": "进入、开始"
+      },
+      {
+        "text": "it",
+        "kind": "root",
+        "meaning": "走、行（来自拉丁语 ire）"
+      },
+      {
+        "text": "-iative",
+        "kind": "suffix",
+        "meaning": "构成表示行为或倾向的名词"
+      }
+    ],
+    "etymology": "源自拉丁语 initiare（开始、引入），词根来自 in-（进入）+ ire（走）。",
+    "mnemonic": "in-（进入）+ it（走，同 exit/transit）+ -iative → 率先走进来迈出第一步。",
+    "relatives": [
+      "initiate",
+      "initial",
+      "transition",
+      "exit"
+    ],
+    "synonyms": [
+      "proactivity",
+      "enterprise",
+      "program"
+    ],
+    "antonyms": [
+      "passivity",
+      "hesitation"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "track record",
+    "wordId": "v000005",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "track",
+        "kind": "whole",
+        "meaning": "跑道、轨迹"
+      },
+      {
+        "text": "record",
+        "kind": "whole",
+        "meaning": "成绩记录"
+      }
+    ],
+    "etymology": "短语比喻源自田径与赛马比赛在跑道上留下的历史成绩纪录，后广泛用于商业与工程履历评价。",
+    "mnemonic": "整词联想：赛马或田径跑道（track）上的官方计时成绩单（record），一查便知实力。",
+    "relatives": [
+      "record",
+      "track",
+      "benchmark"
+    ],
+    "synonyms": [
+      "history",
+      "background",
+      "credentials"
+    ],
+    "antonyms": [
+      "unproven history"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "transferable skills",
+    "wordId": "v000006",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "trans-",
+        "kind": "prefix",
+        "meaning": "跨越、转移"
+      },
+      {
+        "text": "fer",
+        "kind": "root",
+        "meaning": "携带、搬运（拉丁语 ferre）"
+      },
+      {
+        "text": "-able",
+        "kind": "suffix",
+        "meaning": "能够……的"
+      },
+      {
+        "text": "skills",
+        "kind": "whole",
+        "meaning": "技能（复数）"
+      }
+    ],
+    "etymology": "transfer 源自拉丁语 transferre（跨过去搬运：trans- + ferre），与 skills 组成现代职场高频名词短语。",
+    "mnemonic": "trans-（跨越）+ fer（搬运）+ -able（能够）+ skills → 能从一个云平台“搬运”到另一个云平台的通用本领。",
+    "relatives": [
+      "transfer",
+      "reference",
+      "confer",
+      "prefer"
+    ],
+    "synonyms": [
+      "portable skills",
+      "cross-functional skills"
+    ],
+    "antonyms": [
+      "vendor-locked skills"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "adaptability",
+    "wordId": "v000007",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "ad-",
+        "kind": "prefix",
+        "meaning": "朝向、使成为"
+      },
+      {
+        "text": "apt",
+        "kind": "root",
+        "meaning": "合适的、贴合的（拉丁语 aptus）"
+      },
+      {
+        "text": "-ability",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示能力"
+      }
+    ],
+    "etymology": "源自拉丁语 adaptare（使适合），由 ad-（向）与 aptare（装配、使合适）构成。",
+    "mnemonic": "ad-（向）+ apt（适合、恰当）+ -ability（能力）→ 让自己快速贴合新环境的能力。",
+    "relatives": [
+      "adapt",
+      "adapter",
+      "adaptable",
+      "aptitude"
+    ],
+    "synonyms": [
+      "flexibility",
+      "versatility",
+      "agility"
+    ],
+    "antonyms": [
+      "rigidity",
+      "inflexibility"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "accomplish",
+    "wordId": "v000008",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "ac-",
+        "kind": "prefix",
+        "meaning": "加强"
+      },
+      {
+        "text": "compl",
+        "kind": "root",
+        "meaning": "填满、完成"
+      },
+      {
+        "text": "-ish",
+        "kind": "suffix",
+        "meaning": "动词后缀"
+      }
+    ],
+    "etymology": "经由古法语 acomplir 源自通俗拉丁语 *accomplere（彻底完成）。",
+    "mnemonic": "ac-（加强）+ compl（完成）+ -ish（动词后缀）→ 把棘手目标彻底拿下。",
+    "relatives": [
+      "accomplishment",
+      "accomplished",
+      "complete"
+    ],
+    "synonyms": [
+      "achieve",
+      "complete",
+      "execute"
+    ],
+    "antonyms": [
+      "abandon",
+      "fail"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "leverage",
+    "wordId": "v000009",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "lever",
+        "kind": "root",
+        "meaning": "杠杆（源自拉丁语 levare 举起）"
+      },
+      {
+        "text": "-age",
+        "kind": "suffix",
+        "meaning": "名词/动作转化后缀"
+      }
+    ],
+    "etymology": "源自 lever（杠杆，来自拉丁语 levare 举起、减轻），先作名词指杠杆作用，后转化为商业与技术高频动词。",
+    "mnemonic": "lever（杠杆）+ -age → 用杠杆撬动重物，即借现有云服务或经验撬动更大产出。",
+    "relatives": [
+      "lever",
+      "elevate",
+      "alleviate",
+      "relevant"
+    ],
+    "synonyms": [
+      "harness",
+      "capitalize on",
+      "utilize"
+    ],
+    "antonyms": [
+      "waste",
+      "underuse"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "deliver",
+    "wordId": "v000010",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "de-",
+        "kind": "prefix",
+        "meaning": "完全、彻底"
+      },
+      {
+        "text": "liver",
+        "kind": "root",
+        "meaning": "释放、解放（拉丁语 liberare）"
+      }
+    ],
+    "etymology": "经由古法语 delivrer 源自晚期拉丁语 deliberare（彻底释放、交出），词根来自 liber（自由）。",
+    "mnemonic": "de-（完全）+ liver（释放，同 liberate）→ 把打磨好的系统从研发手中完整释放交付给生产用户。",
+    "relatives": [
+      "delivery",
+      "deliverable",
+      "liberate",
+      "liberty"
+    ],
+    "synonyms": [
+      "ship",
+      "produce",
+      "fulfill"
+    ],
+    "antonyms": [
+      "delay",
+      "default"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "take the lead",
+    "wordId": "v000011",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "take",
+        "kind": "whole",
+        "meaning": "承担、拿过（不规则变化 took / taken）"
+      },
+      {
+        "text": "the lead",
+        "kind": "whole",
+        "meaning": "领头位置、主导权"
+      }
+    ],
+    "etymology": "固定动词短语，take（承担）+ the lead（领头地位），在职场英语中表示主动牵头。",
+    "mnemonic": "整词联想：跑步或协作队列中主动站到最前面（the lead）带节奏。",
+    "relatives": [
+      "lead",
+      "leader",
+      "leadership",
+      "tech lead"
+    ],
+    "synonyms": [
+      "spearhead",
+      "chair",
+      "drive"
+    ],
+    "antonyms": [
+      "step back",
+      "follow passively"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "attendee",
+    "wordId": "v000012",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "at-",
+        "kind": "prefix",
+        "meaning": "朝向（来自拉丁语 ad-）"
+      },
+      {
+        "text": "tend",
+        "kind": "root",
+        "meaning": "伸展、专注（来自拉丁语 tendere）"
+      },
+      {
+        "text": "-ee",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示参与该动作的人"
+      }
+    ],
+    "etymology": "由 attend（出席、留心，源自拉丁语 attendere）加后缀 -ee 构成。",
+    "mnemonic": "attend（出席）+ -ee（动作承受者/参与者，如 employee/trainee）→ 出席会议的人。",
+    "relatives": [
+      "attend",
+      "attendance",
+      "attention",
+      "employee"
+    ],
+    "synonyms": [
+      "participant",
+      "guest",
+      "member"
+    ],
+    "antonyms": [
+      "absentee"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "minutes",
+    "wordId": "v000013",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "minut",
+        "kind": "root",
+        "meaning": "细小的、简略的（来自拉丁语 minutus）"
+      },
+      {
+        "text": "-es",
+        "kind": "suffix",
+        "meaning": "复数形式，特指会议纪要"
+      }
+    ],
+    "etymology": "源自拉丁语 minuta scriptura（简短的草稿记录），因此作为“会议纪要”时固定使用复数形式 minutes。",
+    "mnemonic": "原意为“微小精简的摘要（拉丁语 minuta）”，和“分钟”同源，所以会议纪要永远用复数 minutes。",
+    "relatives": [
+      "minute",
+      "minimal",
+      "diminish"
+    ],
+    "synonyms": [
+      "meeting notes",
+      "record",
+      "summary"
+    ],
+    "antonyms": [
+      "verbatim transcript"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "briefing",
+    "wordId": "v000014",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "brief",
+        "kind": "root",
+        "meaning": "简短的（拉丁语 brevis）"
+      },
+      {
+        "text": "-ing",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示活动或会议"
+      }
+    ],
+    "etymology": "源自拉丁语 brevis（简短的），动词 brief 表示“作简要指示”，动名词 briefing 即简报会。",
+    "mnemonic": "brief（简短的）+ -ing → 简明扼要地把核心信息同步清楚。",
+    "relatives": [
+      "brief",
+      "debrief",
+      "abbreviate",
+      "brevity"
+    ],
+    "synonyms": [
+      "overview",
+      "update",
+      "sync"
+    ],
+    "antonyms": [
+      "deep dive"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "stand-up meeting",
+    "wordId": "v000015",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "stand-up",
+        "kind": "whole",
+        "meaning": "站立进行的（短时高效）"
+      },
+      {
+        "text": "meeting",
+        "kind": "whole",
+        "meaning": "会议"
+      }
+    ],
+    "etymology": "源自敏捷开发实践：成员站立同步进展以保持会议简短聚焦。",
+    "mnemonic": "整词联想：大家都站着（stand up）开会，没人想久站，所以汇报自然精炼高效。",
+    "relatives": [
+      "daily stand-up",
+      "huddle",
+      "scrum"
+    ],
+    "synonyms": [
+      "daily scrum",
+      "daily sync",
+      "morning huddle"
+    ],
+    "antonyms": [
+      "all-hands meeting"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "status update",
+    "wordId": "v000016",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "status",
+        "kind": "whole",
+        "meaning": "状态（拉丁语 status）"
+      },
+      {
+        "text": "update",
+        "kind": "whole",
+        "meaning": "更新（up + date）"
+      }
+    ],
+    "etymology": "status 来自拉丁语 stare（站立、状态），与现代复合词 update 组成高频职场短语。",
+    "mnemonic": "status（当前状态）+ update（最新刷新）→ 把任务最新进度刷新给团队。",
+    "relatives": [
+      "status",
+      "update",
+      "state"
+    ],
+    "synonyms": [
+      "progress update",
+      "check-in",
+      "sitrep"
+    ],
+    "antonyms": [
+      "radio silence"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "action item",
+    "wordId": "v000017",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "action",
+        "kind": "whole",
+        "meaning": "行动、执行"
+      },
+      {
+        "text": "item",
+        "kind": "whole",
+        "meaning": "条目、事项"
+      }
+    ],
+    "etymology": "现代企业会议管理标准短语，强调从讨论转化为可追踪的具体任务。",
+    "mnemonic": "action（具体行动）+ item（条目）→ 开完会不能光聊，必须落成一条条可执行的行动项。",
+    "relatives": [
+      "action",
+      "actionable",
+      "backlog item"
+    ],
+    "synonyms": [
+      "follow-up task",
+      "next step"
+    ],
+    "antonyms": [
+      "open discussion"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "blocker",
+    "wordId": "v000018",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "block",
+        "kind": "root",
+        "meaning": "阻挡、封锁"
+      },
+      {
+        "text": "-er",
+        "kind": "suffix",
+        "meaning": "表示造成该动作的事物"
+      }
+    ],
+    "etymology": "由动词 block（阻挡）加名词后缀 -er 构成，在软件工程中特指导致任务停滞的障碍。",
+    "mnemonic": "block（挡住）+ -er（东西）→ 挡在前进路上的石头，必须及时搬开（unblock）。",
+    "relatives": [
+      "block",
+      "blocked",
+      "unblock",
+      "roadblock"
+    ],
+    "synonyms": [
+      "impediment",
+      "roadblock",
+      "obstacle"
+    ],
+    "antonyms": [
+      "enabler",
+      "resolution"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "dependency",
+    "wordId": "v000019",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "de-",
+        "kind": "prefix",
+        "meaning": "向下"
+      },
+      {
+        "text": "pend",
+        "kind": "root",
+        "meaning": "悬挂、依靠（拉丁语 pendere）"
+      },
+      {
+        "text": "-ency",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示关系或状态"
+      }
+    ],
+    "etymology": "源自拉丁语 dependere（悬挂于……之下、依靠），派生出 dependent 与 dependency。",
+    "mnemonic": "de-（向下）+ pend（悬挂，同 pendant）+ -ency → 挂在别人下面，对方不动你也动不了。",
+    "relatives": [
+      "depend",
+      "dependent",
+      "independent",
+      "pending"
+    ],
+    "synonyms": [
+      "reliance",
+      "upstream requirement"
+    ],
+    "antonyms": [
+      "independence",
+      "autonomy"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "outstanding",
+    "wordId": "v000020",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "out-",
+        "kind": "prefix",
+        "meaning": "向外、突出、仍留在外"
+      },
+      {
+        "text": "stand",
+        "kind": "root",
+        "meaning": "站立、存在"
+      },
+      {
+        "text": "-ing",
+        "kind": "suffix",
+        "meaning": "形容词后缀"
+      }
+    ],
+    "etymology": "字面意为“立于外”，由此引申出“显眼杰出的”和“尚未结算/未解决仍留在外的”两层含义。",
+    "mnemonic": "out（在外面）+ standing（还站着没坐下）→ 还没收尾归档、仍挂在台面上的事项。",
+    "relatives": [
+      "stand",
+      "standout",
+      "withstand"
+    ],
+    "synonyms": [
+      "unresolved",
+      "remaining",
+      "open"
+    ],
+    "antonyms": [
+      "resolved",
+      "closed",
+      "completed"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "on track",
+    "wordId": "v000021",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "on",
+        "kind": "whole",
+        "meaning": "在……之上"
+      },
+      {
+        "text": "track",
+        "kind": "whole",
+        "meaning": "轨道、既定路线"
+      }
+    ],
+    "etymology": "比喻列车或赛跑者保持在既定轨道上运行，引申为项目按计划正常推进。",
+    "mnemonic": "整词联想：列车稳稳行驶在既定轨道（on track）上，没有脱轨也没有晚点。",
+    "relatives": [
+      "track",
+      "off track",
+      "track record"
+    ],
+    "synonyms": [
+      "on schedule",
+      "progressing smoothly"
+    ],
+    "antonyms": [
+      "behind schedule",
+      "off track"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "behind schedule",
+    "wordId": "v000022",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "behind",
+        "kind": "whole",
+        "meaning": "在……之后"
+      },
+      {
+        "text": "schedule",
+        "kind": "whole",
+        "meaning": "时间表、排期"
+      }
+    ],
+    "etymology": "schedule 源自晚期拉丁语 schedula（小纸条、清单），与 behind 搭配表示落后于原定时间表。",
+    "mnemonic": "behind（落在后面）+ schedule（排期表）→ 落在了计划表后头。",
+    "relatives": [
+      "schedule",
+      "ahead of schedule",
+      "reschedule"
+    ],
+    "synonyms": [
+      "delayed",
+      "running late",
+      "off track"
+    ],
+    "antonyms": [
+      "ahead of schedule",
+      "on track"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "ahead of schedule",
+    "wordId": "v000023",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "ahead of",
+        "kind": "whole",
+        "meaning": "领先于、在……之前"
+      },
+      {
+        "text": "schedule",
+        "kind": "whole",
+        "meaning": "时间表、排期"
+      }
+    ],
+    "etymology": "ahead 由 a- + head 构成，原指“在船头前方”，与 schedule 组合表示早于既定排期。",
+    "mnemonic": "ahead of（在……前面）+ schedule（计划表）→ 跑在了排期表前头。",
+    "relatives": [
+      "schedule",
+      "behind schedule",
+      "on schedule"
+    ],
+    "synonyms": [
+      "early",
+      "ahead of plan"
+    ],
+    "antonyms": [
+      "behind schedule",
+      "overdue"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "bring up",
+    "wordId": "v000024",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "bring",
+        "kind": "whole",
+        "meaning": "带来（过去式 brought）"
+      },
+      {
+        "text": "up",
+        "kind": "whole",
+        "meaning": "向上、提到台面、启动上线"
+      }
+    ],
+    "etymology": "常见英语动词短语，由古英语 bringan 与副词 up 组合，具有“提出议题”和“启动运行”两层 IT 高频语义。",
+    "mnemonic": "bring（带来）+ up（摆到台面上/拉起来）→ 会议里是“提上议程”，运维里是“把服务/链路拉起（UP）”。",
+    "relatives": [
+      "bring down",
+      "raise",
+      "spin up"
+    ],
+    "synonyms": [
+      "raise",
+      "introduce",
+      "spin up"
+    ],
+    "antonyms": [
+      "drop",
+      "shut down",
+      "bring down"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "walk through",
+    "wordId": "v000025",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "walk",
+        "kind": "whole",
+        "meaning": "行走、引导"
+      },
+      {
+        "text": "through",
+        "kind": "whole",
+        "meaning": "贯穿始终"
+      }
+    ],
+    "etymology": "动词短语，比喻陪着对方一步步走过完整路径；名词形式写作 walkthrough。",
+    "mnemonic": "walk（陪着走）+ through（从头走到尾）→ 陪着听众从头到尾走一遍系统流程。",
+    "relatives": [
+      "walkthrough",
+      "step through",
+      "go through"
+    ],
+    "synonyms": [
+      "guide through",
+      "demonstrate",
+      "step through"
+    ],
+    "antonyms": [
+      "skip over"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "go over",
+    "wordId": "v000026",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "go",
+        "kind": "whole",
+        "meaning": "行进（过去式 went，过去分词 gone）"
+      },
+      {
+        "text": "over",
+        "kind": "whole",
+        "meaning": "全面覆盖、再看一遍"
+      }
+    ],
+    "etymology": "英语高频动词短语，字面为“从头再走一遍”，引申为复核、检查。",
+    "mnemonic": "go（走一遍）+ over（从上到下覆盖）→ 把清单从头到尾扫一遍确认没有遗漏。",
+    "relatives": [
+      "go through",
+      "overview",
+      "review"
+    ],
+    "synonyms": [
+      "review",
+      "examine",
+      "check through"
+    ],
+    "antonyms": [
+      "overlook",
+      "ignore"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "wrap up",
+    "wordId": "v000027",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "wrap",
+        "kind": "whole",
+        "meaning": "包裹、打包"
+      },
+      {
+        "text": "up",
+        "kind": "whole",
+        "meaning": "完全地、收拢"
+      }
+    ],
+    "etymology": "由日常“打包收好”的动作引申为结束会议或收尾工作。",
+    "mnemonic": "wrap（打包包裹）+ up（彻底）→ 把今天聊完或做完的事情打包收好。",
+    "relatives": [
+      "wrap-up",
+      "wind up",
+      "close out"
+    ],
+    "synonyms": [
+      "conclude",
+      "finish up",
+      "close out"
+    ],
+    "antonyms": [
+      "kick off",
+      "initiate"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "clarify",
+    "wordId": "v000028",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "clar",
+        "kind": "root",
+        "meaning": "清晰、明亮（拉丁语 clarus）"
+      },
+      {
+        "text": "-ify",
+        "kind": "suffix",
+        "meaning": "动词后缀，表示“使成为”"
+      }
+    ],
+    "etymology": "源自拉丁语 clarificare（使清澈明亮），由 clarus（清晰的）+ -ficare（使成为）构成。",
+    "mnemonic": "clar（清楚，同 clear）+ -ify（使……化）→ 使模糊的需求变得清清楚楚。",
+    "relatives": [
+      "clear",
+      "clarity",
+      "clarification",
+      "declare"
+    ],
+    "synonyms": [
+      "clear up",
+      "specify",
+      "confirm"
+    ],
+    "antonyms": [
+      "obscure",
+      "confuse"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "elaborate",
+    "wordId": "v000029",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "e-",
+        "kind": "prefix",
+        "meaning": "向外、彻底（来自 ex-）"
+      },
+      {
+        "text": "labor",
+        "kind": "root",
+        "meaning": "劳作、精工细作（拉丁语 labor）"
+      },
+      {
+        "text": "-ate",
+        "kind": "suffix",
+        "meaning": "动词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 elaborare（精心制作、细致展开），由 ex-（彻底）+ laborare（工作）构成。",
+    "mnemonic": "e-（向外）+ labor（下功夫做）+ -ate → 下功夫把细节一点点展开讲透。",
+    "relatives": [
+      "labor",
+      "collaborate",
+      "laboratory",
+      "elaboration"
+    ],
+    "synonyms": [
+      "expand on",
+      "detail",
+      "explain further"
+    ],
+    "antonyms": [
+      "summarize",
+      "condense"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "acknowledge",
+    "wordId": "v000030",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "ac-",
+        "kind": "prefix",
+        "meaning": "加强（中古英语变体）"
+      },
+      {
+        "text": "knowledge",
+        "kind": "root",
+        "meaning": "知晓、认知"
+      }
+    ],
+    "etymology": "由中古英语 knowlechen（承认、认出）与古英语 oncnāwan 融合演变而来。",
+    "mnemonic": "ac-（向）+ knowledge（知晓）→ 让对方知道“我已知晓”，也是网络协议里 ACK 的全称。",
+    "relatives": [
+      "knowledge",
+      "acknowledgment",
+      "known"
+    ],
+    "synonyms": [
+      "recognize",
+      "confirm receipt",
+      "validate"
+    ],
+    "antonyms": [
+      "ignore",
+      "deny"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "align",
+    "wordId": "v000031",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "a-",
+        "kind": "prefix",
+        "meaning": "使朝向（来自法语 à）"
+      },
+      {
+        "text": "lign",
+        "kind": "root",
+        "meaning": "线条、排列（来自拉丁语 linea）"
+      }
+    ],
+    "etymology": "经由法语 aligner（排成一线）源自拉丁语 linea（线）。",
+    "mnemonic": "a-（使）+ line（直线）→ 把偏斜的几条线排齐成一条直线。",
+    "relatives": [
+      "alignment",
+      "line",
+      "linear",
+      "realign"
+    ],
+    "synonyms": [
+      "synchronize",
+      "harmonize",
+      "agree"
+    ],
+    "antonyms": [
+      "diverge",
+      "misalign"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "coordinate",
+    "wordId": "v000032",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "co-",
+        "kind": "prefix",
+        "meaning": "共同、一起"
+      },
+      {
+        "text": "ordin",
+        "kind": "root",
+        "meaning": "秩序、排列（拉丁语 ordo）"
+      },
+      {
+        "text": "-ate",
+        "kind": "suffix",
+        "meaning": "动词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 co-（共同）+ ordinare（安排顺序），意为使不同部分有序配合。",
+    "mnemonic": "co-（共同）+ ordin（顺序，同 order）+ -ate → 把大家的行动排好先后顺序。",
+    "relatives": [
+      "coordination",
+      "coordinator",
+      "order",
+      "ordinary"
+    ],
+    "synonyms": [
+      "orchestrate",
+      "synchronize",
+      "organize"
+    ],
+    "antonyms": [
+      "fragment",
+      "disrupt"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "collaborate",
+    "wordId": "v000033",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "col-",
+        "kind": "prefix",
+        "meaning": "共同（com- 在 l 前同化）"
+      },
+      {
+        "text": "labor",
+        "kind": "root",
+        "meaning": "工作、劳作（拉丁语 labor）"
+      },
+      {
+        "text": "-ate",
+        "kind": "suffix",
+        "meaning": "动词后缀"
+      }
+    ],
+    "etymology": "源自晚期拉丁语 collaborare（共同工作），由 com-（共同）+ laborare（劳作）构成。",
+    "mnemonic": "col-（共同）+ labor（劳动工作）+ -ate → 大家并肩一起干活。",
+    "relatives": [
+      "collaboration",
+      "collaborative",
+      "labor",
+      "elaborate"
+    ],
+    "synonyms": [
+      "partner",
+      "work jointly",
+      "co-create"
+    ],
+    "antonyms": [
+      "work in silos",
+      "isolate"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "facilitate",
+    "wordId": "v000034",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "facil",
+        "kind": "root",
+        "meaning": "容易的（拉丁语 facilis）"
+      },
+      {
+        "text": "-itate",
+        "kind": "suffix",
+        "meaning": "动词后缀，表示“使成为”"
+      }
+    ],
+    "etymology": "经由法语 faciliter 源自拉丁语 facilis（容易做的，来自 facere 做）。",
+    "mnemonic": "facil（容易，同 facility）+ -itate → 让复杂的会议或交接变得顺畅容易。",
+    "relatives": [
+      "facilitator",
+      "facility",
+      "facile",
+      "difficult"
+    ],
+    "synonyms": [
+      "moderate",
+      "streamline",
+      "expedite"
+    ],
+    "antonyms": [
+      "hinder",
+      "obstruct"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "delegate",
+    "wordId": "v000035",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "de-",
+        "kind": "prefix",
+        "meaning": "派出、向下"
+      },
+      {
+        "text": "leg",
+        "kind": "root",
+        "meaning": "委派、任命（拉丁语 legare）"
+      },
+      {
+        "text": "-ate",
+        "kind": "suffix",
+        "meaning": "动词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 delegare（委派、派遣），由 de-（向下/派出）+ legare（任命代表）构成。",
+    "mnemonic": "de-（派出去）+ leg（派遣、代表，同 legal/legacy）+ -ate → 授权派代表去办。",
+    "relatives": [
+      "delegation",
+      "legacy",
+      "relegate"
+    ],
+    "synonyms": [
+      "entrust",
+      "assign",
+      "empower"
+    ],
+    "antonyms": [
+      "micromanage",
+      "hoard"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "raise a concern",
+    "wordId": "v000036",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "raise",
+        "kind": "whole",
+        "meaning": "举起、提出（及物动词）"
+      },
+      {
+        "text": "a concern",
+        "kind": "whole",
+        "meaning": "一项担忧或关切"
+      }
+    ],
+    "etymology": "职场高频动宾短语，raise 表示提出议题，concern 源自拉丁语 concernere（关系到、关切）。",
+    "mnemonic": "raise（举起、提出）+ a concern（一个关切点）→ 礼貌而坚定地把风险举出来讨论。",
+    "relatives": [
+      "concern",
+      "concerning",
+      "raise a flag"
+    ],
+    "synonyms": [
+      "flag a risk",
+      "voice a worry",
+      "highlight an issue"
+    ],
+    "antonyms": [
+      "dismiss a risk",
+      "stay silent"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "seek clarification",
+    "wordId": "v000037",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "seek",
+        "kind": "whole",
+        "meaning": "寻求（不规则变化 sought）"
+      },
+      {
+        "text": "clarification",
+        "kind": "whole",
+        "meaning": "澄清、说明（来自 clarify）"
+      }
+    ],
+    "etymology": "正式职场动宾搭配，结合古英语 sēcan（寻找）与源自拉丁语的 clarification。",
+    "mnemonic": "seek（寻求，过去式 sought）+ clarification（澄清说明）→ 主动把问号变成句号。",
+    "relatives": [
+      "clarify",
+      "clarity",
+      "seek approval"
+    ],
+    "synonyms": [
+      "ask for clarification",
+      "confirm requirements"
+    ],
+    "antonyms": [
+      "make assumptions"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "get back to someone",
+    "wordId": "v000038",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "get back",
+        "kind": "whole",
+        "meaning": "返回、回话（过去式 got）"
+      },
+      {
+        "text": "to someone",
+        "kind": "whole",
+        "meaning": "给某人"
+      }
+    ],
+    "etymology": "英语商务与职场高频口语短语，意为“稍后回话/答复”。",
+    "mnemonic": "get back（回到）+ to someone（某人这里）→ 查完资料再回到你这儿给准信。",
+    "relatives": [
+      "follow up",
+      "circle back",
+      "reply"
+    ],
+    "synonyms": [
+      "circle back to",
+      "follow up with",
+      "respond later"
+    ],
+    "antonyms": [
+      "leave hanging"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "touch base",
+    "wordId": "v000039",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "touch",
+        "kind": "whole",
+        "meaning": "触碰"
+      },
+      {
+        "text": "base",
+        "kind": "whole",
+        "meaning": "垒包、基准点"
+      }
+    ],
+    "etymology": "源自美国棒球术语“触垒”，20世纪中叶进入职场英语，指简短联系以确认进度。",
+    "mnemonic": "源自棒球运动：跑垒员必须踩到垒包（touch base）才能安全得分，比喻工作中定期碰头确认安全对齐。",
+    "relatives": [
+      "check in",
+      "sync up",
+      "circle back"
+    ],
+    "synonyms": [
+      "check in",
+      "sync briefly",
+      "connect"
+    ],
+    "antonyms": [
+      "lose contact"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "reach out",
+    "wordId": "v000040",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "reach",
+        "kind": "whole",
+        "meaning": "伸出、触及"
+      },
+      {
+        "text": "out",
+        "kind": "whole",
+        "meaning": "向外"
+      }
+    ],
+    "etymology": "由“主动伸出手去”引申为职场中主动发起沟通联系。",
+    "mnemonic": "reach（伸手）+ out（向外）→ 主动伸手跨越团队边界去对接。",
+    "relatives": [
+      "outreach",
+      "touch base",
+      "follow up"
+    ],
+    "synonyms": [
+      "contact",
+      "get in touch with",
+      "ping"
+    ],
+    "antonyms": [
+      "ignore",
+      "wait passively"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "look into",
+    "wordId": "v000041",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "look",
+        "kind": "whole",
+        "meaning": "查看"
+      },
+      {
+        "text": "into",
+        "kind": "whole",
+        "meaning": "深入内部"
+      }
+    ],
+    "etymology": "常见英语短语动词，由“向内细看”引申为调查、研究。",
+    "mnemonic": "look（看）+ into（往深处里面看）→ 钻进日志和监控内部去查真相。",
+    "relatives": [
+      "look up",
+      "look over",
+      "investigate"
+    ],
+    "synonyms": [
+      "investigate",
+      "dig into",
+      "examine"
+    ],
+    "antonyms": [
+      "overlook",
+      "dismiss"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "take into account",
+    "wordId": "v000042",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "take",
+        "kind": "whole",
+        "meaning": "纳入（过去式 took / 过去分词 taken）"
+      },
+      {
+        "text": "into account",
+        "kind": "whole",
+        "meaning": "计入账目、纳入考量"
+      }
+    ],
+    "etymology": "源自会计“记入账目”，在正式商业与工程英语中广泛表示全面考量某项因素。",
+    "mnemonic": "take（拿进）+ into account（账本里）→ 把关键因素算进架构和排期的总账里。",
+    "relatives": [
+      "account",
+      "account for",
+      "factor in"
+    ],
+    "synonyms": [
+      "factor in",
+      "consider",
+      "account for"
+    ],
+    "antonyms": [
+      "disregard",
+      "omit"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "workaround",
+    "wordId": "v000043",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "work",
+        "kind": "whole",
+        "meaning": "运作、处理"
+      },
+      {
+        "text": "around",
+        "kind": "whole",
+        "meaning": "绕过"
+      }
+    ],
+    "etymology": "现代计算机与工程合成词，由动词短语 work around（绕过障碍继续工作）名词化而来。",
+    "mnemonic": "work（工作推进）+ around（绕开障碍）→ 正面暂时过不去，先绕道让业务恢复跑起来。",
+    "relatives": [
+      "work around",
+      "fallback",
+      "hotfix"
+    ],
+    "synonyms": [
+      "temporary fix",
+      "bypass",
+      "stopgap"
+    ],
+    "antonyms": [
+      "permanent fix",
+      "root-cause resolution"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "prerequisite",
+    "wordId": "v000044",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "pre-",
+        "kind": "prefix",
+        "meaning": "在……之前、预先"
+      },
+      {
+        "text": "requis",
+        "kind": "root",
+        "meaning": "要求、需要（拉丁语 requirere）"
+      },
+      {
+        "text": "-ite",
+        "kind": "suffix",
+        "meaning": "名词/形容词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 prae-（在前）+ requisitus（所需的，来自 requirere）。",
+    "mnemonic": "pre-（预先）+ requis（要求，同 require）+ -ite → 动手之前必须预先满足的条件。",
+    "relatives": [
+      "require",
+      "requirement",
+      "requisite",
+      "inquire"
+    ],
+    "synonyms": [
+      "precondition",
+      "requirement",
+      "must-have"
+    ],
+    "antonyms": [
+      "optional step",
+      "afterthought"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "assumption",
+    "wordId": "v000045",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "as-",
+        "kind": "prefix",
+        "meaning": "向、接受（来自拉丁语 ad-）"
+      },
+      {
+        "text": "sumpt",
+        "kind": "root",
+        "meaning": "拿取、承担（拉丁语 sumere）"
+      },
+      {
+        "text": "-ion",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 assumere（采纳、假定），过去分词 assumptus 派生出 assumption。",
+    "mnemonic": "as-（向）+ sumpt（拿取，同 consume/resume）+ -ion → 还没验证就先拿来当真的前提。",
+    "relatives": [
+      "assume",
+      "consume",
+      "resume",
+      "presume"
+    ],
+    "synonyms": [
+      "premise",
+      "presumption",
+      "supposition"
+    ],
+    "antonyms": [
+      "verified fact",
+      "proof"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "constraint",
+    "wordId": "v000046",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "con-",
+        "kind": "prefix",
+        "meaning": "共同、加强"
+      },
+      {
+        "text": "straint",
+        "kind": "root",
+        "meaning": "拉紧、束缚（拉丁语 stringere）"
+      }
+    ],
+    "etymology": "经由古法语 constreindre 源自拉丁语 constringere（紧紧束缚）。",
+    "mnemonic": "con-（共同）+ straint（拉紧，同 strict/string）→ 把方案边界紧紧勒住的硬框框。",
+    "relatives": [
+      "constrain",
+      "strict",
+      "restrict",
+      "restraint"
+    ],
+    "synonyms": [
+      "boundary",
+      "restriction",
+      "limit"
+    ],
+    "antonyms": [
+      "freedom",
+      "flexibility"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "acceptance criteria",
+    "wordId": "v000047",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "acceptance",
+        "kind": "whole",
+        "meaning": "接受、验收"
+      },
+      {
+        "text": "criteria",
+        "kind": "whole",
+        "meaning": "标准（希腊语 kriterion 的复数）"
+      }
+    ],
+    "etymology": "acceptance 源自拉丁语 acceptare；criteria 是希腊语 kritērion（判断标准）的复数形式。",
+    "mnemonic": "acceptance（验收签收）+ criteria（判定标准，复数）→ 客户和 QA 签字放行的硬尺子。",
+    "relatives": [
+      "accept",
+      "criterion",
+      "critical"
+    ],
+    "synonyms": [
+      "exit criteria",
+      "sign-off conditions"
+    ],
+    "antonyms": [
+      "vague expectations"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "edge case",
+    "wordId": "v000048",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "edge",
+        "kind": "whole",
+        "meaning": "边缘、极限边界"
+      },
+      {
+        "text": "case",
+        "kind": "whole",
+        "meaning": "情况、测试用例"
+      }
+    ],
+    "etymology": "工程与计算机科学合成术语，指处于参数允许范围边缘的特殊工况。",
+    "mnemonic": "edge（边缘极值）+ case（用例情况）→ 落在正常区间最边缘、最容易把程序搞崩的特殊情况。",
+    "relatives": [
+      "corner case",
+      "boundary testing",
+      "happy path"
+    ],
+    "synonyms": [
+      "boundary condition",
+      "extreme scenario"
+    ],
+    "antonyms": [
+      "happy path",
+      "nominal case"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "revision",
+    "wordId": "v000049",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "再次、重新"
+      },
+      {
+        "text": "vis",
+        "kind": "root",
+        "meaning": "看、审视（拉丁语 videre）"
+      },
+      {
+        "text": "-ion",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 revisere（回头再看、审校），由 re-（再）+ videre（看）构成。",
+    "mnemonic": "re-（再次）+ vis（看，同 vision/visual）+ -ion → 再审视一遍并修改出的新版本。",
+    "relatives": [
+      "revise",
+      "vision",
+      "review",
+      "supervise"
+    ],
+    "synonyms": [
+      "updated version",
+      "edition",
+      "iteration"
+    ],
+    "antonyms": [
+      "original draft"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list01",
+    "word": "amendment",
+    "wordId": "v000050",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "a-",
+        "kind": "prefix",
+        "meaning": "使脱离（源自拉丁语 ex-）"
+      },
+      {
+        "text": "mend",
+        "kind": "root",
+        "meaning": "缺陷、过失（拉丁语 menda）"
+      },
+      {
+        "text": "-ment",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 emendare（清除错误、修正），经古法语 amender 进入英语。",
+    "mnemonic": "a-（去除）+ mend（缺陷，同 mend 修补）+ -ment → 修补正式文件里的缺漏。",
+    "relatives": [
+      "amend",
+      "mend",
+      "emendation"
+    ],
+    "synonyms": [
+      "addendum",
+      "modification",
+      "formal update"
+    ],
+    "antonyms": [
+      "original clause"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "applicable",
+    "wordId": "v000051",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "ap-",
+        "kind": "prefix",
+        "meaning": "朝向（来自拉丁语 ad-）"
+      },
+      {
+        "text": "plic",
+        "kind": "root",
+        "meaning": "折叠、贴合（拉丁语 plicare）"
+      },
+      {
+        "text": "-able",
+        "kind": "suffix",
+        "meaning": "形容词后缀，表示“能够……的”"
+      }
+    ],
+    "etymology": "源自拉丁语 applicare（贴靠、应用），加形容词后缀 -able。",
+    "mnemonic": "ap-（朝向）+ plic（折叠贴合，同 apply）+ -able → 能够贴合应用到当前环境里的。",
+    "relatives": [
+      "apply",
+      "application",
+      "inapplicable",
+      "explicit"
+    ],
+    "synonyms": [
+      "relevant",
+      "pertinent",
+      "usable"
+    ],
+    "antonyms": [
+      "inapplicable",
+      "irrelevant"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "consistent",
+    "wordId": "v000052",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "con-",
+        "kind": "prefix",
+        "meaning": "共同、一起"
+      },
+      {
+        "text": "sist",
+        "kind": "root",
+        "meaning": "站立、稳固（拉丁语 sistere）"
+      },
+      {
+        "text": "-ent",
+        "kind": "suffix",
+        "meaning": "形容词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 consistere（稳固站在一起、保持一致）。",
+    "mnemonic": "con-（共同）+ sist（站立，同 persist/insist）+ -ent → 所有节点和文档都稳稳站在同一条基准线上。",
+    "relatives": [
+      "consistency",
+      "inconsistent",
+      "persist",
+      "resist"
+    ],
+    "synonyms": [
+      "uniform",
+      "coherent",
+      "aligned"
+    ],
+    "antonyms": [
+      "inconsistent",
+      "contradictory"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "explicit",
+    "wordId": "v000053",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "ex-",
+        "kind": "prefix",
+        "meaning": "向外、展开"
+      },
+      {
+        "text": "plic",
+        "kind": "root",
+        "meaning": "折叠（拉丁语 plicare）"
+      },
+      {
+        "text": "-it",
+        "kind": "suffix",
+        "meaning": "形容词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 explicitus（展开的、清晰的），来自 explicare（展开、解释）。",
+    "mnemonic": "ex-（向外展开）+ plic（折叠）+ -it → 把折叠起来的东西完全摊开给人看，一目了然。",
+    "relatives": [
+      "explicitly",
+      "implicit",
+      "explain",
+      "duplicate"
+    ],
+    "synonyms": [
+      "clear-cut",
+      "unambiguous",
+      "express"
+    ],
+    "antonyms": [
+      "implicit",
+      "ambiguous"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "implicit",
+    "wordId": "v000054",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "im-",
+        "kind": "prefix",
+        "meaning": "向内、在内（in- 的变体）"
+      },
+      {
+        "text": "plic",
+        "kind": "root",
+        "meaning": "折叠、卷入（拉丁语 plicare）"
+      },
+      {
+        "text": "-it",
+        "kind": "suffix",
+        "meaning": "形容词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 implicitus（卷在里面的、暗含的），与 explicit 构成同源反义词对。",
+    "mnemonic": "im-（向里）+ plic（折叠）+ -it → 折叠藏在里面没明写出来的默认规则。",
+    "relatives": [
+      "imply",
+      "implication",
+      "explicit",
+      "complicate"
+    ],
+    "synonyms": [
+      "implied",
+      "tacit",
+      "unspoken"
+    ],
+    "antonyms": [
+      "explicit",
+      "overt"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "deprecated",
+    "wordId": "v000055",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "de-",
+        "kind": "prefix",
+        "meaning": "移走、反对"
+      },
+      {
+        "text": "prec",
+        "kind": "root",
+        "meaning": "祈求、呼吁（拉丁语 precari）"
+      },
+      {
+        "text": "-ated",
+        "kind": "suffix",
+        "meaning": "形容词化过去分词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 deprecari（祈求避免、表示反对），现代计算机领域专指“声明某特性已弃用”。",
+    "mnemonic": "de-（去掉）+ prec（祈祷/请求）+ -ated → 原意祈求移走，IT 中专指挂上黄牌警告“别再用了，下版删”。",
+    "relatives": [
+      "deprecate",
+      "deprecation",
+      "precarious"
+    ],
+    "synonyms": [
+      "superseded",
+      "phased out",
+      "discouraged"
+    ],
+    "antonyms": [
+      "supported",
+      "recommended",
+      "active"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "modularity",
+    "wordId": "v000056",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "modul",
+        "kind": "root",
+        "meaning": "标准单元、尺度（拉丁语 modulus）"
+      },
+      {
+        "text": "-arity",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示性质"
+      }
+    ],
+    "etymology": "源自拉丁语 modulus（小尺度、标准构件），现代软件与建筑工程中指模块化特性。",
+    "mnemonic": "modul（模块，同 module）+ -arity（性质）→ 像乐高积木一样可自由拆装复用的架构特性。",
+    "relatives": [
+      "module",
+      "modular",
+      "modulate"
+    ],
+    "synonyms": [
+      "componentization",
+      "composability"
+    ],
+    "antonyms": [
+      "monolithic structure"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "coupling",
+    "wordId": "v000057",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "coupl",
+        "kind": "root",
+        "meaning": "连接、成对（拉丁语 copulare）"
+      },
+      {
+        "text": "-ing",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示状态或程度"
+      }
+    ],
+    "etymology": "源自拉丁语 copula（连接纽带），在机械工程中指联轴器，在软件工程中指模块间依赖程度。",
+    "mnemonic": "couple（一对、挂钩连接）+ -ing → 两个车厢挂钩锁得越死，一节出轨另一节就跟着翻车。",
+    "relatives": [
+      "couple",
+      "decouple",
+      "loosely coupled"
+    ],
+    "synonyms": [
+      "interdependence",
+      "binding"
+    ],
+    "antonyms": [
+      "decoupling",
+      "isolation"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "cohesion",
+    "wordId": "v000058",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "co-",
+        "kind": "prefix",
+        "meaning": "共同、一起"
+      },
+      {
+        "text": "hes",
+        "kind": "root",
+        "meaning": "黏着、紧密结合（拉丁语 haerere）"
+      },
+      {
+        "text": "-ion",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 cohaerere（紧密粘在一起），由 co-（一起）+ haerere（附着）构成。",
+    "mnemonic": "co-（一起）+ hes（黏附，同 adhere/coherent）+ -ion → 志同道合的功能紧紧凝聚在一个模块里。",
+    "relatives": [
+      "cohesive",
+      "coherent",
+      "adhere",
+      "inherent"
+    ],
+    "synonyms": [
+      "unity",
+      "focus",
+      "tightness"
+    ],
+    "antonyms": [
+      "fragmentation",
+      "dispersion"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "scalability",
+    "wordId": "v000059",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "scal",
+        "kind": "root",
+        "meaning": "阶梯、比例规模（拉丁语 scala）"
+      },
+      {
+        "text": "-ability",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示能力"
+      }
+    ],
+    "etymology": "源自拉丁语 scala（阶梯、尺度），派生出 scale（按比例缩放）与 scalability（可扩展性）。",
+    "mnemonic": "scal（梯子/刻度规模）+ -ability（能力）→ 业务量爬楼梯一样往上涨时，系统也能稳稳跟着放大。",
+    "relatives": [
+      "scale",
+      "scalable",
+      "scaling",
+      "horizontal scaling"
+    ],
+    "synonyms": [
+      "expandability",
+      "growth capacity"
+    ],
+    "antonyms": [
+      "fixed capacity"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "resilience",
+    "wordId": "v000060",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "向回、反弹"
+      },
+      {
+        "text": "sil",
+        "kind": "root",
+        "meaning": "跳跃（拉丁语 salire）"
+      },
+      {
+        "text": "-ience",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示性质"
+      }
+    ],
+    "etymology": "源自拉丁语 resilire（弹回、反弹），由 re-（回）+ salire（跳）构成。",
+    "mnemonic": "re-（回）+ sil（跳，拉丁语 salire）+ -ience → 像弹簧一样被故障压下去后迅速弹回原状。",
+    "relatives": [
+      "resilient",
+      "result",
+      "salient"
+    ],
+    "synonyms": [
+      "fault tolerance",
+      "robustness",
+      "recoverability"
+    ],
+    "antonyms": [
+      "fragility",
+      "brittleness"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "redundancy",
+    "wordId": "v000061",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "red-",
+        "kind": "prefix",
+        "meaning": "再次、向回（re- 在元音前形式）"
+      },
+      {
+        "text": "und",
+        "kind": "root",
+        "meaning": "波浪、溢出（拉丁语 unda）"
+      },
+      {
+        "text": "-ancy",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 redundare（波浪溢出、富余），由 red-（反复）+ unda（波浪）构成。",
+    "mnemonic": "red-（回/反复）+ und（波浪溢出，同 inundate）+ -ancy → 留出富余备份，坏一条还有备用顶上。",
+    "relatives": [
+      "redundant",
+      "inundate",
+      "abundant"
+    ],
+    "synonyms": [
+      "failover backup",
+      "duplication",
+      "standby capacity"
+    ],
+    "antonyms": [
+      "single point of failure"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "maintainability",
+    "wordId": "v000062",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "main",
+        "kind": "root",
+        "meaning": "手（来自拉丁语 manus）"
+      },
+      {
+        "text": "tain",
+        "kind": "root",
+        "meaning": "握住、保持（来自拉丁语 tenere）"
+      },
+      {
+        "text": "-ability",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示能力"
+      }
+    ],
+    "etymology": "源自拉丁语 manu tenere（用手握持维护），经古法语 maintenir 构成 maintain，派生 maintainability。",
+    "mnemonic": "main（手，拉丁语 manus）+ tain（握住，同 contain/retain）+ -ability → 长期稳稳拿捏住系统的能力。",
+    "relatives": [
+      "maintain",
+      "maintenance",
+      "retain",
+      "sustain"
+    ],
+    "synonyms": [
+      "serviceability",
+      "supportability"
+    ],
+    "antonyms": [
+      "technical rot",
+      "unmaintainability"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "compatibility",
+    "wordId": "v000063",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "com-",
+        "kind": "prefix",
+        "meaning": "共同"
+      },
+      {
+        "text": "pat",
+        "kind": "root",
+        "meaning": "承受、共处（拉丁语 pati）"
+      },
+      {
+        "text": "-ibility",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示能力"
+      }
+    ],
+    "etymology": "源自中世纪拉丁语 compatibilis（能够共存协调的），由 com-（共同）+ pati（承受、感受）构成。",
+    "mnemonic": "com-（共同）+ pat（承受/共存）+ -ibility → 新旧版本能和平共处、互不破坏。",
+    "relatives": [
+      "compatible",
+      "incompatible",
+      "compassion"
+    ],
+    "synonyms": [
+      "harmony",
+      "conformance"
+    ],
+    "antonyms": [
+      "incompatibility",
+      "breaking change"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "interoperability",
+    "wordId": "v000064",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "inter-",
+        "kind": "prefix",
+        "meaning": "在……之间、互相"
+      },
+      {
+        "text": "oper",
+        "kind": "root",
+        "meaning": "运作、操作（拉丁语 operari）"
+      },
+      {
+        "text": "-ability",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示能力"
+      }
+    ],
+    "etymology": "由 inter-（互相）+ operate（运行操作）+ -ability 构成的现代工程核心术语。",
+    "mnemonic": "inter-（在……之间）+ oper（运作，同 operate）+ -ability → 不同云厂商系统之间能顺畅联合运作的能力。",
+    "relatives": [
+      "operate",
+      "operation",
+      "interoperable",
+      "cooperate"
+    ],
+    "synonyms": [
+      "cross-platform connectivity",
+      "open integration"
+    ],
+    "antonyms": [
+      "vendor lock-in",
+      "siloed operation"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "extensibility",
+    "wordId": "v000065",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "ex-",
+        "kind": "prefix",
+        "meaning": "向外"
+      },
+      {
+        "text": "tens",
+        "kind": "root",
+        "meaning": "伸展、拉长（拉丁语 tendere）"
+      },
+      {
+        "text": "-ibility",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示能力"
+      }
+    ],
+    "etymology": "源自拉丁语 extendere（向外伸展），过去分词 extensus 派生出 extensible 与 extensibility。",
+    "mnemonic": "ex-（向外）+ tens（伸展，同 extend/tension）+ -ibility → 在不拆主楼的前提下向外顺滑扩建新房间。",
+    "relatives": [
+      "extend",
+      "extension",
+      "extensible",
+      "tension"
+    ],
+    "synonyms": [
+      "expandability",
+      "pluggability"
+    ],
+    "antonyms": [
+      "rigidity",
+      "hard-coding"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "throughput",
+    "wordId": "v000066",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "through",
+        "kind": "whole",
+        "meaning": "贯穿、通过"
+      },
+      {
+        "text": "put",
+        "kind": "whole",
+        "meaning": "输出、投入量（类比 input/output）"
+      }
+    ],
+    "etymology": "20世纪工业与计算机工程合成词，类比 input 与 output 构成，指单位时间通过系统的总量。",
+    "mnemonic": "through（穿过管道）+ put（送出量）→ 每秒钟真正穿过系统的总流量。",
+    "relatives": [
+      "input",
+      "output",
+      "bandwidth"
+    ],
+    "synonyms": [
+      "processing rate",
+      "capacity",
+      "yield"
+    ],
+    "antonyms": [
+      "congestion",
+      "stall"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "latency",
+    "wordId": "v000067",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "lat",
+        "kind": "root",
+        "meaning": "潜伏、隐藏（拉丁语 latere）"
+      },
+      {
+        "text": "-ency",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示状态或时长"
+      }
+    ],
+    "etymology": "源自拉丁语 latere（潜伏、隐匿），原指刺激与反应之间的潜伏期，在计算机与网络中指传输响应延迟。",
+    "mnemonic": "lat（潜伏等待，同 latent）+ -ency → 请求发出去后在路上潜伏等待返回的时间。",
+    "relatives": [
+      "latent",
+      "round-trip time",
+      "tail latency"
+    ],
+    "synonyms": [
+      "delay",
+      "lag",
+      "response time"
+    ],
+    "antonyms": [
+      "immediacy",
+      "instant response"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "bottleneck",
+    "wordId": "v000068",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "bottle",
+        "kind": "whole",
+        "meaning": "瓶子"
+      },
+      {
+        "text": "neck",
+        "kind": "whole",
+        "meaning": "狭窄的颈部"
+      }
+    ],
+    "etymology": "形象比喻瓶口狭窄限制液体倒出速度，广泛用于交通、网络、计算与项目管理。",
+    "mnemonic": "bottle（瓶子）+ neck（细瓶颈）→ 瓶身再宽，水流出去的速度也只取决于最细的瓶口。",
+    "relatives": [
+      "bottleneck analysis",
+      "chokepoint",
+      "congestion"
+    ],
+    "synonyms": [
+      "chokepoint",
+      "constriction",
+      "limiting factor"
+    ],
+    "antonyms": [
+      "fast lane",
+      "unconstrained flow"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "trade-off",
+    "wordId": "v000069",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "trade",
+        "kind": "whole",
+        "meaning": "交换、交易"
+      },
+      {
+        "text": "off",
+        "kind": "whole",
+        "meaning": "让出、抵消"
+      }
+    ],
+    "etymology": "现代经济学与工程复合词，指以放弃一项收益换取另一项收益的理性平衡。",
+    "mnemonic": "trade（拿一个去换）+ off（舍掉另一个）→ 架构没有银弹，永远在成本、速度、复杂度之间做交换。",
+    "relatives": [
+      "trade off",
+      "balance",
+      "compromise"
+    ],
+    "synonyms": [
+      "compromise",
+      "balance",
+      "exchange"
+    ],
+    "antonyms": [
+      "win-win",
+      "silver bullet"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "loosely coupled",
+    "wordId": "v000070",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "loosely",
+        "kind": "whole",
+        "meaning": "松散地（副词）"
+      },
+      {
+        "text": "coupled",
+        "kind": "whole",
+        "meaning": "耦合的、连接的"
+      }
+    ],
+    "etymology": "软件架构标准复合形容词短语，与 tightly coupled 相对。",
+    "mnemonic": "loosely（松松地）+ coupled（连接在一起）→ 靠标准消息总线轻柔衔接，各自独立升级互不拖累。",
+    "relatives": [
+      "coupling",
+      "decouple",
+      "tightly coupled"
+    ],
+    "synonyms": [
+      "weakly coupled",
+      "decoupled",
+      "modular"
+    ],
+    "antonyms": [
+      "tightly coupled",
+      "monolithic"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "distributed system",
+    "wordId": "v000071",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "distributed",
+        "kind": "whole",
+        "meaning": "分布式的（dis- 分散 + tribuere 分配）"
+      },
+      {
+        "text": "system",
+        "kind": "whole",
+        "meaning": "系统（希腊语 systēma 整体组合）"
+      }
+    ],
+    "etymology": "distribute 源自拉丁语 distribuere（分发、分配），与 system 构成现代计算机科学核心术语。",
+    "mnemonic": "dis-（分散）+ tribut（分配）+ system → 把计算与数据分散到多台联网机器上协同作战的系统。",
+    "relatives": [
+      "distribute",
+      "distributed tracing",
+      "decentralized"
+    ],
+    "synonyms": [
+      "networked architecture",
+      "multi-node system"
+    ],
+    "antonyms": [
+      "single-node monolith"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "horizontal scaling",
+    "wordId": "v000072",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "horizontal",
+        "kind": "whole",
+        "meaning": "水平的、横向的（来自 horizon 地平线）"
+      },
+      {
+        "text": "scaling",
+        "kind": "whole",
+        "meaning": "扩缩容"
+      }
+    ],
+    "etymology": "云计算核心复合术语，与 vertical scaling 相对，又称 scale out / scale in。",
+    "mnemonic": "horizontal（水平地平线方向）+ scaling（扩展）→ 横向一排排往旁边加机器。",
+    "relatives": [
+      "scale out",
+      "vertical scaling",
+      "scalability",
+      "HPA"
+    ],
+    "synonyms": [
+      "scaling out",
+      "elastic expansion"
+    ],
+    "antonyms": [
+      "vertical scaling",
+      "scaling up"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "provision",
+    "wordId": "v000073",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "pro-",
+        "kind": "prefix",
+        "meaning": "向前、预先"
+      },
+      {
+        "text": "vis",
+        "kind": "root",
+        "meaning": "看见、预见（拉丁语 videre）"
+      },
+      {
+        "text": "-ion",
+        "kind": "suffix",
+        "meaning": "名词/动词化词干"
+      }
+    ],
+    "etymology": "源自拉丁语 providere（预见并预先供给），在 IT 与电信领域演变为“开通并配置资源”。",
+    "mnemonic": "pro-（提前）+ vis（看见准备）+ -ion → 像给远征队提前备好粮草营地一样，为应用开通好云资源。",
+    "relatives": [
+      "provisioning",
+      "provide",
+      "provider",
+      "revision"
+    ],
+    "synonyms": [
+      "spin up",
+      "set up",
+      "allocate"
+    ],
+    "antonyms": [
+      "decommission",
+      "tear down"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "workload",
+    "wordId": "v000074",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "work",
+        "kind": "whole",
+        "meaning": "工作、计算任务"
+      },
+      {
+        "text": "load",
+        "kind": "whole",
+        "meaning": "负载、负荷"
+      }
+    ],
+    "etymology": "英语合成词，由工作压力引申到云计算中表示部署运行的应用与计算任务集合。",
+    "mnemonic": "work（计算任务）+ load（承载的负荷）→ 跑在云服务器和 Kubernetes 集群上的真实业务负荷。",
+    "relatives": [
+      "load balancer",
+      "offload",
+      "overload"
+    ],
+    "synonyms": [
+      "service load",
+      "application stack",
+      "compute job"
+    ],
+    "antonyms": [
+      "idle capacity"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "resource allocation",
+    "wordId": "v000075",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "resource",
+        "kind": "whole",
+        "meaning": "资源（算力、预算、人力）"
+      },
+      {
+        "text": "allocation",
+        "kind": "whole",
+        "meaning": "分配（拉丁语 ad- + locare 放置）"
+      }
+    ],
+    "etymology": "allocate 源自中世纪拉丁语 allocare（分派到指定位置，词根 locus 地点），与 resource 组成工程与管理高频短语。",
+    "mnemonic": "resource（算力/人力）+ al-（去）+ loc（位置，同 location）+ -ation → 把资源精准放到最需要的位置。",
+    "relatives": [
+      "allocate",
+      "location",
+      "resource constraint"
+    ],
+    "synonyms": [
+      "resource assignment",
+      "quota distribution"
+    ],
+    "antonyms": [
+      "resource starvation"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "managed service",
+    "wordId": "v000076",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "managed",
+        "kind": "whole",
+        "meaning": "被托管运维的"
+      },
+      {
+        "text": "service",
+        "kind": "whole",
+        "meaning": "云服务"
+      }
+    ],
+    "etymology": "云计算架构标准复合名词，指由云提供商承担底层基础设施维护的服务模式。",
+    "mnemonic": "managed（由云厂商代管的）+ service（服务）→ 底层补丁、高可用、备份全交给云厂商兜底。",
+    "relatives": [
+      "manage",
+      "serverless",
+      "SaaS",
+      "PaaS"
+    ],
+    "synonyms": [
+      "cloud-hosted service",
+      "provider-managed platform"
+    ],
+    "antonyms": [
+      "self-hosted",
+      "self-managed"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "utilization",
+    "wordId": "v000077",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "util",
+        "kind": "root",
+        "meaning": "有用的、使用（拉丁语 utilis）"
+      },
+      {
+        "text": "-ization",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示程度或过程"
+      }
+    ],
+    "etymology": "源自拉丁语 utilis（有用的），经由 utilize 派生出 utilization。",
+    "mnemonic": "util（使用，同 utility）+ -ization → 资源到底被实际用上了多少比例。",
+    "relatives": [
+      "utilize",
+      "utility",
+      "underutilized"
+    ],
+    "synonyms": [
+      "usage rate",
+      "load factor",
+      "occupancy"
+    ],
+    "antonyms": [
+      "idleness",
+      "underutilization"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "elasticity",
+    "wordId": "v000078",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "elastic",
+        "kind": "root",
+        "meaning": "有弹性的（源自希腊语 elastikos 可驱动伸展的）"
+      },
+      {
+        "text": "-ity",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示性质"
+      }
+    ],
+    "etymology": "源自希腊语 elastikos（可推动伸展的），物理学指弹性形变恢复能力，云计算借指资源自动扩缩。",
+    "mnemonic": "elastic（橡皮筋有弹性的，如 AWS EC2 = Elastic Compute Cloud）+ -ity → 拉得开也能自动缩回去省钱。",
+    "relatives": [
+      "elastic",
+      "inelastic",
+      "auto-scaling"
+    ],
+    "synonyms": [
+      "dynamic scaling",
+      "auto-scaling capability"
+    ],
+    "antonyms": [
+      "static provisioning",
+      "rigidity"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "failover",
+    "wordId": "v000079",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "fail",
+        "kind": "whole",
+        "meaning": "发生故障"
+      },
+      {
+        "text": "over",
+        "kind": "whole",
+        "meaning": "切换到另一侧"
+      }
+    ],
+    "etymology": "高可用计算与电信工程复合词，指系统故障时向冗余备份系统的无缝转移。",
+    "mnemonic": "fail（主节点故障）+ over（立刻翻切过去）→ 主路一断，流量秒切备路。",
+    "relatives": [
+      "fail over",
+      "failback",
+      "fallback"
+    ],
+    "synonyms": [
+      "switchover",
+      "automatic cutover"
+    ],
+    "antonyms": [
+      "failback",
+      "hard outage"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "replication",
+    "wordId": "v000080",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "再次、重复"
+      },
+      {
+        "text": "plic",
+        "kind": "root",
+        "meaning": "折叠、复制（拉丁语 plicare）"
+      },
+      {
+        "text": "-ation",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示过程"
+      }
+    ],
+    "etymology": "源自拉丁语 replicare（折回、复写），派生出 replica（副本）与 replication（复制）。",
+    "mnemonic": "re-（再一次）+ plic（折叠复写）+ -ation → 把同一份数据实时复写到多个副本节点。",
+    "relatives": [
+      "replica",
+      "replicate",
+      "duplicate",
+      "explicit"
+    ],
+    "synonyms": [
+      "mirroring",
+      "data synchronization"
+    ],
+    "antonyms": [
+      "single-copy storage"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "backup retention",
+    "wordId": "v000081",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "backup",
+        "kind": "whole",
+        "meaning": "数据备份"
+      },
+      {
+        "text": "retention",
+        "kind": "whole",
+        "meaning": "保留、留存（来自 retain）"
+      }
+    ],
+    "etymology": "retention 源自拉丁语 retinere（留住、保持，re- + tenere），与 backup 构成云运维标准术语。",
+    "mnemonic": "backup（备份）+ re-（回）+ tent（握住，同 retain）+ -ion → 把历史备份稳稳留住规定天数。",
+    "relatives": [
+      "retain",
+      "retention",
+      "maintain",
+      "contain"
+    ],
+    "synonyms": [
+      "snapshot lifecycle",
+      "archive retention"
+    ],
+    "antonyms": [
+      "immediate purge"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "cost optimization",
+    "wordId": "v000082",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "cost",
+        "kind": "whole",
+        "meaning": "成本、开销"
+      },
+      {
+        "text": "optimization",
+        "kind": "whole",
+        "meaning": "最优化（拉丁语 optimus 最好的）"
+      }
+    ],
+    "etymology": "optimize 源自拉丁语 optimus（最好的），与 cost 组成云架构治理核心术语。",
+    "mnemonic": "cost（费用）+ optim（最佳，同 optimal）+ -ization → 把每一分云账单花在刀刃上。",
+    "relatives": [
+      "optimal",
+      "optimize",
+      "FinOps",
+      "right-sizing"
+    ],
+    "synonyms": [
+      "cloud cost efficiency",
+      "FinOps tuning"
+    ],
+    "antonyms": [
+      "cloud waste",
+      "over-provisioning"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "decommission",
+    "wordId": "v000083",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "de-",
+        "kind": "prefix",
+        "meaning": "撤除、取消"
+      },
+      {
+        "text": "com-",
+        "kind": "prefix",
+        "meaning": "共同、托付"
+      },
+      {
+        "text": "miss",
+        "kind": "root",
+        "meaning": "派遣、交付任务（拉丁语 mittere）"
+      },
+      {
+        "text": "-ion",
+        "kind": "suffix",
+        "meaning": "名词/动词化词干"
+      }
+    ],
+    "etymology": "源自军事与船舶术语“解除服役（de- + commission）”，后引入 IT 基础设施生命周期管理。",
+    "mnemonic": "de-（撤除）+ commission（服役/投入使用）→ 像军舰光荣退役一样，让老系统体面安全退网。",
+    "relatives": [
+      "commission",
+      "mission",
+      "retire",
+      "sunset"
+    ],
+    "synonyms": [
+      "retire",
+      "sunset",
+      "tear down"
+    ],
+    "antonyms": [
+      "provision",
+      "commission",
+      "launch"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "handshake",
+    "wordId": "v000084",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "hand",
+        "kind": "whole",
+        "meaning": "手"
+      },
+      {
+        "text": "shake",
+        "kind": "whole",
+        "meaning": "握动"
+      }
+    ],
+    "etymology": "借用人类见面握手的礼节，在电信与 TCP/IP 协议中形象指代通信双方的建连确认交换。",
+    "mnemonic": "hand（手）+ shake（握一下）→ 两台机器通信前先像人一样互相握手报家门（SYN → SYN-ACK → ACK）。",
+    "relatives": [
+      "three-way handshake",
+      "TLS handshake",
+      "SYN-ACK"
+    ],
+    "synonyms": [
+      "connection negotiation",
+      "session establishment"
+    ],
+    "antonyms": [
+      "connection reset",
+      "teardown"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "bandwidth",
+    "wordId": "v000085",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "band",
+        "kind": "whole",
+        "meaning": "频带、通道"
+      },
+      {
+        "text": "width",
+        "kind": "whole",
+        "meaning": "宽度"
+      }
+    ],
+    "etymology": "源自无线电通信中的“频带宽度”，后扩展至数字网络传输容量及现代职场的个人时间精力。",
+    "mnemonic": "band（频段/管道带）+ width（宽度）→ 技术上指网络管道宽度，职场里指你日程表上还能塞进任务的“带宽”。",
+    "relatives": [
+      "broadband",
+      "throughput",
+      "capacity"
+    ],
+    "synonyms": [
+      "link capacity",
+      "available capacity"
+    ],
+    "antonyms": [
+      "narrow pipe",
+      "overload"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "jitter",
+    "wordId": "v000086",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "jitter",
+        "kind": "whole",
+        "meaning": "微颤、不规则抖动"
+      }
+    ],
+    "etymology": "20世纪初美式英语词汇，原指紧张颤抖，后进入电子学、网络通信与分布式系统工程。",
+    "mnemonic": "jitter 原意“紧张发抖”→ 网络信号发抖就是延迟忽长忽短，重试加抖动就是故意错峰别同时冲锋。",
+    "relatives": [
+      "backoff",
+      "latency",
+      "packet loss"
+    ],
+    "synonyms": [
+      "latency variance",
+      "signal fluctuation"
+    ],
+    "antonyms": [
+      "steady latency",
+      "deterministic timing"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "route propagation",
+    "wordId": "v000087",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "route",
+        "kind": "whole",
+        "meaning": "网络路由路径"
+      },
+      {
+        "text": "propagation",
+        "kind": "whole",
+        "meaning": "传播、扩散（拉丁语 propagare 繁殖蔓延）"
+      }
+    ],
+    "etymology": "propagate 源自拉丁语 propagare（压条繁殖、向外扩散），网络工程借指路由信息在网络设备间的自动扩散。",
+    "mnemonic": "route（路由）+ pro-（向前）+ pag（扎根蔓延）+ -ation → 学来的路由自动蔓延填进各个子网路由表。",
+    "relatives": [
+      "propagate",
+      "route table",
+      "route advertisement"
+    ],
+    "synonyms": [
+      "dynamic route distribution"
+    ],
+    "antonyms": [
+      "static route entry"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "route advertisement",
+    "wordId": "v000088",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "route",
+        "kind": "whole",
+        "meaning": "路由"
+      },
+      {
+        "text": "advertisement",
+        "kind": "whole",
+        "meaning": "宣告、通告（拉丁语 ad- + vertere 转向引起注意）"
+      }
+    ],
+    "etymology": "advertise 源自拉丁语 advertere（使注意、通告），在 BGP 等路由协议中专指通告可达网络前缀。",
+    "mnemonic": "route（网段路由）+ advertisement（广播通告）→ 路由器大喊“10.20.0.0/16 在我这儿，找它发给我！”。",
+    "relatives": [
+      "advertise",
+      "route propagation",
+      "BGP prefix"
+    ],
+    "synonyms": [
+      "prefix announcement",
+      "BGP announcement"
+    ],
+    "antonyms": [
+      "route withdrawal"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "encapsulation",
+    "wordId": "v000089",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "en-",
+        "kind": "prefix",
+        "meaning": "装入、包进"
+      },
+      {
+        "text": "capsul",
+        "kind": "root",
+        "meaning": "小盒、胶囊（拉丁语 capsula）"
+      },
+      {
+        "text": "-ation",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示过程"
+      }
+    ],
+    "etymology": "源自拉丁语 capsula（小盒子、胶囊），加前缀 en- 与后缀 -ation 表示装入封装。",
+    "mnemonic": "en-（装入）+ capsul（胶囊，同 capsule）+ -ation → 把内部数据像药粉一样严密装进外层协议胶囊里。",
+    "relatives": [
+      "encapsulate",
+      "capsule",
+      "decapsulation"
+    ],
+    "synonyms": [
+      "wrapping",
+      "tunneling",
+      "information hiding"
+    ],
+    "antonyms": [
+      "decapsulation",
+      "unwrapping"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "resolution",
+    "wordId": "v000090",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "再次、彻底"
+      },
+      {
+        "text": "solut",
+        "kind": "root",
+        "meaning": "松开、解开（拉丁语 solvere）"
+      },
+      {
+        "text": "-ion",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 resolvere（解开、分解清楚），引申出“解析”“解决”和“分辨率”等含义。",
+    "mnemonic": "re-（彻底）+ solut（解开，同 solve）+ -ion → 既能“解开”域名拿到 IP，也能把线上故障彻底“解开”闭环。",
+    "relatives": [
+      "resolve",
+      "unresolved",
+      "solution",
+      "MTTR"
+    ],
+    "synonyms": [
+      "DNS lookup",
+      "closure",
+      "fix"
+    ],
+    "antonyms": [
+      "unresolved issue",
+      "lookup failure"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "traffic flow",
+    "wordId": "v000091",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "traffic",
+        "kind": "whole",
+        "meaning": "网络流量"
+      },
+      {
+        "text": "flow",
+        "kind": "whole",
+        "meaning": "流动路径"
+      }
+    ],
+    "etymology": "网络工程标准复合术语，描述数据包穿过各级网络设备的完整路径。",
+    "mnemonic": "traffic（网络数据包车流）+ flow（流向轨迹）→ 像城市交通航拍一样看清每个包从哪来、经哪走、回哪去。",
+    "relatives": [
+      "VPC Flow Logs",
+      "data flow",
+      "ingress",
+      "egress"
+    ],
+    "synonyms": [
+      "packet path",
+      "network flow",
+      "data stream"
+    ],
+    "antonyms": [
+      "dropped traffic",
+      "blackhole"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "bidirectional",
+    "wordId": "v000092",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "bi-",
+        "kind": "prefix",
+        "meaning": "二、双（拉丁语 bi-）"
+      },
+      {
+        "text": "direction",
+        "kind": "root",
+        "meaning": "方向"
+      },
+      {
+        "text": "-al",
+        "kind": "suffix",
+        "meaning": "形容词后缀"
+      }
+    ],
+    "etymology": "由拉丁前缀 bi-（双）+ direction（方向）+ -al 构成。",
+    "mnemonic": "bi-（双，同 bicycle/binary）+ direction（方向）+ -al → 双向车道，来去都畅通。",
+    "relatives": [
+      "unidirectional",
+      "binary",
+      "BFD"
+    ],
+    "synonyms": [
+      "two-way",
+      "full-duplex"
+    ],
+    "antonyms": [
+      "unidirectional",
+      "one-way"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "orchestration",
+    "wordId": "v000093",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "orchestr",
+        "kind": "root",
+        "meaning": "交响乐团（源自希腊语 orkhēstra）"
+      },
+      {
+        "text": "-ation",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示编排协同的过程"
+      }
+    ],
+    "etymology": "源自音乐中“为管弦乐队编曲指挥”，IT 工程借指统一调度大量容器与分布式任务。",
+    "mnemonic": "orchestra（交响乐团）+ -tion → 像乐团指挥棒一样，让成百上千个容器按节拍调度、自愈、扩缩。",
+    "relatives": [
+      "orchestrate",
+      "orchestrator",
+      "choreography"
+    ],
+    "synonyms": [
+      "automated scheduling",
+      "coordination"
+    ],
+    "antonyms": [
+      "manual deployment"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "replica",
+    "wordId": "v000094",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "再次"
+      },
+      {
+        "text": "plic",
+        "kind": "root",
+        "meaning": "折叠、复制（拉丁语 plicare）"
+      },
+      {
+        "text": "-a",
+        "kind": "suffix",
+        "meaning": "名词词尾（经意大利语）"
+      }
+    ],
+    "etymology": "经由意大利语 replica 源自拉丁语 replicare（复制），原指艺术品精确复制件，IT 中指 Pod 或数据库副本。",
+    "mnemonic": "re-（再）+ plic（折叠复写）+ -a → 按同一份镜像模板精确复刻出来的多胞胎节点。",
+    "relatives": [
+      "replication",
+      "replicate",
+      "ReplicaSet"
+    ],
+    "synonyms": [
+      "clone",
+      "redundant copy",
+      "standby instance"
+    ],
+    "antonyms": [
+      "singleton"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "node affinity",
+    "wordId": "v000095",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "node",
+        "kind": "whole",
+        "meaning": "集群工作节点"
+      },
+      {
+        "text": "affinity",
+        "kind": "whole",
+        "meaning": "亲和力、倾向性（拉丁语 affinitas 相邻关系）"
+      }
+    ],
+    "etymology": "affinity 源自拉丁语 affinitas（毗邻、亲近，ad- + finis 边界），Kubernetes 借指 Pod 与节点的调度匹配偏好。",
+    "mnemonic": "node（宿主机节点）+ af-（向）+ fin（边界相近）+ -ity → Pod 对带特定标签的节点产生“磁铁般的亲近吸引力”。",
+    "relatives": [
+      "anti-affinity",
+      "nodeSelector",
+      "taint"
+    ],
+    "synonyms": [
+      "placement constraint",
+      "scheduling preference"
+    ],
+    "antonyms": [
+      "node anti-affinity"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "readiness probe",
+    "wordId": "v000096",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "readiness",
+        "kind": "whole",
+        "meaning": "就绪状态"
+      },
+      {
+        "text": "probe",
+        "kind": "whole",
+        "meaning": "探针、探测检查（拉丁语 probare 检验）"
+      }
+    ],
+    "etymology": "Kubernetes 核心健康检查术语，probe 源自拉丁语 probare（测试、检验）。",
+    "mnemonic": "readiness（准备就绪度）+ probe（探测器）→ 就像餐厅门口问“厨房备好菜了吗？备好再放客人进来”。",
+    "relatives": [
+      "liveness probe",
+      "startup probe",
+      "health check"
+    ],
+    "synonyms": [
+      "traffic readiness check"
+    ],
+    "antonyms": [
+      "unverified routing"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "liveness probe",
+    "wordId": "v000097",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "liveness",
+        "kind": "whole",
+        "meaning": "存活状态"
+      },
+      {
+        "text": "probe",
+        "kind": "whole",
+        "meaning": "探针检查"
+      }
+    ],
+    "etymology": "Kubernetes 官方健康检查术语，与 readiness probe、startup probe 构成完整容器探活体系。",
+    "mnemonic": "liveness（是否还活着）+ probe（探针）→ 像医生测脉搏，没脉搏了立刻电击重启。",
+    "relatives": [
+      "readiness probe",
+      "startup probe",
+      "CrashLoopBackOff"
+    ],
+    "synonyms": [
+      "heartbeat check",
+      "process health probe"
+    ],
+    "antonyms": [
+      "passive failure"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "eviction",
+    "wordId": "v000098",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "e-",
+        "kind": "prefix",
+        "meaning": "向外（来自 ex-）"
+      },
+      {
+        "text": "vict",
+        "kind": "root",
+        "meaning": "征服、驱逐（拉丁语 vincere）"
+      },
+      {
+        "text": "-ion",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 evincere（驱逐、逐出），原为法律“驱逐租户”，Kubernetes 借指清理节点上的 Pod。",
+    "mnemonic": "e-（向外）+ vict（征服赶走，同 victory）+ -ion → 房东（节点）空间不够了，把租客（Pod）强制清退搬走。",
+    "relatives": [
+      "evict",
+      "PodDisruptionBudget",
+      "drain"
+    ],
+    "synonyms": [
+      "node removal",
+      "pod displacement"
+    ],
+    "antonyms": [
+      "scheduling",
+      "admission"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "desired state",
+    "wordId": "v000099",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "desired",
+        "kind": "whole",
+        "meaning": "期望的、目标的"
+      },
+      {
+        "text": "state",
+        "kind": "whole",
+        "meaning": "状态"
+      }
+    ],
+    "etymology": "控制论与声明式云原生系统核心术语，与 actual/observed state 构成闭环对比。",
+    "mnemonic": "desired（蓝图里期望达成的）+ state（系统状态）→ Git 里的 YAML/HCL 就是期望状态蓝图。",
+    "relatives": [
+      "reconciliation",
+      "declarative",
+      "state drift"
+    ],
+    "synonyms": [
+      "target state",
+      "declared state"
+    ],
+    "antonyms": [
+      "drifted state",
+      "actual state"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list02",
+    "word": "reconciliation",
+    "wordId": "v000100",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "重新、拉回"
+      },
+      {
+        "text": "concil",
+        "kind": "root",
+        "meaning": "召集、调和（拉丁语 conciliare）"
+      },
+      {
+        "text": "-iation",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 reconciliare（重新调和一致），在会计中指对账，在 Kubernetes 中指控制器调谐循环。",
+    "mnemonic": "re-（重新）+ concil（拉到一起议和）+ -iation → 不断把跑偏的现状拉回和期望蓝图握手言和。",
+    "relatives": [
+      "reconcile",
+      "desired state",
+      "drift"
+    ],
+    "synonyms": [
+      "state convergence",
+      "control loop healing"
+    ],
+    "antonyms": [
+      "configuration drift",
+      "divergence"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "sidecar",
+    "wordId": "v000101",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "side",
+        "kind": "whole",
+        "meaning": "侧边、并行"
+      },
+      {
+        "text": "car",
+        "kind": "whole",
+        "meaning": "车厢（原指摩托边车）"
+      }
+    ],
+    "etymology": "借用摩托车旁挂边车（sidecar）的形象，在容器编排中专指伴随主应用容器运行的辅助容器。",
+    "mnemonic": "side（旁边）+ car（摩托车边斗）→ 像挂在摩托车旁边的边斗一样，主容器专注业务，边斗负责日志、加密和监控。",
+    "relatives": [
+      "sidecar pattern",
+      "service mesh",
+      "init container"
+    ],
+    "synonyms": [
+      "companion container",
+      "helper proxy"
+    ],
+    "antonyms": [
+      "standalone service"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "manifest",
+    "wordId": "v000102",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "mani",
+        "kind": "root",
+        "meaning": "手（拉丁语 manus）"
+      },
+      {
+        "text": "fest",
+        "kind": "root",
+        "meaning": "触及、明显（拉丁语 manifestus）"
+      }
+    ],
+    "etymology": "源自拉丁语 manifestus（一目了然的），后在航运业指“载货清单”，容器技术直接沿用此海运隐喻。",
+    "mnemonic": "mani（手，拉丁语 manus）+ fest（抓住/清晰可见）→ 原指轮船货单清单，现在指装进集装箱（Docker/K8s）的声明清单。",
+    "relatives": [
+      "manifestation",
+      "manual",
+      "container"
+    ],
+    "synonyms": [
+      "resource spec",
+      "deployment YAML",
+      "descriptor"
+    ],
+    "antonyms": [
+      "ad-hoc CLI command"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "graceful shutdown",
+    "wordId": "v000103",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "graceful",
+        "kind": "whole",
+        "meaning": "优雅从容的、平滑的"
+      },
+      {
+        "text": "shutdown",
+        "kind": "whole",
+        "meaning": "停机、关闭"
+      }
+    ],
+    "etymology": "软件工程与操作系统标准复合术语，对应优雅降级（graceful degradation）与优雅停机。",
+    "mnemonic": "graceful（从容优雅的）+ shutdown（关机停服）→ 餐厅打烊前先挂“停止迎客”牌，等桌上的客人都吃完结账再关灯。",
+    "relatives": [
+      "graceful degradation",
+      "SIGTERM",
+      "drain"
+    ],
+    "synonyms": [
+      "clean termination",
+      "controlled draining"
+    ],
+    "antonyms": [
+      "abrupt kill",
+      "crash",
+      "SIGKILL"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "idempotent",
+    "wordId": "v000104",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "idem",
+        "kind": "root",
+        "meaning": "相同的（拉丁语 idem）"
+      },
+      {
+        "text": "potent",
+        "kind": "root",
+        "meaning": "有力量的、产生效果的（拉丁语 potens）"
+      }
+    ],
+    "etymology": "19世纪数学家本杰明·皮尔斯造词（idem 相同 + potent 幂/效力），意为运算多次结果不变，后成为分布式系统核心词。",
+    "mnemonic": "idem（拉丁语“相同”）+ potent（力量/效果）→ 执行一次和执行十次，效果完全相同。",
+    "relatives": [
+      "idempotency",
+      "identical",
+      "potential"
+    ],
+    "synonyms": [
+      "retry-safe",
+      "repeat-invariant"
+    ],
+    "antonyms": [
+      "non-idempotent",
+      "side-effecting"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "immutable",
+    "wordId": "v000105",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "im-",
+        "kind": "prefix",
+        "meaning": "否定、不（in- 在 m 前同化）"
+      },
+      {
+        "text": "mut",
+        "kind": "root",
+        "meaning": "变化、改变（拉丁语 mutare）"
+      },
+      {
+        "text": "-able",
+        "kind": "suffix",
+        "meaning": "形容词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 immutabilis（不可改变的），由 in-（不）+ mutare（改变）构成。",
+    "mnemonic": "im-（不）+ mut（改变，同 mutate/mutation）+ -able → 烧录封装好就绝不原地改动，想改就发新版替换。",
+    "relatives": [
+      "immutability",
+      "mutable",
+      "mutate",
+      "commute"
+    ],
+    "synonyms": [
+      "unchangeable",
+      "tamper-proof",
+      "fixed"
+    ],
+    "antonyms": [
+      "mutable",
+      "in-place patched"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "reproducible",
+    "wordId": "v000106",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "再次"
+      },
+      {
+        "text": "pro-",
+        "kind": "prefix",
+        "meaning": "向前"
+      },
+      {
+        "text": "duc",
+        "kind": "root",
+        "meaning": "引导、产生（拉丁语 ducere）"
+      },
+      {
+        "text": "-ible",
+        "kind": "suffix",
+        "meaning": "形容词后缀，表示能够"
+      }
+    ],
+    "etymology": "源自 re-（再）+ produce（产生，拉丁语 producere）+ -ible。",
+    "mnemonic": "re-（再次）+ produc（产出，同 produce）+ -ible → 不管谁在什么机器上跑，都能再次产出分毫不差的结果。",
+    "relatives": [
+      "reproduce",
+      "reproducible steps",
+      "produce",
+      "product"
+    ],
+    "synonyms": [
+      "repeatable",
+      "replicable",
+      "deterministic"
+    ],
+    "antonyms": [
+      "flaky",
+      "non-deterministic"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "revert",
+    "wordId": "v000107",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "向回"
+      },
+      {
+        "text": "vert",
+        "kind": "root",
+        "meaning": "转、扭转（拉丁语 vertere）"
+      }
+    ],
+    "etymology": "源自拉丁语 revertere（转回、恢复原状），由 re-（回）+ vertere（转）构成。",
+    "mnemonic": "re-（向回）+ vert（转，同 convert/invert）→ 发现线上异常立刻掉头转回上一个安全版本。",
+    "relatives": [
+      "reversion",
+      "convert",
+      "invert",
+      "divert"
+    ],
+    "synonyms": [
+      "roll back",
+      "undo",
+      "restore"
+    ],
+    "antonyms": [
+      "roll forward",
+      "commit"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "regression testing",
+    "wordId": "v000108",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "向后、倒退"
+      },
+      {
+        "text": "gress",
+        "kind": "root",
+        "meaning": "行走、迈步（拉丁语 gradi）"
+      },
+      {
+        "text": "-ion",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      },
+      {
+        "text": "testing",
+        "kind": "whole",
+        "meaning": "测试"
+      }
+    ],
+    "etymology": "regression 源自拉丁语 regredi（向后退行），软件工程中指“原有正常功能发生倒退故障”。",
+    "mnemonic": "re-（向后）+ gress（走，同 progress）→ 防止系统改完新功能反而“往回倒退”的防护网测试。",
+    "relatives": [
+      "regress",
+      "progress",
+      "ingress",
+      "egress"
+    ],
+    "synonyms": [
+      "non-regression verification"
+    ],
+    "antonyms": [
+      "untested release"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "test fixture",
+    "wordId": "v000109",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "test",
+        "kind": "whole",
+        "meaning": "测试"
+      },
+      {
+        "text": "fixture",
+        "kind": "whole",
+        "meaning": "固定装置、基准夹具（源自拉丁语 figere 固定）"
+      }
+    ],
+    "etymology": "借用制造业“检验夹具（holding fixture）”的概念，指保证软件测试可重复运行的固定初始状态。",
+    "mnemonic": "test（测试）+ fixture（固定夹具）→ 像工厂质检台上的精密夹具一样，把测试输入和环境牢牢固定住。",
+    "relatives": [
+      "fix",
+      "mock",
+      "stub",
+      "harness"
+    ],
+    "synonyms": [
+      "test baseline",
+      "test setup",
+      "seed dataset"
+    ],
+    "antonyms": [
+      "live production data"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "reproduce",
+    "wordId": "v000110",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "再次"
+      },
+      {
+        "text": "produce",
+        "kind": "root",
+        "meaning": "产生、制造"
+      }
+    ],
+    "etymology": "由 re-（再次）+ produce（产生，来自拉丁语 producere）构成。",
+    "mnemonic": "re-（再次）+ produce（产生出来）→ 把线上冒出来的 bug 在测试环境再精确“生”出来一次。",
+    "relatives": [
+      "reproducible",
+      "reproducible steps",
+      "reproduction"
+    ],
+    "synonyms": [
+      "recreate",
+      "replicate",
+      "trigger again"
+    ],
+    "antonyms": [
+      "cannot reproduce"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "discrepancy",
+    "wordId": "v000111",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "dis-",
+        "kind": "prefix",
+        "meaning": "分开、不一致"
+      },
+      {
+        "text": "crep",
+        "kind": "root",
+        "meaning": "作响、发声（拉丁语 crepare）"
+      },
+      {
+        "text": "-ancy",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 discrepare（发声不合拍、意见或数据不一致）。",
+    "mnemonic": "dis-（分开不合拍）+ crep（发出响声）+ -ancy → 两个本该齐奏的乐器发出不和谐的杂音，即对不上的差异。",
+    "relatives": [
+      "discrepant",
+      "reconcile",
+      "mismatch"
+    ],
+    "synonyms": [
+      "inconsistency",
+      "mismatch",
+      "variance"
+    ],
+    "antonyms": [
+      "consistency",
+      "parity",
+      "exact match"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "severity",
+    "wordId": "v000112",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "sever",
+        "kind": "root",
+        "meaning": "严峻的、严重的（拉丁语 severus）"
+      },
+      {
+        "text": "-ity",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示程度"
+      }
+    ],
+    "etymology": "源自拉丁语 severitas（严峻程度），来自 severus（严厉、严重）。",
+    "mnemonic": "sever（严厉严峻，同 severe）+ -ity → 决定半夜要不要叫醒全员拉起作战室的定级标尺。",
+    "relatives": [
+      "severe",
+      "severely",
+      "SEV-1"
+    ],
+    "synonyms": [
+      "criticality",
+      "impact level"
+    ],
+    "antonyms": [
+      "triviality",
+      "low impact"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "reproducible steps",
+    "wordId": "v000113",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "reproducible",
+        "kind": "whole",
+        "meaning": "可复现的"
+      },
+      {
+        "text": "steps",
+        "kind": "whole",
+        "meaning": "操作步骤"
+      }
+    ],
+    "etymology": "软件测试与缺陷管理标准复合短语，日常口语常简称 repro steps。",
+    "mnemonic": "reproducible（可稳定重现的）+ steps（1-2-3 清晰步骤）→ 让接手排查的同事照着点就能立刻复现。",
+    "relatives": [
+      "reproduce",
+      "repro",
+      "bug report"
+    ],
+    "synonyms": [
+      "steps to reproduce",
+      "repro steps"
+    ],
+    "antonyms": [
+      "vague bug report"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "symptom",
+    "wordId": "v000114",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "sym-",
+        "kind": "prefix",
+        "meaning": "共同、伴随（希腊语 syn-）"
+      },
+      {
+        "text": "ptom",
+        "kind": "root",
+        "meaning": "发生、落下（希腊语 piptein）"
+      }
+    ],
+    "etymology": "源自希腊语 symptōma（伴随发生的现象、病征），由 syn-（共同）+ piptein（发生）构成。",
+    "mnemonic": "sym-（一起）+ ptom（落下发生）→ 借用医学“症状”，线上报错和告警就是系统发烧流鼻涕的症状。",
+    "relatives": [
+      "symptomatic",
+      "root cause",
+      "triage"
+    ],
+    "synonyms": [
+      "manifestation",
+      "indicator",
+      "warning sign"
+    ],
+    "antonyms": [
+      "root cause",
+      "underlying cause"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "intermittent",
+    "wordId": "v000115",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "inter-",
+        "kind": "prefix",
+        "meaning": "在……之间、间隔"
+      },
+      {
+        "text": "mitt",
+        "kind": "root",
+        "meaning": "发送、暂停放出（拉丁语 mittere）"
+      },
+      {
+        "text": "-ent",
+        "kind": "suffix",
+        "meaning": "形容词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 intermittere（中断片刻、间歇发生），由 inter-（间隔）+ mittere（释放）构成。",
+    "mnemonic": "inter-（间隔）+ mitt（放出，同 transmit）+ -ent → 隔一会儿冒出来一次，断断续续。",
+    "relatives": [
+      "intermittently",
+      "transmit",
+      "emit",
+      "commit"
+    ],
+    "synonyms": [
+      "sporadic",
+      "periodic",
+      "flaky"
+    ],
+    "antonyms": [
+      "continuous",
+      "persistent",
+      "constant"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "anomaly",
+    "wordId": "v000116",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "an-",
+        "kind": "prefix",
+        "meaning": "不、非（希腊语否定前缀）"
+      },
+      {
+        "text": "omal",
+        "kind": "root",
+        "meaning": "均匀的、平齐的（希腊语 homalos）"
+      },
+      {
+        "text": "-y",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自希腊语 anōmalia（不均匀、偏离常规），由 an-（不）+ homalos（平坦一致）构成。",
+    "mnemonic": "an-（不）+ omal（平坦均匀，希腊语 homalos）+ -y → 原本平缓的监控基线突然冒出不正常的尖峰。",
+    "relatives": [
+      "anomalous",
+      "anomaly detection",
+      "baseline"
+    ],
+    "synonyms": [
+      "deviation",
+      "irregularity",
+      "outlier"
+    ],
+    "antonyms": [
+      "baseline",
+      "normality"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "threshold",
+    "wordId": "v000117",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "threshold",
+        "kind": "whole",
+        "meaning": "门槛、临界值（源自古英语 þrescold）"
+      }
+    ],
+    "etymology": "源自古英语 þrescold（门口的门槛），现代科学与工程中借指触发状态变化或告警的临界数值。",
+    "mnemonic": "原意是“门槛（thresh + hold）”→ 跨过这道门槛线，监控告警或自动扩容就会立刻触发。",
+    "relatives": [
+      "alert threshold",
+      "breach",
+      "baseline"
+    ],
+    "synonyms": [
+      "cutoff",
+      "trigger level",
+      "boundary"
+    ],
+    "antonyms": [
+      "unbounded range"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "metric",
+    "wordId": "v000118",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "metr",
+        "kind": "root",
+        "meaning": "测量、计量（希腊语 metron）"
+      },
+      {
+        "text": "-ic",
+        "kind": "suffix",
+        "meaning": "名词/形容词后缀"
+      }
+    ],
+    "etymology": "源自希腊语 metron（尺度、测量），现代工程与数据分析中指量化指标。",
+    "mnemonic": "metr（测量，同 meter/telemetry）+ -ic → 可观测性仪表盘上跳动的数字标尺。",
+    "relatives": [
+      "telemetry",
+      "parameter",
+      "meter",
+      "symmetry"
+    ],
+    "synonyms": [
+      "measurement",
+      "indicator",
+      "telemetry data"
+    ],
+    "antonyms": [
+      "guesswork",
+      "anecdote"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "trace",
+    "wordId": "v000119",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "trace",
+        "kind": "root",
+        "meaning": "足迹、拉出轨迹（源自拉丁语 trahere 拉、拖）"
+      }
+    ],
+    "etymology": "经由古法语 tracier（循迹追寻）源自拉丁语 tractus（轨迹、拉动）。",
+    "mnemonic": "trace（顺着足迹一路追踪）→ 给每个请求挂上 Trace ID，跨十个微服务也能秒查慢在哪一跳。",
+    "relatives": [
+      "tracing",
+      "stack trace",
+      "traceroute",
+      "track"
+    ],
+    "synonyms": [
+      "call chain",
+      "track down",
+      "follow"
+    ],
+    "antonyms": [
+      "blind spot"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "correlate",
+    "wordId": "v000120",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "cor-",
+        "kind": "prefix",
+        "meaning": "共同、互相（com- 同化形式）"
+      },
+      {
+        "text": "relate",
+        "kind": "root",
+        "meaning": "关联、联系"
+      }
+    ],
+    "etymology": "由前缀 cor-（相互）+ relate（关联，拉丁语 referre）构成。",
+    "mnemonic": "cor-（共同，com- 在 r 前同化）+ relate（关联）→ 把分散在 AWS、OCI 和 K8s 里的线索拼成同一张时间线真相图。",
+    "relatives": [
+      "correlation",
+      "relate",
+      "relative",
+      "relationship"
+    ],
+    "synonyms": [
+      "cross-reference",
+      "connect",
+      "map together"
+    ],
+    "antonyms": [
+      "isolate",
+      "view in silos"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "remediate",
+    "wordId": "v000121",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "re-",
+        "kind": "prefix",
+        "meaning": "再次、恢复"
+      },
+      {
+        "text": "med",
+        "kind": "root",
+        "meaning": "医治、疗愈（拉丁语 mederi，同 medicine）"
+      },
+      {
+        "text": "-iate",
+        "kind": "suffix",
+        "meaning": "动词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 remedium（药方、补救措施），词根来自 mederi（治疗）。",
+    "mnemonic": "remed（药方、补救，同 remedy）+ -iate → 对症下药把安全漏洞或线上故障彻底治愈。",
+    "relatives": [
+      "remediation",
+      "remedy",
+      "medicine",
+      "medical"
+    ],
+    "synonyms": [
+      "rectify",
+      "resolve",
+      "heal",
+      "patch"
+    ],
+    "antonyms": [
+      "leave exposed",
+      "neglect"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "escalate",
+    "wordId": "v000122",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "escal",
+        "kind": "root",
+        "meaning": "阶梯、攀升（来自拉丁语 scala 梯子）"
+      },
+      {
+        "text": "-ate",
+        "kind": "suffix",
+        "meaning": "动词后缀"
+      }
+    ],
+    "etymology": "由 escalator（自动扶梯，词根源自拉丁语 scala 梯子）逆向派生出的动词，意为逐级升级。",
+    "mnemonic": "escal（扶梯，同 escalator）+ -ate → 问题解决不了时，乘自动扶梯迅速送往更高层级专家或管理层处理。",
+    "relatives": [
+      "escalation",
+      "escalator",
+      "scale"
+    ],
+    "synonyms": [
+      "elevate",
+      "raise to higher tier"
+    ],
+    "antonyms": [
+      "de-escalate",
+      "resolve at L1"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "postmortem",
+    "wordId": "v000123",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "post-",
+        "kind": "prefix",
+        "meaning": "在……之后（拉丁语 post）"
+      },
+      {
+        "text": "mortem",
+        "kind": "root",
+        "meaning": "死亡、终止（拉丁语 mors / mortis）"
+      }
+    ],
+    "etymology": "源自拉丁语 post mortem（死后检查），软件工程与 SRE 借指事故发生后的深度复盘分析。",
+    "mnemonic": "post-（在……之后）+ mort（死亡，拉丁语 mors）→ 原意“尸检”，IT 借指对挂掉的生产故障做科学解剖复盘。",
+    "relatives": [
+      "post-mortem",
+      "mortal",
+      "immortal",
+      "retrospective"
+    ],
+    "synonyms": [
+      "incident review",
+      "after-action report",
+      "COE"
+    ],
+    "antonyms": [
+      "premortem"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "prevent recurrence",
+    "wordId": "v000124",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "prevent",
+        "kind": "whole",
+        "meaning": "预防、阻止（pre- + venire 先行拦住）"
+      },
+      {
+        "text": "recurrence",
+        "kind": "whole",
+        "meaning": "再次发生（re- + currere 再次出现）"
+      }
+    ],
+    "etymology": "recurrence 源自拉丁语 recurrere（跑回、重现），与 prevent 组成工程复盘标准动宾搭配。",
+    "mnemonic": "prevent（阻挡防止）+ re-（再次）+ cur（跑回来，同 occur/current）+ -ence → 装上护栏，不让同一个坑再跑回来。",
+    "relatives": [
+      "recur",
+      "occur",
+      "preventive",
+      "guardrail"
+    ],
+    "synonyms": [
+      "stop from recurring",
+      "eliminate repeat incidents"
+    ],
+    "antonyms": [
+      "repeat failure",
+      "recurring outage"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "resource constraint",
+    "wordId": "v000125",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "resource",
+        "kind": "whole",
+        "meaning": "资源（人力、算力、预算）"
+      },
+      {
+        "text": "constraint",
+        "kind": "whole",
+        "meaning": "约束、限制"
+      }
+    ],
+    "etymology": "项目管理与云计算复合术语，指项目或系统运行面临的资源上限。",
+    "mnemonic": "resource（人力/算力/预算）+ constraint（硬框约束）→ 巧妇难为无米之炊时，如何做优先级取舍。",
+    "relatives": [
+      "resource allocation",
+      "constraint",
+      "quota"
+    ],
+    "synonyms": [
+      "capacity limitation",
+      "staffing shortage"
+    ],
+    "antonyms": [
+      "abundant capacity"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "contingency plan",
+    "wordId": "v000126",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "con-",
+        "kind": "prefix",
+        "meaning": "共同、伴随"
+      },
+      {
+        "text": "ting",
+        "kind": "root",
+        "meaning": "触及、偶发（拉丁语 tangere）"
+      },
+      {
+        "text": "-ency",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示可能发生的意外"
+      },
+      {
+        "text": "plan",
+        "kind": "whole",
+        "meaning": "预案、计划"
+      }
+    ],
+    "etymology": "contingency 源自拉丁语 contingere（触及、偶然发生），与 plan 组成标准风险管理短语。",
+    "mnemonic": "con-（共同）+ ting（触碰发生，同 contact）+ -ency + plan → 万一“突发状况碰上了”，马上掏出的 Plan B。",
+    "relatives": [
+      "contingent",
+      "contact",
+      "tangible",
+      "Plan B"
+    ],
+    "synonyms": [
+      "fallback plan",
+      "Plan B",
+      "backup strategy"
+    ],
+    "antonyms": [
+      "single-path bet"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "technical debt",
+    "wordId": "v000127",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "technical",
+        "kind": "whole",
+        "meaning": "技术层面的"
+      },
+      {
+        "text": "debt",
+        "kind": "whole",
+        "meaning": "债务、欠账（拉丁语 debitum，b 不发音）"
+      }
+    ],
+    "etymology": "软件工程经典金融隐喻，借用借债付息形象说明短期工程妥协带来的长期复利维护成本。",
+    "mnemonic": "technical（技术上的）+ debt（欠债，b 不发音）→ 借了今天赶工期的快钱，将来要连本带利还维护时间。",
+    "relatives": [
+      "debt",
+      "refactor",
+      "maintainability"
+    ],
+    "synonyms": [
+      "tech debt",
+      "code debt",
+      "design debt"
+    ],
+    "antonyms": [
+      "clean architecture"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "backlog",
+    "wordId": "v000128",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "back",
+        "kind": "whole",
+        "meaning": "后备、积存"
+      },
+      {
+        "text": "log",
+        "kind": "whole",
+        "meaning": "大木柴（原指壁炉后部备用大木）"
+      }
+    ],
+    "etymology": "17世纪原指壁炉深处留作火种储备的大木柴，19世纪引申为积压待办订单，敏捷开发沿用为需求待办池。",
+    "mnemonic": "back（背后储备）+ log（备用的原木，非日志）→ 排好优先级、随时等下个 Sprint 拉进来做的需求池。",
+    "relatives": [
+      "product backlog",
+      "sprint backlog",
+      "refinement"
+    ],
+    "synonyms": [
+      "work queue",
+      "task reserve",
+      "pending stories"
+    ],
+    "antonyms": [
+      "completed archive"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "bottleneck analysis",
+    "wordId": "v000129",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "bottleneck",
+        "kind": "whole",
+        "meaning": "瓶颈环节"
+      },
+      {
+        "text": "analysis",
+        "kind": "whole",
+        "meaning": "分析剖析（希腊语 ana- + lyein 拆解）"
+      }
+    ],
+    "etymology": "工程优化与项目管理复合术语，结合瓶颈隐喻与希腊语来源的 analysis（分解剖析）。",
+    "mnemonic": "bottleneck（瓶颈）+ analysis（系统剖析）→ 用数据而非拍脑袋，精准揪出拖慢全局的那一环。",
+    "relatives": [
+      "bottleneck",
+      "analyze",
+      "profiling"
+    ],
+    "synonyms": [
+      "constraint analysis",
+      "throughput diagnostics"
+    ],
+    "antonyms": [
+      "guesswork tuning"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "scope creep",
+    "wordId": "v000130",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "scope",
+        "kind": "whole",
+        "meaning": "项目范围（希腊语 skopos 目标视野）"
+      },
+      {
+        "text": "creep",
+        "kind": "whole",
+        "meaning": "悄然蔓延、缓慢爬行"
+      }
+    ],
+    "etymology": "项目管理经典术语，形象比喻未受控的新需求像蔓草一样悄然突破既定项目边界。",
+    "mnemonic": "scope（项目范围边界）+ creep（像藤蔓一样悄悄爬行蔓延）→ 需求不知不觉爬出围栏，把工期拖垮。",
+    "relatives": [
+      "scope",
+      "out of scope",
+      "change request"
+    ],
+    "synonyms": [
+      "requirement creep",
+      "uncontrolled expansion"
+    ],
+    "antonyms": [
+      "strict scope control"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "sign-off",
+    "wordId": "v000131",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "sign",
+        "kind": "whole",
+        "meaning": "签署、确认"
+      },
+      {
+        "text": "off",
+        "kind": "whole",
+        "meaning": "核结、放行"
+      }
+    ],
+    "etymology": "由动词短语 sign off（签字结案/批准）名词化而来的职场与工程管理高频词。",
+    "mnemonic": "sign（签字落款）+ off（核准放行）→ 评审单签下大名，正式放行进入下一阶段。",
+    "relatives": [
+      "sign off",
+      "approval",
+      "gatekeeper"
+    ],
+    "synonyms": [
+      "formal approval",
+      "authorization",
+      "green light"
+    ],
+    "antonyms": [
+      "rejection",
+      "hold"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "compliance",
+    "wordId": "v000132",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "com-",
+        "kind": "prefix",
+        "meaning": "完全、彻底"
+      },
+      {
+        "text": "pli",
+        "kind": "root",
+        "meaning": "填满、履行（拉丁语 complere）"
+      },
+      {
+        "text": "-ance",
+        "kind": "suffix",
+        "meaning": "名词后缀"
+      }
+    ],
+    "etymology": "源自拉丁语 complere（履行、达成），经由动词 comply（遵守）派生出 compliance。",
+    "mnemonic": "com-（完全）+ pli（填满达到，同 complete）+ -ance → 把法规和审计条文的要求逐项完全达标。",
+    "relatives": [
+      "comply",
+      "compliant",
+      "non-compliant",
+      "complete"
+    ],
+    "synonyms": [
+      "conformance",
+      "adherence",
+      "regulatory alignment"
+    ],
+    "antonyms": [
+      "non-compliance",
+      "violation"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "governance",
+    "wordId": "v000133",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "govern",
+        "kind": "root",
+        "meaning": "掌舵、引导治理（拉丁语 gubernare / 希腊语 kybernan）"
+      },
+      {
+        "text": "-ance",
+        "kind": "suffix",
+        "meaning": "名词后缀，表示制度与体系"
+      }
+    ],
+    "etymology": "经由古法语 gouvernance 源自拉丁语 gubernare（掌舵、管理），溯源至希腊语 kybernan（舵手，与 Kubernetes 同源）。",
+    "mnemonic": "govern（掌舵引导，源自希腊语 kybernan，和 Kubernetes 同源！）+ -ance → 为多云体系掌舵定规矩。",
+    "relatives": [
+      "govern",
+      "cybernetics",
+      "Kubernetes"
+    ],
+    "synonyms": [
+      "oversight",
+      "policy framework",
+      "stewardship"
+    ],
+    "antonyms": [
+      "shadow IT",
+      "ungoverned sprawl"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "handover",
+    "wordId": "v000134",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "hand",
+        "kind": "whole",
+        "meaning": "手、递交"
+      },
+      {
+        "text": "over",
+        "kind": "whole",
+        "meaning": "移交给另一方"
+      }
+    ],
+    "etymology": "由动词短语 hand over（移交）名词化而来，广泛用于项目交付与值班交接。",
+    "mnemonic": "hand（手）+ over（递给下一棒）→ 像接力赛稳稳交接棒，不把问题和暗坑掉在地上。",
+    "relatives": [
+      "hand over",
+      "handoff",
+      "knowledge transfer"
+    ],
+    "synonyms": [
+      "handoff",
+      "transition",
+      "knowledge transfer"
+    ],
+    "antonyms": [
+      "abrupt departure",
+      "knowledge silo"
+    ],
+    "sources": []
+  },
+  {
+    "listId": "list03",
+    "word": "lessons learned",
+    "wordId": "v000135",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "lessons",
+        "kind": "whole",
+        "meaning": "教训、经验"
+      },
+      {
+        "text": "learned",
+        "kind": "whole",
+        "meaning": "汲取到的（后置定语）"
+      }
+    ],
+    "etymology": "项目管理与工程复盘固定短语，采用英语后置分词结构（lessons [that were] learned）。",
+    "mnemonic": "lessons（功课/教训）+ learned（切身学到的）→ 踩过的坑不要白踩，沉淀成团队下一次走得更稳的资产。",
+    "relatives": [
+      "retrospective",
+      "postmortem",
+      "takeaway"
+    ],
+    "synonyms": [
+      "key takeaways",
+      "retrospective insights",
+      "best practices"
+    ],
+    "antonyms": [
+      "repeated mistakes"
+    ],
+    "sources": []
+  }
+]

@@ -1,0 +1,105 @@
+Speaker 1: /ˈsaɪd.kɑːr/
+Speaker 1: "sidecar"
+Speaker 2: n.，边车容器（与主容器同 Pod 协同运行的辅助容器）。整词与语义组合：side（侧边、并行）、car（车厢（原指摩托边车））。借用摩托车旁挂边车（sidecar）的形象，在容器编排中专指伴随主应用容器运行的辅助容器。相关词有 sidecar pattern、service mesh、init container，常见词形 sidecar、sidecars、sidecar pattern。常用搭配：sidecar container（边车容器）。可以联想：side（旁边）+ car（摩托车边斗）→ 像挂在摩托车旁边的边斗一样，主容器专注业务，边斗负责日志、加密和监控。
+Speaker 1: /ˈmæn.ə.fest/
+Speaker 1: "manifest"
+Speaker 2: n.，声明式清单文件（K8s YAML / Docker 清单）。构词拆解：mani（手（拉丁语 manus））、fest（触及、明显（拉丁语 manifestus））。源自拉丁语 manifestus（一目了然的），后在航运业指“载货清单”，容器技术直接沿用此海运隐喻。相关词有 manifestation、manual、container，常见词形 manifest、manifests。常用搭配：Kubernetes manifest（Kubernetes 清单文件）。可以联想：mani（手，拉丁语 manus）+ fest（抓住/清晰可见）→ 原指轮船货单清单，现在指装进集装箱（Docker/K8s）的声明清单。
+Speaker 1: /ˈɡreɪs.fəl ˈʃʌt.daʊn/
+Speaker 1: "graceful shutdown"
+Speaker 2: n. phr.，优雅停机（排空在途请求后再退出）。整词与语义组合：graceful（优雅从容的、平滑的）、shutdown（停机、关闭）。软件工程与操作系统标准复合术语，对应优雅降级（graceful degradation）与优雅停机。相关词有 graceful degradation、SIGTERM、drain，常见词形 graceful shutdown、shut down gracefully。常用搭配：handle SIGTERM for graceful shutdown（捕获 SIGTERM 信号实现优雅停机）。可以联想：graceful（从容优雅的）+ shutdown（关机停服）→ 餐厅打烊前先挂“停止迎客”牌，等桌上的客人都吃完结账再关灯。
+Speaker 1: /ˌaɪ.demˈpoʊ.tənt/
+Speaker 1: "idempotent"
+Speaker 2: adj.，幂等的（重复执行多次结果完全一致）。构词拆解：idem（相同的（拉丁语 idem））、potent（有力量的、产生效果的（拉丁语 potens））。19世纪数学家本杰明·皮尔斯造词（idem 相同 + potent 幂/效力），意为运算多次结果不变，后成为分布式系统核心词。相关词有 idempotency、identical、potential，常见词形 idempotent、idempotency、idempotently。常用搭配：idempotent API（幂等接口）。可以联想：idem（拉丁语“相同”）+ potent（力量/效果）→ 执行一次和执行十次，效果完全相同。
+Speaker 1: /ɪˈmjuː.t̬ə.bəl/
+Speaker 1: "immutable"
+Speaker 2: adj.，不可变的（不可原地篡改，更新即重建替换）。构词拆解：im-（否定、不（in- 在 m 前同化））、mut（变化、改变（拉丁语 mutare））、-able（形容词后缀）。源自拉丁语 immutabilis（不可改变的），由 in-（不）+ mutare（改变）构成。相关词有 immutability、mutable、mutate，常见词形 immutable、immutability、mutable。常用搭配：immutable infrastructure（不可变基础设施）。可以联想：im-（不）+ mut（改变，同 mutate/mutation）+ -able → 烧录封装好就绝不原地改动，想改就发新版替换。
+Speaker 1: /ˌriː.prəˈduː.sə.bəl/
+Speaker 1: "reproducible"
+Speaker 2: adj.，可复现的；可稳定重现的（构建/环境/缺陷）。构词拆解：re-（再次）、pro-（向前）、duc（引导、产生（拉丁语 ducere））、-ible（形容词后缀，表示能够）。源自 re-（再）+ produce（产生，拉丁语 producere）+ -ible。相关词有 reproduce、reproducible steps、produce，常见词形 reproducible、reproducibility、reproduce。常用搭配：reproducible build（可复现构建）。可以联想：re-（再次）+ produc（产出，同 produce）+ -ible → 不管谁在什么机器上跑，都能再次产出分毫不差的结果。
+Speaker 1: /rɪˈvɝːt/
+Speaker 1: "revert"
+Speaker 2: v.，回退；撤销恢复到先前版本（如 git revert）。构词拆解：re-（向回）、vert（转、扭转（拉丁语 vertere））。源自拉丁语 revertere（转回、恢复原状），由 re-（回）+ vertere（转）构成。相关词有 reversion、convert、invert，常见词形 revert、reverts、reverted。常用搭配：revert a commit（撤销一次代码提交（git revert））。可以联想：re-（向回）+ vert（转，同 convert/invert）→ 发现线上异常立刻掉头转回上一个安全版本。
+Speaker 1: /rɪˈɡreʃ.ən ˈtes.tɪŋ/
+Speaker 1: "regression testing"
+Speaker 2: n. phr.，回归测试（确保新改动未破坏既有功能）。构词拆解：re-（向后、倒退）、gress（行走、迈步（拉丁语 gradi））、-ion（名词后缀）、testing（测试）。regression 源自拉丁语 regredi（向后退行），软件工程中指“原有正常功能发生倒退故障”。相关词有 regress、progress、ingress，常见词形 regression testing、regression test、regression suite。常用搭配：automated regression testing（自动化回归测试）。可以联想：re-（向后）+ gress（走，同 progress）→ 防止系统改完新功能反而“往回倒退”的防护网测试。
+Speaker 1: /test ˈfɪks.tʃɚ/
+Speaker 1: "test fixture"
+Speaker 2: n. phr.，测试夹具（测试前准备的固定基准数据与环境）。整词与语义组合：test（测试）、fixture（固定装置、基准夹具（源自拉丁语 figere 固定））。借用制造业“检验夹具（holding fixture）”的概念，指保证软件测试可重复运行的固定初始状态。相关词有 fix、mock、stub，常见词形 test fixture、test fixtures。常用搭配：reusable test fixture（可复用的测试夹具）。可以联想：test（测试）+ fixture（固定夹具）→ 像工厂质检台上的精密夹具一样，把测试输入和环境牢牢固定住。
+Speaker 1: /ˌriː.prəˈduːs/
+Speaker 1: "reproduce"
+Speaker 2: v.，复现（问题/故障/缺陷）。构词拆解：re-（再次）、produce（产生、制造）。由 re-（再次）+ produce（产生，来自拉丁语 producere）构成。相关词有 reproducible、reproducible steps、reproduction，常见词形 reproduce、reproduces、reproduced。常用搭配：reproduce the issue locally（在本地复现该问题）。可以联想：re-（再次）+ produce（产生出来）→ 把线上冒出来的 bug 在测试环境再精确“生”出来一次。
+Speaker 1: /dɪˈskrep.ən.si/
+Speaker 1: "discrepancy"
+Speaker 2: n.，差异；不一致之处（数据/配置/预期与实际不符）。构词拆解：dis-（分开、不一致）、crep（作响、发声（拉丁语 crepare））、-ancy（名词后缀）。源自拉丁语 discrepare（发声不合拍、意见或数据不一致）。相关词有 discrepant、reconcile、mismatch，常见词形 discrepancy、discrepancies。常用搭配：data discrepancy（数据差异/不一致）。可以联想：dis-（分开不合拍）+ crep（发出响声）+ -ancy → 两个本该齐奏的乐器发出不和谐的杂音，即对不上的差异。
+Speaker 1: /səˈver.ə.t̬i/
+Speaker 1: "severity"
+Speaker 2: n.，严重级别（故障/缺陷等级 Sev-1 / Sev-2）。构词拆解：sever（严峻的、严重的（拉丁语 severus））、-ity（名词后缀，表示程度）。源自拉丁语 severitas（严峻程度），来自 severus（严厉、严重）。相关词有 severe、severely、SEV-1，常见词形 severity、severities、severe。常用搭配：severity level（严重级别（SEV-1/2/3））。可以联想：sever（严厉严峻，同 severe）+ -ity → 决定半夜要不要叫醒全员拉起作战室的定级标尺。
+Speaker 1: /ˌriː.prəˈduː.sə.bəl steps/
+Speaker 1: "reproducible steps"
+Speaker 2: n. phr. (pl.)，可复现步骤（缺陷单里的标准操作步骤）。整词与语义组合：reproducible（可复现的）、steps（操作步骤）。软件测试与缺陷管理标准复合短语，日常口语常简称 repro steps。相关词有 reproduce、repro、bug report，常见词形 reproducible steps、steps to reproduce、repro steps。常用搭配：provide clear reproducible steps（提供清晰的可复现步骤）。可以联想：reproducible（可稳定重现的）+ steps（1-2-3 清晰步骤）→ 让接手排查的同事照着点就能立刻复现。
+Speaker 1: /ˈsɪmp.təm/
+Speaker 1: "symptom"
+Speaker 2: n.，故障表象；外在症状（区别于根因）。构词拆解：sym-（共同、伴随（希腊语 syn-））、ptom（发生、落下（希腊语 piptein））。源自希腊语 symptōma（伴随发生的现象、病征），由 syn-（共同）+ piptein（发生）构成。相关词有 symptomatic、root cause、triage，常见词形 symptom、symptoms、symptomatic。常用搭配：treat the symptom, not the root cause（治标不治本）。可以联想：sym-（一起）+ ptom（落下发生）→ 借用医学“症状”，线上报错和告警就是系统发烧流鼻涕的症状。
+Speaker 1: /ˌɪn.t̬ɚˈmɪt.ənt/
+Speaker 1: "intermittent"
+Speaker 2: adj.，间歇性的；时好时坏的（最棘手的偶发故障）。构词拆解：inter-（在……之间、间隔）、mitt（发送、暂停放出（拉丁语 mittere））、-ent（形容词后缀）。源自拉丁语 intermittere（中断片刻、间歇发生），由 inter-（间隔）+ mittere（释放）构成。相关词有 intermittently、transmit、emit，常见词形 intermittent、intermittently。常用搭配：intermittent packet loss（间歇性丢包）。可以联想：inter-（间隔）+ mitt（放出，同 transmit）+ -ent → 隔一会儿冒出来一次，断断续续。
+Speaker 1: /əˈnɑː.mə.li/
+Speaker 1: "anomaly"
+Speaker 2: n.，异常；偏离基线的异常波动。构词拆解：an-（不、非（希腊语否定前缀））、omal（均匀的、平齐的（希腊语 homalos））、-y（名词后缀）。源自希腊语 anōmalia（不均匀、偏离常规），由 an-（不）+ homalos（平坦一致）构成。相关词有 anomalous、anomaly detection、baseline，常见词形 anomaly、anomalies、anomalous。常用搭配：anomaly detection（异常检测）。可以联想：an-（不）+ omal（平坦均匀，希腊语 homalos）+ -y → 原本平缓的监控基线突然冒出不正常的尖峰。
+Speaker 1: /ˈθreʃ.hoʊld/
+Speaker 1: "threshold"
+Speaker 2: n.，阈值；触发临界线。整词与语义组合：threshold（门槛、临界值（源自古英语 þrescold））。源自古英语 þrescold（门口的门槛），现代科学与工程中借指触发状态变化或告警的临界数值。相关词有 alert threshold、breach、baseline，常见词形 threshold、thresholds。常用搭配：alert threshold（告警阈值）。可以联想：原意是“门槛（thresh + hold）”→ 跨过这道门槛线，监控告警或自动扩容就会立刻触发。
+Speaker 1: /ˈmet.rɪk/
+Speaker 1: "metric"
+Speaker 2: n.，监控指标；量化度量值。构词拆解：metr（测量、计量（希腊语 metron））、-ic（名词/形容词后缀）。源自希腊语 metron（尺度、测量），现代工程与数据分析中指量化指标。相关词有 telemetry、parameter、meter，常见词形 metric、metrics。常用搭配：key performance metrics（关键性能指标）。可以联想：metr（测量，同 meter/telemetry）+ -ic → 可观测性仪表盘上跳动的数字标尺。
+Speaker 1: /treɪs/
+Speaker 1: "trace"
+Speaker 2: n. / v.，分布式链路追踪；溯源排查。构词拆解：trace（足迹、拉出轨迹（源自拉丁语 trahere 拉、拖））。经由古法语 tracier（循迹追寻）源自拉丁语 tractus（轨迹、拉动）。相关词有 tracing、stack trace、traceroute，常见词形 trace、traces、traced。常用搭配：distributed trace（分布式链路追踪）。可以联想：trace（顺着足迹一路追踪）→ 给每个请求挂上 Trace ID，跨十个微服务也能秒查慢在哪一跳。
+Speaker 1: /ˈkɔːr.ə.leɪt/
+Speaker 1: "correlate"
+Speaker 2: v.，关联分析；把多源告警与日志对应起来。构词拆解：cor-（共同、互相（com- 同化形式））、relate（关联、联系）。由前缀 cor-（相互）+ relate（关联，拉丁语 referre）构成。相关词有 correlation、relate、relative，常见词形 correlate、correlates、correlated。常用搭配：correlate logs and metrics（将日志与监控指标关联分析）。可以联想：cor-（共同，com- 在 r 前同化）+ relate（关联）→ 把分散在 AWS、OCI 和 K8s 里的线索拼成同一张时间线真相图。
+Speaker 1: /rɪˈmiː.di.eɪt/
+Speaker 1: "remediate"
+Speaker 2: v.，修复补救；消除故障或安全隐患。构词拆解：re-（再次、恢复）、med（医治、疗愈（拉丁语 mederi，同 medicine））、-iate（动词后缀）。源自拉丁语 remedium（药方、补救措施），词根来自 mederi（治疗）。相关词有 remediation、remedy、medicine，常见词形 remediate、remediates、remediated。常用搭配：auto-remediate（自动修复自愈）。可以联想：remed（药方、补救，同 remedy）+ -iate → 对症下药把安全漏洞或线上故障彻底治愈。
+Speaker 1: /ˈes.kə.leɪt/
+Speaker 1: "escalate"
+Speaker 2: v.，升级上报（将严重故障/风险向上级或二三线专家升级）。构词拆解：escal（阶梯、攀升（来自拉丁语 scala 梯子））、-ate（动词后缀）。由 escalator（自动扶梯，词根源自拉丁语 scala 梯子）逆向派生出的动词，意为逐级升级。相关词有 escalation、escalator、scale，常见词形 escalate、escalates、escalated。常用搭配：escalate to Tier 2 / leadership（升级给二线专家/管理层）。可以联想：escal（扶梯，同 escalator）+ -ate → 问题解决不了时，乘自动扶梯迅速送往更高层级专家或管理层处理。
+Speaker 1: /ˌpoʊstˈmɔːr.t̬əm/
+Speaker 1: "postmortem"
+Speaker 2: n.，故障复盘报告/复盘会（事后深度根因分析）。构词拆解：post-（在……之后（拉丁语 post））、mortem（死亡、终止（拉丁语 mors / mortis））。源自拉丁语 post mortem（死后检查），软件工程与 SRE 借指事故发生后的深度复盘分析。相关词有 post-mortem、mortal、immortal，常见词形 postmortem、postmortems、post-mortem。常用搭配：blameless postmortem（对事不对人的无指责复盘）。可以联想：post-（在……之后）+ mort（死亡，拉丁语 mors）→ 原意“尸检”，IT 借指对挂掉的生产故障做科学解剖复盘。
+Speaker 1: /prɪˈvent rɪˈkɝː.əns/
+Speaker 1: "prevent recurrence"
+Speaker 2: v. phr.，防止故障再次发生；杜绝复发。整词与语义组合：prevent（预防、阻止（pre- + venire 先行拦住））、recurrence（再次发生（re- + currere 再次出现））。recurrence 源自拉丁语 recurrere（跑回、重现），与 prevent 组成工程复盘标准动宾搭配。相关词有 recur、occur、preventive，常见词形 prevent recurrence、prevents recurrence、prevented recurrence。常用搭配：measures to prevent recurrence（防止复发的整改措施）。可以联想：prevent（阻挡防止）+ re-（再次）+ cur（跑回来，同 occur/current）+ -ence → 装上护栏，不让同一个坑再跑回来。
+Speaker 1: /ˈriː.sɔːrs kənˈstreɪnt/
+Speaker 1: "resource constraint"
+Speaker 2: n. phr.，资源受限；人力或算力瓶颈约束。整词与语义组合：resource（资源（人力、算力、预算））、constraint（约束、限制）。项目管理与云计算复合术语，指项目或系统运行面临的资源上限。相关词有 resource allocation、constraint、quota，常见词形 resource constraint、resource constraints。常用搭配：operate under resource constraints（在资源受限条件下推进）。可以联想：resource（人力/算力/预算）+ constraint（硬框约束）→ 巧妇难为无米之炊时，如何做优先级取舍。
+Speaker 1: /kənˈtɪn.dʒən.si plæn/
+Speaker 1: "contingency plan"
+Speaker 2: n. phr.，应急预案；备选兜底方案（Plan B）。构词拆解：con-（共同、伴随）、ting（触及、偶发（拉丁语 tangere））、-ency（名词后缀，表示可能发生的意外）、plan（预案、计划）。contingency 源自拉丁语 contingere（触及、偶然发生），与 plan 组成标准风险管理短语。相关词有 contingent、contact、tangible，常见词形 contingency plan、contingency plans。常用搭配：activate the contingency plan（启动应急预案）。可以联想：con-（共同）+ ting（触碰发生，同 contact）+ -ency + plan → 万一“突发状况碰上了”，马上掏出的 Plan B。
+Speaker 1: /ˈtek.nɪ.kəl det/
+Speaker 1: "technical debt"
+Speaker 2: n. phr.，技术债（为赶进度留下的后期维护与重构成本）。整词与语义组合：technical（技术层面的）、debt（债务、欠账（拉丁语 debitum，b 不发音））。软件工程经典金融隐喻，借用借债付息形象说明短期工程妥协带来的长期复利维护成本。相关词有 debt、refactor、maintainability，常见词形 technical debt、tech debt。常用搭配：pay down technical debt（偿还/清理技术债）。可以联想：technical（技术上的）+ debt（欠债，b 不发音）→ 借了今天赶工期的快钱，将来要连本带利还维护时间。
+Speaker 1: /ˈbæk.lɑːɡ/
+Speaker 1: "backlog"
+Speaker 2: n.，待办事项列表（敏捷需求池）；积压工单。整词与语义组合：back（后备、积存）、log（大木柴（原指壁炉后部备用大木））。17世纪原指壁炉深处留作火种储备的大木柴，19世纪引申为积压待办订单，敏捷开发沿用为需求待办池。相关词有 product backlog、sprint backlog、refinement，常见词形 backlog、backlogs、product backlog。常用搭配：backlog grooming / refinement（待办需求梳理）。可以联想：back（背后储备）+ log（备用的原木，非日志）→ 排好优先级、随时等下个 Sprint 拉进来做的需求池。
+Speaker 1: /ˈbɑː.t̬əl.nek əˈnæl.ə.sɪs/
+Speaker 1: "bottleneck analysis"
+Speaker 2: n. phr.，瓶颈分析（定位性能或流程卡点）。整词与语义组合：bottleneck（瓶颈环节）、analysis（分析剖析（希腊语 ana- + lyein 拆解））。工程优化与项目管理复合术语，结合瓶颈隐喻与希腊语来源的 analysis（分解剖析）。相关词有 bottleneck、analyze、profiling，常见词形 bottleneck analysis、bottleneck analyses。常用搭配：conduct a bottleneck analysis（开展瓶颈分析）。可以联想：bottleneck（瓶颈）+ analysis（系统剖析）→ 用数据而非拍脑袋，精准揪出拖慢全局的那一环。
+Speaker 1: /skoʊp kriːp/
+Speaker 1: "scope creep"
+Speaker 2: n. phr.，需求蔓延；范围失控膨胀。整词与语义组合：scope（项目范围（希腊语 skopos 目标视野））、creep（悄然蔓延、缓慢爬行）。项目管理经典术语，形象比喻未受控的新需求像蔓草一样悄然突破既定项目边界。相关词有 scope、out of scope、change request，常见词形 scope creep。常用搭配：prevent scope creep（防止需求蔓延）。可以联想：scope（项目范围边界）+ creep（像藤蔓一样悄悄爬行蔓延）→ 需求不知不觉爬出围栏，把工期拖垮。
+Speaker 1: /ˈsaɪn.ɑːf/
+Speaker 1: "sign-off"
+Speaker 2: n.，正式签核批准；验收放行。整词与语义组合：sign（签署、确认）、off（核结、放行）。由动词短语 sign off（签字结案/批准）名词化而来的职场与工程管理高频词。相关词有 sign off、approval、gatekeeper，常见词形 sign-off、sign-offs、sign off on。常用搭配：get security sign-off（获得安全团队正式签核）。可以联想：sign（签字落款）+ off（核准放行）→ 评审单签下大名，正式放行进入下一阶段。
+Speaker 1: /kəmˈplaɪ.əns/
+Speaker 1: "compliance"
+Speaker 2: n.，合规性；符合法规与安全标准。构词拆解：com-（完全、彻底）、pli（填满、履行（拉丁语 complere））、-ance（名词后缀）。源自拉丁语 complere（履行、达成），经由动词 comply（遵守）派生出 compliance。相关词有 comply、compliant、non-compliant，常见词形 compliance、compliant、non-compliant。常用搭配：regulatory compliance（监管合规）。可以联想：com-（完全）+ pli（填满达到，同 complete）+ -ance → 把法规和审计条文的要求逐项完全达标。
+Speaker 1: /ˈɡʌv.ɚ.nəns/
+Speaker 1: "governance"
+Speaker 2: n.，治理体系（云治理 / 数据治理 / 项目治理）。构词拆解：govern（掌舵、引导治理（拉丁语 gubernare / 希腊语 kybernan））、-ance（名词后缀，表示制度与体系）。经由古法语 gouvernance 源自拉丁语 gubernare（掌舵、管理），溯源至希腊语 kybernan（舵手，与 Kubernetes 同源）。相关词有 govern、cybernetics、Kubernetes，常见词形 governance、govern、governed。常用搭配：cloud governance（云治理）。可以联想：govern（掌舵引导，源自希腊语 kybernan，和 Kubernetes 同源！）+ -ance → 为多云体系掌舵定规矩。
+Speaker 1: /ˈhændˌoʊ.vɚ/
+Speaker 1: "handover"
+Speaker 2: n.，工作交接；值班交班；项目移交。整词与语义组合：hand（手、递交）、over（移交给另一方）。由动词短语 hand over（移交）名词化而来，广泛用于项目交付与值班交接。相关词有 hand over、handoff、knowledge transfer，常见词形 handover、handovers、hand over。常用搭配：smooth handover（平稳交接）。可以联想：hand（手）+ over（递给下一棒）→ 像接力赛稳稳交接棒，不把问题和暗坑掉在地上。
+Speaker 1: /ˈles.ənz lɝːnd/
+Speaker 1: "lessons learned"
+Speaker 2: n. phr. (pl.)，经验教训；项目复盘沉淀。整词与语义组合：lessons（教训、经验）、learned（汲取到的（后置定语））。项目管理与工程复盘固定短语，采用英语后置分词结构（lessons [that were] learned）。相关词有 retrospective、postmortem、takeaway，常见词形 lessons learned、lesson learned。常用搭配：capture lessons learned（沉淀经验教训）。可以联想：lessons（功课/教训）+ learned（切身学到的）→ 踩过的坑不要白踩，沉淀成团队下一次走得更稳的资产。

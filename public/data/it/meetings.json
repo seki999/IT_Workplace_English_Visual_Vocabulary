@@ -1,0 +1,1979 @@
+{
+  "schemaVersion": 1,
+  "total": 50,
+  "items": [
+    {
+      "id": "mtg-001",
+      "taskType": "yesterday_report",
+      "taskTypeZh": "汇报昨日完成的工作",
+      "titleEn": "Daily Stand-up: AWS VPC Terraform Progress",
+      "titleZh": "早会汇报：AWS VPC Terraform 部署进展",
+      "context": "Daily Stand-up Meeting for the PulseWatch platform squad. Report your completed Terraform and CI verification work from yesterday.",
+      "yourRole": "Senior Cloud Engineer",
+      "partnerRole": "Scrum Master / Tech Lead",
+      "partnerPromptEn": "Morning! Could you give us a quick status update on what you accomplished yesterday on the Tokyo VPC?",
+      "partnerPromptZh": "早安！能简短同步一下你昨天在东京 VPC 上完成了哪些工作吗？",
+      "referenceResponseEn": "Yesterday I accomplished the Tokyo staging VPC provisioning with Terraform and verified idempotent plans in GitHub Actions. All compliance checks passed, so that module is on track for review.",
+      "referenceResponseZh": "昨天我用 Terraform 完成了东京预发 VPC 的开通，并在 GitHub Actions 中验证了计划的幂等性。所有合规检查均已通过，该模块正按计划等待评审。",
+      "targetWordIds": [
+        "v000016",
+        "v000008",
+        "v000073",
+        "v000104",
+        "v000132",
+        "v000021"
+      ],
+      "keyExpressions": [
+        {
+          "en": "accomplished the provisioning",
+          "zh": "完成了资源开通"
+        },
+        {
+          "en": "verified idempotent plans",
+          "zh": "验证了幂等计划"
+        },
+        {
+          "en": "on track for review",
+          "zh": "按计划准备评审"
+        }
+      ],
+      "checklist": [
+        "简明说明昨天完成了什么具体产出",
+        "提及自动化验证或测试结果",
+        "明确当前是否按计划推进"
+      ]
+    },
+    {
+      "id": "mtg-002",
+      "taskType": "yesterday_report",
+      "taskTypeZh": "汇报昨日完成的工作",
+      "titleEn": "Daily Stand-up: Kubernetes Probe Stabilization",
+      "titleZh": "早会汇报：Kubernetes 探针稳定性修复",
+      "context": "Morning sync after troubleshooting staging OKE pods yesterday afternoon.",
+      "yourRole": "Site Reliability Engineer",
+      "partnerRole": "Engineering Manager",
+      "partnerPromptEn": "Hey, how did the Spring Boot pod troubleshooting wrap up yesterday?",
+      "partnerPromptZh": "嗨，昨天 Spring Boot Pod 的排障最后收尾得怎么样？",
+      "referenceResponseEn": "Yesterday I reproduced the CrashLoopBackOff issue, separated the readiness probe from the liveness probe in the Deployment manifest, and verified graceful shutdown under load with zero 502 errors.",
+      "referenceResponseZh": "昨天我复现了 CrashLoopBackOff 问题，在 Deployment 清单中将就绪探针与存活探针分离，并在压测下验证了优雅停机，实现了零 502 报错。",
+      "targetWordIds": [
+        "v000110",
+        "v000096",
+        "v000097",
+        "v000102",
+        "v000103"
+      ],
+      "keyExpressions": [
+        {
+          "en": "separated readiness from liveness",
+          "zh": "分离就绪与存活探针"
+        },
+        {
+          "en": "verified graceful shutdown",
+          "zh": "验证优雅停机"
+        },
+        {
+          "en": "zero 502 errors",
+          "zh": "零 502 错误"
+        }
+      ],
+      "checklist": [
+        "清楚点出昨天解决了什么问题",
+        "准确使用 readiness/liveness probe 与 graceful shutdown",
+        "给出验证结果"
+      ]
+    },
+    {
+      "id": "mtg-003",
+      "taskType": "yesterday_report",
+      "taskTypeZh": "汇报昨日完成的工作",
+      "titleEn": "Daily Stand-up: Cross-Cloud BGP Bring-Up",
+      "titleZh": "早会汇报：跨云 BGP 专线联调完成",
+      "context": "Daily stand-up after pairing with the OCI network engineer on Direct Connect and FastConnect.",
+      "yourRole": "Cloud Network Engineer",
+      "partnerRole": "Project Lead",
+      "partnerPromptEn": "Great to see you! Did you and Priya finish the AWS-to-OCI routing tests yesterday?",
+      "partnerPromptZh": "很高兴见到你！昨天你和普里娅把 AWS 到 OCI 的路由测试测完了吗？",
+      "referenceResponseEn": "Yes! Yesterday we fixed the missing route propagation and BGP route advertisement prefix, verified bidirectional connectivity at 9 milliseconds latency, and confirmed automatic failover to the backup VPN.",
+      "referenceResponseZh": "完成了！昨天我们修复了遗漏的路由传播和 BGP 路由宣告前缀，验证了 9 毫秒延迟的双向连通性，并确认了向备用 VPN 的自动故障切换。",
+      "targetWordIds": [
+        "v000087",
+        "v000088",
+        "v000092",
+        "v000067",
+        "v000079"
+      ],
+      "keyExpressions": [
+        {
+          "en": "fixed route propagation",
+          "zh": "修复路由传播"
+        },
+        {
+          "en": "verified bidirectional connectivity",
+          "zh": "验证双向连通性"
+        },
+        {
+          "en": "automatic failover",
+          "zh": "自动故障切换"
+        }
+      ],
+      "checklist": [
+        "汇报修复了哪些具体网络配置",
+        "附上关键实测指标（延迟/切换）",
+        "语言简洁适合 45 秒内站会口播"
+      ]
+    },
+    {
+      "id": "mtg-004",
+      "taskType": "yesterday_report",
+      "taskTypeZh": "汇报昨日完成的工作",
+      "titleEn": "Daily Stand-up: Backend API & Test Fixtures",
+      "titleZh": "早会汇报：后端接口与测试夹具重构",
+      "context": "Agile stand-up for the Java/Go backend team ahead of sprint code freeze.",
+      "yourRole": "Senior Backend Engineer",
+      "partnerRole": "Tech Lead",
+      "partnerPromptEn": "What did you manage to wrap up yesterday on the Syslog ingestion service?",
+      "partnerPromptZh": "昨天你在 Syslog 采集服务这边收尾了哪些任务？",
+      "referenceResponseEn": "Yesterday I wrapped up the Go batch writer for DynamoDB, resolved a schema discrepancy with the React team, and isolated our CI test fixtures so automated regression testing runs cleanly.",
+      "referenceResponseZh": "昨天我收尾了 DynamoDB 的 Go 批量写入器，和 React 团队解决了一处数据结构差异，并隔离了 CI 测试夹具，现在自动化回归测试运行得很干净。",
+      "targetWordIds": [
+        "v000027",
+        "v000111",
+        "v000109",
+        "v000108"
+      ],
+      "keyExpressions": [
+        {
+          "en": "wrapped up the batch writer",
+          "zh": "收尾了批量写入器"
+        },
+        {
+          "en": "resolved a schema discrepancy",
+          "zh": "解决了数据结构差异"
+        },
+        {
+          "en": "isolated CI test fixtures",
+          "zh": "隔离了 CI 测试夹具"
+        }
+      ],
+      "checklist": [
+        "使用 wrap up 自然衔接收尾成果",
+        "说明与前端或 QA 的协同进展",
+        "提及测试稳定性"
+      ]
+    },
+    {
+      "id": "mtg-005",
+      "taskType": "yesterday_report",
+      "taskTypeZh": "汇报昨日完成的工作",
+      "titleEn": "Daily Stand-up: Legacy Cluster Decommissioning",
+      "titleZh": "早会汇报：老旧集群退役与成本优化",
+      "context": "Morning ops sync following a planned infrastructure cleanup window.",
+      "yourRole": "Cloud Infrastructure Engineer",
+      "partnerRole": "PMO Lead",
+      "partnerPromptEn": "Could you share a quick update on the legacy pilot cluster cleanup from yesterday?",
+      "partnerPromptZh": "能同步一下昨天老旧试点集群清理的简短进展吗？",
+      "referenceResponseEn": "Yesterday I confirmed fourteen days of zero traffic, archived encrypted snapshots under our backup retention policy, and safely decommissioned the legacy VMs, which moves our Q2 cost optimization ahead of schedule.",
+      "referenceResponseZh": "昨天我确认了连续十四天零流量，按备份保留策略归档了加密快照，并安全下线退役了老旧虚拟机，这让我们第二季度的成本优化进度提前于计划。",
+      "targetWordIds": [
+        "v000081",
+        "v000083",
+        "v000082",
+        "v000023"
+      ],
+      "keyExpressions": [
+        {
+          "en": "archived encrypted snapshots",
+          "zh": "归档加密快照"
+        },
+        {
+          "en": "safely decommissioned",
+          "zh": "安全下线退役"
+        },
+        {
+          "en": "ahead of schedule",
+          "zh": "提前于计划"
+        }
+      ],
+      "checklist": [
+        "体现安全退役前的核验与备份动作",
+        "准确使用 decommission 和 backup retention",
+        "关联到项目成本或进度价值"
+      ]
+    },
+    {
+      "id": "mtg-006",
+      "taskType": "today_plan",
+      "taskTypeZh": "介绍今天的计划",
+      "titleEn": "Daily Stand-up: Osaka Disaster Recovery Deployment",
+      "titleZh": "早会计划：大阪容灾区域 Terraform 部署",
+      "context": "Outline your concrete engineering plan for today during the 10:00 JST stand-up.",
+      "yourRole": "Senior DevOps Engineer",
+      "partnerRole": "Engineering Manager",
+      "partnerPromptEn": "Sounds great. What is on your plate for today?",
+      "partnerPromptZh": "听起来很棒。今天你主要安排做什么？",
+      "referenceResponseEn": "Today I plan to provision the Osaka staging VPC using our reusable Terraform module, link the DynamoDB Global Table replication, and verify consistent KMS encryption across both regions.",
+      "referenceResponseZh": "今天我计划用可复用的 Terraform 模块开通大阪预发 VPC，关联 DynamoDB 全局表数据复制，并核查两个区域一致的 KMS 加密配置。",
+      "targetWordIds": [
+        "v000073",
+        "v000080",
+        "v000052"
+      ],
+      "keyExpressions": [
+        {
+          "en": "on my plate today",
+          "zh": "我今天的计划"
+        },
+        {
+          "en": "link cross-region replication",
+          "zh": "关联跨区域复制"
+        },
+        {
+          "en": "verify consistent encryption",
+          "zh": "验证加密一致性"
+        }
+      ],
+      "checklist": [
+        "清晰列出 2-3 个今日可交付的具体动作",
+        "关联到环境或服务名称",
+        "语气自信简洁"
+      ]
+    },
+    {
+      "id": "mtg-007",
+      "taskType": "today_plan",
+      "taskTypeZh": "介绍今天的计划",
+      "titleEn": "Daily Stand-up: Load Testing & Bottleneck Analysis",
+      "titleZh": "早会计划：压测与性能瓶颈分析",
+      "context": "Share your plan to benchmark the alert ingestion pipeline before production sign-off.",
+      "yourRole": "Principal Cloud Engineer",
+      "partnerRole": "Product Owner",
+      "partnerPromptEn": "What are your top priorities before tomorrow's readiness review?",
+      "partnerPromptZh": "在明天的上线就绪评审之前，你今天最优先的任务是什么？",
+      "referenceResponseEn": "Today I will run a peak throughput load test in staging, conduct a bottleneck analysis on p99 latency and CPU utilization, and walk the team through the results before we request QA sign-off.",
+      "referenceResponseZh": "今天我会在预发环境跑一次峰值吞吐压测，针对 P99 延迟和 CPU 利用率做瓶颈分析，并在申请 QA 签核前带大家过一遍结果。",
+      "targetWordIds": [
+        "v000066",
+        "v000129",
+        "v000067",
+        "v000077",
+        "v000025",
+        "v000131"
+      ],
+      "keyExpressions": [
+        {
+          "en": "peak throughput load test",
+          "zh": "峰值吞吐压测"
+        },
+        {
+          "en": "conduct a bottleneck analysis",
+          "zh": "开展瓶颈分析"
+        },
+        {
+          "en": "walk the team through",
+          "zh": "带团队逐步过一遍"
+        }
+      ],
+      "checklist": [
+        "说清今天要做压测与瓶颈分析",
+        "提及具体的性能指标",
+        "明确和评审或签核节点的衔接"
+      ]
+    },
+    {
+      "id": "mtg-008",
+      "taskType": "today_plan",
+      "taskTypeZh": "介绍今天的计划",
+      "titleEn": "Daily Stand-up: Architecture RFC & Edge Cases",
+      "titleZh": "早会计划：完善架构修订稿与边界场景",
+      "context": "Explain your documentation and review alignment plan for the day.",
+      "yourRole": "Cloud Architect",
+      "partnerRole": "Principal Architect",
+      "partnerPromptEn": "What are you focusing on today to close out the PulseWatch v2 design?",
+      "partnerPromptZh": "为了给 PulseWatch v2 设计收口，你今天重点推进什么？",
+      "referenceResponseEn": "Today I am going to publish Revision 1.3 of the RFC with explicit assumptions and EventBridge edge cases, then touch base with Security to align on our KMS key rotation prerequisite.",
+      "referenceResponseZh": "今天我打算发布包含明确假设前提和 EventBridge 边界场景的 RFC 1.3 修订版，随后和安全团队简短碰头，对齐 KMS 密钥轮换先决条件。",
+      "targetWordIds": [
+        "v000049",
+        "v000053",
+        "v000045",
+        "v000048",
+        "v000039",
+        "v000031",
+        "v000044"
+      ],
+      "keyExpressions": [
+        {
+          "en": "publish Revision 1.3",
+          "zh": "发布 1.3 修订版"
+        },
+        {
+          "en": "touch base with Security",
+          "zh": "与安全团队碰个头"
+        },
+        {
+          "en": "align on the prerequisite",
+          "zh": "对齐前置条件"
+        }
+      ],
+      "checklist": [
+        "明确今天要更新哪份文档",
+        "说明需要与哪个团队碰头对齐",
+        "精准使用 touch base / align / prerequisite"
+      ]
+    },
+    {
+      "id": "mtg-009",
+      "taskType": "today_plan",
+      "taskTypeZh": "介绍今天的计划",
+      "titleEn": "Daily Stand-up: EventBridge Idempotency & Backoff",
+      "titleZh": "早会计划：Lambda 幂等性与抖动退避改造",
+      "context": "Describe your postmortem follow-up implementation plan during stand-up.",
+      "yourRole": "Senior Software Engineer",
+      "partnerRole": "SRE Lead",
+      "partnerPromptEn": "Which postmortem action item are you tackling today?",
+      "partnerPromptZh": "今天你准备推进哪一条故障复盘行动项？",
+      "referenceResponseEn": "Today I will add a DynamoDB idempotency key to the Lambda enrichment handler, implement exponential backoff with jitter for OCI API calls, and open a PR for peer review by 4 p.m.",
+      "referenceResponseZh": "今天我会给 Lambda 富化处理器加上 DynamoDB 幂等键，为 OCI 接口调用实现带随机抖动的指数退避，并在下午四点前提 PR 请大家评审。",
+      "targetWordIds": [
+        "v000017",
+        "v000104",
+        "v000086"
+      ],
+      "keyExpressions": [
+        {
+          "en": "tackle an action item",
+          "zh": "推进一条行动项"
+        },
+        {
+          "en": "add an idempotency key",
+          "zh": "添加幂等键"
+        },
+        {
+          "en": "exponential backoff with jitter",
+          "zh": "带随机抖动的指数退避"
+        }
+      ],
+      "checklist": [
+        "点明承接的具体复盘行动项",
+        "说明预计提 PR 或交付的时间点",
+        "语言精准有节奏感"
+      ]
+    },
+    {
+      "id": "mtg-010",
+      "taskType": "today_plan",
+      "taskTypeZh": "介绍今天的计划",
+      "titleEn": "Daily Stand-up: Handover Prep & Runbook Walkthrough",
+      "titleZh": "早会计划：SRE 交接准备与手册走查",
+      "context": "Prepare for operational handover ahead of next week's production go-live.",
+      "yourRole": "Technical Lead",
+      "partnerRole": "Engineering Manager",
+      "partnerPromptEn": "How are you preparing for the SRE operations handover today?",
+      "partnerPromptZh": "今天你打算怎么推进向 SRE 运维团队的交接准备？",
+      "referenceResponseEn": "Today I will go over all alert thresholds and escalation paths in our runbooks, facilitate a thirty-minute handover walkthrough with the Osaka SRE squad, and close out any remaining documentation action items.",
+      "referenceResponseZh": "今天我会复核运维手册中的所有告警阈值和升级路径，主持一场三十分钟的大阪 SRE 团队交接走查，并关闭所有剩余文档待办项。",
+      "targetWordIds": [
+        "v000026",
+        "v000117",
+        "v000122",
+        "v000034",
+        "v000134",
+        "v000025",
+        "v000017"
+      ],
+      "keyExpressions": [
+        {
+          "en": "go over alert thresholds",
+          "zh": "复核告警阈值"
+        },
+        {
+          "en": "facilitate a handover walkthrough",
+          "zh": "主持交接走查"
+        },
+        {
+          "en": "close out remaining items",
+          "zh": "关闭剩余事项"
+        }
+      ],
+      "checklist": [
+        "准确使用 go over、facilitate、handover",
+        "清晰说明与运维团队的协同安排",
+        "体现收尾闭环意识"
+      ]
+    },
+    {
+      "id": "mtg-011",
+      "taskType": "report_blocker",
+      "taskTypeZh": "报告 blocker",
+      "titleEn": "Stand-up Blocker: Missing IAM Permissions",
+      "titleZh": "汇报阻塞：缺少 KMS IAM 创建权限",
+      "context": "You cannot apply your staging Terraform module because of a missing IAM permission. Report the blocker cleanly and ask for help.",
+      "yourRole": "Cloud Infrastructure Engineer",
+      "partnerRole": "Engineering Manager",
+      "partnerPromptEn": "Any blockers on your side today?",
+      "partnerPromptZh": "你这边今天有什么阻塞项吗？",
+      "referenceResponseEn": "Yes, I have one blocker: my staging IAM role lacks permission to create the customer-managed KMS key, so `terraform apply` is blocked. I already reached out to Security, and if it is not approved by noon I would appreciate help escalating the ticket.",
+      "referenceResponseZh": "是的，我有一个阻塞项：我的预发 IAM 角色缺少创建客户托管 KMS 密钥的权限，导致 `terraform apply` 卡住了。我已经联系了安全团队，如果中午前未批下来，希望能帮忙升级推进一下工单。",
+      "targetWordIds": [
+        "v000018",
+        "v000040",
+        "v000122"
+      ],
+      "keyExpressions": [
+        {
+          "en": "hit a blocker",
+          "zh": "遇到阻塞项"
+        },
+        {
+          "en": "already reached out to",
+          "zh": "已经先主动联系了"
+        },
+        {
+          "en": "escalate the ticket",
+          "zh": "升级推进工单"
+        }
+      ],
+      "checklist": [
+        "直接点明阻塞的具体原因与受影响任务",
+        "说明自己已经采取了什么前置动作",
+        "提出明确求助与时间节点"
+      ]
+    },
+    {
+      "id": "mtg-012",
+      "taskType": "report_blocker",
+      "taskTypeZh": "报告 blocker",
+      "titleEn": "Stand-up Blocker: Partner Firewall Delay",
+      "titleZh": "汇报阻塞：合作方防火墙规则延期",
+      "context": "An external network partner has not opened BGP/HTTPS firewall ports, putting cross-cloud testing behind schedule.",
+      "yourRole": "Network Architect",
+      "partnerRole": "PMO Lead",
+      "partnerPromptEn": "How is the OCI FastConnect integration tracking this morning?",
+      "partnerPromptZh": "今早 OCI FastConnect 联调进展如何？",
+      "referenceResponseEn": "We hit an external blocker on the partner firewall change—our connectivity tests are now two days behind schedule. I am working on an IPSec VPN workaround in the meantime, and I recommend escalating this dependency in today's vendor sync.",
+      "referenceResponseZh": "我们在合作方防火墙变更上遇到了外部阻塞——连通性测试目前已落后计划两天。与此同时我在准备 IPSec VPN 临时绕行方案，建议在今天的供应商例会上升级督办这个依赖项。",
+      "targetWordIds": [
+        "v000018",
+        "v000022",
+        "v000043",
+        "v000122",
+        "v000019"
+      ],
+      "keyExpressions": [
+        {
+          "en": "external blocker",
+          "zh": "外部阻塞项"
+        },
+        {
+          "en": "two days behind schedule",
+          "zh": "落后计划两天"
+        },
+        {
+          "en": "in the meantime",
+          "zh": "在此等待期间"
+        }
+      ],
+      "checklist": [
+        "客观说明延期天数与外部卡点",
+        "给出等待期间的临时绕行或并行动作",
+        "提出具体升级建议"
+      ]
+    },
+    {
+      "id": "mtg-013",
+      "taskType": "report_blocker",
+      "taskTypeZh": "报告 blocker",
+      "titleEn": "Stand-up Blocker: Undocumented API Breaking Change",
+      "titleZh": "汇报阻塞：上游接口未通知的兼容性破坏",
+      "context": "Frontend integration tests suddenly broke after a backend payload field changed silently.",
+      "yourRole": "Senior Full-Stack Engineer",
+      "partnerRole": "Tech Lead",
+      "partnerPromptEn": "Are the React dashboard integration tests ready for QA?",
+      "partnerPromptZh": "React 面板的集成测试准备好交给 QA 了吗？",
+      "referenceResponseEn": "Actually I am blocked right now because the staging API renamed a JSON field, breaking backward compatibility and failing our regression tests. Could we touch base with the backend owner right after stand-up to clarify the schema?",
+      "referenceResponseZh": "其实我现在卡住了，因为预发接口改了一个 JSON 字段名，破坏了向后兼容性导致回归测试失败。站会后我们能马上和后端负责人碰个头澄清一下数据结构吗？",
+      "targetWordIds": [
+        "v000018",
+        "v000063",
+        "v000108",
+        "v000039",
+        "v000028"
+      ],
+      "keyExpressions": [
+        {
+          "en": "blocked right now",
+          "zh": "当前被阻塞"
+        },
+        {
+          "en": "breaking backward compatibility",
+          "zh": "破坏向后兼容"
+        },
+        {
+          "en": "touch base right after stand-up",
+          "zh": "站会后马上碰头"
+        }
+      ],
+      "checklist": [
+        "描述具体卡住的现象而非指责同事",
+        "准确用 compatibility 和 regression testing",
+        "建议会后立即短沟通解决"
+      ]
+    },
+    {
+      "id": "mtg-014",
+      "taskType": "report_blocker",
+      "taskTypeZh": "报告 blocker",
+      "titleEn": "Stand-up Blocker: Cloud Quota Exhaustion",
+      "titleZh": "汇报阻塞：AWS 弹性 IP 配额耗尽",
+      "context": "Scaling out the Osaka cluster failed due to an account-level Elastic IP quota limit.",
+      "yourRole": "DevOps Engineer",
+      "partnerRole": "Cloud Architect",
+      "partnerPromptEn": "Did the Osaka Terraform deployment complete overnight?",
+      "partnerPromptZh": "昨晚大阪区域的 Terraform 部署跑完了吗？",
+      "referenceResponseEn": "It hit a resource constraint blocker—the Osaka account ran out of Elastic IP quota during NAT gateway creation. I submitted an AWS quota increase request and can continue testing Kubernetes manifests in Tokyo while waiting for approval.",
+      "referenceResponseZh": "遇到了一个资源受限阻塞项——大阪账号在创建 NAT 网关时弹性 IP 配额耗尽了。我已经提交了 AWS 提额工单，等待审批期间我可以先在东京继续测试 Kubernetes 清单。",
+      "targetWordIds": [
+        "v000125",
+        "v000018",
+        "v000102"
+      ],
+      "keyExpressions": [
+        {
+          "en": "hit a resource constraint",
+          "zh": "碰到资源配额限制"
+        },
+        {
+          "en": "submitted a quota increase",
+          "zh": "已提交提额申请"
+        },
+        {
+          "en": "while waiting for approval",
+          "zh": "等待审批期间"
+        }
+      ],
+      "checklist": [
+        "明确指出云配额限制",
+        "说明已提交工单以及期间如何高效切换任务",
+        "保持积极主动的解决问题姿态"
+      ]
+    },
+    {
+      "id": "mtg-015",
+      "taskType": "report_blocker",
+      "taskTypeZh": "报告 blocker",
+      "titleEn": "Stand-up Blocker: Flaky Shared CI Fixture",
+      "titleZh": "汇报阻塞：共享 CI 测试夹具阻断合并",
+      "context": "Multiple pull requests cannot merge because parallel CI jobs collide on one shared DynamoDB test table.",
+      "yourRole": "Senior Software Engineer",
+      "partnerRole": "Engineering Manager",
+      "partnerPromptEn": "Why are three approved PRs still sitting unmerged in GitHub?",
+      "partnerPromptZh": "为什么三个已批准的 PR 还挂在 GitHub 上没合并？",
+      "referenceResponseEn": "We have a CI blocker: parallel GitHub Actions runs are colliding on a shared DynamoDB test fixture, causing intermittent failures. I can take the lead on isolating each job with a unique table prefix right now so everyone gets unblocked before lunch.",
+      "referenceResponseZh": "我们遇到了一个 CI 阻塞项：并行的 GitHub Actions 任务在共享 DynamoDB 测试夹具上互相冲突，导致间歇性失败。我现在就可以牵头给每个任务加上唯一表前缀做隔离，午饭前帮大家全部解除阻塞。",
+      "targetWordIds": [
+        "v000018",
+        "v000109",
+        "v000115",
+        "v000011"
+      ],
+      "keyExpressions": [
+        {
+          "en": "colliding on a shared fixture",
+          "zh": "在共享夹具上冲突"
+        },
+        {
+          "en": "take the lead on isolating",
+          "zh": "牵头做隔离改造"
+        },
+        {
+          "en": "get everyone unblocked",
+          "zh": "帮大家解除阻塞"
+        }
+      ],
+      "checklist": [
+        "讲清根因（并行共享可变夹具）",
+        "主动站出来 take the lead 解决团队卡点",
+        "给出预计解除阻塞时间"
+      ]
+    },
+    {
+      "id": "mtg-016",
+      "taskType": "clarify_requirements",
+      "taskTypeZh": "请求澄清需求",
+      "titleEn": "Spec Review: Backup Retention & Data Residency",
+      "titleZh": "需求澄清：备份保留周期与数据驻留边界",
+      "context": "During a requirement review, the compliance document does not specify whether backups can replicate outside Japan.",
+      "yourRole": "Cloud Architect",
+      "partnerRole": "Client Compliance Officer",
+      "partnerPromptEn": "Please ensure all production alert records are backed up safely for disaster recovery.",
+      "partnerPromptZh": "请确保所有生产告警记录都做好安全备份以备容灾。",
+      "referenceResponseEn": "Just to clarify, should our backup retention policy keep snapshots for thirty-five days or ninety days, and must all encrypted replicas remain strictly within Tokyo and Osaka to satisfy compliance?",
+      "referenceResponseZh": "我确认澄清一下，我们的备份保留策略是将快照保留三十五天还是九十天？并且所有加密副本是否必须严格留在东京和大阪以满足合规要求？",
+      "targetWordIds": [
+        "v000028",
+        "v000081",
+        "v000094",
+        "v000132"
+      ],
+      "keyExpressions": [
+        {
+          "en": "Just to clarify,",
+          "zh": "我确认澄清一下……"
+        },
+        {
+          "en": "remain strictly within",
+          "zh": "严格保留在……范围内"
+        },
+        {
+          "en": "satisfy compliance",
+          "zh": "满足合规要求"
+        }
+      ],
+      "checklist": [
+        "用礼貌自然的 Just to clarify 开头",
+        "提出具体二选一或量化边界问题",
+        "覆盖合规与数据驻留关键约束"
+      ]
+    },
+    {
+      "id": "mtg-017",
+      "taskType": "clarify_requirements",
+      "taskTypeZh": "请求澄清需求",
+      "titleEn": "Story Refinement: Alert Deduplication Acceptance Criteria",
+      "titleZh": "需求澄清：告警去重验收标准",
+      "context": "A Jira story says 'avoid duplicate alerts' without specifying the exact deduplication window.",
+      "yourRole": "Senior Backend Engineer",
+      "partnerRole": "Product Owner",
+      "partnerPromptEn": "For this story, we just need the platform to suppress duplicate SNMP alerts so ops teams are not spammed.",
+      "partnerPromptZh": "这张需求卡我们只需要平台抑制重复 SNMP 告警，别给运维团队发垃圾轰炸。",
+      "referenceResponseEn": "I want to seek clarification on the acceptance criteria before we code. Should we deduplicate identical alerts within a five-minute rolling window, and how should we handle the edge case when severity escalates mid-window?",
+      "referenceResponseZh": "在写代码前我想请求澄清一下验收标准。我们是在五分钟滚动窗口内对相同告警去重吗？如果窗口中途告警严重级别升级了，这个边界情况该怎么处理？",
+      "targetWordIds": [
+        "v000037",
+        "v000047",
+        "v000048",
+        "v000112",
+        "v000122"
+      ],
+      "keyExpressions": [
+        {
+          "en": "seek clarification on",
+          "zh": "就……请求澄清"
+        },
+        {
+          "en": "five-minute rolling window",
+          "zh": "五分钟滚动时间窗"
+        },
+        {
+          "en": "handle the edge case",
+          "zh": "处理边界情况"
+        }
+      ],
+      "checklist": [
+        "把模糊口头需求追问成可测试的验收标准",
+        "主动提出边界场景（级别升级）",
+        "避免开工后返工"
+      ]
+    },
+    {
+      "id": "mtg-018",
+      "taskType": "clarify_requirements",
+      "taskTypeZh": "请求澄清需求",
+      "titleEn": "Architecture Sync: Explicit TLS Termination Point",
+      "titleZh": "需求澄清：TLS 终止位置与 mTLS 范围",
+      "context": "Two teams have different assumptions about whether Kubernetes Ingress or the backend pod terminates TLS.",
+      "yourRole": "Cloud Network Engineer",
+      "partnerRole": "Security Architect",
+      "partnerPromptEn": "All internal monitoring APIs must be encrypted end to end across our clusters.",
+      "partnerPromptZh": "跨集群的所有内部监控 API 都必须做到端到端加密。",
+      "referenceResponseEn": "Could you clarify whether terminating TLS at the Ingress controller is sufficient, or whether security requires mutual TLS all the way to each pod via a sidecar proxy? Making this assumption explicit now avoids rework later.",
+      "referenceResponseZh": "你能澄清一下在 Ingress 控制器终止 TLS 是否足够，还是安全要求必须通过边车代理将双向 TLS 一路贯通到每个 Pod？现在把这个假设明确下来能避免后期返工。",
+      "targetWordIds": [
+        "v000028",
+        "v000101",
+        "v000045",
+        "v000053"
+      ],
+      "keyExpressions": [
+        {
+          "en": "terminating TLS at Ingress",
+          "zh": "在 Ingress 终止 TLS"
+        },
+        {
+          "en": "all the way to each pod",
+          "zh": "一路贯通到每个 Pod"
+        },
+        {
+          "en": "make this assumption explicit",
+          "zh": "把这项假设明确化"
+        }
+      ],
+      "checklist": [
+        "直接把两种架构理解摊开请安全方确认",
+        "准确使用 sidecar / explicit / assumption",
+        "语言客观专业"
+      ]
+    },
+    {
+      "id": "mtg-019",
+      "taskType": "clarify_requirements",
+      "taskTypeZh": "请求澄清需求",
+      "titleEn": "Migration Kickoff: Legacy API Deprecation Scope",
+      "titleZh": "需求澄清：旧版接口弃用范围与兼容窗口",
+      "context": "Clarify whether legacy SNMP v2c clients must still be supported during Phase 1 launch.",
+      "yourRole": "Bridge SE / Tech Lead",
+      "partnerRole": "Client IT Director",
+      "partnerPromptEn": "We want to move completely to SNMP v3 for security, though a few older switches in Osaka still run v2c.",
+      "partnerPromptZh": "出于安全考虑我们想全面切到 SNMP v3，不过大阪还有几台老交换机仍在跑 v2c。",
+      "referenceResponseEn": "Let me clarify whether supporting legacy SNMP v2c is a hard prerequisite for Phase 1 go-live, or if we should mark v2c as deprecated and isolate those switches behind a temporary workaround.",
+      "referenceResponseZh": "我确认澄清一下，兼容旧版 SNMP v2c 是否是一期上线的硬性先决条件，还是我们应该将 v2c 标记为已弃用，并把那几台老交换机隔离在临时变通方案后面？",
+      "targetWordIds": [
+        "v000028",
+        "v000044",
+        "v000055",
+        "v000043"
+      ],
+      "keyExpressions": [
+        {
+          "en": "hard prerequisite for go-live",
+          "zh": "上线硬性先决条件"
+        },
+        {
+          "en": "mark as deprecated",
+          "zh": "标记为已弃用"
+        },
+        {
+          "en": "isolate behind a workaround",
+          "zh": "用临时方案隔离"
+        }
+      ],
+      "checklist": [
+        "帮客户厘清硬前置条件与过渡方案",
+        "准确使用 prerequisite 和 deprecated",
+        "提供务实折中选项"
+      ]
+    },
+    {
+      "id": "mtg-020",
+      "taskType": "clarify_requirements",
+      "taskTypeZh": "请求澄清需求",
+      "titleEn": "Sprint Planning: Consistency & Latency SLA",
+      "titleZh": "需求澄清：仪表盘一致性与延迟目标",
+      "context": "Clarify whether the React alert summary needs strong consistency or can use lower-cost eventual consistency.",
+      "yourRole": "Principal Software Engineer",
+      "partnerRole": "Product Manager",
+      "partnerPromptEn": "Users expect the main alert dashboard to load fast and show accurate counts.",
+      "partnerPromptZh": "用户希望主告警面板加载迅速并且展示准确的计数。",
+      "referenceResponseEn": "Could you elaborate on the exact freshness requirement? If two seconds of eventual consistency is applicable for summary charts, we can cut DynamoDB read costs in half while keeping p99 latency low.",
+      "referenceResponseZh": "你能详细说明一下对实时新鲜度的确切要求吗？如果汇总图表适用两秒左右的最终一致性，我们就能把 DynamoDB 读取成本减半，同时保持很低的 P99 延迟。",
+      "targetWordIds": [
+        "v000029",
+        "v000052",
+        "v000051",
+        "v000067",
+        "v000082"
+      ],
+      "keyExpressions": [
+        {
+          "en": "elaborate on the requirement",
+          "zh": "详细说明需求"
+        },
+        {
+          "en": "eventual consistency",
+          "zh": "最终一致性"
+        },
+        {
+          "en": "cut read costs in half",
+          "zh": "将读取成本减半"
+        }
+      ],
+      "checklist": [
+        "用业务能听懂的成本与速度收益引导需求澄清",
+        "精准使用 elaborate on / consistent / applicable"
+      ]
+    },
+    {
+      "id": "mtg-021",
+      "taskType": "polite_disagreement",
+      "taskTypeZh": "提出不同意见",
+      "titleEn": "Design Review: Pushing Back on Shared Database",
+      "titleZh": "礼貌异议：反对微服务间共享数据库",
+      "context": "A teammate suggests letting two microservices share the same PostgreSQL tables to save time. Disagree constructively.",
+      "yourRole": "Principal Architect",
+      "partnerRole": "Senior Backend Engineer",
+      "partnerPromptEn": "To ship faster this sprint, let us have the notification service read directly from the ingestion service's database tables.",
+      "partnerPromptZh": "为了这个迭代快点上线，不如让通知服务直接读采集服务的数据库表吧。",
+      "referenceResponseEn": "I acknowledge the speed benefit for this sprint, but I would like to raise a concern about tight coupling. Direct table sharing will hurt long-term maintainability; using an EventBridge event keeps both services loosely coupled with only one extra day of work.",
+      "referenceResponseZh": "我理解这在这个迭代确实能省时间，但我想就紧耦合提出一点担忧。直接共享表会损害长期可维护性；改用 EventBridge 事件只需多花一天，却能让两个服务保持松耦合。",
+      "targetWordIds": [
+        "v000030",
+        "v000036",
+        "v000057",
+        "v000062",
+        "v000070"
+      ],
+      "keyExpressions": [
+        {
+          "en": "I acknowledge..., but I would like to raise a concern",
+          "zh": "我理解……但我想提出一点担忧"
+        },
+        {
+          "en": "hurt long-term maintainability",
+          "zh": "损害长期可维护性"
+        },
+        {
+          "en": "keep services loosely coupled",
+          "zh": "保持服务松耦合"
+        }
+      ],
+      "checklist": [
+        "先肯定对方出发点（acknowledge）再提担忧",
+        "给出替代方案和投入成本对比",
+        "避免情绪化或生硬否定"
+      ]
+    },
+    {
+      "id": "mtg-022",
+      "taskType": "polite_disagreement",
+      "taskTypeZh": "提出不同意见",
+      "titleEn": "K8s Review: Objecting to DB Check in Liveness Probe",
+      "titleZh": "礼貌异议：反对在存活探针中检查数据库",
+      "context": "A colleague proposes checking PostgreSQL reachability inside the Kubernetes liveness probe.",
+      "yourRole": "Site Reliability Engineer",
+      "partnerRole": "Java Tech Lead",
+      "partnerPromptEn": "Let us include a database ping inside our Kubernetes liveness probe so unhealthy pods restart automatically.",
+      "partnerPromptZh": "我们把数据库探测放进 Kubernetes 存活探针里吧，这样异常 Pod 就能自动重启。",
+      "referenceResponseEn": "I see what you are aiming for, though I have a different perspective on the trade-off here. Checking a database inside a liveness probe can trigger cascading restarts during brief DB hiccups; putting that check in the readiness probe protects traffic far more safely.",
+      "referenceResponseZh": "我明白你的初衷，不过这里的权衡我有不同看法。在存活探针里检查数据库会在数据库短暂抖动时引发级联重启；把这个检查放在就绪探针里保护流量要安全得多。",
+      "targetWordIds": [
+        "v000069",
+        "v000097",
+        "v000096"
+      ],
+      "keyExpressions": [
+        {
+          "en": "I see what you are aiming for, though...",
+          "zh": "我明白你的目标，不过……"
+        },
+        {
+          "en": "trigger cascading restarts",
+          "zh": "引发级联重启"
+        },
+        {
+          "en": "protect traffic safely",
+          "zh": "更安全地保护流量"
+        }
+      ],
+      "checklist": [
+        "使用温和专业的异议缓冲语",
+        "用清晰的技术因果链说服对方",
+        "提出更安全的替代做法"
+      ]
+    },
+    {
+      "id": "mtg-023",
+      "taskType": "polite_disagreement",
+      "taskTypeZh": "提出不同意见",
+      "titleEn": "DevOps Sync: Rejecting Manual Production Hot-Patch",
+      "titleZh": "礼貌异议：反对 SSH 登录生产机手工打补丁",
+      "context": "During a minor config issue, an ops teammate wants to SSH into production nodes to edit a YAML file directly.",
+      "yourRole": "Senior DevOps Engineer",
+      "partnerRole": "Operations Specialist",
+      "partnerPromptEn": "Why wait for CI? I can SSH into the two nodes and tweak the config file in thirty seconds.",
+      "partnerPromptZh": "何必等 CI？我 SSH 进这两台节点三十秒就能把配置文件改好。",
+      "referenceResponseEn": "I appreciate the urgency, but patching live nodes breaks our immutable infrastructure model and creates drift from our desired state. Pushing a one-line PR through GitHub Actions takes five minutes and keeps production reproducible and auditable.",
+      "referenceResponseZh": "我理解你想尽快解决的迫切心情，但在线修改节点会破坏不可变基础设施原则，导致偏离期望状态。通过 GitHub Actions 推一行 PR 只需五分钟，就能让生产环境保持可复现和可审计。",
+      "targetWordIds": [
+        "v000105",
+        "v000099",
+        "v000106"
+      ],
+      "keyExpressions": [
+        {
+          "en": "I appreciate the urgency, but...",
+          "zh": "我理解迫切性，但……"
+        },
+        {
+          "en": "breaks immutable infrastructure",
+          "zh": "破坏不可变基础设施"
+        },
+        {
+          "en": "reproducible and auditable",
+          "zh": "可复现且可审计"
+        }
+      ],
+      "checklist": [
+        "先共情紧迫感，再坚守工程底线",
+        "点出配置漂移和审计风险",
+        "给出快速且合规的替代路径"
+      ]
+    },
+    {
+      "id": "mtg-024",
+      "taskType": "polite_disagreement",
+      "taskTypeZh": "提出不同意见",
+      "titleEn": "Architecture Review: Challenging Self-Hosted Kafka",
+      "titleZh": "礼貌异议：对小团队自建 Kafka 提出不同看法",
+      "context": "A peer suggests self-hosting a multi-region Kafka cluster instead of using AWS EventBridge/SQS.",
+      "yourRole": "Cloud Architect",
+      "partnerRole": "Data Engineer",
+      "partnerPromptEn": "Why not run our own self-hosted Kafka cluster on EC2 so we have total control over every broker knob?",
+      "partnerPromptZh": "为什么不在 EC2 上自建 Kafka 集群，这样每个参数都完全由我们掌控？",
+      "referenceResponseEn": "Self-hosted Kafka definitely offers deep control, yet given our current resource constraints and small SRE team, the operational overhead is a heavy trade-off. Leveraging a managed service like EventBridge lets us deliver faster with much stronger resilience.",
+      "referenceResponseZh": "自建 Kafka 确实控制力很深，但考虑到我们目前的资源受限和精干的 SRE 团队，运维负担是很重的权衡代价。充分利用 EventBridge 这样的云托管服务能让我们交付更快、韧性更强。",
+      "targetWordIds": [
+        "v000125",
+        "v000069",
+        "v000009",
+        "v000076",
+        "v000010",
+        "v000060"
+      ],
+      "keyExpressions": [
+        {
+          "en": "offers deep control, yet...",
+          "zh": "控制力强，但……"
+        },
+        {
+          "en": "heavy operational trade-off",
+          "zh": "沉重的运维权衡"
+        },
+        {
+          "en": "leverage a managed service",
+          "zh": "充分利用托管服务"
+        }
+      ],
+      "checklist": [
+        "客观承认对方方案的优点",
+        "结合团队人力约束分析真实运维代价",
+        "用交付速度和韧性支撑己方方案"
+      ]
+    },
+    {
+      "id": "mtg-025",
+      "taskType": "polite_disagreement",
+      "taskTypeZh": "提出不同意见",
+      "titleEn": "Release Review: Pushing Back on Skipping Regression Tests",
+      "titleZh": "礼貌异议：反对为赶期跳过回归测试",
+      "context": "A stakeholder asks to skip the automated regression test suite to release two hours earlier.",
+      "yourRole": "QA / Technical Lead",
+      "partnerRole": "Account Manager",
+      "partnerPromptEn": "It is just a small Spring Boot library bump—can we skip regression testing and ship before 5 p.m.?",
+      "partnerPromptZh": "只是升级一个小版本 Spring Boot 库——我们能跳过回归测试赶在五点前发版吗？",
+      "referenceResponseEn": "I understand the pressure to ship today, but I need to raise a concern: minor framework upgrades often hide subtle backward compatibility bugs. Let us run our forty-minute automated regression testing suite first so we do not risk a Severity 1 rollback tonight.",
+      "referenceResponseZh": "我理解今天发版的压力，但我必须提出担忧：框架小版本升级往往藏着隐蔽的向后兼容性缺陷。我们先跑完四十分钟的自动化回归测试，免得今晚冒一级故障回滚的风险。",
+      "targetWordIds": [
+        "v000036",
+        "v000063",
+        "v000108",
+        "v000112"
+      ],
+      "keyExpressions": [
+        {
+          "en": "I understand the pressure, but...",
+          "zh": "我理解发版压力，但……"
+        },
+        {
+          "en": "subtle compatibility bugs",
+          "zh": "隐蔽的兼容性缺陷"
+        },
+        {
+          "en": "risk a Severity 1 rollback",
+          "zh": "冒一级故障回滚风险"
+        }
+      ],
+      "checklist": [
+        "站在保护客户和避免深夜回滚的角度劝说",
+        "量化耗时（仅 40 分钟）降低对方抗拒感",
+        "语气坚定而礼貌"
+      ]
+    },
+    {
+      "id": "mtg-026",
+      "taskType": "technical_risk",
+      "taskTypeZh": "讨论技术风险",
+      "titleEn": "Architecture Risk: Single-AZ NAT Gateway Failure",
+      "titleZh": "技术风险：单可用区 NAT 网关单点故障",
+      "context": "Flag a hidden single point of failure discovered during an AWS VPC review.",
+      "yourRole": "Cloud Architect",
+      "partnerRole": "Engineering Director",
+      "partnerPromptEn": "Are there any remaining availability risks in our Tokyo production VPC blueprint?",
+      "partnerPromptZh": "我们的东京生产 VPC 蓝图里还有剩余的可用性风险吗？",
+      "referenceResponseEn": "Yes—one key risk is that all three private subnets currently route outbound traffic through a single NAT gateway. If that availability zone fails, we lose outbound connectivity. Adding per-AZ redundancy eliminates this single point of failure.",
+      "referenceResponseZh": "有的——一个核心风险是三个私有子网目前都通过单一 NAT 网关走公网出站。如果那个可用区故障，出站连通性会全部中断。增加每可用区冗余就能消除这个单点故障。",
+      "targetWordIds": [
+        "v000061",
+        "v000091"
+      ],
+      "keyExpressions": [
+        {
+          "en": "single point of failure",
+          "zh": "单点故障"
+        },
+        {
+          "en": "per-AZ redundancy",
+          "zh": "按可用区部署冗余"
+        },
+        {
+          "en": "lose outbound connectivity",
+          "zh": "丧失出站连通性"
+        }
+      ],
+      "checklist": [
+        "清晰点明故障触发条件与影响面",
+        "给出直接可落地的冗余修复方案",
+        "语言简洁有画面感"
+      ]
+    },
+    {
+      "id": "mtg-027",
+      "taskType": "technical_risk",
+      "taskTypeZh": "讨论技术风险",
+      "titleEn": "Migration Risk: Replication Lag & Data Loss",
+      "titleZh": "技术风险：跨区域复制延迟与 RPO 风险",
+      "context": "Discuss data consistency and backup risks before cutting over to Osaka DR.",
+      "yourRole": "Database / Cloud Lead",
+      "partnerRole": "PMO Steering Committee",
+      "partnerPromptEn": "What technical risks should we take into account for our Tokyo-to-Osaka failover plan?",
+      "partnerPromptZh": "在东京到大阪的故障切换方案中，我们应该把哪些技术风险考虑在内？",
+      "referenceResponseEn": "We must take two risks into account: first, asynchronous replication lag can cause a few seconds of RPO gap under heavy load; second, replication copies bad deletes too, so we pair it with immutable backup retention vaults.",
+      "referenceResponseZh": "我们必须把两个风险考虑在内：第一，高负载下异步复制延迟会带来几秒的 RPO 窗口；第二，数据复制也会把误删同步过去，所以我们搭配了不可变备份保留保险库。",
+      "targetWordIds": [
+        "v000042",
+        "v000080",
+        "v000105",
+        "v000081",
+        "v000079"
+      ],
+      "keyExpressions": [
+        {
+          "en": "take two risks into account",
+          "zh": "把两项风险纳入考量"
+        },
+        {
+          "en": "asynchronous replication lag",
+          "zh": "异步复制延迟"
+        },
+        {
+          "en": "immutable backup vaults",
+          "zh": "不可变备份保险库"
+        }
+      ],
+      "checklist": [
+        "使用 take ... into account 自然引出风险点",
+        "同时给出风险成因与缓释措施",
+        "清晰区分复制与备份"
+      ]
+    },
+    {
+      "id": "mtg-028",
+      "taskType": "technical_risk",
+      "taskTypeZh": "讨论技术风险",
+      "titleEn": "Network Risk: BGP Prefix Limit on Direct Connect",
+      "titleZh": "技术风险：Direct Connect 百条 BGP 前缀上限",
+      "context": "Warn the team about hitting AWS Direct Connect's 100-route advertisement ceiling.",
+      "yourRole": "Cloud Network Architect",
+      "partnerRole": "Platform Lead",
+      "partnerPromptEn": "Will adding twelve new OCI subnets affect our existing AWS Direct Connect peering?",
+      "partnerPromptZh": "新增十二个 OCI 子网会影响我们现有的 AWS Direct Connect 对等连接吗？",
+      "referenceResponseEn": "It poses a serious risk: AWS Direct Connect resets the BGP session if route advertisements exceed one hundred prefixes. We should summarize our CIDR blocks before propagation and alert once we cross an eighty-prefix threshold.",
+      "referenceResponseZh": "这存在严重风险：如果路由宣告超过一百条前缀，AWS Direct Connect 会直接重置 BGP 会话。我们应该在传播前汇总 CIDR 网段，并在超过八十条前缀阈值时提前告警。",
+      "targetWordIds": [
+        "v000088",
+        "v000087",
+        "v000117"
+      ],
+      "keyExpressions": [
+        {
+          "en": "poses a serious risk",
+          "zh": "构成严重风险"
+        },
+        {
+          "en": "summarize CIDR blocks",
+          "zh": "汇总 CIDR 网段"
+        },
+        {
+          "en": "alert at an 80-prefix threshold",
+          "zh": "在 80 条前缀阈值告警"
+        }
+      ],
+      "checklist": [
+        "点明硬性云限制及严重后果（BGP 重置）",
+        "提出 CIDR 汇总和预警阈值双保险"
+      ]
+    },
+    {
+      "id": "mtg-029",
+      "taskType": "technical_risk",
+      "taskTypeZh": "讨论技术风险",
+      "titleEn": "Kubernetes Risk: Deprecated APIs Before Cluster Upgrade",
+      "titleZh": "技术风险：K8s 升级前的已弃用 API 风险",
+      "context": "Discuss upgrade risks ahead of moving EKS and OKE clusters to Kubernetes 1.31.",
+      "yourRole": "Senior DevOps Engineer",
+      "partnerRole": "SRE Team",
+      "partnerPromptEn": "What could go wrong during next month's Kubernetes control-plane upgrade?",
+      "partnerPromptZh": "下个月 Kubernetes 控制面升级期间可能会出什么岔子？",
+      "referenceResponseEn": "Two main risks: older manifests still referencing deprecated APIs will break silently, and simultaneous node drains could cause pod evictions if services lack PodDisruptionBudgets. Let us scan all manifests in CI and rehearse in staging first.",
+      "referenceResponseZh": "有两个主要风险：仍在引用已弃用 API 的旧清单会静默报错，且缺少 PodDisruptionBudget 的服务在节点同时排空时可能遭遇 Pod 驱逐。我们先在 CI 扫描所有清单并在预发演练一遍。",
+      "targetWordIds": [
+        "v000102",
+        "v000055",
+        "v000098"
+      ],
+      "keyExpressions": [
+        {
+          "en": "referencing deprecated APIs",
+          "zh": "引用已弃用 API"
+        },
+        {
+          "en": "simultaneous node drains",
+          "zh": "节点同时排空"
+        },
+        {
+          "en": "rehearse in staging",
+          "zh": "在预发环境演练"
+        }
+      ],
+      "checklist": [
+        "准确点出 K8s 升级两大经典雷区",
+        "给出 CI 扫描 + 预发演练的务实对策"
+      ]
+    },
+    {
+      "id": "mtg-030",
+      "taskType": "technical_risk",
+      "taskTypeZh": "讨论技术风险",
+      "titleEn": "Security Risk: Overly Broad CI IAM Role",
+      "titleZh": "技术风险：CI 流水线 IAM 权限过宽风险",
+      "context": "Raise a cloud governance and compliance risk discovered in GitHub Actions.",
+      "yourRole": "Security / Cloud Engineer",
+      "partnerRole": "Engineering Manager",
+      "partnerPromptEn": "Is there anything blocking final security sign-off on our CI/CD pipeline?",
+      "partnerPromptZh": "我们的 CI/CD 流水线在拿最终安全签核前还有什么隐患吗？",
+      "referenceResponseEn": "Yes—our Terraform runner currently holds an overly broad IAM policy, which creates a high-severity compliance risk if a workflow is compromised. Let us remediate it with explicit least-privilege roles and governance guardrails before launch.",
+      "referenceResponseZh": "有的——我们的 Terraform 执行角色目前权限过宽，一旦工作流遭入侵会引发高危合规风险。上线前我们应通过显式最小权限角色和治理护栏彻底整改修复。",
+      "targetWordIds": [
+        "v000112",
+        "v000132",
+        "v000121",
+        "v000053",
+        "v000133",
+        "v000131"
+      ],
+      "keyExpressions": [
+        {
+          "en": "overly broad IAM policy",
+          "zh": "权限过宽的 IAM 策略"
+        },
+        {
+          "en": "high-severity compliance risk",
+          "zh": "高危合规风险"
+        },
+        {
+          "en": "least-privilege roles",
+          "zh": "最小权限角色"
+        }
+      ],
+      "checklist": [
+        "客观评估安全风险等级",
+        "准确使用 compliance / remediate / governance",
+        "推动上线前根治"
+      ]
+    },
+    {
+      "id": "mtg-031",
+      "taskType": "network_incident",
+      "taskTypeZh": "解释网络故障",
+      "titleEn": "Incident Bridge: Explaining Asymmetric Routing",
+      "titleZh": "故障说明：解释跨云非对称路由丢包",
+      "context": "Explain clearly to backend engineers why TCP handshakes are failing between AWS and OCI.",
+      "yourRole": "Cloud Network Architect",
+      "partnerRole": "Backend Incident Team",
+      "partnerPromptEn": "Our Go pods can send packets to OCI, yet every HTTP request times out. What is happening in the network?",
+      "partnerPromptZh": "我们的 Go Pod 能把包发到 OCI，但每个 HTTP 请求都超时。网络层到底发生了什么？",
+      "referenceResponseEn": "We traced the traffic flow and found asymmetric routing: outbound traffic takes Direct Connect, but because our BGP route advertisement missed the pod CIDR, return packets went through a stateful firewall and got dropped before completing the TCP handshake.",
+      "referenceResponseZh": "我们追踪了流量路径，发现了非对称路由：出站流量走 Direct Connect，但因为 BGP 路由宣告漏了 Pod 网段，回程包经过有状态防火墙时在完成 TCP 握手前就被丢弃了。",
+      "targetWordIds": [
+        "v000119",
+        "v000091",
+        "v000088",
+        "v000084"
+      ],
+      "keyExpressions": [
+        {
+          "en": "traced the traffic flow",
+          "zh": "追踪了流量路径"
+        },
+        {
+          "en": "asymmetric routing",
+          "zh": "非对称路由"
+        },
+        {
+          "en": "dropped before completing handshake",
+          "zh": "握手完成前被丢弃"
+        }
+      ],
+      "checklist": [
+        "用非网络同事也能听懂的因果链讲清故障",
+        "准确区分出站与回程路径",
+        "自然使用 trace / traffic flow / handshake"
+      ]
+    },
+    {
+      "id": "mtg-032",
+      "taskType": "network_incident",
+      "taskTypeZh": "解释网络故障",
+      "titleEn": "Incident Bridge: Explaining VPN MTU Encapsulation Drops",
+      "titleZh": "故障说明：解释 VPN 封装引发的 MTU 分片丢包",
+      "context": "Explain to leadership why small pings pass while TLS API calls fail over IPSec VPN.",
+      "yourRole": "Senior Network Engineer",
+      "partnerRole": "Incident Commander",
+      "partnerPromptEn": "Why is ping returning 0% loss while every single TLS API call over the VPN is failing?",
+      "partnerPromptZh": "为什么 ping 丢包率是 0%，但走 VPN 的每个 TLS API 调用全失败了？",
+      "referenceResponseEn": "IPSec encapsulation adds extra header bytes to every packet. Small ICMP pings fit inside the tunnel, while larger TLS handshake certificates exceed the 1400-byte MTU and get silently dropped. Lowering MTU and clamping MSS remediates it immediately.",
+      "referenceResponseZh": "IPSec 封装会给每个数据包增加额外头部字节。较小的 ICMP ping 能放进隧道，而较大的 TLS 握手证书超过了 1400 字节 MTU 被静默丢弃。调低 MTU 并开启 MSS 钳制就能立刻修复。",
+      "targetWordIds": [
+        "v000089",
+        "v000084",
+        "v000121"
+      ],
+      "keyExpressions": [
+        {
+          "en": "adds extra header bytes",
+          "zh": "增加额外头部字节"
+        },
+        {
+          "en": "exceed the tunnel MTU",
+          "zh": "超过隧道 MTU"
+        },
+        {
+          "en": "clamping MSS",
+          "zh": "开启 MSS 钳制"
+        }
+      ],
+      "checklist": [
+        "用小包 vs 大包对比把底层原理讲透",
+        "给出立即可执行的修复手段"
+      ]
+    },
+    {
+      "id": "mtg-033",
+      "taskType": "network_incident",
+      "taskTypeZh": "解释网络故障",
+      "titleEn": "Incident Bridge: Explaining Cross-Cloud DNS Failure",
+      "titleZh": "故障说明：解释跨云私有 DNS 解析失败",
+      "context": "Report the root cause of `NXDOMAIN` errors hitting AWS Lambda enrichment jobs.",
+      "yourRole": "Site Reliability Engineer",
+      "partnerRole": "Operations Lead",
+      "partnerPromptEn": "Lambda logs are full of DNS lookup failures for OCI internal endpoints. What broke?",
+      "partnerPromptZh": "Lambda 日志里全是 OCI 内部端点的 DNS 解析失败。到底哪里坏了？",
+      "referenceResponseEn": "Private DNS resolution broke because the Route 53 Outbound Resolver forwarding rule was still pointing to a decommissioned staging DNS listener IP. Updating the resolver target in Terraform restored resolution across all pods.",
+      "referenceResponseZh": "私有 DNS 解析中断是因为 Route 53 出站解析器转发规则仍指着一台已下线退役的预发 DNS 监听 IP。在 Terraform 里更新目标地址后，全部 Pod 的域名解析已恢复。",
+      "targetWordIds": [
+        "v000090",
+        "v000083"
+      ],
+      "keyExpressions": [
+        {
+          "en": "private DNS resolution",
+          "zh": "私有 DNS 解析"
+        },
+        {
+          "en": "forwarding rule",
+          "zh": "条件转发规则"
+        },
+        {
+          "en": "restored resolution",
+          "zh": "恢复域名解析"
+        }
+      ],
+      "checklist": [
+        "准确使用 resolution（不用 solution）",
+        "讲清根因（指向已退役 IP）及 IaC 修复"
+      ]
+    },
+    {
+      "id": "mtg-034",
+      "taskType": "network_incident",
+      "taskTypeZh": "解释网络故障",
+      "titleEn": "Incident Bridge: Explaining Optical Gray Failure & Jitter",
+      "titleZh": "故障说明：解释专线光衰引发的抖动与间歇丢包",
+      "context": "Brief stakeholders on why FastConnect stayed 'UP' while causing severe application timeouts.",
+      "yourRole": "Principal Cloud Engineer",
+      "partnerRole": "VP of Engineering",
+      "partnerPromptEn": "The OCI console showed our FastConnect circuit as Green/UP—how could it still cause a Sev-1 outage?",
+      "partnerPromptZh": "OCI 控制台显示 FastConnect 专线是绿灯 UP 状态——它怎么还会引发一级故障？",
+      "referenceResponseEn": "It was a partial gray failure: a degraded optical transceiver caused 18% intermittent packet loss and high jitter without dropping the BGP link completely. We failed over traffic to our IPSec VPN workaround and escalated to OCI Support to replace the hardware.",
+      "referenceResponseZh": "这是一次局部灰色故障：一个性能退化的光模块引发了 18% 的间歇性丢包和高抖动，但并未彻底断开 BGP 链路。我们把流量切换到了 IPSec VPN 临时变通方案，并升级给 OCI 原厂支持更换硬件。",
+      "targetWordIds": [
+        "v000115",
+        "v000086",
+        "v000079",
+        "v000043",
+        "v000122",
+        "v000112"
+      ],
+      "keyExpressions": [
+        {
+          "en": "partial gray failure",
+          "zh": "局部灰色故障"
+        },
+        {
+          "en": "intermittent packet loss",
+          "zh": "间歇性丢包"
+        },
+        {
+          "en": "failed over traffic to VPN",
+          "zh": "将流量切换至 VPN"
+        }
+      ],
+      "checklist": [
+        "向高管通俗解释“链路没断但性能退化”的灰色故障",
+        "说明止血切换和厂商升级动作"
+      ]
+    },
+    {
+      "id": "mtg-035",
+      "taskType": "network_incident",
+      "taskTypeZh": "解释网络故障",
+      "titleEn": "Incident Bridge: Explaining NAT Gateway Saturation",
+      "titleZh": "故障说明：解释 NAT 网关连接数瓶颈导致延迟飙升",
+      "context": "Explain why scaling up EKS pods made outbound API latency worse instead of better.",
+      "yourRole": "Cloud Infrastructure Engineer",
+      "partnerRole": "Backend Team",
+      "partnerPromptEn": "We scaled our EKS pods from four to twelve, yet outbound webhook latency actually got worse. Why?",
+      "partnerPromptZh": "我们把 EKS Pod 从四个扩到十二个，但出站 webhook 延迟反而更糟了，为什么？",
+      "referenceResponseEn": "Correlating VPC metrics with traces showed our NAT gateway port table was the true bottleneck—bandwidth utilization was fine, but connection saturation triggered intermittent timeouts. Distributing traffic across per-AZ NAT gateways resolved the bottleneck.",
+      "referenceResponseZh": "把 VPC 指标和追踪关联分析后，发现真正的瓶颈是 NAT 网关连接端口表——带宽利用率很正常，但连接数饱和触发了间歇超时。将流量分散到按可用区部署的 NAT 网关后消除了瓶颈。",
+      "targetWordIds": [
+        "v000120",
+        "v000118",
+        "v000119",
+        "v000068",
+        "v000085",
+        "v000077",
+        "v000115",
+        "v000067"
+      ],
+      "keyExpressions": [
+        {
+          "en": "connection saturation",
+          "zh": "连接数饱和"
+        },
+        {
+          "en": "bandwidth utilization was fine",
+          "zh": "带宽利用率正常"
+        },
+        {
+          "en": "resolved the bottleneck",
+          "zh": "消除了瓶颈"
+        }
+      ],
+      "checklist": [
+        "用数据对比说明“扩容非瓶颈层反而加剧拥堵”",
+        "自然串联 correlate / metric / bottleneck / utilization"
+      ]
+    },
+    {
+      "id": "mtg-036",
+      "taskType": "cross_team_coordination",
+      "taskTypeZh": "协调其他团队",
+      "titleEn": "Cross-Team Sync: Aligning Cutover Window with AWS & OCI Teams",
+      "titleZh": "跨团队协调：统筹 AWS、OCI 与运维割接窗口",
+      "context": "Coordinate a Saturday night maintenance window across network, SRE, and Osaka operations teams.",
+      "yourRole": "Project Lead / Principal Engineer",
+      "partnerRole": "Osaka Operations Manager",
+      "partnerPromptEn": "Our ops team has two other maintenance jobs this weekend. How should we coordinate your PulseWatch cutover?",
+      "partnerPromptZh": "我们运维团队这周末还有另外两个维护任务。你们 PulseWatch 的割接窗口怎么协调？",
+      "referenceResponseEn": "Let us align on a clean two-hour window between 02:00 and 04:00 JST so our changes do not overlap with your other jobs. I will coordinate the shared runbook, confirm our rollback contingency plan, and circulate the final minutes to every attendee today.",
+      "referenceResponseZh": "我们来对齐日本时间凌晨两点到四点的独立两小时窗口，避免与你们其他任务冲突。我来统筹共享运维手册、确认回滚应急预案，并在今天把最终会议纪要发给每位参会人员。",
+      "targetWordIds": [
+        "v000031",
+        "v000032",
+        "v000126",
+        "v000013",
+        "v000012"
+      ],
+      "keyExpressions": [
+        {
+          "en": "align on a clean window",
+          "zh": "对齐无冲突时间窗口"
+        },
+        {
+          "en": "coordinate the shared runbook",
+          "zh": "统筹共享运维手册"
+        },
+        {
+          "en": "circulate the final minutes",
+          "zh": "分发最终会议纪要"
+        }
+      ],
+      "checklist": [
+        "尊重合作团队的既有排期",
+        "明确由自己牵头统筹手册与纪要",
+        "给出清晰的回滚保障"
+      ]
+    },
+    {
+      "id": "mtg-037",
+      "taskType": "cross_team_coordination",
+      "taskTypeZh": "协调其他团队",
+      "titleEn": "Cross-Team Sync: Frontend & Backend API Contract Alignment",
+      "titleZh": "跨团队协调：前后端 OpenAPI 契约同步",
+      "context": "Coordinate an API schema update with the React/Vue team so neither side gets blocked.",
+      "yourRole": "Backend Tech Lead",
+      "partnerRole": "Frontend Lead",
+      "partnerPromptEn": "Our React dashboard sprint starts tomorrow—are the v2 alert endpoints stable enough for us to integrate?",
+      "partnerPromptZh": "我们的 React 面板迭代明天启动——v2 告警接口现在够稳定让我们联调吗？",
+      "referenceResponseEn": "Yes, let us collaborate on locking the OpenAPI spec today so both teams stay aligned. I will keep v1 backward compatible during transition and provide mock JSON test fixtures so your frontend engineers can work in parallel with zero dependency blockers.",
+      "referenceResponseZh": "可以，我们今天合作把 OpenAPI 规格锁下来让双方保持对齐。过渡期我会保持 v1 向后兼容，并提供模拟 JSON 测试夹具，让你们前端工程师零依赖阻塞地并行开发。",
+      "targetWordIds": [
+        "v000033",
+        "v000031",
+        "v000063",
+        "v000109",
+        "v000019",
+        "v000018"
+      ],
+      "keyExpressions": [
+        {
+          "en": "lock the OpenAPI spec",
+          "zh": "锁定 OpenAPI 规格"
+        },
+        {
+          "en": "work in parallel",
+          "zh": "并行开发"
+        },
+        {
+          "en": "zero dependency blockers",
+          "zh": "零依赖阻塞"
+        }
+      ],
+      "checklist": [
+        "主动提供 Mock 夹具和兼容期解耦双方排期",
+        "体现高水平跨团队工程协作"
+      ]
+    },
+    {
+      "id": "mtg-038",
+      "taskType": "cross_team_coordination",
+      "taskTypeZh": "协调其他团队",
+      "titleEn": "Cross-Team Sync: Security Review Pre-Alignment",
+      "titleZh": "跨团队协调：提前对接安全合规团队加速签核",
+      "context": "Reach out to the Security team two weeks early so launch sign-off does not become a last-minute bottleneck.",
+      "yourRole": "Cloud Architect",
+      "partnerRole": "Security Compliance Lead",
+      "partnerPromptEn": "We usually need ten business days to audit a new cross-cloud architecture before granting production sign-off.",
+      "partnerPromptZh": "新跨云架构在给生产签核前，我们通常需要十个工作日做审计。",
+      "referenceResponseEn": "Thank you for clarifying that lead time—let us walk you through our KMS encryption, explicit SCP guardrails, and Terraform compliance reports this Thursday so we can remediate any findings early and keep launch on track.",
+      "referenceResponseZh": "感谢澄清这个审期——本周四我们先带你们走查一遍 KMS 加密、显式 SCP 护栏和 Terraform 合规报告，这样有任何发现项我们都能尽早整改修复，让上线保持按计划推进。",
+      "targetWordIds": [
+        "v000028",
+        "v000025",
+        "v000053",
+        "v000132",
+        "v000121",
+        "v000021",
+        "v000131"
+      ],
+      "keyExpressions": [
+        {
+          "en": "walk you through early",
+          "zh": "提前带您走查"
+        },
+        {
+          "en": "remediate findings early",
+          "zh": "尽早整改发现项"
+        },
+        {
+          "en": "keep launch on track",
+          "zh": "确保上线按计划推进"
+        }
+      ],
+      "checklist": [
+        "把安全团队当合作伙伴提前拉入，而非上线前一天突袭",
+        "准确使用 clarify / compliance / remediate"
+      ]
+    },
+    {
+      "id": "mtg-039",
+      "taskType": "cross_team_coordination",
+      "taskTypeZh": "协调其他团队",
+      "titleEn": "Cross-Team Sync: Coordinating QA Regression Scope",
+      "titleZh": "跨团队协调：与 QA 对齐回归测试范围",
+      "context": "Coordinate with QA on which automated and manual tests are required before release freeze.",
+      "yourRole": "Technical Lead",
+      "partnerRole": "QA Lead",
+      "partnerPromptEn": "With five backend PRs landing this week, how should we prioritize our regression testing bandwidth?",
+      "partnerPromptZh": "这周有五个后端 PR 合入，我们的回归测试精力应该怎么排优先级？",
+      "referenceResponseEn": "Let us go over the change list together and focus manual QA on the new cross-cloud failover edge cases, while letting our automated Playwright and Vitest suites cover standard regression testing. I will share reproducible steps for every bug fix by Wednesday.",
+      "referenceResponseZh": "我们一起过一遍变更清单，把手工 QA 精力聚焦在新的跨云故障切换边界场景上，标准回归测试交给自动化 Playwright 和 Vitest 套件。周三前我会把每个缺陷修复的可复现步骤发给你们。",
+      "targetWordIds": [
+        "v000026",
+        "v000079",
+        "v000048",
+        "v000108",
+        "v000085",
+        "v000113"
+      ],
+      "keyExpressions": [
+        {
+          "en": "prioritize QA bandwidth",
+          "zh": "合理聚焦 QA 精力"
+        },
+        {
+          "en": "focus manual QA on edge cases",
+          "zh": "手工测试聚焦边界场景"
+        },
+        {
+          "en": "share reproducible steps",
+          "zh": "提供可复现步骤"
+        }
+      ],
+      "checklist": [
+        "帮 QA 减负聚焦高风险变更",
+        "清晰划分自动化与手工测试分工"
+      ]
+    },
+    {
+      "id": "mtg-040",
+      "taskType": "cross_team_coordination",
+      "taskTypeZh": "协调其他团队",
+      "titleEn": "Cross-Team Sync: Engaging Cloud Vendor Enterprise Support",
+      "titleZh": "跨团队协调：联动云厂商原厂技术支持",
+      "context": "Coordinate with AWS and OCI TAMs (Technical Account Managers) ahead of a major regional launch.",
+      "yourRole": "Principal Cloud Engineer",
+      "partnerRole": "AWS Technical Account Manager",
+      "partnerPromptEn": "How can our AWS Enterprise Support team best assist with your upcoming Tokyo and Osaka launch?",
+      "partnerPromptZh": "你们即将进行的东京和大阪上线，我们 AWS 企业支持团队怎么配合最有效？",
+      "referenceResponseEn": "We would love to coordinate a brief pre-launch briefing next Tuesday to verify our Direct Connect BGP limits, DynamoDB capacity scaling, and direct escalation path for launch weekend so we have clear ownership if any anomaly arises.",
+      "referenceResponseZh": "我们希望能协调在下周二开一次简短的上线前简报会，核实 Direct Connect BGP 上限、DynamoDB 容量扩展以及上线周末的直通升级路径，确保万一出现异常时责任归属清晰。",
+      "targetWordIds": [
+        "v000032",
+        "v000014",
+        "v000059",
+        "v000122",
+        "v000003",
+        "v000116"
+      ],
+      "keyExpressions": [
+        {
+          "en": "pre-launch briefing",
+          "zh": "上线前通气简报"
+        },
+        {
+          "en": "direct escalation path",
+          "zh": "直通升级路径"
+        },
+        {
+          "en": "clear ownership",
+          "zh": "明确责任归属"
+        }
+      ],
+      "checklist": [
+        "善用云厂商 TAM 资源提前排查配额和升级通道",
+        "用词正式专业得体"
+      ]
+    },
+    {
+      "id": "mtg-041",
+      "taskType": "change_request",
+      "taskTypeZh": "讨论变更请求",
+      "titleEn": "Change Control: Handling Late Azure Integration Request",
+      "titleZh": "变更讨论：应对临近上线的 Azure 集成加塞",
+      "context": "A client asks to add Azure Sentinel monitoring two weeks before launch. Manage the change request cleanly.",
+      "yourRole": "Technical Lead",
+      "partnerRole": "Enterprise Client Stakeholder",
+      "partnerPromptEn": "Our security director just asked if PulseWatch can also ingest Azure Sentinel logs on launch day.",
+      "partnerPromptZh": "我们的安全总监刚问，PulseWatch 上线当天能不能顺便把 Azure Sentinel 日志也接进来。",
+      "referenceResponseEn": "We definitely see the value of Azure Sentinel, and our modular adapter design supports that extensibility cleanly. However, adding a new cloud two weeks before launch would create scope creep and jeopardize regression testing—let us draft a formal Phase 2 amendment with a dedicated four-week timeline.",
+      "referenceResponseZh": "我们非常认可 Azure Sentinel 的价值，而且我们的模块化适配器设计能很顺畅地支持这种延展性。不过上线前两周塞入新云平台会造成需求蔓延并危及回归测试——我们起草一份正式的二期范围修正案，配专属四周排期来交付。",
+      "targetWordIds": [
+        "v000056",
+        "v000065",
+        "v000130",
+        "v000108",
+        "v000050"
+      ],
+      "keyExpressions": [
+        {
+          "en": "see the value of",
+          "zh": "认可……的业务价值"
+        },
+        {
+          "en": "jeopardize regression testing",
+          "zh": "危及回归测试"
+        },
+        {
+          "en": "formal Phase 2 amendment",
+          "zh": "正式二期修正案"
+        }
+      ],
+      "checklist": [
+        "先肯定价值+展示架构扩展能力，再理性点出范围蔓延风险",
+        "用正式二期修正案替代生硬拒绝"
+      ]
+    },
+    {
+      "id": "mtg-042",
+      "taskType": "change_request",
+      "taskTypeZh": "讨论变更请求",
+      "titleEn": "Change Control: Extending Backup Retention Window",
+      "titleZh": "变更讨论：合规要求延长备份保留期",
+      "context": "Legal requests extending encrypted Syslog retention from 35 days to 1 year. Assess cost and timeline impact.",
+      "yourRole": "Cloud Architect",
+      "partnerRole": "PMO & Legal Representative",
+      "partnerPromptEn": "An updated audit guideline now requires retaining encrypted Syslog archives for twelve months instead of thirty-five days.",
+      "partnerPromptZh": "最新的审计指引要求将加密 Syslog 归档从三十五天延长到十二个月。",
+      "referenceResponseEn": "That requirement is straightforward to implement in Terraform with zero code changes. I will take the extra storage volume into account and get back to you tomorrow with a cost optimization estimate using S3 Glacier tiering before we update the compliance amendment.",
+      "referenceResponseZh": "这个要求在 Terraform 里很容易实现，无需改动应用代码。我会把新增存储量考虑在内，明天带着基于 S3 Glacier 分层的成本优化测算回复你们，然后再更新合规修正条款。",
+      "targetWordIds": [
+        "v000042",
+        "v000038",
+        "v000082",
+        "v000132",
+        "v000050"
+      ],
+      "keyExpressions": [
+        {
+          "en": "zero code changes",
+          "zh": "零代码改动"
+        },
+        {
+          "en": "take storage into account",
+          "zh": "将存储开销考虑在内"
+        },
+        {
+          "en": "get back to you tomorrow",
+          "zh": "明天带着测算回复"
+        }
+      ],
+      "checklist": [
+        "快速区分“低技术风险”与“需测算成本影响”",
+        "承诺明确的回复时间（get back to you）"
+      ]
+    },
+    {
+      "id": "mtg-043",
+      "taskType": "change_request",
+      "taskTypeZh": "讨论变更请求",
+      "titleEn": "Change Control: Swapping Sprint Scope for Security Hardening",
+      "titleZh": "变更讨论：迭代内范围置换优先做安全加固",
+      "context": "Negotiate pausing a cosmetic UI task so engineering can finish IAM hardening before release.",
+      "yourRole": "Engineering Manager / PL",
+      "partnerRole": "Product Owner",
+      "partnerPromptEn": "Security requires tighter IAM policies before launch, yet our sprint is already at full capacity.",
+      "partnerPromptZh": "安全团队要求上线前收紧 IAM 策略，但我们当前迭代产能已经排满了。",
+      "referenceResponseEn": "Given our resource constraints, we cannot absorb both without slipping behind schedule. I recommend prioritizing the IAM compliance remediation now and moving the non-critical dashboard animation ticket back to the product backlog for next sprint.",
+      "referenceResponseZh": "考虑到资源受限，两件事同时硬塞会导致落后于计划。我建议现在优先完成 IAM 合规整改修复，把非核心的面板动效工单移回产品待办池排到下个迭代。",
+      "targetWordIds": [
+        "v000125",
+        "v000022",
+        "v000132",
+        "v000121",
+        "v000128"
+      ],
+      "keyExpressions": [
+        {
+          "en": "cannot absorb both",
+          "zh": "无法同时消化两项"
+        },
+        {
+          "en": "move back to the backlog",
+          "zh": "移回产品待办池"
+        },
+        {
+          "en": "prioritize compliance remediation",
+          "zh": "优先做合规整改"
+        }
+      ],
+      "checklist": [
+        "明确提出“有进必有出”的范围置换原则",
+        "客观关联到安全合规与排期底线"
+      ]
+    },
+    {
+      "id": "mtg-044",
+      "taskType": "change_request",
+      "taskTypeZh": "讨论变更请求",
+      "titleEn": "Change Control: Mid-Project API Schema Revision",
+      "titleZh": "变更讨论：项目中途接口字段修订评估",
+      "context": "A partner team wants to add nested metadata fields to the alert webhook payload mid-sprint.",
+      "yourRole": "Senior Software Engineer",
+      "partnerRole": "Integration Partner PM",
+      "partnerPromptEn": "Can we add three nested asset-owner fields to the alert webhook JSON before next Friday's integration test?",
+      "partnerPromptZh": "下周五联调测试前，我们能在告警 webhook JSON 里新增三个嵌套资产负责人字段吗？",
+      "referenceResponseEn": "Adding optional fields is backward compatible, so we can accommodate it in Revision 2.1 without breaking existing consumers. Let us align on the exact field names today and verify whether your test fixtures need updating before we commit.",
+      "referenceResponseZh": "新增可选字段是向后兼容的，因此我们可以在 2.1 修订版中承接而不破坏现有调用方。今天我们先把确切字段名对齐，并核实你们的测试夹具是否需要同步更新后再最终确认。",
+      "targetWordIds": [
+        "v000063",
+        "v000049",
+        "v000031",
+        "v000109"
+      ],
+      "keyExpressions": [
+        {
+          "en": "backward compatible additive change",
+          "zh": "向后兼容的增量变更"
+        },
+        {
+          "en": "accommodate in Revision 2.1",
+          "zh": "在 2.1 修订版承接"
+        },
+        {
+          "en": "align on exact field names",
+          "zh": "对齐确切字段名"
+        }
+      ],
+      "checklist": [
+        "判断变更是否向后兼容",
+        "确认联调夹具与明确契约后再承诺"
+      ]
+    },
+    {
+      "id": "mtg-045",
+      "taskType": "change_request",
+      "taskTypeZh": "讨论变更请求",
+      "titleEn": "Change Control: CAB Approval for Production Network Change",
+      "titleZh": "变更讨论：向变更委员会申请生产网络变更",
+      "context": "Present a production BGP local-preference change to the Change Advisory Board (CAB).",
+      "yourRole": "Cloud Network Architect",
+      "partnerRole": "CAB Chair",
+      "partnerPromptEn": "Walk us through your change request, blast radius, and rollback procedure before we grant sign-off.",
+      "partnerPromptZh": "在我们签核放行前，请带我们过一遍你的变更申请、影响半径和回滚步骤。",
+      "referenceResponseEn": "This change updates BGP local-preference in Terraform so traffic automatically prefers Direct Connect over IPSec VPN. Blast radius is isolated to cross-cloud telemetry with zero customer-facing downtime expected; if packet jitter or error thresholds breach, we execute our five-minute revert contingency plan.",
+      "referenceResponseZh": "本次变更在 Terraform 中调整 BGP local-preference，使流量自动优先走 Direct Connect 而非 IPSec VPN。影响半径隔离在跨云遥测链路，预计对客户零停机；若包抖动或错误率突破阈值，我们立即执行五分钟回退应急预案。",
+      "targetWordIds": [
+        "v000025",
+        "v000086",
+        "v000117",
+        "v000107",
+        "v000126",
+        "v000131"
+      ],
+      "keyExpressions": [
+        {
+          "en": "blast radius",
+          "zh": "故障影响半径"
+        },
+        {
+          "en": "zero expected downtime",
+          "zh": "预计零停机"
+        },
+        {
+          "en": "five-minute revert plan",
+          "zh": "五分钟回退预案"
+        }
+      ],
+      "checklist": [
+        "CAB 变更汇报四要素：改什么 + 影响半径 + 监控指标 + 回滚预案",
+        "措辞精准干练"
+      ]
+    },
+    {
+      "id": "mtg-046",
+      "taskType": "meeting_summary",
+      "taskTypeZh": "总结会议及 action items",
+      "titleEn": "Meeting Wrap-Up: Daily Stand-up Recap",
+      "titleZh": "会议总结：每日站会收尾与行动项确认",
+      "context": "Wrap up a busy 15-minute daily stand-up with crisp action items and clear owners.",
+      "yourRole": "Tech Lead (Facilitator)",
+      "partnerRole": "Engineering Squad",
+      "partnerPromptEn": "We have two minutes left—can you wrap up and confirm our follow-ups?",
+      "partnerPromptZh": "还剩两分钟——你能收尾并确认一下会后跟进事项吗？",
+      "referenceResponseEn": "To wrap up, we are on track overall with three action items: I will escalate Marcus's KMS blocker, Marcus and I will look into the OpenAPI discrepancy right after this call, and Priya will share the BGP prefix update by 3 p.m. I will post the minutes in Slack—thanks everyone!",
+      "referenceResponseZh": "最后总结一下，整体按计划推进，有三条待办行动项：我负责升级马库斯的 KMS 阻塞项，会后我和马库斯立刻排查 OpenAPI 差异，普里娅下午三点前同步 BGP 前缀更新。我会把纪要发在 Slack，谢谢大家！",
+      "targetWordIds": [
+        "v000027",
+        "v000021",
+        "v000017",
+        "v000122",
+        "v000018",
+        "v000041",
+        "v000111",
+        "v000013"
+      ],
+      "keyExpressions": [
+        {
+          "en": "To wrap up,",
+          "zh": "最后总结一下……"
+        },
+        {
+          "en": "three action items",
+          "zh": "三条待办行动项"
+        },
+        {
+          "en": "post the minutes in Slack",
+          "zh": "在 Slack 发布会议纪要"
+        }
+      ],
+      "checklist": [
+        "每条行动项包含 Who + What + When",
+        "控制时间干净利落收尾"
+      ]
+    },
+    {
+      "id": "mtg-047",
+      "taskType": "meeting_summary",
+      "taskTypeZh": "总结会议及 action items",
+      "titleEn": "Meeting Wrap-Up: Architecture Design Review Closure",
+      "titleZh": "会议总结：架构评审决议与签核条件",
+      "context": "Summarize architectural decisions, open concerns, and exact prerequisites for final sign-off.",
+      "yourRole": "Principal Architect",
+      "partnerRole": "Architecture Review Attendees",
+      "partnerPromptEn": "Great discussion today. Could you recap what we aligned on and what remains outstanding?",
+      "partnerPromptZh": "今天讨论非常深入。你能复述一下我们达成了哪些对齐、还有哪些未决项吗？",
+      "referenceResponseEn": "Sure—we aligned on the EventBridge loosely coupled pipeline and DynamoDB Global Tables replication. Two items remain outstanding before formal sign-off: Kenji will add graceful shutdown details to Revision 1.3 tonight, and Security will confirm the KMS rotation policy by Thursday.",
+      "referenceResponseZh": "好的——我们在 EventBridge 松耦合流水线和 DynamoDB 全局表复制上达成了一致。正式签核前还有两项遗留未决：健二今晚把优雅停机细节补进 1.3 修订版，安全团队周四前确认 KMS 轮换策略。",
+      "targetWordIds": [
+        "v000031",
+        "v000070",
+        "v000080",
+        "v000020",
+        "v000131",
+        "v000103",
+        "v000049"
+      ],
+      "keyExpressions": [
+        {
+          "en": "aligned on the core design",
+          "zh": "在核心设计上达成对齐"
+        },
+        {
+          "en": "two items remain outstanding",
+          "zh": "尚有两项未决"
+        },
+        {
+          "en": "before formal sign-off",
+          "zh": "在正式签核前"
+        }
+      ],
+      "checklist": [
+        "清晰区分“已拍板一致的”与“待补齐才能签核的”",
+        "明确负责人和截止日期"
+      ]
+    },
+    {
+      "id": "mtg-048",
+      "taskType": "meeting_summary",
+      "taskTypeZh": "总结会议及 action items",
+      "titleEn": "Meeting Wrap-Up: Incident Postmortem Action Plan",
+      "titleZh": "会议总结：故障复盘会改进项闭环",
+      "context": "Close a blameless postmortem by confirming owners for all preventive guardrails.",
+      "yourRole": "Incident Commander",
+      "partnerRole": "SRE & Engineering Leads",
+      "partnerPromptEn": "Before we close the postmortem review, let us confirm every preventive measure has a clear owner.",
+      "partnerPromptZh": "在结束复盘评审前，我们确认一下每项防复发措施都有明确负责人。",
+      "referenceResponseEn": "Let me recap our postmortem action items to prevent recurrence: Kenji will add jittered backoff and circuit breakers to Lambda this sprint, Marcus will lower the FastConnect packet-loss alert threshold and automate gray-failure failover, and I will track all tickets to closure in Friday's review.",
+      "referenceResponseZh": "我复述一下防止复发的复盘行动项：健二本迭代给 Lambda 加上带抖动的退避和熔断器，马库斯调低 FastConnect 丢包告警阈值并自动化灰色故障切换，我会在周五评审中跟进所有工单闭环。",
+      "targetWordIds": [
+        "v000123",
+        "v000017",
+        "v000124",
+        "v000086",
+        "v000117",
+        "v000079"
+      ],
+      "keyExpressions": [
+        {
+          "en": "prevent recurrence",
+          "zh": "防止故障复发"
+        },
+        {
+          "en": "track tickets to closure",
+          "zh": "跟踪工单直至闭环"
+        },
+        {
+          "en": "gray-failure failover",
+          "zh": "灰色故障自动切换"
+        }
+      ],
+      "checklist": [
+        "体现无指责、重系统护栏的复盘总结风格",
+        "绑定迭代归属与跟踪节点"
+      ]
+    },
+    {
+      "id": "mtg-049",
+      "taskType": "meeting_summary",
+      "taskTypeZh": "总结会议及 action items",
+      "titleEn": "Meeting Wrap-Up: PMO Steering & Scope Decisions",
+      "titleZh": "会议总结：PMO 指导会范围与风险拍板",
+      "context": "Summarize scope decisions, compliance status, and launch readiness at the end of a steering committee call.",
+      "yourRole": "Engineering Manager / PMO",
+      "partnerRole": "Executive Sponsors",
+      "partnerPromptEn": "Could you summarize today's steering decisions for the executive minutes?",
+      "partnerPromptZh": "能为管理层纪要总结一下今天指导会的各项决议吗？",
+      "referenceResponseEn": "To summarize: we are on track for Saturday's AWS and OCI go-live; the Azure Sentinel request is formally deferred to a Phase 2 amendment to prevent scope creep; Kenji will complete the IAM compliance remediation by Wednesday; and Osaka Ops will confirm the handover roster by tomorrow noon.",
+      "referenceResponseZh": "总结如下：周六 AWS 与 OCI 正式上线按计划推进；Azure Sentinel 需求正式排入二期修正案以防需求蔓延；健二周三前完成 IAM 合规整改；大阪运维明早中午前确认值班交接排班表。",
+      "targetWordIds": [
+        "v000021",
+        "v000050",
+        "v000130",
+        "v000132",
+        "v000121",
+        "v000134"
+      ],
+      "keyExpressions": [
+        {
+          "en": "formally deferred to Phase 2",
+          "zh": "正式延至二期"
+        },
+        {
+          "en": "complete compliance remediation",
+          "zh": "完成合规整改"
+        },
+        {
+          "en": "confirm the handover roster",
+          "zh": "确认交接排班表"
+        }
+      ],
+      "checklist": [
+        "面向高管高度凝练：进度灯号 + 范围拍板 + 风险闭环 + 运维就绪",
+        "每条决议明确对应负责人与时间节点"
+      ]
+    },
+    {
+      "id": "mtg-050",
+      "taskType": "meeting_summary",
+      "taskTypeZh": "总结会议及 action items",
+      "titleEn": "Meeting Wrap-Up: Project Retrospective & Lessons Learned",
+      "titleZh": "会议总结：项目结项复盘与经验沉淀",
+      "context": "Conclude the PulseWatch v1.0 retrospective with key takeaways and Phase 2 next steps.",
+      "yourRole": "Principal Cloud Engineer",
+      "partnerRole": "Full Project Team",
+      "partnerPromptEn": "We are almost at the top of the hour—want to share our closing summary and lessons learned?",
+      "partnerPromptZh": "快到整点了——由你来做一下结项总结和经验教训收尾吧？",
+      "referenceResponseEn": "To wrap up our retrospective: great job delivering PulseWatch 1.0 with zero Sev-1 outages! Our top lessons learned—starting cross-cloud networking prerequisites early, enforcing probe linters in CI, and isolating test fixtures—are now captured in our shared templates. Next Monday we kick off Phase 2 Azure architecture!",
+      "referenceResponseZh": "总结一下本次复盘：祝贺大家以零一级故障交付 PulseWatch 1.0！我们最核心的经验教训——尽早启动跨云网络前置条件、在 CI 强制探针检查、以及隔离测试夹具——现已沉淀进团队共享模板。下周一我们正式启动二期 Azure 架构！",
+      "targetWordIds": [
+        "v000027",
+        "v000010",
+        "v000112",
+        "v000135",
+        "v000044",
+        "v000109"
+      ],
+      "keyExpressions": [
+        {
+          "en": "top lessons learned",
+          "zh": "最核心的经验教训"
+        },
+        {
+          "en": "captured in shared templates",
+          "zh": "沉淀进共享模板"
+        },
+        {
+          "en": "kick off Phase 2",
+          "zh": "启动第二阶段"
+        }
+      ],
+      "checklist": [
+        "先肯定团队成果鼓舞士气",
+        "凝练三条可复用经验教训并指明沉淀载体",
+        "顺滑承接下一阶段启动"
+      ]
+    }
+  ]
+}

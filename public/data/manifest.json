@@ -1,0 +1,23 @@
+{
+  "total": 135,
+  "lists": [
+    {
+      "id": "list01",
+      "title": "List 01 · 面试、会议与协作核心 (50词)",
+      "count": 50,
+      "file": "data/list01.json"
+    },
+    {
+      "id": "list02",
+      "title": "List 02 · 架构、云基建、网络与 K8s (50词)",
+      "count": 50,
+      "file": "data/list02.json"
+    },
+    {
+      "id": "list03",
+      "title": "List 03 · K8s、DevOps、测试排障与项目管理 (35词)",
+      "count": 35,
+      "file": "data/list03.json"
+    }
+  ]
+}

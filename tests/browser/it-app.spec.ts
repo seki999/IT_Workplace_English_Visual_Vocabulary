@@ -1,0 +1,122 @@
+import { expect, test } from "@playwright/test";
+
+test.describe("IT Workplace English Visual Vocabulary — Full E2E Verification", () => {
+  test("home reader loads cleanly with 0 image/network errors, search & category filter work", async ({ page }) => {
+    const consoleErrors: string[] = [];
+    const failedRequests: string[] = [];
+    page.on("console", (msg) => {
+      if (msg.type() === "error") consoleErrors.push(msg.text());
+    });
+    page.on("response", (res) => {
+      if (res.status() >= 400) failedRequests.push(`${res.status()} ${res.url()}`);
+    });
+
+    await page.goto("/");
+    await expect(page.getByText("IT ENGLISH")).toBeVisible();
+    await expect(page.getByRole("heading", { name: /List 01/ })).toBeVisible();
+    await expect(page.getByText("proficiency").first()).toBeVisible();
+    // Ensure zero broken image requests
+    expect(failedRequests).toEqual([]);
+    expect(consoleErrors).toEqual([]);
+
+    // Category filter works across all 135 words (e.g. Kubernetes -> 11 words)
+    await page.getByLabel("按 IT 业务分类筛选").selectOption("cat08");
+    await expect(page.getByText(/分类筛选：Kubernetes 容器编排 · 11/)).toBeVisible();
+    await expect(page.getByRole("button", { name: /orchestration/ })).toBeVisible();
+
+    // Reset filter & verify search works
+    await page.getByLabel("按 IT 业务分类筛选").selectOption("all");
+    await page.getByLabel("搜索词汇").fill("failover");
+    await expect(page.getByRole("button", { name: /failover/ })).toBeVisible();
+  });
+
+  test("all 9 learning modes + quiz bank + 28-day study plan render and function interactively", async ({ page }) => {
+    const failedRequests: string[] = [];
+    page.on("response", (res) => {
+      if (res.status() >= 400) failedRequests.push(`${res.status()} ${res.url()}`);
+    });
+
+    // Mode 2: Listening Memory
+    await page.goto("/#/learn/list01/listening");
+    await expect(page.getByText(/已识别 50 组标准学习内容/)).toBeVisible();
+
+    // Mode 3: Speaking & Shadowing
+    await page.goto("/#/learn/list01/speaking");
+    await expect(page.getByLabel("训练等级")).toHaveValue("word");
+    await expect(page.getByRole("button", { name: "播放标准发音" })).toBeVisible();
+
+    // Mode 4: Roots & Associations
+    await page.goto("/#/learn/list01/roots");
+    await expect(page.getByText(/已识别 50 组标准学习内容/)).toBeVisible();
+
+    // Mode 5: 10-Episode Continuous Drama Dialogue
+    await page.goto("/#/learn/list01/dialogue");
+    await expect(page.getByText(/共 10 集 · 420 行中英双语真实对话/)).toBeVisible();
+    // Hide English subtitles for active recall
+    await page.getByLabel("显示英文字幕").uncheck();
+    await expect(page.getByText(/英文字幕已隐藏/).first()).toBeVisible();
+
+    // Mode 6: 7 IT Scenarios
+    await page.goto("/#/learn/list01/scenarios");
+    await expect(page.getByRole("button", { name: /1\. IT 技术面试/ })).toBeVisible();
+
+    // Mode 7: 3D Dynamic Visualization
+    await page.goto("/#/learn/list01/roots-visual");
+    await expect(page.getByTestId("visual-subtitle")).toBeVisible();
+    await expect(page.getByText(/List 01.*1\/50/)).toBeVisible();
+
+    // Mode 8: IT Technical Interview Trainer (54 questions across 6 roles)
+    await page.goto("/#/learn/list01/interview");
+    await expect(page.getByText(/共 54 道真实高频英文面试题/)).toBeVisible();
+    await page.getByRole("button", { name: "显示英文参考答案" }).click();
+    await expect(page.getByText(/个人经历替换提示/)).toBeVisible();
+
+    // Mode 9: IT Workplace Meeting Trainer (50 tasks across 10 scenarios)
+    await page.goto("/#/learn/list01/meeting");
+    await expect(page.getByText(/共 50 项/)).toBeVisible();
+    await page.locator(".it-practice-area textarea").fill(
+      "Yesterday I accomplished the VPC provisioning and verified idempotent plans.",
+    );
+    await expect(page.getByText(/已命中 [2-9] \/ /)).toBeVisible();
+
+    // 350+ IT Quiz Bank
+    await page.goto("/#/learn/list01/quiz");
+    await expect(page.getByText(/共 350 题/).first()).toBeVisible();
+
+    // 28-Day Study Plan, Self-Assessment & 135 Pending Image Queue
+    await page.goto("/#/learn/list01/plan");
+    await expect(page.getByText(/28 天 IT 英语冲刺计划/)).toBeVisible();
+    await page.getByRole("checkbox").first().check();
+    await expect(page.getByText(/已打卡 1 \/ 28 天/)).toBeVisible();
+
+    // Verify persistence in isolated it-vocab-learning-v1 namespace (zero cet4 collision)
+    await page.reload();
+    await expect(page.getByText(/已打卡 1 \/ 28 天/)).toBeVisible();
+    const keys = await page.evaluate(() => Object.keys(localStorage));
+    expect(keys.some((k) => k.startsWith("it-vocab-"))).toBe(true);
+    expect(keys.some((k) => k.startsWith("cet4-"))).toBe(false);
+
+    // Check 135 pending image generation queue tab
+    await page.getByRole("button", { name: /待生成配图清单（135）/ }).click();
+    await expect(page.getByText(/实际已生成 0 张/)).toBeVisible();
+
+    expect(failedRequests).toEqual([]);
+  });
+
+  test("responsive layout check across PC, Tablet, and Mobile viewports", async ({ page }) => {
+    const viewports = [
+      { name: "PC", width: 1440, height: 900 },
+      { name: "Tablet", width: 768, height: 1024 },
+      { name: "Mobile", width: 390, height: 844 },
+    ];
+    for (const vp of viewports) {
+      await page.setViewportSize({ width: vp.width, height: vp.height });
+      await page.goto("/#/learn/list01");
+      await expect(page.getByText("IT ENGLISH")).toBeVisible();
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth - window.innerWidth,
+      );
+      expect(overflow, `${vp.name} viewport horizontal overflow`).toBeLessThanOrEqual(2);
+    }
+  });
+});

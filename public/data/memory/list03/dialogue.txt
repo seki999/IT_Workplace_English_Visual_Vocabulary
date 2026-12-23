@@ -1,0 +1,280 @@
+Speaker 1: [ˈsaɪd.kɑːr]
+Speaker 1: "sidecar"
+Speaker 2: 边车容器（与主容器同 Pod 协同运行的辅助容器）
+Speaker 2: 边车容器；边车代理（如 Envoy）；日志采集边车容器
+Speaker 1: sidecar container; sidecar proxy; logging sidecar
+Speaker 2: 你在 IT 工作中怎么用“sidecar”？ / 边车容器。
+Speaker 1: How do we apply sidecar here?
+Speaker 1: Focus on sidecar container.
+Speaker 1: [ˈmæn.ə.fest]
+Speaker 1: "manifest"
+Speaker 2: 声明式清单文件（K8s YAML / Docker 清单）
+Speaker 2: Kubernetes 清单文件；应用清单配置（kubectl apply）；在 CI 中校验清单文件
+Speaker 1: Kubernetes manifest; apply a manifest; validate manifests in CI
+Speaker 2: 你在 IT 工作中怎么用“manifest”？ / Kubernetes 清单文件。
+Speaker 1: How do we apply manifest here?
+Speaker 1: We Kubernetes manifest.
+Speaker 1: [ˈɡreɪs.fəl ˈʃʌt.daʊn]
+Speaker 1: "graceful shutdown"
+Speaker 2: 优雅停机（排空在途请求后再退出）
+Speaker 2: 捕获 SIGTERM 信号实现优雅停机；优雅停机宽限期（terminationGracePeriodSeconds）；在优雅停机期间排空连接
+Speaker 1: handle SIGTERM for graceful shutdown; graceful shutdown period; drain connections during graceful shutdown
+Speaker 2: 你在 IT 工作中怎么用“graceful shutdown”？ / 捕获 SIGTERM 信号实现优雅停机。
+Speaker 1: How do we apply graceful shutdown here?
+Speaker 1: We handle SIGTERM for graceful shutdown.
+Speaker 1: [ˌaɪ.demˈpoʊ.tənt]
+Speaker 1: "idempotent"
+Speaker 2: 幂等的（重复执行多次结果完全一致）
+Speaker 2: 幂等接口；幂等的 Terraform 脚本；幂等键
+Speaker 1: idempotent API; idempotent Terraform script; idempotency key
+Speaker 2: 你在 IT 工作中怎么用“idempotent”？ / 幂等接口。
+Speaker 1: How do we apply idempotent here?
+Speaker 1: Focus on idempotent API.
+Speaker 1: [ɪˈmjuː.t̬ə.bəl]
+Speaker 1: "immutable"
+Speaker 2: 不可变的（不可原地篡改，更新即重建替换）
+Speaker 2: 不可变基础设施；不可变容器镜像；防篡改不可变审计日志
+Speaker 1: immutable infrastructure; immutable container image; immutable audit logs
+Speaker 2: 你在 IT 工作中怎么用“immutable”？ / 不可变基础设施。
+Speaker 1: How do we apply immutable here?
+Speaker 1: Focus on immutable infrastructure.
+Speaker 1: [ˌriː.prəˈduː.sə.bəl]
+Speaker 1: "reproducible"
+Speaker 2: 可复现的；可稳定重现的（构建/环境/缺陷）
+Speaker 2: 可复现构建；可复现环境；可稳定复现的缺陷
+Speaker 1: reproducible build; reproducible environment; reproducible bug
+Speaker 2: 你在 IT 工作中怎么用“reproducible”？ / 可复现构建。
+Speaker 1: How do we apply reproducible here?
+Speaker 1: Focus on reproducible build.
+Speaker 1: [rɪˈvɝːt]
+Speaker 1: "revert"
+Speaker 2: 回退；撤销恢复到先前版本（如 git revert）
+Speaker 2: 撤销一次代码提交（git revert）；回退到上一个版本；回退一项 Terraform 变更
+Speaker 1: revert a commit; revert to the previous version; revert a Terraform change
+Speaker 2: 你在 IT 工作中怎么用“revert”？ / 撤销一次代码提交（git revert）。
+Speaker 1: How do we apply revert here?
+Speaker 1: We revert a commit.
+Speaker 1: [rɪˈɡreʃ.ən ˈtes.tɪŋ]
+Speaker 1: "regression testing"
+Speaker 2: 回归测试（确保新改动未破坏既有功能）
+Speaker 2: 自动化回归测试；执行回归测试套件；尽早捕获功能回退缺陷
+Speaker 1: automated regression testing; run the regression testing suite; catch a regression early
+Speaker 2: 你在 IT 工作中怎么用“regression testing”？ / 自动化回归测试。
+Speaker 1: How do we apply regression testing here?
+Speaker 1: Focus on automated regression testing.
+Speaker 1: [test ˈfɪks.tʃɚ]
+Speaker 1: "test fixture"
+Speaker 2: 测试夹具（测试前准备的固定基准数据与环境）
+Speaker 2: 可复用的测试夹具；SNMP 报文测试夹具；隔离测试夹具防止互相污染
+Speaker 1: reusable test fixture; SNMP payload test fixture; isolate test fixtures
+Speaker 2: 你在 IT 工作中怎么用“test fixture”？ / 可复用的测试夹具。
+Speaker 1: How do we apply test fixture here?
+Speaker 1: Focus on reusable test fixture.
+Speaker 1: [ˌriː.prəˈduːs]
+Speaker 1: "reproduce"
+Speaker 2: 复现（问题/故障/缺陷）
+Speaker 2: 在本地复现该问题；无法复现；稳定复现
+Speaker 1: reproduce the issue locally; unable to reproduce; reliably reproduce
+Speaker 2: 你在 IT 工作中怎么用“reproduce”？ / 在本地复现该问题。
+Speaker 1: How do we apply reproduce here?
+Speaker 1: We reproduce the issue locally.
+Speaker 1: [dɪˈskrep.ən.si]
+Speaker 1: "discrepancy"
+Speaker 2: 差异；不一致之处（数据/配置/预期与实际不符）
+Speaker 2: 数据差异/不一致；排查一处不一致；预发与生产环境之间的差异
+Speaker 1: data discrepancy; investigate a discrepancy; discrepancy between staging and production
+Speaker 2: 你在 IT 工作中怎么用“discrepancy”？ / 数据差异/不一致。
+Speaker 1: How do we apply discrepancy here?
+Speaker 1: Focus on data discrepancy.
+Speaker 1: [səˈver.ə.t̬i]
+Speaker 1: "severity"
+Speaker 2: 严重级别（故障/缺陷等级 Sev-1 / Sev-2）
+Speaker 2: 严重级别（SEV-1/2/3）；评定严重级别；高危漏洞
+Speaker 1: severity level; classify the severity; high-severity vulnerability
+Speaker 2: 你在 IT 工作中怎么用“severity”？ / 严重级别（SEV-1/2/3）。
+Speaker 1: How do we apply severity here?
+Speaker 1: Focus on severity level.
+Speaker 1: [ˌriː.prəˈduː.sə.bəl steps]
+Speaker 1: "reproducible steps"
+Speaker 2: 可复现步骤（缺陷单里的标准操作步骤）
+Speaker 2: 提供清晰的可复现步骤；最小可复现步骤；附上日志和复现步骤
+Speaker 1: provide clear reproducible steps; minimal reproducible steps; attach logs and reproducible steps
+Speaker 2: 你在 IT 工作中怎么用“reproducible steps”？ / 提供清晰的可复现步骤。
+Speaker 1: How do we apply reproducible steps here?
+Speaker 1: We provide clear reproducible steps.
+Speaker 1: [ˈsɪmp.təm]
+Speaker 1: "symptom"
+Speaker 2: 故障表象；外在症状（区别于根因）
+Speaker 2: 治标不治本；观察到的故障表象；表象与根因
+Speaker 1: treat the symptom, not the root cause; observed symptoms; symptom vs root cause
+Speaker 2: 你在 IT 工作中怎么用“symptom”？ / 治标不治本。
+Speaker 1: How do we apply symptom here?
+Speaker 1: Focus on symptom today.
+Speaker 1: [ˌɪn.t̬ɚˈmɪt.ənt]
+Speaker 1: "intermittent"
+Speaker 2: 间歇性的；时好时坏的（最棘手的偶发故障）
+Speaker 2: 间歇性丢包；偶发/间歇性超时；间歇性故障
+Speaker 1: intermittent packet loss; intermittent timeout; intermittent failure
+Speaker 2: 你在 IT 工作中怎么用“intermittent”？ / 间歇性丢包。
+Speaker 1: How do we apply intermittent here?
+Speaker 1: Focus on intermittent packet loss.
+Speaker 1: [əˈnɑː.mə.li]
+Speaker 1: "anomaly"
+Speaker 2: 异常；偏离基线的异常波动
+Speaker 2: 异常检测；流量异常；发现账单异常波动
+Speaker 1: anomaly detection; traffic anomaly; spot a billing anomaly
+Speaker 2: 你在 IT 工作中怎么用“anomaly”？ / 异常检测。
+Speaker 1: How do we apply anomaly here?
+Speaker 1: Focus on anomaly detection.
+Speaker 1: [ˈθreʃ.hoʊld]
+Speaker 1: "threshold"
+Speaker 2: 阈值；触发临界线
+Speaker 2: 告警阈值；超过阈值；调优告警阈值
+Speaker 1: alert threshold; exceed the threshold; tune alert thresholds
+Speaker 2: 你在 IT 工作中怎么用“threshold”？ / 告警阈值。
+Speaker 1: How do we apply threshold here?
+Speaker 1: Focus on alert threshold.
+Speaker 1: [ˈmet.rɪk]
+Speaker 1: "metric"
+Speaker 2: 监控指标；量化度量值
+Speaker 2: 关键性能指标；采集自定义监控指标；可观测性三支柱：指标、日志与追踪
+Speaker 1: key performance metrics; collect custom metrics; metrics, logs, and traces
+Speaker 2: 你在 IT 工作中怎么用“metric”？ / 关键性能指标。
+Speaker 1: How do we apply metric here?
+Speaker 1: Focus on key performance metrics.
+Speaker 1: [treɪs]
+Speaker 1: "trace"
+Speaker 2: 分布式链路追踪；溯源排查
+Speaker 2: 分布式链路追踪；溯源排查根本原因；异常堆栈跟踪
+Speaker 1: distributed trace; trace the root cause; stack trace
+Speaker 2: 你在 IT 工作中怎么用“trace”？ / 分布式链路追踪。
+Speaker 1: How do we apply trace here?
+Speaker 1: Focus on distributed trace.
+Speaker 1: [ˈkɔːr.ə.leɪt]
+Speaker 1: "correlate"
+Speaker 2: 关联分析；把多源告警与日志对应起来
+Speaker 2: 将日志与监控指标关联分析；链路关联 ID；与某次发布时间点关联起来
+Speaker 1: correlate logs and metrics; correlation ID; correlate with a deployment
+Speaker 2: 你在 IT 工作中怎么用“correlate”？ / 将日志与监控指标关联分析。
+Speaker 1: How do we apply correlate here?
+Speaker 1: We correlate logs and metrics.
+Speaker 1: [rɪˈmiː.di.eɪt]
+Speaker 1: "remediate"
+Speaker 2: 修复补救；消除故障或安全隐患
+Speaker 2: 自动修复自愈；修复安全漏洞；整改修复方案
+Speaker 1: auto-remediate; remediate a security vulnerability; remediation plan
+Speaker 2: 你在 IT 工作中怎么用“remediate”？ / 自动修复自愈。
+Speaker 1: How do we apply remediate here?
+Speaker 1: We auto-remediate.
+Speaker 1: [ˈes.kə.leɪt]
+Speaker 1: "escalate"
+Speaker 2: 升级上报（将严重故障/风险向上级或二三线专家升级）
+Speaker 2: 升级给二线专家/管理层；升级上报路径；尽早升级上报风险
+Speaker 1: escalate to Tier 2 / leadership; escalation path; escalate early
+Speaker 2: 你在 IT 工作中怎么用“escalate”？ / 升级给二线专家/管理层。
+Speaker 1: How do we apply escalate here?
+Speaker 1: We escalate to Tier 2 / leadership.
+Speaker 1: [ˌpoʊstˈmɔːr.t̬əm]
+Speaker 1: "postmortem"
+Speaker 2: 故障复盘报告/复盘会（事后深度根因分析）
+Speaker 2: 对事不对人的无指责复盘；撰写故障复盘报告；复盘改进待办项
+Speaker 1: blameless postmortem; write a postmortem report; postmortem action items
+Speaker 2: 你在 IT 工作中怎么用“postmortem”？ / 对事不对人的无指责复盘。
+Speaker 1: How do we apply postmortem here?
+Speaker 1: Focus on blameless postmortem.
+Speaker 1: [prɪˈvent rɪˈkɝː.əns]
+Speaker 1: "prevent recurrence"
+Speaker 2: 防止故障再次发生；杜绝复发
+Speaker 2: 防止复发的整改措施；自动化护栏以杜绝复发；防止此类宕机再次发生
+Speaker 1: measures to prevent recurrence; automate guardrails to prevent recurrence; prevent recurrence of the outage
+Speaker 2: 你在 IT 工作中怎么用“prevent recurrence”？ / 防止复发的整改措施。
+Speaker 1: How do we apply prevent recurrence here?
+Speaker 1: We measures to prevent recurrence.
+Speaker 1: [ˈriː.sɔːrs kənˈstreɪnt]
+Speaker 1: "resource constraint"
+Speaker 2: 资源受限；人力或算力瓶颈约束
+Speaker 2: 在资源受限条件下推进；研发人力受限；云配额资源限制
+Speaker 1: operate under resource constraints; engineering resource constraints; cloud quota resource constraint
+Speaker 2: 你在 IT 工作中怎么用“resource constraint”？ / 在资源受限条件下推进。
+Speaker 1: How do we apply resource constraint here?
+Speaker 1: We operate under resource constraints.
+Speaker 1: [kənˈtɪn.dʒən.si plæn]
+Speaker 1: "contingency plan"
+Speaker 2: 应急预案；备选兜底方案（Plan B）
+Speaker 2: 启动应急预案；制定兜底预案；割接应急回退预案
+Speaker 1: activate the contingency plan; prepare a contingency plan; cutover contingency plan
+Speaker 2: 你在 IT 工作中怎么用“contingency plan”？ / 启动应急预案。
+Speaker 1: How do we apply contingency plan here?
+Speaker 1: We activate the contingency plan.
+Speaker 1: [ˈtek.nɪ.kəl det]
+Speaker 1: "technical debt"
+Speaker 2: 技术债（为赶进度留下的后期维护与重构成本）
+Speaker 2: 偿还/清理技术债；积累技术债；平衡新功能交付与技术债治理
+Speaker 1: pay down technical debt; accumulate technical debt; balance feature delivery and technical debt
+Speaker 2: 你在 IT 工作中怎么用“technical debt”？ / 偿还/清理技术债。
+Speaker 1: How do we apply technical debt here?
+Speaker 1: We pay down technical debt.
+Speaker 1: [ˈbæk.lɑːɡ]
+Speaker 1: "backlog"
+Speaker 2: 待办事项列表（敏捷需求池）；积压工单
+Speaker 2: 待办需求梳理；对需求池排优先级；清空积压工单
+Speaker 1: backlog grooming / refinement; prioritize the backlog; clear the ticket backlog
+Speaker 2: 你在 IT 工作中怎么用“backlog”？ / 待办需求梳理。
+Speaker 1: How do we apply backlog here?
+Speaker 1: Focus on backlog grooming / refinement.
+Speaker 1: [ˈbɑː.t̬əl.nek əˈnæl.ə.sɪs]
+Speaker 1: "bottleneck analysis"
+Speaker 2: 瓶颈分析（定位性能或流程卡点）
+Speaker 2: 开展瓶颈分析；端到端瓶颈分析；CI/CD 流水线瓶颈分析
+Speaker 1: conduct a bottleneck analysis; end-to-end bottleneck analysis; CI/CD pipeline bottleneck analysis
+Speaker 2: 你在 IT 工作中怎么用“bottleneck analysis”？ / 开展瓶颈分析。
+Speaker 1: How do we apply bottleneck analysis here?
+Speaker 1: We conduct a bottleneck analysis.
+Speaker 1: [skoʊp kriːp]
+Speaker 1: "scope creep"
+Speaker 2: 需求蔓延；范围失控膨胀
+Speaker 2: 防止需求蔓延；管控范围膨胀；受困于需求蔓延
+Speaker 1: prevent scope creep; manage scope creep; suffer from scope creep
+Speaker 2: 你在 IT 工作中怎么用“scope creep”？ / 防止需求蔓延。
+Speaker 1: How do we apply scope creep here?
+Speaker 1: We prevent scope creep.
+Speaker 1: [ˈsaɪn.ɑːf]
+Speaker 1: "sign-off"
+Speaker 2: 正式签核批准；验收放行
+Speaker 2: 获得安全团队正式签核；生产发布放行签核；批准签核该设计方案
+Speaker 1: get security sign-off; production release sign-off; sign off on the design
+Speaker 2: 你在 IT 工作中怎么用“sign-off”？ / 获得安全团队正式签核。
+Speaker 1: How do we apply sign-off here?
+Speaker 1: We get security sign-off.
+Speaker 1: [kəmˈplaɪ.əns]
+Speaker 1: "compliance"
+Speaker 2: 合规性；符合法规与安全标准
+Speaker 2: 监管合规；合规审计；持续符合……合规要求
+Speaker 1: regulatory compliance; compliance audit; stay compliant with
+Speaker 2: 你在 IT 工作中怎么用“compliance”？ / 监管合规。
+Speaker 1: How do we apply compliance here?
+Speaker 1: Focus on regulatory compliance.
+Speaker 1: [ˈɡʌv.ɚ.nəns]
+Speaker 1: "governance"
+Speaker 2: 治理体系（云治理 / 数据治理 / 项目治理）
+Speaker 2: 云治理；数据治理；治理护栏规则
+Speaker 1: cloud governance; data governance; governance guardrails
+Speaker 2: 你在 IT 工作中怎么用“governance”？ / 云治理。
+Speaker 1: How do we apply governance here?
+Speaker 1: Focus on cloud governance.
+Speaker 1: [ˈhændˌoʊ.vɚ]
+Speaker 1: "handover"
+Speaker 2: 工作交接；值班交班；项目移交
+Speaker 2: 平稳交接；值班交班；交接文档
+Speaker 1: smooth handover; on-call shift handover; handover documentation
+Speaker 2: 你在 IT 工作中怎么用“handover”？ / 平稳交接。
+Speaker 1: How do we apply handover here?
+Speaker 1: Focus on smooth handover.
+Speaker 1: [ˈles.ənz lɝːnd]
+Speaker 1: "lessons learned"
+Speaker 2: 经验教训；项目复盘沉淀
+Speaker 2: 沉淀经验教训；把经验教训落实到后续项目；核心复盘收获
+Speaker 1: capture lessons learned; apply lessons learned; key lessons learned
+Speaker 2: 你在 IT 工作中怎么用“lessons learned”？ / 沉淀经验教训。
+Speaker 1: How do we apply lessons learned here?
+Speaker 1: We capture lessons learned.
