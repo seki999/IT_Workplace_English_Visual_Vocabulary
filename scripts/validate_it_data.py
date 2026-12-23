@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 import jsonschema
+from image_checks import check_images
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -93,7 +94,7 @@ def main() -> None:
     if extra_words:
         errors.append(f"Unauthorized extra words: {extra_words}")
 
-    # 2. Globally unique IDs & sourceKeys & complete UK/US IPA & empty images[]
+    # 2. Globally unique IDs & sourceKeys & complete UK/US IPA
     ids = [w["id"] for w in all_words]
     if len(set(ids)) != 135:
         errors.append("Word IDs are not globally unique")
@@ -108,21 +109,16 @@ def main() -> None:
             errors.append(f"{w['id']} {w['word']}: invalid UK/US IPA")
         else:
             ipa_count += 2
-        if w.get("images") != []:
-            errors.append(f"{w['id']} {w['word']}: images[] must be empty in this phase")
         for field in ["word", "partOfSpeech", "meaning"]:
             if not str(w.get(field, "")).strip():
                 errors.append(f"{w['id']}: empty {field}")
 
-    # 3. Verify 0 actual static images in public/images/
+    # 3. Inventory static images in public/images/
     image_exts = {".webp", ".png", ".jpg", ".jpeg", ".gif", ".bmp", ".svg"}
     actual_images = [
         p for p in (ROOT / "public/images").rglob("*")
         if p.is_file() and p.suffix.lower() in image_exts
     ]
-    if actual_images:
-        errors.append(f"Expected 0 static images in public/images, found {len(actual_images)}")
-
     # 4. Schema validation for all IT datasets
     extensions = load_json("public/data/it/extensions.json")
     image_queue = load_json("public/data/it/image-generation-queue.json")
@@ -148,6 +144,12 @@ def main() -> None:
     ext_by_id = {e["wordId"]: e for e in extensions["items"]}
     if set(ext_by_id.keys()) != valid_ids:
         errors.append("extensions.json wordIds do not match the 135 core word IDs")
+
+    for lst in lists:
+        for word in lst["items"]:
+            ext = ext_by_id.get(word["id"], {})
+            if (ext.get("word"), ext.get("listId")) != (word["word"], lst["id"]):
+                errors.append(f"{word['id']}: extension identity mismatch")
 
     # Check unique examples and minimum counts
     total_collocations = 0
@@ -265,11 +267,12 @@ def main() -> None:
     if visual_count != 135:
         errors.append(f"Expected 135 visual records, got {visual_count}")
 
-    # 11. Image queue exact 135 pending tasks
-    if len(image_queue["tasks"]) != 135 or image_queue["generatedCount"] != 0:
-        errors.append("Image generation queue must have exactly 135 tasks with generatedCount 0")
-    if {t["wordId"] for t in image_queue["tasks"]} != valid_ids:
-        errors.append("Image generation queue wordIds do not match the 135 core words")
+    # 11. Validate the queue, word associations and decoded files.
+    statuses = {t["wordId"]: t["status"] for t in image_queue["tasks"]}
+    try:
+        check_images(ROOT, lists, image_queue, "--strict" in sys.argv)
+    except (ValueError, OSError, KeyError, TypeError) as exc:
+        errors.append(f"Image validation failed: {exc}")
 
     # 12. Write 135-word per-word coverage report
     report_rows = []
@@ -290,7 +293,7 @@ def main() -> None:
                 "interviewRefs": interview_hits[wid],
                 "meetingRefs": meeting_hits[wid],
                 "visualAuthored": True,
-                "imageQueueStatus": "pending",
+                "imageQueueStatus": statuses.get(wid),
                 "studyPlanDay": ext["studyPlanDay"],
             }
         )

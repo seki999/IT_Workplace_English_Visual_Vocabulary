@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "total": 135,
-  "generatedCount": 0,
+  "generatedCount": 135,
   "spec": {
     "aspectRatio": "21:9",
     "dimensions": "2100x900",
@@ -19,7 +19,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An engineer dashboard showing mastery gauges across AWS, Kubernetes, Terraform, and Java stacks.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000002",
@@ -32,7 +32,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A release milestone board with green deployment checkmarks across Tokyo and Osaka cloud regions.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000003",
@@ -45,7 +45,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An engineer stepping forward to hold a glowing service baton from design board to production monitor.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000004",
@@ -58,7 +58,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An engineer starting a CI/CD automation gear train that lights up a multi-cloud workflow.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000005",
@@ -71,7 +71,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A clean timeline of completed cloud, Kubernetes, and backend delivery milestones along a glowing track.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000006",
@@ -84,7 +84,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Skill blocks lifting smoothly from an AWS cloud platform bridge onto OCI and Azure platforms.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000007",
@@ -97,7 +97,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A modular adapter seamlessly snapping between different cloud API sockets.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000008",
@@ -110,7 +110,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A progress pipeline turning completely emerald green as a cross-region cutover finishes.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000009",
@@ -123,7 +123,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A mechanical lever multiplying a single Terraform module push into dozens of provisioned cloud resources.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000010",
@@ -136,7 +136,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A software package moving cleanly through CI/CD gates and landing in a production cluster.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000011",
@@ -149,7 +149,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "One illuminated node moving to the front of a team formation to guide the path across a cloud network.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000012",
@@ -162,7 +162,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Engineers joining a hybrid video stand-up room with clear attendee seats around a table.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000013",
@@ -175,7 +175,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A structured digital meeting summary card capturing decisions, owners, and deadlines.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000014",
@@ -188,7 +188,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A concise status board flashing key cloud health metrics for a rapid pre-cutover briefing.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000015",
@@ -201,7 +201,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An agile team gathered in a circle around a sprint Kanban board for a 15-minute daily stand-up.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000016",
@@ -214,7 +214,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A live status board refreshing task cards from In Progress to Verified.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000017",
@@ -227,7 +227,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Checklist cards assigning owners and deadlines cleanly after a design review.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000018",
@@ -240,7 +240,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A red barrier gate stopping a CI/CD pipeline track until a manager lifts it.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000019",
@@ -253,7 +253,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A directed graph of cloud services showing arrows from upstream network modules to app workloads.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000020",
@@ -266,7 +266,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A sprint tracker where two amber unresolved tickets still stand out above closed green items.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000021",
@@ -279,7 +279,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A high-speed train gliding smoothly along an emerald railway timeline toward a milestone flag.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000022",
@@ -292,7 +292,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A milestone marker lagging behind a moving calendar timeline bar.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000023",
@@ -305,7 +305,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A sleek sprint progress marker crossing the finish line ahead of the target date marker.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000024",
@@ -318,7 +318,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A speech card rising onto a conference table while a standby cloud node powers up to green.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000025",
@@ -331,7 +331,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A glowing cursor stepping sequentially through nodes 1, 2, 3, and 4 on an architecture flowchart.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000026",
@@ -344,7 +344,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A checklist scanning beam checking off pre-deployment verification items one by one.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000027",
@@ -357,7 +357,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Meeting notes folding neatly into a completed summary package as a meeting timer reaches zero.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000028",
@@ -370,7 +370,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A blurry cloud specification lens sharpening into crisp unambiguous technical lines.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000029",
@@ -383,7 +383,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A high-level architecture box unfolding into layered VPC, subnet, gateway, and microservice details.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000030",
@@ -396,7 +396,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A TCP SYN packet arriving at a server and returning a crisp green ACK confirmation signal.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000031",
@@ -409,7 +409,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Three skewed cloud team tracks snapping smoothly into parallel alignment.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000032",
@@ -422,7 +422,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A central coordinator hub synchronizing deployment clocks across AWS, OCI, and QA teams.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000033",
@@ -435,7 +435,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Backend, cloud, and frontend engineers merging puzzle modules into one glowing application.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000034",
@@ -448,7 +448,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A smooth guide rail routing lively discussion bubbles from four team corners into a shared decision.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000035",
@@ -461,7 +461,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A tech lead cleanly transferring a bounded microservice module with clear specs to a teammate.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000036",
@@ -474,7 +474,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An amber signal flag rising gently beside a single-point-of-failure server node during review.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000037",
@@ -487,7 +487,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A question mark pulse traveling to a product spec board and returning as crisp checkmarks.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000038",
@@ -500,7 +500,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A message loop traveling from a meeting to a log terminal and returning with verified green metrics.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000039",
@@ -513,7 +513,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Two engineering nodes briefly connecting at a shared base checkpoint before continuing parallel work.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000040",
@@ -526,7 +526,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A communication signal bridging from the platform team desk to the cloud network support hub.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000041",
@@ -539,7 +539,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A magnifying lens diving deep inside streaming Kubernetes pod logs and distributed traces.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000042",
@@ -552,7 +552,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Architecture balance weights adding cost, latency, and compliance factors onto a design scale.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000043",
@@ -565,7 +565,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Network packets smoothly detouring via a glowing temporary bypass bridge around a blocked node.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000044",
@@ -578,7 +578,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Three glowing prerequisite check gates lighting up green before a Terraform deploy pipeline unlocks.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000045",
@@ -591,7 +591,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A foundation blueprint highlighting dotted assumption blocks being verified into solid steel beams.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000046",
@@ -604,7 +604,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A glowing perimeter frame defining memory, latency, and region compliance boundaries around a cluster.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000047",
@@ -617,7 +617,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A luminous verification checklist marking latency, security, and UI test gates as passed.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000048",
@@ -630,7 +630,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A normal curve glowing blue in the center while bright amber alert sparks highlight both extreme edges.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000049",
@@ -643,7 +643,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Stacked translucent document and Kubernetes manifest layers incrementing smoothly from Rev 1 to Rev 4.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000050",
@@ -656,7 +656,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An official governance policy document receiving a stamped green clause addendum.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000051",
@@ -669,7 +669,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A security policy filter highlighting matching AWS and OCI nodes while dimming out-of-scope legacy nodes.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000052",
@@ -682,7 +682,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Three synchronized database nodes displaying identical state hashes across regions.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000053",
@@ -695,7 +695,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An unfolded clear glass blueprint displaying every rule visibly compared to a closed opaque box.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000054",
@@ -708,7 +708,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Hidden dotted dependency wires glowing faintly beneath an opaque software module.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000055",
@@ -721,7 +721,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An old v1 API gear tagged with an amber caution banner fading beside a glowing v2 gear.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000056",
@@ -734,7 +734,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Clean interlocking glowing Lego-like service blocks snapping cleanly together and apart.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000057",
@@ -747,7 +747,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Two service spheres linked by heavy rigid chains transforming into light asynchronous message pulses.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000058",
@@ -760,7 +760,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Related microservice functions clustering tightly around a glowing domain core.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000059",
@@ -773,7 +773,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A single server node multiplying smoothly into a balanced horizontal row of active cloud servers as traffic grows.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000060",
@@ -786,7 +786,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A fault shockwave hitting a multi-AZ cloud mesh that bends slightly and springs right back to green.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000061",
@@ -799,7 +799,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Parallel primary and backup optical cloud circuits bridging AWS and OCI with zero interruption.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000062",
@@ -812,7 +812,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Clean modular code blocks with clear test gauges and easy plug-in maintenance slots.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000063",
@@ -825,7 +825,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "v1 and v2 API connectors locking smoothly into the same gateway interface without friction.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000064",
@@ -838,7 +838,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "AWS, OCI, and Azure cloud nodes exchanging standardized OpenTelemetry and BGP packets seamlessly.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000065",
@@ -851,7 +851,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A clean core platform hub smoothly attaching new cloud-connector plugin wings without downtime.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000066",
@@ -864,7 +864,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Streams of data packets flowing rapidly through a multi-lane cloud pipeline counter.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000067",
@@ -877,7 +877,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A request pulse crossing a timeline gap to a cloud region and returning with a live millisecond timer.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000068",
@@ -890,7 +890,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Fast packets piling up in amber queues before squeezing slowly through one narrow processor neck.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000069",
@@ -903,7 +903,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A precision architectural balance beam weighing Cost, Latency, and Consistency cubes.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000070",
@@ -916,7 +916,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Independent microservice pods exchanging clean EventBridge light envelopes across open space.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000071",
@@ -929,7 +929,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A globe-spanning mesh of synchronized cloud nodes coordinating telemetry across Tokyo, Osaka, and Singapore.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000072",
@@ -942,7 +942,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Server pods expanding horizontally left-to-right behind a sleek load balancer as traffic bars rise.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000073",
@@ -955,7 +955,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Terraform blueprint lines materializing VPCs, subnets, gateways, and Kubernetes nodes on a cloud grid.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000074",
@@ -968,7 +968,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Distinct microservice, batch, and database workload blocks distributed cleanly across cloud compute nodes.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000075",
@@ -981,7 +981,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Precision slices of CPU, RAM, and storage bars dynamically allocated to prioritized Kubernetes pods.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000076",
@@ -994,7 +994,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A translucent shield handled by a cloud provider automating patches and backups underneath an app layer.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000077",
@@ -1007,7 +1007,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Live radial utilization meters across CPU, RAM, and network pipes balancing in the optimal 60-75% green zone.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000078",
@@ -1020,7 +1020,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A glowing elastic band of cloud compute nodes expanding smoothly during a traffic wave and contracting back when calm.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000079",
@@ -1033,7 +1033,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Primary node pulsing red as a luminous circuit switch instantly reroutes live traffic to a green standby node.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000080",
@@ -1046,7 +1046,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Data packets streaming from a Tokyo primary storage cylinder to synchronized Osaka and standby replicas.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000081",
@@ -1059,7 +1059,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Encrypted snapshot vaults lined up along a 35-day timeline with automated lifecycle expiration.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000082",
@@ -1072,7 +1072,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Oversized amber cloud blocks trimming cleanly into right-sized emerald blocks as monthly cost curves drop.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000083",
@@ -1085,7 +1085,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A legacy server cluster draining traffic to zero, archiving snapshots, and powering off gracefully.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000084",
@@ -1098,7 +1098,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Client and server exchanging glowing SYN, SYN-ACK, and ACK packets to lock an encrypted green tunnel.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000085",
@@ -1111,7 +1111,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A wide glowing fiber-optic conduit carrying high-volume multi-cloud streams smoothly without congestion.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000086",
@@ -1124,7 +1124,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Packets arriving at wildly irregular jagged intervals smoothing into evenly spaced cyan pulses.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000087",
@@ -1137,7 +1137,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Dynamic BGP route badges cascading automatically from a Transit Gateway into three private subnet route tables.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000088",
@@ -1150,7 +1150,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A cloud router broadcasting glowing CIDR prefix rings outward across a cross-cloud BGP peering link.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000089",
@@ -1163,7 +1163,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An inner data packet slipping cleanly inside translucent nested TCP, IP, and IPSec capsule shells.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000090",
@@ -1176,7 +1176,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A domain name packet passing through a glowing CoreDNS prism and resolving into a clean IP address.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000091",
@@ -1189,7 +1189,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Luminous directional packet streams curving cleanly through a Load Balancer, Gateway, and Firewall into target pods.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000092",
@@ -1202,7 +1202,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Twin opposing luminous arrows streaming smoothly back and forth between AWS and OCI cloud gateways.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000093",
@@ -1215,7 +1215,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A luminous control-plane baton scheduling container pods harmoniously across worker nodes.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000094",
@@ -1228,7 +1228,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Three identical luminous Kubernetes pod cubes running in parallel across three availability zones.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000095",
@@ -1241,7 +1241,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A labeled container pod magnetically snapping onto a matching high-memory worker node pool.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000096",
@@ -1254,7 +1254,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A green scanner pulse verifying a warming Spring Boot pod before opening the load-balancer traffic valve.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000097",
@@ -1267,7 +1267,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A heartbeat pulse monitor detecting a frozen amber pod and cleanly triggering a fresh emerald restart.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000098",
@@ -1280,7 +1280,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An overloaded amber worker node safely ejecting a pod cube to be rescheduled onto a healthy green node.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000099",
@@ -1293,7 +1293,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A crisp holographic blueprint cube representing desired state guiding live cluster nodes into match.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000100",
@@ -1306,7 +1306,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A circular glowing control loop pulling drifted amber pods back into alignment with the green desired state.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000101",
@@ -1319,7 +1319,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A sleek helper proxy cube attached tightly alongside a main app container inside one shared glowing Pod shell.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000102",
@@ -1332,7 +1332,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A glowing structured YAML manifest card spawning Deployment, Service, and Ingress cubes into a cluster.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000103",
@@ -1345,7 +1345,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A pod closing its intake gate while finishing the last glowing requests cleanly before fading smoothly off.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000104",
@@ -1358,7 +1358,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A command pulse striking a cloud resource three times while the state stays locked cleanly at one single verified cube.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000105",
@@ -1371,7 +1371,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A crystal-sealed v1 container image replaced cleanly by a brand-new sealed v2 image rather than being cracked open.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000106",
@@ -1384,7 +1384,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Three separate developer and CI build boxes producing bit-for-bit identical glowing artifacts.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000107",
@@ -1397,7 +1397,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A Git timeline arc cleanly stepping back from a red faulty commit to the previous emerald release.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000108",
@@ -1410,7 +1410,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A green verification laser sweeping across all previously built feature blocks after a new feature is added.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000109",
@@ -1423,7 +1423,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A precision glass clamping cradle holding standardized test data packets steady under a verification beam.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000110",
@@ -1436,7 +1436,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A staging sandbox mirroring a production traffic trace to trigger the exact same amber fault signal.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000111",
@@ -1449,7 +1449,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Two side-by-side data tables highlighting a single amber mismatched row under a comparison scanner.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000112",
@@ -1462,7 +1462,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A four-tier glowing incident triage scale from calm blue SEV-4 up to pulsing crimson SEV-1.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000113",
@@ -1475,7 +1475,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Three numbered translucent step tiles lighting sequentially to reproduce a highlighted error node.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000114",
@@ -1488,7 +1488,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Surface amber error alerts tracing downward through glowing wires to reveal one deep root-cause node.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000115",
@@ -1501,7 +1501,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A steady green telemetry line occasionally interrupted by unpredictable blinking amber drops.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000116",
@@ -1514,7 +1514,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A smooth blue baseline band with one sudden glowing crimson anomaly spike highlighted by a detector ring.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000117",
@@ -1527,7 +1527,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A rising cyan metric curve crossing a horizontal glowing amber threshold line to trigger an alarm beacon.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000118",
@@ -1540,7 +1540,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Three crisp time-series graphs displaying live RPS, p99 latency, and error-rate telemetry streams.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000119",
@@ -1553,7 +1553,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A single glowing Trace ID waterfall flowing span by span across Frontend, API, Lambda, and DynamoDB.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000120",
@@ -1566,7 +1566,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Separate metric, Syslog, and deployment timelines snapping together along a shared timestamp alignment line.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000121",
@@ -1579,7 +1579,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An automated Lambda healing wave turning an amber non-compliant cloud resource back to verified emerald green.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000122",
@@ -1592,7 +1592,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An urgent alert signal ascending cleanly from L1 support up an illuminated escalation ladder to cloud architects.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000123",
@@ -1605,7 +1605,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "An engineering team calmly analyzing a glowing incident timeline and converting findings into permanent guardrails.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000124",
@@ -1618,7 +1618,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A translucent automated CI guardrail shield sealing off a previously vulnerable fault path permanently.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000125",
@@ -1631,7 +1631,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A compact set of glowing team and compute blocks carefully prioritized inside a bounded budget frame.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000126",
@@ -1644,7 +1644,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A branching architectural map showing Primary Route A alongside an illuminated ready Standby Route B.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000127",
@@ -1657,7 +1657,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Tangled amber legacy wires slowly being untangled and replaced with sleek clean emerald modules.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000128",
@@ -1670,7 +1670,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Prioritized glowing task cards neatly stacked in a ranked Jira backlog funnel feeding into an active sprint.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000129",
@@ -1683,7 +1683,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A diagnostic beam scanning five workflow stages and pinpointing Stage 3 glowing crimson as the exact bottleneck.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000130",
@@ -1696,7 +1696,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Extra amber requirement blocks trying to creep outside a crisp glowing project scope fence until gated cleanly.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000131",
@@ -1709,7 +1709,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Three glowing approval badges (Security, QA, Architect) clicking green to unlock a production launch gate.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000132",
@@ -1722,7 +1722,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A translucent compliance shield auditing KMS encryption, audit trails, and region locks with crisp green checks.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000133",
@@ -1735,7 +1735,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A clean architectural helm wheel aligning multi-cloud accounts, IAM guardrails, and cost tags in harmony.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000134",
@@ -1748,7 +1748,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "A luminous operations runbook baton passing smoothly from the engineering build team to the SRE ops team.",
-      "status": "pending"
+      "status": "completed"
     },
     {
       "wordId": "v000135",
@@ -1761,7 +1761,7 @@
       "expectedDimensions": "2100x900",
       "expectedFormat": "webp",
       "visualConcept": "Completed project milestones crystallizing into bright reusable engineering blueprint templates.",
-      "status": "pending"
+      "status": "completed"
     }
   ]
 }

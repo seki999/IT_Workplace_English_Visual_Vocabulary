@@ -9,6 +9,7 @@
 ```bash
 # 安装依赖
 pnpm install
+python -m pip install -r requirements.txt
 
 # 启动本地开发服务器（支持本地保存模式）
 pnpm dev
@@ -27,14 +28,15 @@ pnpm dev
 8. **IT 英语面试专项训练**（`/#/learn/list01/interview`）：54 道真实资深 IT 英文面试题，覆盖 6 大目标岗位，含简短/详细双版本英文答案、追问、技巧、雷区与可替换经历提示。
 9. **IT 英语会议专项训练**（`/#/learn/list01/meeting`）：50 项真实 IT 会议实战任务，覆盖 10 类会议场景，支持角色扮演、录音回放与词形变形感知的目标词汇使用检测。
 10. **专项测试题库**（`/#/learn/list01/quiz`）：350 道原创题覆盖 10 大题型与全部 135 词，选择题提供唯一答案和解析，开放口语题提供 Rubric 评价标准。
-11. **28 天冲刺学习计划与七维进度**（`/#/learn/list01/plan`）：按 43/40/31/21 分四周推进，支持 1/3/7/14/30/60 天间隔复习、个人掌握状态重分类（默认 `unclassified`）及 135 项待生成配图任务清单。
+11. **28 天冲刺学习计划与七维进度**（`/#/learn/list01/plan`）：按 43/40/31/21 分四周推进，支持 1/3/7/14/30/60 天间隔复习、个人掌握状态重分类（默认 `unclassified`）及 135 项配图任务清单。
 
 ## 常用脚本命令
 
 ```bash
 pnpm data:generate     # 重新生成全部 135 词数据、文本、题库、学习计划与 Excel
 pnpm visual:generate   # 生成 public/data/visual/list01..03.json
-pnpm data:validate     # 执行 JSON Schema、135 词覆盖率与 0 图片校验
+pnpm data:validate     # 执行 JSON Schema、135 词覆盖率与图片校验
+pnpm data:validate --strict  # 要求全部 135 张 WebP 通过解码和关联检查
 pnpm visual:validate   # 校验全部 135 条 3D 动态可视化配置
 pnpm typecheck         # TypeScript 类型检查
 pnpm lint              # ESLint 静态检查

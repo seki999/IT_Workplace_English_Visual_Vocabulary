@@ -21,7 +21,21 @@
         "en": "Over the past two decades, I have built strong proficiency in Java, Spring Boot, and cloud-native architecture.",
         "zh": "在过去二十多年里，我在 Java、Spring Boot 和云原生架构方面积累了深厚的熟练度。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000001",
+          "src": "images/list01/v000001.webp",
+          "alt": "An engineer presents a cloud diagram and four high skill gauges to colleagues.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在英文技术面试中，面试官经常区分 familiarity（了解）、working knowledge（能上手用）与 proficiency（精通并能独立排障和带人）。",
       "tags": [
         "cat01",
@@ -47,7 +61,21 @@
         "en": "One key accomplishment was migrating our legacy monitoring stack to an event-driven Lambda and DynamoDB pipeline.",
         "zh": "一项核心成果是将老旧的监控栈迁移到了基于 Lambda 和 DynamoDB 的事件驱动流水线。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000002",
+          "src": "images/list01/v000002.webp",
+          "alt": "The team applauds green deployment checks on two cloud dashboards.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "外企技术面试必考题 'What is your proudest technical accomplishment?'，通常用 STAR 结构（Situation, Task, Action, Result）回答。",
       "tags": [
         "cat01",
@@ -73,7 +101,21 @@
         "en": "I took end-to-end ownership of the SNMP and Syslog ingestion service from architecture design to on-call runbooks.",
         "zh": "我端到端负责了 SNMP 与 Syslog 采集服务，从架构设计一直到值班运维手册。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000003",
+          "src": "images/list01/v000003.webp",
+          "alt": "A lead points to the service design as an engineer takes the baton toward a production monitor.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Ownership 是 AWS/外企资深工程师（Senior/Staff/Tech Lead）的核心考察维度：不仅写代码，更对 SLA、成本、安全、运维负责。",
       "tags": [
         "cat01",
@@ -99,7 +141,21 @@
         "en": "I took the initiative to automate our Terraform plan checks in GitHub Actions before anyone requested it.",
         "zh": "在没人要求的情况下，我主动在 GitHub Actions 里自动化了 Terraform plan 检查。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000004",
+          "src": "images/list01/v000004.webp",
+          "alt": "An engineer proposes an automation workflow on a glass board to colleagues.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在 Tech Lead / PL 面试中，经常需要同时展示 personal initiative（个人主动性）和 cross-team technical initiatives（跨团队技术专项）。",
       "tags": [
         "cat01",
@@ -125,7 +181,21 @@
         "en": "I bring a proven track record of delivering enterprise backend systems in Java, Go, and Python.",
         "zh": "我拥有使用 Java、Go 和 Python 交付企业级后端系统的成熟实绩。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000005",
+          "src": "images/list01/v000005.webp",
+          "alt": "A professional reviews a series of checked technology milestones on his laptop.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "外企 JD 中高频出现 'proven track record of...'，用来区分“只听说过概念”和“在生产环境真正扛过压力并交付过”。",
       "tags": [
         "cat01",
@@ -151,7 +221,21 @@
         "en": "Even if a team uses Azure instead of AWS, my VPC networking and Terraform design are directly transferable skills.",
         "zh": "即使团队用 Azure 而不是 AWS，我的 VPC 网络设计和 Terraform 架构能力都是可以直接迁移的技能。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000006",
+          "src": "images/list01/v000006.webp",
+          "alt": "Matching skill blocks travel between three differently colored clouds.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "20年以上资深工程师面试新栈岗位时，用 transferable skills 说明“我不靠死背某家云厂商菜单，而是掌握底层 TCP/IP、分布式系统与工程管理规律”。",
       "tags": [
         "cat01",
@@ -177,7 +261,21 @@
         "en": "Moving smoothly from Java Spring Boot services to Go microservices demonstrated my technical adaptability.",
         "zh": "从 Java Spring Boot 服务平稳切换到 Go 微服务体现了我的技术适应能力。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000007",
+          "src": "images/list01/v000007.webp",
+          "alt": "An engineer moves from laptop work to explaining a new cloud setup.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "面对外企面试官担心“资深工程师是否固守旧技术栈”的隐忧，adaptability 是证明持续学习与跨云上手速度的关键词。",
       "tags": [
         "cat01",
@@ -203,7 +301,21 @@
         "en": "We accomplished a zero-downtime cutover between Tokyo and Osaka clusters using blue-green routing.",
         "zh": "我们通过蓝绿路由实现了东京与大阪集群之间的零停机切换。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000008",
+          "src": "images/list01/v000008.webp",
+          "alt": "An engineer celebrates a final green check on a deployment pipeline.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "面试中用 accomplished 替代平淡的 did 或 finished，能立刻提升高级工程师表达的专业感。",
       "tags": [
         "cat01",
@@ -229,7 +341,21 @@
         "en": "We leveraged AWS EventBridge and Lambda to decouple alert enrichment from the core SNMP collector.",
         "zh": "我们充分利用 AWS EventBridge 和 Lambda 将告警富化逻辑与核心 SNMP 采集器解耦。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000009",
+          "src": "images/list01/v000009.webp",
+          "alt": "A small infrastructure tool lifts a large cloud workload on a lever.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "英美发音差异明显：英式读 /ˈliː.vər.ɪdʒ/，美式常读 /ˈlev.ɚ.ɪdʒ/。外企架构评审和面试中极高频。",
       "tags": [
         "cat01",
@@ -255,7 +381,21 @@
         "en": "As a technical lead, I focus on helping the team deliver reliable releases without burning out.",
         "zh": "作为技术负责人，我专注于帮助团队稳定交付高质量版本，同时避免过度消耗。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000010",
+          "src": "images/list01/v000010.webp",
+          "alt": "An engineer hands a tablet showing a working cloud solution to a client.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Amazon 领导力准则 'Deliver Results' 的核心词，外企工程管理中 delivery excellence 指持续稳定交付的能力。",
       "tags": [
         "cat01",
@@ -281,7 +421,21 @@
         "en": "When the production VPN tunnel flapped at midnight, I took the lead on coordinating the AWS and OCI network engineers.",
         "zh": "当午夜生产 VPN 隧道抖动时，我牵头协调 AWS 和 OCI 网络工程师排查。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000011",
+          "src": "images/list01/v000011.webp",
+          "alt": "A senior engineer guides a team through a cross-cloud route.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "非常适合 BSE、PL、Tech Lead 在面试中描述自己如何跨部门牵头推进复杂技术任务，而不显得居高临下。",
       "tags": [
         "cat01",
@@ -307,7 +461,21 @@
         "en": "Please make sure every attendee from the OCI networking team receives the updated architecture slides.",
         "zh": "请确保来自 OCI 网络团队的每位参会人员都收到更新后的架构幻灯片。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000012",
+          "src": "images/list01/v000012.webp",
+          "alt": "In-person and remote participants attend an architecture review.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Outlook、Google Calendar、Teams 会议邀请界面中 Required attendees / Optional attendees 就是这个词。",
       "tags": [
         "cat02",
@@ -333,7 +501,21 @@
         "en": "I will take minutes during today's architecture review and post them in Confluence right after.",
         "zh": "今天的架构评审我来做会议纪要，会后马上发到 Confluence。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000013",
+          "src": "images/list01/v000013.webp",
+          "alt": "An attendee records decisions and action items as the presenter speaks.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在外企和跨国项目（尤其是日企/外企 BSE、PL、PMO 场景）中，MoM（Minutes of Meeting）是保障跨时区对齐的关键交付物。",
       "tags": [
         "cat02",
@@ -359,7 +541,21 @@
         "en": "Before the migration window opens, the release manager will hold a ten-minute technical briefing.",
         "zh": "在迁移窗口开启前，发布经理将召开十分钟的技术通气简报会。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000014",
+          "src": "images/list01/v000014.webp",
+          "alt": "A lead briefs colleagues on cloud migration progress in a control room.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在 P1 故障响应或大型割接前，Incident Commander 会做 5–10 分钟的 briefing 同步现状、影响面与分工。",
       "tags": [
         "cat02",
@@ -385,7 +581,21 @@
         "en": "In our daily stand-up meeting, each engineer shares yesterday's progress, today's plan, and any blockers.",
         "zh": "在我们的每日站会中，每位工程师同步昨日进展、今日计划以及阻塞项。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000015",
+          "src": "images/list01/v000015.webp",
+          "alt": "Five colleagues stand around a task board for a quick discussion.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "外企 IT 团队每天早上的第一场英文实战就是 daily stand-up，核心结构是 Yesterday / Today / Blockers。",
       "tags": [
         "cat02",
@@ -411,7 +621,21 @@
         "en": "Here is a quick status update on the OKE cluster upgrade: staging passed all smoke tests this morning.",
         "zh": "汇报一下 OKE 集群升级的进度更新：预发环境今早已通过全部冒烟测试。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000016",
+          "src": "images/list01/v000016.webp",
+          "alt": "An engineer shows teammates the latest changes on a laptop task board.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "无论早会发言、Jira 评论还是 P1 故障群播报，清晰的结构化 status update（已完成 + 进行中 + 风险）是资深工程师的标配。",
       "tags": [
         "cat02",
@@ -437,7 +661,21 @@
         "en": "Let us wrap up by reviewing our action items and confirming the owner for each Terraform change.",
         "zh": "我们最后回顾一下各项待办行动项，并确认每项 Terraform 变更的负责人。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000017",
+          "src": "images/list01/v000017.webp",
+          "alt": "A facilitator marks a checklist card with an owner and calendar icon.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在英文会议结尾用 'Let me recap the action items...' 是技术负责人掌控会议节奏的黄金句式。",
       "tags": [
         "cat02",
@@ -463,7 +701,21 @@
         "en": "I have one blocker today: I am waiting for IAM permissions to create the KMS key in the staging account.",
         "zh": "我今天有一个阻塞项：正在等待在预发账号里创建 KMS 密钥的 IAM 权限。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000018",
+          "src": "images/list01/v000018.webp",
+          "alt": "A red barrier halts deployment while a cloud access key awaits approval.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "站会必备高频词：'No blockers on my side.'（我这边没有阻塞项）或 'My main blocker is...'。",
       "tags": [
         "cat02",
@@ -489,7 +741,21 @@
         "en": "Our Kubernetes deployment has a hard dependency on the OCI FastConnect circuit being provisioned first.",
         "zh": "我们的 Kubernetes 部署对 OCI FastConnect 专线的先期开通有硬性依赖。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000019",
+          "src": "images/list01/v000019.webp",
+          "alt": "An engineer traces how a cluster relies on an upstream network connection.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在微服架构、Terraform 资源图和项目管理甘特图中，识别并解耦 dependency 是控制交付风险的核心。",
       "tags": [
         "cat02",
@@ -515,7 +781,21 @@
         "en": "Before we request production sign-off, we still have two outstanding security tickets to close.",
         "zh": "在申请生产签核前，我们还有两张未解决的安全工单需要关闭。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000020",
+          "src": "images/list01/v000020.webp",
+          "alt": "A team singles out two amber tasks still open beside completed green cards.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "极易踩坑的一词多义！外企 PM 说 'Let's review the outstanding items' 指的是排查遗留未关闭项。",
       "tags": [
         "cat02",
@@ -541,7 +821,21 @@
         "en": "Good news: the Tokyo Terraform deployment is on track for Friday's staging cutover.",
         "zh": "好消息：东京区域的 Terraform 部署正按计划推进，周五可进行预发切换。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000021",
+          "src": "images/list01/v000021.webp",
+          "alt": "A train follows green milestones toward a finish flag behind a project lead.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在 PMO 红黄绿（RAG）项目健康度汇报中，Green 状态通常口头汇报为 'We are on track.'。",
       "tags": [
         "cat02",
@@ -567,7 +861,21 @@
         "en": "We are two days behind schedule on the VPN tunnel tests because the partner firewall rules were delayed.",
         "zh": "由于合作方防火墙规则延期，我们的 VPN 隧道测试比计划落后了两天。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000022",
+          "src": "images/list01/v000022.webp",
+          "alt": "Two managers examine the red delay between planned and revised milestones.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在外企管理文化中，尽早透明汇报 behind schedule 并附上恢复方案（mitigation plan），远比瞒到最后一刻爆雷更专业。",
       "tags": [
         "cat02",
@@ -593,7 +901,21 @@
         "en": "Thanks to reusable Terraform modules, we provisioned the Osaka disaster-recovery VPC ahead of schedule.",
         "zh": "得益于可复用的 Terraform 模块，我们提前完成了大阪容灾 VPC 的开通。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000023",
+          "src": "images/list01/v000023.webp",
+          "alt": "A relaxed engineer holds a completed checklist before the scheduled endpoint.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "项目汇报中说 'We are ahead of schedule, so we can pull in one backlog item or expand soak testing' 非常加分。",
       "tags": [
         "cat02",
@@ -619,7 +941,21 @@
         "en": "I want to bring up a latency concern we observed on the Tokyo-to-Osaka replication link.",
         "zh": "我想提出我们在东京到大阪复制链路上观察到的延迟隐忧。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000024",
+          "src": "images/list01/v000024.webp",
+          "alt": "An engineer raises a hand to introduce a service health issue.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "IT 职场双栖高频短语：开会说 'Can I bring up one quick point?'；网络运维说 'bring up the BGP interface'。",
       "tags": [
         "cat02",
@@ -645,7 +981,21 @@
         "en": "Let me walk you through the AWS Direct Connect and OCI FastConnect routing diagram step by step.",
         "zh": "让我一步步带你们过一遍 AWS Direct Connect 与 OCI FastConnect 的路由图。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000025",
+          "src": "images/list01/v000025.webp",
+          "alt": "A presenter traces a network path between two clouds step by step.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "英文技术分享与系统设计面试的开场神句：'Let me share my screen and walk you through the high-level architecture.'",
       "tags": [
         "cat02",
@@ -671,7 +1021,21 @@
         "en": "Before we approve the production deployment, let us go over the rollback checklist together.",
         "zh": "在批准生产部署前，我们一起过一遍回滚检查清单。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000026",
+          "src": "images/list01/v000026.webp",
+          "alt": "Two engineers inspect each checklist entry together.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "会议开场与发布评审高频句：'Let's quickly go over today's agenda.' / 'Let's go over the pre-flight checklist.'",
       "tags": [
         "cat02",
@@ -697,7 +1061,21 @@
         "en": "We have two minutes left, so let us wrap up by confirming who owns the Syslog alerting rule.",
         "zh": "我们还剩两分钟，让我们确认一下谁负责 Syslog 告警规则，然后收尾散会。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000027",
+          "src": "images/list01/v000027.webp",
+          "alt": "Colleagues close their laptops as the meeting ends.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "作为 PL/Tech Lead 主持英文会议控制时间时，'Let's wrap up here and give everyone five minutes back' 是极地道的高情商收尾。",
       "tags": [
         "cat02",
@@ -723,7 +1101,21 @@
         "en": "Just to clarify, should the DynamoDB table retain raw Syslog events for thirty days or ninety days?",
         "zh": "我确认澄清一下，DynamoDB 表里的原始 Syslog 事件应该保留三十天还是九十天？"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000028",
+          "src": "images/list01/v000028.webp",
+          "alt": "An engineer magnifies cloud configuration details for a colleague.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "跨国团队英文开会时，'Just to clarify, do you mean...?' 是避免需求返工的最强句型。",
       "tags": [
         "cat03",
@@ -749,7 +1141,21 @@
         "en": "Could you elaborate on how your team handled BGP route failover between Direct Connect and VPN?",
         "zh": "你能详细阐述一下你们团队是如何处理 Direct Connect 与 VPN 之间的 BGP 路由切换的吗？"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000029",
+          "src": "images/list01/v000029.webp",
+          "alt": "A presenter expands a simple block diagram into a detailed system design.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "英文面试中面试官追问高频句：'Could you elaborate on that?'；你自己主动展开时也可以说 'Let me elaborate on that point.'。",
       "tags": [
         "cat03",
@@ -775,7 +1181,21 @@
         "en": "The on-call engineer acknowledged the PagerDuty alert within two minutes and opened the incident channel.",
         "zh": "值班工程师在两分钟内确认响应了 PagerDuty 告警并拉起了故障处理频道。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000030",
+          "src": "images/list01/v000030.webp",
+          "alt": "An operator confirms a red alert with a green check as a colleague signals agreement.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "IT 双重高频词：技术上指 TCP ACK / 消息队列消息确认 / 告警认领；沟通上用于在反驳前先礼貌肯定对方观点（'I acknowledge that..., however...'）。",
       "tags": [
         "cat03",
@@ -801,7 +1221,21 @@
         "en": "Let us align on the EventBridge event schema today so the Java and Python services do not diverge.",
         "zh": "我们今天先把 EventBridge 事件结构对齐，免得 Java 和 Python 服务各自走偏。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000031",
+          "src": "images/list01/v000031.webp",
+          "alt": "Three team paths converge and leave a shared hub in the same direction.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "外企会议最高频词之一：'Are we all aligned on the next steps?'（关于下一步大家是否都已对齐？）",
       "tags": [
         "cat03",
@@ -827,7 +1261,21 @@
         "en": "I coordinated the cutover window with AWS support, the OCI network team, and our Osaka operations center.",
         "zh": "我统筹协调了 AWS 支持团队、OCI 网络团队以及大阪运维中心的割接窗口。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000032",
+          "src": "images/list01/v000032.webp",
+          "alt": "A headset coordinator compares team timelines across time zones.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "BSE、PL 和 PMO 每天都在做 coordination：协调割接窗口、安全审批、跨云专线联调。",
       "tags": [
         "cat03",
@@ -853,7 +1301,21 @@
         "en": "I collaborated closely with frontend React engineers to optimize GraphQL pagination and cut latency.",
         "zh": "我与前端 React 工程师紧密协作，优化了 GraphQL 分页并降低了延迟。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000033",
+          "src": "images/list01/v000033.webp",
+          "alt": "Two developers jointly inspect backend and frontend code on adjacent monitors.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "行为面试高频问题 'Tell me about a time you collaborated across teams' 的标准核心动词。",
       "tags": [
         "cat03",
@@ -879,7 +1341,21 @@
         "en": "As the technical lead, I facilitated the architecture design review so both backend and network voices were heard.",
         "zh": "作为技术负责人，我主持引导了架构评审会，让后端和网络团队的意见都得到充分表达。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000034",
+          "src": "images/list01/v000034.webp",
+          "alt": "A moderator draws several voices into one agreed decision.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Tech Lead、Scrum Master、BSE 主持跨国技术评审或复盘时，用 facilitate 体现中性、高效的引导力。",
       "tags": [
         "cat03",
@@ -905,7 +1381,21 @@
         "en": "I delegated the Terraform tagging cleanup to a mid-level engineer while I focused on the Direct Connect cutover.",
         "zh": "我把 Terraform 标签清理任务委派给了一名中级工程师，自己则专注于 Direct Connect 割接。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000035",
+          "src": "images/list01/v000035.webp",
+          "alt": "A lead assigns a cloud checklist to a colleague taking notes.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "既是 Tech Lead / PL 管理面试核心词，也是 DNS Zone Delegation 和设计模式 Delegation Pattern 的专业术语。",
       "tags": [
         "cat03",
@@ -931,7 +1421,21 @@
         "en": "I would like to raise a concern about running the database failover without a secondary DNS check.",
         "zh": "我想就未做备用 DNS 检查便执行数据库故障切换提出一点担忧。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000036",
+          "src": "images/list01/v000036.webp",
+          "alt": "An engineer flags a risky database connection during a design review.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在英文架构评审中不同意方案时，用 'I'd like to raise a concern regarding...' 比直接说 'Your design is wrong' 专业十倍。",
       "tags": [
         "cat03",
@@ -957,7 +1461,21 @@
         "en": "When the acceptance criteria looked contradictory, I sought clarification from the product owner immediately.",
         "zh": "当验收标准看起来自相矛盾时，我立即向产品负责人请求了澄清。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000037",
+          "src": "images/list01/v000037.webp",
+          "alt": "An engineer asks a remote colleague to confirm checklist details.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在日企/外企 BSE 与海外客户对接中，'I am writing to seek clarification on two points...' 是顶级专业邮件开场白。",
       "tags": [
         "cat03",
@@ -983,7 +1501,21 @@
         "en": "I do not have the exact DynamoDB read capacity figure in front of me, so let me check and get back to you by 3 p.m.",
         "zh": "我手头没有确切的 DynamoDB 读容量数字，我查一下下午三点前回复你。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000038",
+          "src": "images/list01/v000038.webp",
+          "alt": "An engineer checks database metrics before reporting back to the group.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "英文会议被问到拿不准的细节时，与其瞎猜，不如大方说 'Let me verify that and get back to you by end of day.'，既诚实又靠谱。",
       "tags": [
         "cat03",
@@ -1009,7 +1541,21 @@
         "en": "Let us touch base right after stand-up to review the Kubernetes node affinity rules.",
         "zh": "我们站会后马上简短碰个头，核对一下 Kubernetes 节点亲和性规则。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000039",
+          "src": "images/list01/v000039.webp",
+          "alt": "Two colleagues exchange a quick update while walking with tablets.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Slack 和邮件里非常友好自然的短语：'Just touching base on...' 显得既跟进紧密又不具压迫感。",
       "tags": [
         "cat03",
@@ -1035,7 +1581,21 @@
         "en": "I reached out to AWS Enterprise Support to confirm the Direct Connect BGP maintenance window.",
         "zh": "我主动联系了 AWS 企业支持团队，确认 Direct Connect 的 BGP 维护窗口。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000040",
+          "src": "images/list01/v000040.webp",
+          "alt": "A laptop user sends a message to a remote support team.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "邮件和入职自我介绍的万能暖心结尾：'Feel free to reach out anytime on Slack.'",
       "tags": [
         "cat03",
@@ -1061,7 +1621,21 @@
         "en": "I am looking into why the Kubernetes readiness probe timed out intermittently after the Java upgrade.",
         "zh": "我正在排查为什么 Java 升级后 Kubernetes 就绪探针会间歇性超时。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000041",
+          "src": "images/list01/v000041.webp",
+          "alt": "An engineer magnifies a suspicious red span on a trace dashboard.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "值班群最常用回复之一：'Ack, looking into the CloudWatch logs now.'",
       "tags": [
         "cat03",
@@ -1087,7 +1661,21 @@
         "en": "Our disaster-recovery plan takes cross-region data transfer fees and KMS key replication into account.",
         "zh": "我们的容灾方案将跨区域数据传输费用和 KMS 密钥复制都考虑在内了。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000042",
+          "src": "images/list01/v000042.webp",
+          "alt": "A planner weighs cost, speed and security alongside regional requirements.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "架构评审展示资深工程师全局观的利器：说明自己不仅写了 happy path，还把合规、成本、容灾都算进去了。",
       "tags": [
         "cat03",
@@ -1113,7 +1701,21 @@
         "en": "As a temporary workaround, we routed Syslog traffic over the backup IPSec VPN while investigating FastConnect.",
         "zh": "作为临时变通方案，我们在排查 FastConnect 期间先把 Syslog 流量切到了备用 IPSec VPN。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000043",
+          "src": "images/list01/v000043.webp",
+          "alt": "Operators examine a secure alternate route around a failed link.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "生产救火的黄金原则：'Restore service first with a safe workaround, then schedule the permanent root-cause fix.'",
       "tags": [
         "cat03",
@@ -1139,7 +1741,21 @@
         "en": "Enabling VPC DNS hostnames is a mandatory prerequisite before deploying our private EKS endpoints.",
         "zh": "在部署私有 EKS 端点之前，开启 VPC DNS 主机名是一项强制性先决条件。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000044",
+          "src": "images/list01/v000044.webp",
+          "alt": "Three green prerequisite checks precede infrastructure deployment.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "几乎所有英文安装文档、AWS/OCI 官方指南和 Runbook 的第一节标题都是 Prerequisites。",
       "tags": [
         "cat04",
@@ -1165,7 +1781,21 @@
         "en": "Our capacity model relied on the assumption that peak SNMP polling stays below five thousand events per second.",
         "zh": "我们的容量模型基于一个假设：峰值 SNMP 轮询维持在每秒五千条事件以下。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000045",
+          "src": "images/list01/v000045.webp",
+          "alt": "A magnifier checks a proposed foundation before it becomes solid support for a cloud.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "系统架构设计文档（Design Doc / RFC）标准章节必有 Assumptions & Constraints。",
       "tags": [
         "cat04",
@@ -1191,7 +1821,21 @@
         "en": "Our primary regulatory constraint is that customer telemetry data cannot leave the Japan region.",
         "zh": "我们最核心的合规约束是客户遥测数据不能离开日本区域。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000046",
+          "src": "images/list01/v000046.webp",
+          "alt": "A transparent regional boundary encloses servers under a Japan shield.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "系统设计面试一开始先问清楚 constraints（QPS、延迟、合规、预算），是区分资深架构师与初级开发的关键动作。",
       "tags": [
         "cat04",
@@ -1217,7 +1861,21 @@
         "en": "Every Jira story must include measurable acceptance criteria before it enters sprint planning.",
         "zh": "每张 Jira 需求卡在进入迭代规划前都必须包含可量化的验收标准。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000047",
+          "src": "images/list01/v000047.webp",
+          "alt": "Two reviewers compare a checklist with three passing system checks.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "敏捷开发和外企 BSE/PMO 交付中，把模糊口头需求写成可测试的 Acceptance Criteria（Given/When/Then）能杜绝 80% 扯皮。",
       "tags": [
         "cat04",
@@ -1243,7 +1901,21 @@
         "en": "Our unit tests covered normal Syslog payloads, but we missed the edge case of truncated UTF-8 multibyte strings.",
         "zh": "我们的单元测试覆盖了正常 Syslog 报文，但漏掉了截断的 UTF-8 多字节字符串这种边界情况。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000048",
+          "src": "images/list01/v000048.webp",
+          "alt": "Two amber points mark extremes at either end of a blue distribution.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "资深工程师与初级开发在 Code Review 和系统设计面试里的分水岭，就是能否主动预判 edge cases。",
       "tags": [
         "cat04",
@@ -1269,7 +1941,21 @@
         "en": "Please check the revision history table in the API spec to see which fields changed in v2.3.",
         "zh": "请查看接口规格书里的修订历史表，看看 v2.3 修改了哪些字段。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000049",
+          "src": "images/list01/v000049.webp",
+          "alt": "Four successive document versions show an evolving cluster diagram.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Kubernetes `kubectl rollout history` 中每一版部署就叫 REVISION，Confluence 和技术规格书首页也有 Revision History。",
       "tags": [
         "cat04",
@@ -1295,7 +1981,21 @@
         "en": "Adding Azure monitoring to the current phase requires a formal scope amendment signed by the PMO.",
         "zh": "把 Azure 监控纳入当前阶段需要由 PMO 签署一份正式的范围变更修正案。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000050",
+          "src": "images/list01/v000050.webp",
+          "alt": "Reviewers examine a highlighted change to a formal agreement beside a stamp.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "在外企 PMO、供应商 SOW（Statement of Work）及安全合规文档中高频出现。",
       "tags": [
         "cat04",

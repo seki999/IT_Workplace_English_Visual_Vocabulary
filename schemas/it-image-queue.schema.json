@@ -7,7 +7,7 @@
   "properties": {
     "schemaVersion": { "const": 1 },
     "total": { "const": 135 },
-    "generatedCount": { "const": 0 },
+    "generatedCount": { "type": "integer", "minimum": 0, "maximum": 135 },
     "spec": {
       "type": "object",
       "required": ["aspectRatio", "dimensions", "format"],
@@ -48,7 +48,7 @@
           "expectedDimensions": { "const": "2100x900" },
           "expectedFormat": { "const": "webp" },
           "visualConcept": { "type": "string", "minLength": 8 },
-          "status": { "const": "pending" }
+          "status": { "enum": ["pending", "completed"] }
         }
       }
     }

@@ -84,7 +84,7 @@ export function StudyPlanView({ allWords }: { allWords: Word[] }) {
             135 词自评与七维进度
           </button>
           <button className={tab === "images" ? "selected" : ""} onClick={() => setTab("images")}>
-            待生成配图清单（{queue?.total ?? 135}）
+            配图清单（{queue?.total ?? 135}）
           </button>
         </div>
       </section>
@@ -237,7 +237,7 @@ export function StudyPlanView({ allWords }: { allWords: Word[] }) {
 
       {tab === "images" && queue && (
         <section className="learning-card">
-          <h2>图片生成任务清单（本阶段严格 0 张静态图片，全部 status: pending）</h2>
+          <h2>图片生成任务清单</h2>
           <p>
             规格：{queue.spec.aspectRatio} · {queue.spec.dimensions} · {queue.spec.format.toUpperCase()} · 已登记 {queue.total} 条提示词 · 实际已生成 {queue.generatedCount} 张。
           </p>

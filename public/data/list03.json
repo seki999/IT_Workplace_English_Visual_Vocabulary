@@ -21,7 +21,21 @@
         "en": "We attached a Fluent Bit sidecar container to ship Syslog and Spring Boot logs without modifying application code.",
         "zh": "我们挂载了一个 Fluent Bit 边车容器来转发 Syslog 和 Spring Boot 日志，无需改动业务代码。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000101",
+          "src": "images/list03/v000101.webp",
+          "alt": "A small monitoring container sits beside the main application inside one pod.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Kubernetes 经典设计模式（Sidecar Pattern），Istio/Envoy、Fluent Bit、Vault Agent、OpenTelemetry Collector 都广泛采用。",
       "tags": [
         "cat08",
@@ -47,7 +61,21 @@
         "en": "Our GitHub Actions workflow validates every Kubernetes manifest for security policies before merging.",
         "zh": "我们的 GitHub Actions 工作流在代码合并前会校验每个 Kubernetes 清单文件的安全策略。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000102",
+          "src": "images/list03/v000102.webp",
+          "alt": "One configuration document describes several cluster resources.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "航运集装箱隐喻的完美延续：Docker（码头工人）+ Container（集装箱）+ Manifest（装船清单）+ Kubernetes（舵手）。",
       "tags": [
         "cat08",
@@ -73,7 +101,21 @@
         "en": "Implementing graceful shutdown in our Go and Spring Boot services eliminated 502 errors during rolling updates.",
         "zh": "在 Go 和 Spring Boot 服务中实现优雅停机后，滚动更新期间的 502 错误彻底消失了。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000103",
+          "src": "images/list03/v000103.webp",
+          "alt": "A server drains remaining requests in stages before going dark.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Kubernetes 滚动升级零 502 的必考知识点：preStop hook + SIGTERM handler + terminationGracePeriodSeconds。",
       "tags": [
         "cat08",
@@ -99,7 +141,21 @@
         "en": "Our deployment scripts must be idempotent so re-running a failed GitHub Actions job never creates duplicate resources.",
         "zh": "我们的部署脚本必须具备幂等性，这样重跑失败的 GitHub Actions 任务绝不会创建重复资源。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000104",
+          "src": "images/list03/v000104.webp",
+          "alt": "Three identical runs lead to a single unchanged checked resource.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Terraform、Ansible、REST/gRPC 接口设计、EventBridge/SQS 消息消费的基石概念。",
       "tags": [
         "cat09",
@@ -125,7 +181,21 @@
         "en": "With immutable infrastructure, we never SSH into production servers to patch packages; we bake a new image and redeploy.",
         "zh": "采用不可变基础设施后，我们从不 SSH 登录生产服务器手工打补丁，而是构建新镜像重新部署。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000105",
+          "src": "images/list03/v000105.webp",
+          "alt": "A robotic arm removes a sealed blue instance as a new green instance takes its place.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Immutable Infrastructure 是云原生消灭配置漂移（Configuration Drift）和“雪花服务器（Snowflake Servers）”的终极武器。",
       "tags": [
         "cat09",
@@ -151,7 +221,21 @@
         "en": "Locking provider versions in `.terraform.lock.hcl` guarantees reproducible infrastructure builds across every runner.",
         "zh": "在 `.terraform.lock.hcl` 中锁定 Provider 版本，能确保在任意执行机上实现可复现的基础设施构建。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000106",
+          "src": "images/list03/v000106.webp",
+          "alt": "Three independent build pipelines produce identical stacks.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "消灭经典甩锅语 'It works on my machine' 的核心工程追求：lockfiles + Docker + Terraform + reproducible CI builds。",
       "tags": [
         "cat09",
@@ -177,7 +261,21 @@
         "en": "When error rates jumped right after deployment, we immediately reverted the pull request in GitHub.",
         "zh": "部署后错误率立刻飙升，我们当即在 GitHub 上回退了那个合并请求。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000107",
+          "src": "images/list03/v000107.webp",
+          "alt": "A curved arrow returns from a faulty release to an earlier green checkpoint.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "线上应急恢复最快手段往往不是现场硬修，而是先 revert 回上一个已知健康版本止血，再慢慢排查根因。",
       "tags": [
         "cat09",
@@ -203,7 +301,21 @@
         "en": "Our Playwright and Vitest pipelines run automated regression testing on every pull request in GitHub Actions.",
         "zh": "我们的 Playwright 和 Vitest 流水线在 GitHub Actions 中对每个 PR 自动执行回归测试。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000108",
+          "src": "images/list03/v000108.webp",
+          "alt": "A scanner verifies existing components beside a newly added module.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "CI/CD 质量门禁的核心组成，确保重构、依赖升级或热修复不会悄悄打破原本正常的核心业务。",
       "tags": [
         "cat10",
@@ -229,7 +341,21 @@
         "en": "We created anonymized Syslog test fixtures in JSON so every Vitest and pytest run uses deterministic inputs.",
         "zh": "我们用 JSON 创建了脱敏后的 Syslog 测试夹具，确保每次 Vitest 和 pytest 运行都使用确定性输入。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000109",
+          "src": "images/list03/v000109.webp",
+          "alt": "A test rig holds identical data modules in a controlled arrangement.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "pytest (`@pytest.fixture`)、JUnit、Playwright (`test.extend`) 和 Vitest 中最标准的测试工程术语。",
       "tags": [
         "cat10",
@@ -255,7 +381,21 @@
         "en": "I finally reproduced the intermittent timeout locally by simulating 120 ms network jitter with Docker.",
         "zh": "我通过用 Docker 模拟 120 毫秒网络抖动，终于在本地复现了这个间歇性超时问题。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000110",
+          "src": "images/list03/v000110.webp",
+          "alt": "A local laptop replay matches the double red spike on a production monitor.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "缺陷排查第一定律：能稳定 reproduce 的 bug 已经解决了一半；Jira 关闭原因里也有经典标签 `Cannot Reproduce`。",
       "tags": [
         "cat10",
@@ -281,7 +421,21 @@
         "en": "Automated reconciliation flagged a small discrepancy between CloudWatch alert counts and our DynamoDB summary table.",
         "zh": "自动对账任务标出了 CloudWatch 告警计数与 DynamoDB 汇总表之间的一处微小差异。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000111",
+          "src": "images/list03/v000111.webp",
+          "alt": "One highlighted row differs in length across two databases and triggers a warning.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "QA 缺陷报告、数据迁移核验、计费对账和审计合规报告中极具专业感的词汇。",
       "tags": [
         "cat10",
@@ -307,7 +461,21 @@
         "en": "Because customer traffic across Tokyo was impacted, the on-call lead classified the outage as Severity 1.",
         "zh": "由于东京区域的客户流量受到影响，值班负责人将此次故障定级为一级严重故障（Sev-1）。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000112",
+          "src": "images/list03/v000112.webp",
+          "alt": "A stepped indicator rises from blue through amber to a flashing red warning.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "PagerDuty、Jira、AWS Support 和 SRE 体系中 SEV-1 / SEV-2 / SEV-3 / SEV-4 的全称就是 Severity。",
       "tags": [
         "cat10",
@@ -333,7 +501,21 @@
         "en": "Please include exact reproducible steps, expected behavior, and actual logs in every Jira bug report.",
         "zh": "请在每张 Jira 缺陷单里写清准确的可复现步骤、预期行为和实际日志。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000113",
+          "src": "images/list03/v000113.webp",
+          "alt": "A tester follows three ordered actions that trigger a red application error.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "GitHub Issue Template、Jira Bug Template 和 AWS/OCI Support Case 的标准必填板块。",
       "tags": [
         "cat10",
@@ -359,7 +541,21 @@
         "en": "Restarting the Java pods only masked the symptom; the real root cause was an exhausted connection pool.",
         "zh": "重启 Java Pod 只是掩盖了表象，真正的根因是数据库连接池耗尽。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000114",
+          "src": "images/list03/v000114.webp",
+          "alt": "Multiple warning signals appear above a single failing database.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Google SRE 书籍核心原则：Alert on symptoms (user-facing impact), investigate root causes.",
       "tags": [
         "cat11",
@@ -385,7 +581,21 @@
         "en": "Users reported intermittent 502 errors every few hours, which we traced to one unhealthy pod behind the load balancer.",
         "zh": "用户反馈每隔几小时就会出现间歇性 502 错误，我们最终定位到负载均衡器后面有一个异常 Pod。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000115",
+          "src": "images/list03/v000115.webp",
+          "alt": "A connection drops repeatedly for varying periods and recovers between outages.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "跨云网络联调与生产排障中，比“彻底断网”更折磨人的就是 intermittent timeout / intermittent packet loss。",
       "tags": [
         "cat11",
@@ -411,7 +621,21 @@
         "en": "CloudWatch anomaly detection alerted us to an unusual spike in outbound VPC traffic at 3 a.m.",
         "zh": "CloudWatch 异常检测在凌晨三点向我们发出了出站 VPC 流量异常飙升告警。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000116",
+          "src": "images/list03/v000116.webp",
+          "alt": "A detection ring highlights a lone orange spike above a blue baseline.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "现代 AIOps、CloudWatch Anomaly Detection 和 AWS Cost Anomaly Detection 的核心术语。",
       "tags": [
         "cat11",
@@ -437,7 +661,21 @@
         "en": "We lowered the latency alert threshold to 150 ms so the SRE team gets warned before SLA breaches occur.",
         "zh": "我们将延迟告警阈值下调到了 150 毫秒，让 SRE 团队在违反 SLA 之前就能收到预警。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000117",
+          "src": "images/list03/v000117.webp",
+          "alt": "A rising blue signal crosses an amber limit and activates a beacon.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Prometheus Alertmanager、CloudWatch Alarms、Kubernetes HPA 和熔断器配置天天离不开 threshold。",
       "tags": [
         "cat11",
@@ -463,7 +701,21 @@
         "en": "Our Go agent exports Prometheus metrics for SNMP poll latency, queue depth, and dropped packets.",
         "zh": "我们的 Go 代理导出了涵盖 SNMP 轮询延迟、队列深度和丢包率的 Prometheus 指标。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000118",
+          "src": "images/list03/v000118.webp",
+          "alt": "Three live dashboard charts track performance measurements.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "跨云监控系统的核心数据类型：Metrics（Prometheus/CloudWatch）+ Logs（Syslog）+ Traces（OpenTelemetry）。",
       "tags": [
         "cat11",
@@ -489,7 +741,21 @@
         "en": "OpenTelemetry distributed traces immediately showed that eighty percent of request latency occurred inside the KMS decrypt call.",
         "zh": "OpenTelemetry 分布式追踪立刻显示出百分之八十的请求延迟都花在了 KMS 解密调用上。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000119",
+          "src": "images/list03/v000119.webp",
+          "alt": "One request crosses four components with timing spans aligned below.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "AWS X-Ray、OpenTelemetry、Jaeger、`traceroute` 和 Java/Python Stack Trace 的核心词。",
       "tags": [
         "cat11",
@@ -515,7 +781,21 @@
         "en": "By correlating Kubernetes pod restarts with Direct Connect BGP flaps, we realized the network drop triggered the outage.",
         "zh": "把 Kubernetes Pod 重启时间与 Direct Connect BGP 抖动关联比对后，我们意识到是网络闪断引发了故障。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000120",
+          "src": "images/list03/v000120.webp",
+          "alt": "A vertical marker aligns changes in three telemetry streams.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "AIOps 告警收敛（Alert Correlation）和微服务日志串联（Correlation ID）的核心专业词。",
       "tags": [
         "cat11",
@@ -541,7 +821,21 @@
         "en": "We built an EventBridge and Lambda workflow to auto-remediate publicly exposed S3 buckets within sixty seconds.",
         "zh": "我们搭建了一套 EventBridge 加 Lambda 的工作流，可在六十秒内自动修复被公网暴露的 S3 存储桶。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000121",
+          "src": "images/list03/v000121.webp",
+          "alt": "An automated function restores a warning cloud to a healthy protected state.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "AWS Config Auto-Remediation、云安全合规整改（CSPM）和 SRE 故障复盘高频词。",
       "tags": [
         "cat11",
@@ -567,7 +861,21 @@
         "en": "If the Direct Connect BGP flap is not stabilized within fifteen minutes, escalate immediately to AWS Enterprise Support.",
         "zh": "如果 Direct Connect 的 BGP 抖动在十五分钟内未能稳定，立即升级给 AWS 企业支持团队。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000122",
+          "src": "images/list03/v000122.webp",
+          "alt": "A glowing incident alert travels up successive tiers to senior technical staff.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "PagerDuty Escalation Policy、ITIL 故障升级流程、BSE/PL 风险管理必备核心词。",
       "tags": [
         "cat11",
@@ -593,7 +901,21 @@
         "en": "We held a blameless postmortem within forty-eight hours of the Osaka outage and published five concrete action items.",
         "zh": "我们在大阪故障后四十八小时内召开了对事不对人的复盘会，并发布了五条具体改进行动项。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000123",
+          "src": "images/list03/v000123.webp",
+          "alt": "A team reviews an incident timeline and discusses causes and safeguards.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Google SRE 文化的标志性实践；AWS 内部称类似机制为 COE（Correction of Errors）。",
       "tags": [
         "cat11",
@@ -619,7 +941,21 @@
         "en": "To prevent recurrence, we added an automated Terraform policy check that blocks unencrypted S3 buckets in CI.",
         "zh": "为防止问题复发，我们在 CI 中新增了自动化 Terraform 策略检查，拦截未加密的 S3 存储桶。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000124",
+          "src": "images/list03/v000124.webp",
+          "alt": "A protective barrier deflects a recurring hazard while checks guard the deployment path.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "客户 RCA 报告和外企行为面试（STAR 的 Result + Learning 结尾）的黄金收尾词组。",
       "tags": [
         "cat11",
@@ -645,7 +981,21 @@
         "en": "Because of engineering resource constraints in Q2, we prioritized AWS and OCI first and phased Azure into Q3.",
         "zh": "由于第二季度研发人力受限，我们优先交付了 AWS 和 OCI，把 Azure 排到了第三季度。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000125",
+          "src": "images/list03/v000125.webp",
+          "alt": "Two planners weigh staffing and compute limits against a multi-cloud schedule.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "PMO 汇报和 Tech Lead 面试必考：面对有限的 headcount 和预算，如何通过裁剪范围、用托管服务和自动化破局。",
       "tags": [
         "cat12",
@@ -671,7 +1021,21 @@
         "en": "Our cutover contingency plan allowed us to route traffic back over IPSec VPN within five minutes if Direct Connect failed.",
         "zh": "我们的割接应急预案保证：一旦 Direct Connect 异常，五分钟内就能把流量切回 IPSec VPN。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000126",
+          "src": "images/list03/v000126.webp",
+          "alt": "A secure alternate path remains available when the main link fails.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "PMO 风险登记册（Risk Register）和重大发布 CAB（Change Advisory Board）审批的必审项。",
       "tags": [
         "cat12",
@@ -697,7 +1061,21 @@
         "en": "We reserve fifteen percent of every sprint capacity to pay down technical debt such as legacy Terraform state files.",
         "zh": "我们在每个迭代中预留百分之十五的产能来偿还技术债，例如清理老旧 Terraform 状态文件。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000127",
+          "src": "images/list03/v000127.webp",
+          "alt": "Tangled patch cables contrast with cleanly separated service modules.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "由 Ward Cunningham 提出的经典隐喻，外企 Tech Lead / Engineering Manager 面试高频必考话题。",
       "tags": [
         "cat12",
@@ -723,7 +1101,21 @@
         "en": "During Friday's backlog refinement, we broke the Azure monitor integration into five small Jira stories.",
         "zh": "在周五的待办需求梳理会上，我们把 Azure 监控集成拆成了五个小粒度 Jira 需求卡。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000128",
+          "src": "images/list03/v000128.webp",
+          "alt": "A team prioritizes a funnel of outstanding work into task groups.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "Jira、Scrum、Kanban 每天高频词：Product Backlog、Sprint Backlog、Backlog Refinement。",
       "tags": [
         "cat12",
@@ -749,7 +1141,21 @@
         "en": "Our end-to-end bottleneck analysis revealed that container image builds, not unit tests, consumed seventy percent of CI time.",
         "zh": "端到端瓶颈分析显示，消耗百分之七十 CI 时间的是容器镜像构建，而不是单元测试。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000129",
+          "src": "images/list03/v000129.webp",
+          "alt": "A scanner identifies the red slow stage and corresponding dip in pipeline capacity.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "无论做系统性能优化还是 DevOps DORA 指标（Lead Time for Changes）改进，第一步都是做 bottleneck analysis。",
       "tags": [
         "cat12",
@@ -775,7 +1181,21 @@
         "en": "Adding ad-hoc Azure dashboards mid-sprint without formal change control is classic scope creep.",
         "zh": "在迭代中途未经正式变更控制就临时塞进 Azure 仪表盘需求，这是典型的需求蔓延。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000130",
+          "src": "images/list03/v000130.webp",
+          "alt": "Extra feature cards spill beyond the original boundary and push the finish line farther away.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "BSE、PL、PMO 面试几乎必问：'How do you handle scope creep from stakeholders?'",
       "tags": [
         "cat12",
@@ -801,7 +1221,21 @@
         "en": "We cannot trigger the production Terraform apply until both Security and PMO provide written sign-off.",
         "zh": "在安全团队和 PMO 都给出书面签核之前，我们不能触发生产环境的 Terraform apply。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000131",
+          "src": "images/list03/v000131.webp",
+          "alt": "A reviewer uses a stylus to approve a release on a tablet.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "外企发布治理标准环节：Architecture Sign-off → Security Sign-off → QA Sign-off → Go-Live。",
       "tags": [
         "cat12",
@@ -827,7 +1261,21 @@
         "en": "Encrypting all DynamoDB tables with customer-managed AWS KMS keys satisfied our financial compliance requirements.",
         "zh": "使用客户自主管理的 AWS KMS 密钥加密所有 DynamoDB 表，满足了我们的金融合规要求。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000132",
+          "src": "images/list03/v000132.webp",
+          "alt": "Checked credentials, audit records and regional controls protect cloud databases.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "外企尤其是金融、医疗、跨国云平台项目最重视的词汇之一：Compliance as Code（合规即代码）。",
       "tags": [
         "cat12",
@@ -853,7 +1301,21 @@
         "en": "Strong cloud governance uses AWS Organizations SCPs and mandatory resource tags to balance autonomy with control.",
         "zh": "健全的云治理利用 AWS Organizations SCP 和强制资源标签，在研发自主权与风控之间取得平衡。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000133",
+          "src": "images/list03/v000133.webp",
+          "alt": "Central policy controls extend across multiple cloud environments.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "有趣的词源彩蛋：governance 和 Kubernetes（希腊语“舵手”）共享同一个古老词根 kybernan（掌舵）！",
       "tags": [
         "cat12",
@@ -879,7 +1341,21 @@
         "en": "Before transitioning the monitoring platform to the SRE operations team, we completed a two-week structured handover.",
         "zh": "在将监控平台移交给 SRE 运维团队前，我们完成了为期两周的结构化交接。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000134",
+          "src": "images/list03/v000134.webp",
+          "alt": "Two engineers share a laptop and runbook during an operational handover.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "跨国“日不落”值班（Follow-the-sun shift handover）以及开发项目向运维团队移交（Dev-to-Ops Handover）的必备词。",
       "tags": [
         "cat12",
@@ -905,7 +1381,21 @@
         "en": "At the end of the AWS-to-OCI migration, we published a lessons learned document covering BGP quirks and Terraform state locking.",
         "zh": "AWS 到 OCI 迁移收官时，我们发布了一份经验教训文档，总结了 BGP 坑点与 Terraform 状态锁经验。"
       },
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000135",
+          "src": "images/list03/v000135.webp",
+          "alt": "A team shares retrospective notes and a revised deployment plan.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "notes": "PMO 项目结项、Sprint Retrospective 和行为面试题 'What did you learn from that failure?' 的金句高频词。",
       "tags": [
         "cat12",

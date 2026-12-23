@@ -96,9 +96,10 @@ test.describe("IT Workplace English Visual Vocabulary — Full E2E Verification"
     expect(keys.some((k) => k.startsWith("it-vocab-"))).toBe(true);
     expect(keys.some((k) => k.startsWith("cet4-"))).toBe(false);
 
-    // Check 135 pending image generation queue tab
-    await page.getByRole("button", { name: /待生成配图清单（135）/ }).click();
-    await expect(page.getByText(/实际已生成 0 张/)).toBeVisible();
+    // Check 135 image generation queue tab
+    await page.getByRole("button", { name: /配图清单（135）/ }).click();
+    const queue = await (await page.request.get("/data/it/image-generation-queue.json")).json();
+    await expect(page.getByText(`实际已生成 ${queue.generatedCount} 张`, { exact: false })).toBeVisible();
 
     expect(failedRequests).toEqual([]);
   });
@@ -120,3 +121,43 @@ test.describe("IT Workplace English Visual Vocabulary — Full E2E Verification"
     }
   });
 });
+
+test("registered pictures decode at native resolution", async ({ page }) => {
+  await page.goto("/");
+  const queue = await (await page.request.get("/data/it/image-generation-queue.json")).json();
+  for (const task of queue.tasks) {
+    if (task.status !== "completed") continue;
+    const size = await page.evaluate(async (src) => {
+      const img = new Image();
+      img.src = src;
+      await img.decode();
+      return [img.naturalWidth, img.naturalHeight];
+    }, task.expectedFilename);
+    expect(size, task.wordId).toEqual([2100, 900]);
+  }
+});
+
+for (const width of [1440, 768, 390]) {
+  test(`picture preview, overlay and recall at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/");
+    const first = page.locator(".picture").first();
+    const img = first.locator("img");
+    await expect(img).toHaveAttribute("src", /list01\/v000001.webp/);
+    await expect(img).toHaveJSProperty("naturalWidth", 2100);
+    const box = await img.boundingBox();
+    expect(box!.width / box!.height).toBeCloseTo(7 / 3, 1);
+    await first.getByLabel("查看大图").click();
+    await expect(page.locator(".lightbox img")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(page.locator(".lightbox")).toHaveCount(0);
+    await page.getByRole("button", { name: "纯图片", exact: true }).click();
+    await page.getByRole("button", { name: "显示设置" }).click();
+    await page.getByLabel(/看图猜词/).check();
+    await page.getByLabel("关闭设置").click();
+    await expect(first.locator(".overlay")).toHaveCount(0);
+    await first.locator(".reveal").click();
+    await expect(first.locator(".overlay")).toContainText("proficiency");
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width + 2);
+  });
+}

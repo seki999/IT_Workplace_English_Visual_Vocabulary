@@ -2,7 +2,7 @@
 """Unified master data generator for IT Workplace English Visual Vocabulary.
 
 Generates all canonical datasets, JSON files, Speaker 1/2 memory texts, Excel workbook,
-28-day study plan, 320+ quiz bank, 135-item image generation queue (0 images generated),
+28-day study plan, 320+ quiz bank, 135-item image generation queue,
 and 135-word visual authoring specs.
 """
 from __future__ import annotations
@@ -1090,6 +1090,8 @@ def main() -> None:
         w["sourceKey"] = stable_source_key(w["word"], w["category"])
         words.append(w)
 
+    from image_checks import preserved_images
+    pictures = preserved_images(ROOT, words)
     word_by_name = {w["word"]: w for w in words}
     word_patterns = {w["id"]: build_word_patterns(w) for w in words}
 
@@ -1254,7 +1256,7 @@ def main() -> None:
         {"schemaVersion": 1, "total": len(quizzes_out), "items": quizzes_out},
     )
 
-    # 7. Manifest + Lists 01..03 (50, 50, 35) with images: []
+    # 7. Manifest + Lists 01..03 (50, 50, 35)
     list_defs = [
         ("list01", "List 01 · 面试、会议与协作核心 (50词)", "IT Interview, Daily Meeting, Team Collaboration & Requirements Core", words[:50]),
         ("list02", "List 02 · 架构、云基建、网络与 K8s (50词)", "Requirements, System Architecture, Cloud Infrastructure, Networking & Kubernetes", words[50:100]),
@@ -1288,7 +1290,7 @@ def main() -> None:
                     "meaning": w["meaning"],
                     "collocation": {"en": w["collocations"][0][0], "zh": w["collocations"][0][1]},
                     "example": {"en": w["examples"][0][0], "zh": w["examples"][0][1]},
-                    "images": [],  # Strictly empty until images are generated in a later phase!
+                    "images": pictures.get(w["id"], []),
                     "notes": w["tech_bg"],
                     "tags": [w["category"], CAT_MAP[w["category"]][2], w["priority"]],
                 }
@@ -1392,7 +1394,7 @@ def main() -> None:
             "toeic": l_toeic,
             "notes": [
                 "全部 135 个 IT 职场核心词汇均已配置完整英美音标、固定搭配、场景例句、连续剧情、面试/会议训练与专项测试题。",
-                "本阶段未生成静态配图（images 数组保持为空，场景标注 imagePending: true），无图片状态下所有朗读、测试与 3D 动态可视化均可完整使用。",
+                "核心词汇配图见对应词表的 images 数组。场景专属配图的状态由 imagePending 单独标记。",
             ],
         }
         write_json(ROOT / f"public/data/learning/{lid}.json", learning_json)
@@ -1441,7 +1443,7 @@ def main() -> None:
     write_json(ROOT / "public/data/it/extensions.json", ext_payload)
     write_json(ROOT / "data-source/it-extensions.json", ext_payload)
 
-    # 9. Image Generation Queue (EXACTLY 135 pending items, 0 generated!)
+    # 9. Image Generation Queue
     neg_prompt = "text, watermark, logo, blurry, distorted hands, cartoon clipart, low resolution, cluttered messy background, irrelevant stock photo"
     image_tasks = [
         {
@@ -1455,7 +1457,7 @@ def main() -> None:
             "expectedDimensions": "2100x900",
             "expectedFormat": "webp",
             "visualConcept": w["visual_concept"],
-            "status": "pending",
+            "status": "completed" if w["id"] in pictures else "pending",
         }
         for w in words
     ]
@@ -1464,7 +1466,7 @@ def main() -> None:
         {
             "schemaVersion": 1,
             "total": len(image_tasks),
-            "generatedCount": 0,
+            "generatedCount": len(pictures),
             "spec": {"aspectRatio": "21:9", "dimensions": "2100x900", "format": "webp"},
             "tasks": image_tasks,
         },
@@ -1481,7 +1483,7 @@ def main() -> None:
     print(f"  Interviews: {len(interviews_out)} questions")
     print(f"  Meetings: {len(meetings_out)} tasks")
     print(f"  Quizzes: {len(quizzes_out)} questions")
-    print(f"  Image queue: {len(image_tasks)} pending tasks (0 generated)")
+    print(f"  Image queue: {len(image_tasks)} tasks ({len(pictures)} generated)")
 
 
 if __name__ == "__main__":
