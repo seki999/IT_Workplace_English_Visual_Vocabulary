@@ -80,10 +80,30 @@ export const defaults: Settings = {
   quality: 0.82,
 };
 
-export const useStore = create<{
+export const readingDefaults = {
+  order: defaults.order,
+  allLists: defaults.allLists,
+  playbackListIds: undefined,
+  loop: defaults.loop,
+  currentOnly: defaults.currentOnly,
+  wake: defaults.wake,
+};
+
+export const imageDefaults = {
+  mode: defaults.mode,
+  ratio: defaults.ratio,
+  overlaySize: defaults.overlaySize,
+  overlayPosition: defaults.overlayPosition,
+  scrollPosition: defaults.scrollPosition,
+};
+
+interface SavedReader {
   listId: string;
   positions: Record<string, number>;
   settings: Settings;
+}
+
+export const useStore = create<SavedReader & {
   setList: (id: string) => void;
   setPosition: (id: string, n: number) => void;
   set: (s: Partial<Settings>) => void;
@@ -101,7 +121,24 @@ export const useStore = create<{
     }),
     {
       name: "it-vocab-settings-v1",
-      version: 1,
+      // Keep the original key so returning readers retain their positions.
+      version: 2,
+      partialize: ({ listId, positions, settings }): SavedReader => ({
+        listId, positions, settings,
+      }),
+      migrate: (stored, version): SavedReader => {
+        const reader = stored as SavedReader;
+        if (version >= 2) return reader;
+        return {
+          ...reader,
+          settings: {
+            ...defaults,
+            ...reader.settings,
+            ...readingDefaults,
+            ...imageDefaults,
+          },
+        };
+      },
     },
   ),
 );

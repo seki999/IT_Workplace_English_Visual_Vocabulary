@@ -250,3 +250,55 @@ test("default image display and all-list reading can be restored", async ({ page
   await page.getByRole("button", { name: "恢复默认朗读顺序和循环" }).click();
   await checkDefaults();
 });
+
+test("returning readers receive new defaults once without losing progress", async ({ page }) => {
+  const positions = { list01: 12, list02: 8, list03: 21 };
+  const learning = JSON.stringify({
+    version: 1,
+    state: { data: {
+      schemaVersion: 1, completedPlanDays: [1, 2], positions,
+      words: { v000059: { favorite: true, mastery: {}, repetitions: 3, interval: 2, last: 1, due: 3 } },
+      exams: [], practice: [],
+    } },
+  });
+  await page.goto("/data/manifest.json");
+  await page.evaluate(({ positions, learning }) => {
+    localStorage.setItem("it-vocab-learning-v1", learning);
+    localStorage.setItem("it-vocab-settings-v1", JSON.stringify({
+      version: 1,
+      state: { listId: "list02", positions, settings: {
+        mode: "both", ratio: 55, overlaySize: 22, overlayPosition: "top",
+        scrollPosition: "start", order: ["word"], loop: false, allLists: false,
+        playbackListIds: ["list02"], wake: false, currentOnly: true, enRate: 1.4,
+      } },
+    }));
+  }, { positions, learning });
+  const read = () => page.evaluate(() => JSON.parse(localStorage.getItem("it-vocab-settings-v1")!));
+  await page.goto("/");
+  await expect(page.locator(".current .overlay [data-field=word]")).toHaveText("scalability");
+  const migrated = await read();
+  expect(migrated).toMatchObject({
+    version: 2, state: { listId: "list02", positions, settings: {
+      mode: "image", ratio: 65, overlaySize: 30, overlayPosition: "bottom",
+      scrollPosition: "center", order: ["word", "meaning", "example.en"],
+      loop: true, allLists: true, currentOnly: false, wake: true, enRate: 1.4,
+    } },
+  });
+  expect(migrated.state.settings.playbackListIds).toBeUndefined();
+  await page.getByRole("button", { name: "朗读设置" }).click();
+  await page.getByLabel("循环播放").uncheck();
+  await page.locator(".playback-lists input").first().uncheck();
+  await page.getByRole("button", { name: "只读单词", exact: true }).click();
+  await page.getByRole("button", { name: "显示设置" }).click();
+  await page.getByLabel("覆盖文字大小").fill("26");
+  await page.getByLabel("覆盖文字大小").press("Enter");
+  for (let i = 0; i < 2; i++) {
+    await page.reload();
+    await expect(page.locator(".current .overlay")).toHaveCSS("font-size", "26px");
+    expect((await read()).state).toMatchObject({
+      listId: "list02", positions,
+      settings: { loop: false, order: ["word"], playbackListIds: ["list02", "list03"] },
+    });
+    expect(await page.evaluate(() => localStorage.getItem("it-vocab-learning-v1"))).toBe(learning);
+  }
+});

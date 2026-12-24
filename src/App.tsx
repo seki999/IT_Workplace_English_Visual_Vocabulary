@@ -39,7 +39,7 @@ import {
   type Manifest,
   type Field,
 } from "./types";
-import { defaults, useStore, type Settings } from "./store";
+import { imageDefaults, readingDefaults, useStore, type Settings } from "./store";
 import { SpeechPlayer, type Status } from "./speech";
 import { ImageOverlayContent } from "./ImageOverlayContent";
 import { LearningEntrances } from "./learning/Entrances";
@@ -875,29 +875,12 @@ function Reader() {
                     : "编辑与图片保存"}
               </h2>
               {panel === "speech" && (
-                <button
-                  onClick={() => set({
-                    order: defaults.order,
-                    allLists: defaults.allLists,
-                    playbackListIds: undefined,
-                    loop: defaults.loop,
-                    currentOnly: defaults.currentOnly,
-                    wake: defaults.wake,
-                  })}
-                >
+                <button onClick={() => set(readingDefaults)}>
                   恢复默认朗读顺序和循环
                 </button>
               )}
               {panel === "display" && (
-                <button
-                  onClick={() => set({
-                    mode: defaults.mode,
-                    ratio: defaults.ratio,
-                    overlaySize: defaults.overlaySize,
-                    overlayPosition: defaults.overlayPosition,
-                    scrollPosition: defaults.scrollPosition,
-                  })}
-                >
+                <button onClick={() => set(imageDefaults)}>
                   恢复默认图片显示
                 </button>
               )}
