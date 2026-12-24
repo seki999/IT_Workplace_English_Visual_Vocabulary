@@ -7,6 +7,7 @@ export interface Settings {
   font: number;
   ratio: number;
   visible: Field[];
+  showWordPosition?: boolean;
   overlay: Field[];
   imageIpa: boolean;
   overlayPosition: "top" | "center" | "bottom";
@@ -42,6 +43,7 @@ export const defaults: Settings = {
   mode: "image",
   font: 18,
   ratio: 65,
+  showWordPosition: true,
   visible: [
     "word",
     "meaning",

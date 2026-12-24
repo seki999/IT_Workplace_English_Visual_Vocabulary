@@ -16,14 +16,18 @@ export function ImageOverlayContent({
   word,
   selected,
   showIpa,
+  position,
 }: {
   word: Word;
   selected: Field[];
   showIpa: boolean;
+  position?: string;
 }) {
   const ipa = showIpa && (word.ipa.uk || word.ipa.us);
   return rows.map((fields, index) => {
+    const showPosition = position && fields.includes("collocation.zh");
     if (
+      !showPosition &&
       !fields.some((field) => selected.includes(field)) &&
       !(index === 0 && ipa)
     )
@@ -47,6 +51,7 @@ export function ImageOverlayContent({
             )}
           </span>
         ))}
+        {showPosition && <span className="word-position">{position}</span>}
       </div>
     );
   });

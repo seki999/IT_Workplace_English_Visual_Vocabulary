@@ -302,3 +302,26 @@ test("returning readers receive new defaults once without losing progress", asyn
     expect(await page.evaluate(() => localStorage.getItem("it-vocab-learning-v1"))).toBe(learning);
   }
 });
+
+test("word position is display-only and counts within each list", async ({ page }) => {
+  await page.goto("/#/list/list02");
+  const card = page.locator("article.card").nth(8);
+  const position = card.locator(".word-position");
+  await expect(position).toHaveText("List 02 · 第 9 个单词");
+  await expect(card.locator('[data-field="collocation.zh"]')).toBeVisible();
+  await page.getByRole("button", { name: "图文", exact: true }).click();
+  await expect(card.locator(".field-collocation-zh .word-position")).toBeVisible();
+  await page.getByRole("button", { name: "显示设置" }).click();
+  const toggle = page.getByLabel("词表与单词序号");
+  await expect(toggle).toBeChecked();
+  await toggle.uncheck();
+  await page.reload();
+  await expect(card).toBeVisible();
+  await expect(position).toHaveCount(0);
+  await page.getByRole("button", { name: "显示设置" }).click();
+  await toggle.check();
+  await page.getByRole("button", { name: "朗读设置" }).click();
+  await expect(page.locator(".field-order input")).toHaveCount(6);
+  await page.goto("/#/list/list03");
+  await expect(page.locator(".card").first().locator(".word-position")).toHaveText("List 03 · 第 1 个单词");
+});

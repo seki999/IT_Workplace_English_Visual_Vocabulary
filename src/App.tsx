@@ -1,4 +1,5 @@
 import {
+  Fragment,
   lazy,
   Suspense,
   useEffect,
@@ -591,13 +592,21 @@ function Reader() {
       setError(`导出失败：${e}`);
     }
   }
-  function renderField(w: Word, f: Field) {
+  const showPosition = c.showWordPosition ?? true;
+  const listNumber = String(lists.findIndex((entry) => entry.id === listId) + 1).padStart(2, "0");
+  const positionLabel = (n: number) =>
+    showPosition ? `List ${listNumber} · 第 ${n + 1} 个单词` : undefined;
+
+  function renderField(w: Word, f: Field, n: number) {
     return (
       <div key={f} className={`field field-${f.replace(".", "-")}`}>
         {f !== "word" && <small>{labels[f]}</small>}
         <span>
           {f === "meaning" ? meaningWithPartOfSpeech(w) : fieldText(w, f)}
         </span>
+        {f === "collocation.zh" && showPosition && (
+          <span className="word-position">{positionLabel(n)}</span>
+        )}
       </div>
     );
   }
@@ -1231,20 +1240,32 @@ function Reader() {
                 <h3>卡片显示字段</h3>
                 <div className="checks">
                   {fields.map((f) => (
-                    <label key={f}>
-                      <input
-                        type="checkbox"
-                        checked={c.visible.includes(f)}
-                        onChange={(e) =>
-                          set({
-                            visible: e.target.checked
-                              ? [...c.visible, f]
-                              : c.visible.filter((x) => x !== f),
-                          })
-                        }
-                      />
-                      {labels[f]}
-                    </label>
+                    <Fragment key={f}>
+                      <label>
+                        <input
+                          type="checkbox"
+                          checked={c.visible.includes(f)}
+                          onChange={(e) =>
+                            set({
+                              visible: e.target.checked
+                                ? [...c.visible, f]
+                                : c.visible.filter((x) => x !== f),
+                            })
+                          }
+                        />
+                        {labels[f]}
+                      </label>
+                      {f === "collocation.zh" && (
+                        <label>
+                          <input
+                            type="checkbox"
+                            checked={showPosition}
+                            onChange={(e) => set({ showWordPosition: e.target.checked })}
+                          />
+                          词表与单词序号
+                        </label>
+                      )}
+                    </Fragment>
                   ))}
                 </div>
                 <label className="checks">
@@ -1431,7 +1452,10 @@ function Reader() {
                       )}
                       {c.visible
                         .filter((f) => f !== "word")
-                        .map((f) => renderField(w, f))}
+                        .map((f) => renderField(w, f, n))}
+                      {showPosition && !c.visible.includes("collocation.zh") && (
+                        <div className="field word-position">{positionLabel(n)}</div>
+                      )}
                       {w.notes && <p className="notes">笔记：{w.notes}</p>}
                       {editing && (
                         <details>
@@ -1606,6 +1630,7 @@ function Reader() {
                                     <ImageOverlayContent
                                       word={w}
                                       selected={c.overlay}
+                                      position={positionLabel(n)}
                                       showIpa={c.imageIpa}
                                     />
                                   </div>
@@ -1965,6 +1990,7 @@ function Reader() {
                                 <ImageOverlayContent
                                   word={w}
                                   selected={c.overlay}
+                                  position={positionLabel(n)}
                                   showIpa={c.imageIpa}
                                 />
                               </div>

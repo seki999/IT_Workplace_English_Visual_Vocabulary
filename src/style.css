@@ -416,6 +416,14 @@ h1 span {
   letter-spacing: 0.2px;
   margin: 0 0 5px;
 }
+.word-position {
+  display: inline-block;
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+.field-collocation-zh .word-position {
+  margin-inline-start: 1.25em;
+}
 .field-meaning {
   font-weight: 400;
 }
