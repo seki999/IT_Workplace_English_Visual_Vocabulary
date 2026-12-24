@@ -173,6 +173,8 @@ test("cross-list playback remembers selection, skips unchecked lists and loops",
   });
   await page.goto("/");
   const settings = page.getByRole("button", { name: "朗读设置" });
+  // Keep all word cards accessible while jumping between list boundaries.
+  await page.getByRole("button", { name: "图文", exact: true }).click();
   await settings.click();
   await page.getByLabel("跨 List 连续播放").check();
   const lists = page.getByRole("group", { name: /播放词表/ });
@@ -220,3 +222,31 @@ for (const width of [1280, 844, 1440]) {
     await expect(word).toHaveCSS("font-size", "32px");
   });
 }
+
+test("default image display and all-list reading can be restored", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator(".current .overlay.bottom")).toHaveCSS("font-size", "30px");
+  await page.getByRole("button", { name: "显示设置" }).click();
+  await expect(page.getByLabel(/文字区域/)).toHaveValue("65");
+  await expect(page.getByLabel("滚动位置")).toHaveValue("center");
+  await page.getByLabel("覆盖文字大小").fill("18");
+  await page.getByRole("button", { name: "恢复默认图片显示" }).click();
+  await expect(page.getByLabel("覆盖文字大小")).toHaveValue("30");
+  await page.getByRole("button", { name: "朗读设置" }).click();
+  const checkDefaults = async () => {
+    await expect(page.locator(".field-order label:has(input:checked)")).toHaveText([
+      "英语单词", "中文释义", "英语例句",
+    ]);
+    await expect(page.getByLabel("跨 List 连续播放")).toBeChecked();
+    await expect(page.getByLabel("循环播放")).toBeChecked();
+    await expect(page.getByLabel("只播放当前词汇")).not.toBeChecked();
+    await expect(page.getByLabel("播放时屏幕常亮")).toBeChecked();
+    await expect(page.locator(".playback-lists input:checked")).toHaveCount(3);
+  };
+  await checkDefaults();
+  await page.getByRole("button", { name: "只读单词", exact: true }).click();
+  await page.getByLabel("循环播放").uncheck();
+  await page.locator(".playback-lists input").first().uncheck();
+  await page.getByRole("button", { name: "恢复默认朗读顺序和循环" }).click();
+  await checkDefaults();
+});

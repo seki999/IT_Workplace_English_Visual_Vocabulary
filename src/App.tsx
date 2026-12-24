@@ -39,7 +39,7 @@ import {
   type Manifest,
   type Field,
 } from "./types";
-import { useStore, type Settings } from "./store";
+import { defaults, useStore, type Settings } from "./store";
 import { SpeechPlayer, type Status } from "./speech";
 import { ImageOverlayContent } from "./ImageOverlayContent";
 import { LearningEntrances } from "./learning/Entrances";
@@ -874,6 +874,33 @@ function Reader() {
                     ? "显示设置"
                     : "编辑与图片保存"}
               </h2>
+              {panel === "speech" && (
+                <button
+                  onClick={() => set({
+                    order: defaults.order,
+                    allLists: defaults.allLists,
+                    playbackListIds: undefined,
+                    loop: defaults.loop,
+                    currentOnly: defaults.currentOnly,
+                    wake: defaults.wake,
+                  })}
+                >
+                  恢复默认朗读顺序和循环
+                </button>
+              )}
+              {panel === "display" && (
+                <button
+                  onClick={() => set({
+                    mode: defaults.mode,
+                    ratio: defaults.ratio,
+                    overlaySize: defaults.overlaySize,
+                    overlayPosition: defaults.overlayPosition,
+                    scrollPosition: defaults.scrollPosition,
+                  })}
+                >
+                  恢复默认图片显示
+                </button>
+              )}
               <button onClick={() => setPanel(null)} aria-label="关闭设置">
                 <X />
               </button>

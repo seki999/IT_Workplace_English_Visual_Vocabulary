@@ -39,9 +39,9 @@ export interface Settings {
 }
 
 export const defaults: Settings = {
-  mode: "both",
+  mode: "image",
   font: 18,
-  ratio: 55,
+  ratio: 65,
   visible: [
     "word",
     "meaning",
@@ -54,10 +54,10 @@ export const defaults: Settings = {
   imageIpa: true,
   overlayPosition: "bottom",
   overlayColor: "#38bdf8",
-  overlaySize: 22,
+  overlaySize: 30,
   overlayBackground: 0.72,
   reveal: false,
-  order: [...fields],
+  order: ["word", "meaning", "example.en"],
   enRate: 0.85,
   zhRate: 1.15,
   pitch: 1,
@@ -69,8 +69,8 @@ export const defaults: Settings = {
   fieldRepeat: 1,
   gap: 300,
   itemGap: 500,
-  loop: false,
-  allLists: false,
+  loop: true,
+  allLists: true,
   currentOnly: false,
   autoScroll: true,
   scrollPosition: "center",
