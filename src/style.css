@@ -1336,7 +1336,6 @@ header .breadcrumb button {
     );
   }
   .app.image-focus .overlay {
-    font-size: 18px !important;
     padding: 6px 10px;
   }
   .app.image-focus .expand {

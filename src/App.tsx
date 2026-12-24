@@ -1129,13 +1129,19 @@ function Reader() {
               <>
                 <div className="settings-grid">
                   <label>
-                    字体大小 {c.font}px
+                    {c.mode === "image"
+                      ? `图片文字大小（含全屏） ${c.overlaySize}px`
+                      : `正文字体大小 ${c.font}px`}
                     <input
                       type="range"
-                      min="14"
-                      max="30"
-                      value={c.font}
-                      onChange={(e) => set({ font: +e.target.value })}
+                      min={c.mode === "image" ? 12 : 14}
+                      max={c.mode === "image" ? 48 : 30}
+                      value={c.mode === "image" ? c.overlaySize : c.font}
+                      onChange={(e) =>
+                        set(c.mode === "image"
+                          ? { overlaySize: +e.target.value }
+                          : { font: +e.target.value })
+                      }
                     />
                   </label>
                   <label>

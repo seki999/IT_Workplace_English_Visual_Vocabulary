@@ -195,3 +195,28 @@ test("cross-list playback remembers selection, skips unchecked lists and loops",
   await page.getByRole("button", { name: "播放", exact: true }).click();
   await expect(page.locator("body")).toHaveAttribute("data-spoken", "sidecar");
 });
+
+for (const width of [1280, 844, 1440]) {
+  test(`fullscreen playback respects the selected image font size at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: width === 844 ? 390 : 720 });
+    await page.addInitScript(() => {
+      window.speechSynthesis.speak = () => {};
+    });
+    await page.goto("/");
+    await page.getByRole("button", { name: "纯图片", exact: true }).click();
+    await page.getByRole("button", { name: "显示设置" }).click();
+    const size = page.getByLabel("覆盖文字大小");
+    await size.fill("31");
+    await size.press("Enter");
+    await page.getByLabel(/图片文字大小/).press("ArrowRight");
+    await expect(size).toHaveValue("32");
+    await page.getByLabel("关闭设置").click();
+    const word = page.locator(".current .overlay [data-field=word]");
+    await expect(word).toHaveCSS("font-size", "32px");
+    await page.getByLabel("进入全屏").click();
+    await page.getByRole("button", { name: "播放", exact: true }).click();
+    await expect(page.locator(":fullscreen .app.image-focus")).toHaveCount(1);
+    await expect(word).toBeVisible();
+    await expect(word).toHaveCSS("font-size", "32px");
+  });
+}
