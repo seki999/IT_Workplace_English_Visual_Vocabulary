@@ -161,3 +161,37 @@ for (const width of [1440, 768, 390]) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width + 2);
   });
 }
+
+test("cross-list playback remembers selection, skips unchecked lists and loops", async ({ page }) => {
+  await page.addInitScript(() => {
+    window.speechSynthesis.speak = (utterance) => {
+      document.body.dataset.spoken = utterance.text;
+      if (["amendment", "lessons learned"].includes(utterance.text)) {
+        setTimeout(() => utterance.dispatchEvent(new Event("end")), 20);
+      }
+    };
+  });
+  await page.goto("/");
+  const settings = page.getByRole("button", { name: "朗读设置" });
+  await settings.click();
+  await page.getByLabel("跨 List 连续播放").check();
+  const lists = page.getByRole("group", { name: /播放词表/ });
+  await expect(lists.getByRole("checkbox")).toHaveCount(3);
+  await lists.getByLabel(/List 02/).uncheck();
+  await page.getByRole("button", { name: "只读单词", exact: true }).click();
+  await page.getByLabel("循环播放").check();
+  await page.reload();
+  await settings.click();
+  await expect(lists.getByLabel(/List 02/)).not.toBeChecked();
+  await page.getByLabel("关闭设置").click();
+  await page.getByRole("button", { name: "朗读 amendment", exact: true }).click();
+  await expect(page.locator("body")).toHaveAttribute("data-spoken", "sidecar");
+  await page.getByRole("button", { name: "朗读 lessons learned", exact: true }).click();
+  await expect(page.locator("body")).toHaveAttribute("data-spoken", "proficiency");
+  await settings.click();
+  await lists.getByLabel(/List 01/).uncheck();
+  await expect(lists.getByLabel(/List 03/)).toBeDisabled();
+  await page.getByLabel("关闭设置").click();
+  await page.getByRole("button", { name: "播放", exact: true }).click();
+  await expect(page.locator("body")).toHaveAttribute("data-spoken", "sidecar");
+});

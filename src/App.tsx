@@ -294,6 +294,12 @@ function Reader() {
     }),
   }));
   const merged = mergedLists.find((entry) => entry.id === listId)?.items ?? [];
+  const selectedLists = mergedLists.filter((entry) =>
+    c.playbackListIds?.includes(entry.id),
+  );
+  // Older settings and selections that no longer exist default to all lists.
+  const playbackLists = selectedLists.length ? selectedLists : mergedLists;
+  const selectedIds = playbackLists.map((entry) => entry.id);
   useEffect(() => {
     let alive = true;
     Promise.all([
@@ -538,7 +544,7 @@ function Reader() {
     setFollowing(true);
     const queue = (
       c.allLists && !c.currentOnly
-        ? mergedLists
+        ? playbackLists
         : [{ id: listId, items: merged }]
     ).flatMap((entry) =>
       entry.items.map((word, index) => ({ listId: entry.id, index, word })),
@@ -1085,11 +1091,36 @@ function Reader() {
                     </label>
                   ))}
                 </div>
-                <p className="hint">
-                  跨 List
-                  连续播放会按列表顺序自动切换；同时勾选循环播放后，最后一个
-                  List 播完会回到 List 01。只播放当前词汇时，按当前词条播放。
-                </p>
+                {c.allLists && !c.currentOnly && (
+                  <fieldset className="playback-lists">
+                    <legend>播放词表（已选 {selectedIds.length}/{lists.length}，至少选一个）</legend>
+                    <div className="checks">
+                      {lists.map((entry) => {
+                        const checked = selectedIds.includes(entry.id);
+                        return (
+                          <label key={entry.id}>
+                            <input
+                              type="checkbox"
+                              checked={checked}
+                              disabled={checked && selectedIds.length === 1}
+                              onChange={() =>
+                                set({
+                                  playbackListIds: checked
+                                    ? selectedIds.filter((id) => id !== entry.id)
+                                    : [...selectedIds, entry.id],
+                                })
+                              }
+                            />
+                            {entry.title}
+                          </label>
+                        );
+                      })}
+                    </div>
+                    <p className="hint">
+                      按词表顺序播放，跳过未勾选的词表。当前词表未勾选时，从第一个已选词表开始。循环播放时回到第一个已选词表。
+                    </p>
+                  </fieldset>
+                )}
                 <p className="hint">
                   播放时默认保持屏幕常亮，暂停或停止后释放；切到其他应用时可能自动释放。可取消勾选关闭此功能。浏览器和手机省电策略可能限制屏幕常亮，锁屏后的连续朗读仍由系统决定。
                 </p>

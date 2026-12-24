@@ -28,6 +28,7 @@ export interface Settings {
   itemGap: number;
   loop: boolean;
   allLists: boolean;
+  playbackListIds?: string[];
   currentOnly: boolean;
   autoScroll: boolean;
   scrollPosition: ScrollLogicalPosition;
