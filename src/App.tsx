@@ -593,9 +593,8 @@ function Reader() {
     }
   }
   const showPosition = c.showWordPosition ?? true;
-  const listNumber = String(lists.findIndex((entry) => entry.id === listId) + 1).padStart(2, "0");
   const positionLabel = (n: number) =>
-    showPosition ? `List ${listNumber} · 第 ${n + 1} 个单词` : undefined;
+    showPosition ? `${listId}(${n + 1})` : undefined;
 
   function renderField(w: Word, f: Field, n: number) {
     return (

@@ -307,7 +307,7 @@ test("word position is display-only and counts within each list", async ({ page 
   await page.goto("/#/list/list02");
   const card = page.locator("article.card").nth(8);
   const position = card.locator(".word-position");
-  await expect(position).toHaveText("List 02 · 第 9 个单词");
+  await expect(position).toHaveText("list02(9)");
   await expect(card.locator('[data-field="collocation.zh"]')).toBeVisible();
   await page.getByRole("button", { name: "图文", exact: true }).click();
   await expect(card.locator(".field-collocation-zh .word-position")).toBeVisible();
@@ -323,5 +323,5 @@ test("word position is display-only and counts within each list", async ({ page 
   await page.getByRole("button", { name: "朗读设置" }).click();
   await expect(page.locator(".field-order input")).toHaveCount(6);
   await page.goto("/#/list/list03");
-  await expect(page.locator(".card").first().locator(".word-position")).toHaveText("List 03 · 第 1 个单词");
+  await expect(page.locator(".card").first().locator(".word-position")).toHaveText("list03(1)");
 });
