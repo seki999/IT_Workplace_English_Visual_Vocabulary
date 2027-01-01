@@ -239,8 +239,8 @@ export function buildPalace(words: VisualWord[], current: number): Live3D & { se
 }
 
 const relationStyle: Record<string, { color: string; zh: string; side: number; dashed: boolean }> = {
-  synonym: { color: "#2f9e5b", zh: "同义", side: -1, dashed: false },
-  antonym: { color: "#c0392b", zh: "反义", side: 1, dashed: true },
+  synonym: { color: "#2f9e5b", zh: "同义词", side: -1, dashed: false },
+  antonym: { color: "#c0392b", zh: "反义词", side: 1, dashed: true },
   contrast: { color: "#e08a00", zh: "对比区分", side: 1, dashed: true },
   relative: { color: "#5d6b7b", zh: "同源/派生", side: 0, dashed: false },
   related: { color: "#335cbe", zh: "相关", side: 0, dashed: false },

@@ -184,7 +184,7 @@ export function Relations({ scene }: TemplateProps<"relations">) {
     list.forEach((n) => { n.x = Math.max(90, Math.min(710, n.x ?? 400)); n.y = Math.max(50, Math.min(370, n.y ?? 210)); });
     return list;
   }, [scene]);
-  const label: Record<string, string> = { synonym: "同义", antonym: "反义", relative: "同源/派生", contrast: "对比区分", related: "相关" };
+  const label: Record<string, string> = { synonym: "同义词", antonym: "反义词", relative: "同源/派生", contrast: "对比区分", related: "相关" };
   const center = nodes[0];
   return (
     <svg className="tpl-rel" viewBox="0 0 800 420" role="img" aria-label="词汇关系图">

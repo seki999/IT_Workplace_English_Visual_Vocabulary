@@ -204,9 +204,9 @@ function VisualPlayerView({ list, words }: { list: List; words: VisualWord[] }) 
         </section>
         {(word.synonyms.length > 0 || word.antonyms.length > 0) && (
           <section>
-            <h3>近反义</h3>
-            {word.synonyms.length > 0 && <p>同义 <span className="en">{word.synonyms.join(", ")}</span></p>}
-            {word.antonyms.length > 0 && <p>反义 <span className="en">{word.antonyms.join(", ")}</span></p>}
+            <h3>同义词与反义词</h3>
+            {word.synonyms.length > 0 && <p>同义词 <span className="en">{word.synonyms.join(", ")}</span></p>}
+            {word.antonyms.length > 0 && <p>反义词 <span className="en">{word.antonyms.join(", ")}</span></p>}
           </section>
         )}
         <section>
