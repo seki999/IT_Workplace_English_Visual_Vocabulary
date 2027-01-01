@@ -237,9 +237,22 @@ function VisualPlayerView({ list, words }: { list: List; words: VisualWord[] }) 
       <div className="v-bottom">
         <div className="v-subtitle" aria-live="polite">
           <span className="v-speaker">{step.speaker === "1" ? "Speaker 1" : "Speaker 2"}</span>
-          <p className={step.lang === "zh" ? "zh" : "en"} data-testid="visual-subtitle">
-            <span className="said">{subtitle.slice(0, spoken)}</span>{subtitle.slice(spoken)}
-          </p>
+          {step.spans?.length ? (
+            <p data-testid="visual-subtitle">
+              {step.spans.map(({ start, end, lang }, i, spans) => (
+                <span key={start}>
+                  <span className={lang + (snap.char >= start && snap.char < end ? " said" : "")}>
+                    {subtitle.slice(start, end)}
+                  </span>
+                  {subtitle.slice(end, spans[i + 1]?.start)}
+                </span>
+              ))}
+            </p>
+          ) : (
+            <p className={step.lang === "zh" ? "zh" : "en"} data-testid="visual-subtitle">
+              <span className="said">{subtitle.slice(0, spoken)}</span>{subtitle.slice(spoken)}
+            </p>
+          )}
           {step.translation && <p className="v-translation zh">{step.translation}</p>}
           {step.kind === "word" && <p className="v-translation">{word.sourceIpa}</p>}
         </div>

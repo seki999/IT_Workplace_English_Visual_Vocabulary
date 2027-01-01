@@ -88,6 +88,8 @@ export interface VisualStep {
   lang: "en" | "zh";
   /** Subtitle text, unchanged from the source. */
   text: string;
+  /** Spoken spans in a bilingual subtitle, excluding separator punctuation. */
+  spans?: { lang: "en" | "zh"; start: number; end: number }[];
   /** Translation shown under an English subtitle. */
   translation?: string;
   speak: boolean;

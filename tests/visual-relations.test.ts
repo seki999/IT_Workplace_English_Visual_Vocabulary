@@ -24,12 +24,18 @@ it("speaks the Chinese relation labels and English terms in one Speaker 1 step",
   try {
     player.setWords([word]);
     player.play(0, index);
-    vi.advanceTimersByTime(200);
+    vi.advanceTimersByTime(400);
     expect(calls).toEqual([
       ["zh-CN", "同义词"],
-      ["en-US", "resource spec, deployment YAML, descriptor."],
+      ["en-US", "resource spec"],
+      ["zh-CN", "资源规格说明"],
+      ["en-US", "deployment YAML"],
+      ["zh-CN", "部署用 YAML 文件"],
+      ["en-US", "descriptor"],
+      ["zh-CN", "描述符"],
       ["zh-CN", "反义词"],
-      ["en-US", "ad-hoc CLI command."],
+      ["en-US", "ad-hoc CLI command"],
+      ["zh-CN", "临时命令行指令"],
     ]);
   } finally {
     player.stop();
@@ -42,13 +48,18 @@ it("provides Chinese meanings for every synonym and antonym in the three lists",
     const list = JSON.parse(readFileSync(`public/data/visual/${id}.json`, "utf8")) as VisualList;
     for (const word of list.words) {
       const scene = word.scenes.find((s) => s.template === "relations");
+      const step = word.steps.find((s) => s.kind === "relations")!;
+      const expected: string[][] = [];
       for (const type of ["synonym", "antonym"] as const) {
         const terms = scene?.groups.find((g) => g.type === type)?.words ?? [];
         expect(terms.map((term) => term.w)).toEqual(type === "synonym" ? word.synonyms : word.antonyms);
+        if (terms.length) expected.push(["zh", type === "synonym" ? "同义词" : "反义词"]);
         for (const term of terms) {
+          expected.push(["en", term.w], ["zh", term.zh!]);
           expect(term.zh, word.word + " / " + term.w).toMatch(/\p{Script=Han}/u);
         }
       }
+      expect(step.spans?.map(({ lang, start, end }) => [lang, step.text.slice(start, end)])).toEqual(expected);
     }
   }
 });

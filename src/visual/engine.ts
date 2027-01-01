@@ -203,20 +203,15 @@ export class VisualPlayer {
       this.wait(() => this.done(token), step.speak && text ? estimate : 1600 / this.options.speed);
       return;
     }
-    if (step.kind === "relations") {
-      // Captured labels occupy odd slots. Keep offsets in the original subtitle.
-      const parts = step.text.split(/([同反]义词：)/u);
-      let cursor = 0;
+    const spans = step.spans;
+    if (spans?.length) {
       const next = (i: number) => {
         if (token !== this.token) return;
-        if (i >= parts.length) return this.done(token);
-        const part = parts[i];
-        const offset = cursor + part.search(/\S/);
-        cursor += part.length;
-        const phrase = speechText(part);
+        const span = spans[i];
+        if (!span) return this.done(token);
+        const phrase = speechText(step.text.slice(span.start, span.end));
         if (!phrase) return next(i + 1);
-        const lang = i % 2 ? "zh" : "en";
-        this.speakPart(step, token, phrase, lang, offset, () => next(i + 1));
+        this.speakPart(step, token, phrase, span.lang, span.start, () => next(i + 1));
       };
       next(0);
       return;
@@ -251,6 +246,10 @@ export class VisualPlayer {
       // "interrupted"/"canceled" come from our own cancel; any other error still moves on.
       if (event.error === "interrupted" || event.error === "canceled") return;
       finish();
+    };
+    // Some voices report no word boundaries. Highlight the phrase on start.
+    u.onstart = () => {
+      if (!finished && token === this.token) this.emit({ char: offset });
     };
     u.onboundary = (event) => {
       if (!finished && token === this.token) this.emit({ char: offset + event.charIndex });

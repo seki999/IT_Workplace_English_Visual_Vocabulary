@@ -89,11 +89,30 @@ function autoScenes(list: List, word: Word, entry: RootEntry | undefined): { sce
   return { scenes, binds: scenes[0] ? [["", scenes[0].id, 0]] : [] };
 }
 
-function relationsText(synonyms: string[], antonyms: string[]) {
-  const en: string[] = [], zh: string[] = [];
-  if (synonyms.length) { en.push("同义词：" + synonyms.join(", ") + "."); zh.push("同义词：" + synonyms.join("、")); }
-  if (antonyms.length) { en.push("反义词：" + antonyms.join(", ") + "."); zh.push("反义词：" + antonyms.join("、")); }
-  return { en: en.join(" "), zh: zh.join("；") };
+function relationsText(groups: RelationGroup[]) {
+  const spans: NonNullable<VisualStep["spans"]> = [];
+  let text = "";
+  function append(lang: "en" | "zh", value: string) {
+    const start = text.length;
+    text += value;
+    spans.push({ lang, start, end: text.length });
+  }
+  for (const { type, words } of groups) {
+    if (!words.length || (type !== "synonym" && type !== "antonym")) continue;
+    if (text) text += " ";
+    append("zh", type === "synonym" ? "同义词" : "反义词");
+    text += "：";
+    words.forEach(({ w, zh }, index) => {
+      if (index) text += "；";
+      append("en", w);
+      if (zh) {
+        text += " ";
+        append("zh", zh);
+      }
+    });
+    text += "。";
+  }
+  return { text, spans };
 }
 
 export function buildVisualWord(
@@ -159,9 +178,12 @@ export function buildVisualWord(
     if (hit) binding = [hit[1], hit[2]];
     steps.push({ id: id("explain", n + 1), kind: "explain", speaker: "2", lang: "zh", text: segment, speak: true, scene: binding[0], beat: binding[1] });
   });
-  if (synonyms.length || antonyms.length) {
-    const text = relationsText(synonyms, antonyms);
-    steps.push({ id: id("relations"), kind: "relations", speaker: "1", lang: "en", text: text.en, translation: text.zh, speak: true, scene: scenes.find((s) => s.template === "relations")!.id, beat: 0 });
+  const relations = scenes.find((scene) => scene.template === "relations");
+  if (relations && (synonyms.length || antonyms.length)) {
+    steps.push({
+      id: id("relations"), kind: "relations", speaker: "1", lang: "en",
+      ...relationsText(relations.groups), speak: true, scene: relations.id, beat: 0,
+    });
   }
   steps.push({ id: id("collocation"), kind: "collocation", speaker: "1", lang: "en", text: word.collocation.en, translation: word.collocation.zh, speak: true, scene: "colloc", beat: 0 });
   steps.push({ id: id("example"), kind: "example", speaker: "1", lang: "en", text: word.example.en, translation: word.example.zh, speak: true, scene: "colloc", beat: 1 });
