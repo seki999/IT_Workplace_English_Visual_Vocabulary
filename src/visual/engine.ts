@@ -203,11 +203,36 @@ export class VisualPlayer {
       this.wait(() => this.done(token), step.speak && text ? estimate : 1600 / this.options.speed);
       return;
     }
-    const choice = this.voice(step.lang, step.speaker);
+    if (step.kind === "relations") {
+      // Captured labels occupy odd slots. Keep offsets in the original subtitle.
+      const parts = step.text.split(/(同反?义词：)/u);
+      let cursor = 0;
+      const next = (i: number) => {
+        if (token !== this.token) return;
+        if (i >= parts.length) return this.done(token);
+        const part = parts[i];
+        const offset = cursor + part.search(/\S/);
+        cursor += part.length;
+        const phrase = speechText(part);
+        if (!phrase) return next(i + 1);
+        const lang = i % 2 ? "zh" : "en";
+        this.speakPart(step, token, phrase, lang, offset, () => next(i + 1));
+      };
+      next(0);
+      return;
+    }
+    this.speakPart(step, token, text, step.lang, 0, () => this.done(token));
+  }
+  private speakPart(
+    step: VisualStep, token: number, text: string, lang: VisualStep["lang"],
+    offset: number, complete: () => void,
+  ) {
+    const estimate = estimateMs({ text, lang }, this.options.speed);
+    const choice = this.voice(lang, step.speaker);
     const u = this.make();
     u.text = text;
     u.lang = choice.lang;
-    const voices = this.synth.getVoices();
+    const voices = this.synth!.getVoices();
     u.voice =
       voices.find((v) => v.voiceURI === choice.voiceURI && v.lang.startsWith(choice.lang.slice(0, 2))) ??
       voices.find((v) => v.lang === choice.lang) ??
@@ -219,7 +244,7 @@ export class VisualPlayer {
     const finish = () => {
       if (finished || token !== this.token) return;
       finished = true;
-      this.done(token);
+      complete();
     };
     u.onend = finish;
     u.onerror = (event) => {
@@ -228,7 +253,7 @@ export class VisualPlayer {
       finish();
     };
     u.onboundary = (event) => {
-      if (token === this.token) this.emit({ char: event.charIndex });
+      if (!finished && token === this.token) this.emit({ char: offset + event.charIndex });
     };
     // Watchdog: some engines never fire onend for long or unsupported utterances.
     this.wait(finish, estimate * 2.5 + 4000);
