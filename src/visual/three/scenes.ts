@@ -299,6 +299,9 @@ export function buildRelations3D(spec: Extract<SceneSpec, { template: "relations
 
   const hub = new THREE.Vector3(0, emblem ? 1.7 : 1, 0);
   const groups = spec.groups.filter((g) => g.words.length);
+  // Reserve a separate bottom row for derivatives, even with four synonyms.
+  const tallest = Math.max(3, ...groups.filter((g) => relationStyle[g.type]?.side).map((g) => g.words.length));
+  const rowCenter = 1.35 + (tallest - 1) * 0.75;
   const cards: { object: THREE.Group; group: number }[] = [];
   groups.forEach((g, gi) => {
     const style = relationStyle[g.type] ?? relationStyle.related;
@@ -306,13 +309,13 @@ export function buildRelations3D(spec: Extract<SceneSpec, { template: "relations
       const n = g.words.length;
       const spread = (i - (n - 1) / 2) * 1.5;
       const pos = style.side === 0
-        ? new THREE.Vector3(spread * 3.4, 0.35, 1.8)
-        : new THREE.Vector3(style.side * 4.6, 2.4 - (i - (n - 1) / 2) * 1.5, 0);
+        ? new THREE.Vector3(spread * 3.4, 0.05, 1.8)
+        : new THREE.Vector3(style.side * 4.6, rowCenter - spread, 0);
       const holder = new THREE.Group();
-      const sprite = card(word.w, word.zh ? word.zh : style.zh, style.color, 2.9);
+      const sprite = card(word.w, word.zh || style.zh, style.color, style.side ? 3.3 : 2.9);
       sprite.position.copy(pos);
       const orb = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 12), new THREE.MeshStandardMaterial({ color: style.color, emissive: style.color, emissiveIntensity: 0.5 }));
-      const end = pos.clone().add(new THREE.Vector3(-style.side * 1.5, 0, 0));
+      const end = pos.clone().add(new THREE.Vector3(-style.side * 1.7, 0, 0));
       if (style.side === 0) end.copy(pos).add(new THREE.Vector3(0, 0.6, 0));
       orb.position.copy(end);
       holder.add(beam(hub, end, style.color, style.dashed), orb, sprite);
@@ -325,7 +328,7 @@ export function buildRelations3D(spec: Extract<SceneSpec, { template: "relations
   });
   const tag = (text: string, color: string, x: number, z: number) => {
     const t = card(text, "", color, 1.8);
-    t.position.set(x, 4.6, z);
+    t.position.set(x, rowCenter + (tallest - 1) * 0.75 + 1.35, z);
     root.add(t);
     return t;
   };
@@ -345,9 +348,9 @@ export function buildRelations3D(spec: Extract<SceneSpec, { template: "relations
       labels: [],
       pickables: [centre, ...cards.map((c) => c.object)],
       focus: { centre },
-      ground: "#e8edf3",
+      ground: null,
       sky: "#f4f7fb",
-      zoom: 0.64,
+      zoom: 0.56,
       view: [0, 0.3, 1],
       update: (t, dt) => {
         if (!start) start = t;

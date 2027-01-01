@@ -103,6 +103,17 @@ function VisualPlayerView({ list, words }: { list: List; words: VisualWord[] }) 
   const steps = useMemo(() => (prefs.speakExample ? word.steps : word.steps.filter((s) => s.kind !== "example")), [word, prefs.speakExample]);
   const step = steps[Math.min(snap.step, steps.length - 1)];
   const scene = word.scenes.find((s) => s.id === step.scene) ?? word.scenes[0];
+  const infoPanel = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const panel = infoPanel.current;
+    if (!panel) return;
+    const firstGroup = panel.querySelector(".v-relations");
+    if (scene.template === "relations" && firstGroup) {
+      panel.scrollTop += firstGroup.getBoundingClientRect().top - panel.getBoundingClientRect().top - 12;
+    } else if (step.kind === "word") {
+      panel.scrollTop = 0;
+    }
+  }, [word.id, scene.template, step.kind]);
   const playing = snap.state === "playing" || snap.state === "recall";
   const masked = (hide: boolean) => hide && !snap.revealed;
   const set = (patch: Partial<Prefs>) => setPrefs((p) => ({ ...p, ...patch }));
@@ -128,6 +139,7 @@ function VisualPlayerView({ list, words }: { list: List; words: VisualWord[] }) 
   }, [player]);
 
   const position = order.indexOf(snap.word) + 1;
+  const relations = word.scenes.find((s) => s.template === "relations");
   const subtitle = step.text;
   const spoken = snap.char < 0 ? 0 : Math.min(subtitle.length, snap.char === Number.MAX_SAFE_INTEGER ? subtitle.length : snap.char);
   return (
@@ -176,7 +188,7 @@ function VisualPlayerView({ list, words }: { list: List; words: VisualWord[] }) 
         </ol>
       </div>
 
-      <section className="v-info" aria-label="词汇信息">
+      <section ref={infoPanel} className="v-info" aria-label="词汇信息">
         <section>
           <h3>构词</h3>
           <div className="v-parts">
@@ -202,13 +214,20 @@ function VisualPlayerView({ list, words }: { list: List; words: VisualWord[] }) 
           <p className="en v-example">{word.example.en}</p>
           <p className="zh v-example">{word.example.zh}</p>
         </section>
-        {(word.synonyms.length > 0 || word.antonyms.length > 0) && (
-          <section>
-            <h3>同义词与反义词</h3>
-            {word.synonyms.length > 0 && <p>同义词 <span className="en">{word.synonyms.join(", ")}</span></p>}
-            {word.antonyms.length > 0 && <p>反义词 <span className="en">{word.antonyms.join(", ")}</span></p>}
-          </section>
-        )}
+        {relations?.groups.map(({ type, words }) => {
+          if (type !== "synonym" && type !== "antonym") return null;
+          return (
+            <section key={type} className="v-relations">
+              <h3>{type === "synonym" ? "同义词" : "反义词"}</h3>
+              {words.map(({ w, zh }) => (
+                <p key={w}>
+                  <b className="en">{w}</b>
+                  <span className="zh">{zh}</span>
+                </p>
+              ))}
+            </section>
+          );
+        })}
         <section>
           <h3>本词动画</h3>
           <p className="v-templates">{word.templates.map((t) => <span key={t}>{templateFor(t).zh}</span>)}</p>

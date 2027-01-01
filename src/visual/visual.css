@@ -263,6 +263,16 @@
 .v-info p {
   margin: 3px 0;
 }
+.v-info .v-relations p {
+  display: grid;
+  margin: 7px 0;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.v-relations .zh {
+  color: var(--learn-muted);
+  font-size: 0.94em;
+}
 .v-parts {
   display: flex;
   flex-wrap: wrap;

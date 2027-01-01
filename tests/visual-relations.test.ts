@@ -36,3 +36,19 @@ it("speaks the Chinese relation labels and English terms in one Speaker 1 step",
     vi.useRealTimers();
   }
 });
+
+it("provides Chinese meanings for every synonym and antonym in the three lists", () => {
+  for (const id of ["list01", "list02", "list03"]) {
+    const list = JSON.parse(readFileSync(`public/data/visual/${id}.json`, "utf8")) as VisualList;
+    for (const word of list.words) {
+      const scene = word.scenes.find((s) => s.template === "relations");
+      for (const type of ["synonym", "antonym"] as const) {
+        const terms = scene?.groups.find((g) => g.type === type)?.words ?? [];
+        expect(terms.map((term) => term.w)).toEqual(type === "synonym" ? word.synonyms : word.antonyms);
+        for (const term of terms) {
+          expect(term.zh, word.word + " / " + term.w).toMatch(/\p{Script=Han}/u);
+        }
+      }
+    }
+  }
+});

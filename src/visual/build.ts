@@ -1,5 +1,6 @@
 // Builds VisualWord records from the existing vocabulary, roots data and Speaker 1 / Speaker 2 text.
-// Only type imports: this module also runs in Node (scripts/visual-data.ts).
+// Keep imports compatible with Node (scripts/visual-data.ts).
+import { relationMeanings } from "./relationMeanings.ts";
 import type { List, Word } from "../types.ts";
 import type { RootEntry } from "../learning/types.ts";
 import type { RelationGroup, SceneSpec, TemplateId, VisualAuthoring, VisualList, VisualStep, VisualWord } from "./types.ts";
@@ -109,7 +110,7 @@ export function buildVisualWord(
   const scenes: SceneSpec[] = base.scenes.map((scene) =>
     scene.template === "polysemy" && !scene.senses.length
       ? { ...scene, senses: same.map((row) => ({ label: row.collocation.en, zh: row.meaning, note: row.partOfSpeech })) }
-      : scene,
+      : { ...scene },
   );
   const synonyms = entry?.synonyms ?? [], antonyms = entry?.antonyms ?? [];
   const relatives = entry?.relatives ?? [];
@@ -124,6 +125,18 @@ export function buildVisualWord(
         { type: "antonym", words: antonyms.map((w) => ({ w })) },
         { type: "relative", words: relatives.map((w) => ({ w })) },
       ] satisfies RelationGroup[]).filter((g) => g.words.length),
+    });
+  }
+  for (const scene of scenes) {
+    if (scene.template !== "relations") continue;
+    scene.groups = scene.groups.map((group) => {
+      if (group.type !== "synonym" && group.type !== "antonym") return group;
+      return {
+        ...group,
+        words: group.words.map((term) => ({
+          ...term, zh: term.zh || relationMeanings[word.word]?.[term.w],
+        })),
+      };
     });
   }
   scenes.push({
