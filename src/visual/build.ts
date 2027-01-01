@@ -91,7 +91,7 @@ function autoScenes(list: List, word: Word, entry: RootEntry | undefined): { sce
 function relationsText(synonyms: string[], antonyms: string[]) {
   const en: string[] = [], zh: string[] = [];
   if (synonyms.length) { en.push("同义词：" + synonyms.join(", ") + "."); zh.push("同义词：" + synonyms.join("、")); }
-  if (antonyms.length) { en.push("同反义词：" + antonyms.join(", ") + "."); zh.push("反义词：" + antonyms.join("、")); }
+  if (antonyms.length) { en.push("反义词：" + antonyms.join(", ") + "."); zh.push("反义词：" + antonyms.join("、")); }
   return { en: en.join(" "), zh: zh.join("；") };
 }
 

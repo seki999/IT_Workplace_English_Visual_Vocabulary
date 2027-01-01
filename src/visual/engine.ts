@@ -205,7 +205,7 @@ export class VisualPlayer {
     }
     if (step.kind === "relations") {
       // Captured labels occupy odd slots. Keep offsets in the original subtitle.
-      const parts = step.text.split(/(同反?义词：)/u);
+      const parts = step.text.split(/([同反]义词：)/u);
       let cursor = 0;
       const next = (i: number) => {
         if (token !== this.token) return;

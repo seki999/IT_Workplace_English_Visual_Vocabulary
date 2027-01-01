@@ -28,7 +28,7 @@ it("speaks the Chinese relation labels and English terms in one Speaker 1 step",
     expect(calls).toEqual([
       ["zh-CN", "同义词"],
       ["en-US", "resource spec, deployment YAML, descriptor."],
-      ["zh-CN", "同反义词"],
+      ["zh-CN", "反义词"],
       ["en-US", "ad-hoc CLI command."],
     ]);
   } finally {
