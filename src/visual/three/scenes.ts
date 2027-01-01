@@ -316,7 +316,8 @@ export function buildRelations3D(spec: Extract<SceneSpec, { template: "relations
       if (style.side === 0) end.copy(pos).add(new THREE.Vector3(0, 0.6, 0));
       orb.position.copy(end);
       holder.add(beam(hub, end, style.color, style.dashed), orb, sprite);
-      holder.userData.pick = { title: `${style.zh}：${word.w}`, info: `${spec.center} 的${style.zh}词：${word.w}${word.zh ? "（" + word.zh + "）" : ""}` };
+      const relation = style.zh.endsWith("词") ? style.zh : style.zh + "词";
+      holder.userData.pick = { title: `${style.zh}：${word.w}`, info: `${spec.center} 的${relation}：${word.w}${word.zh ? "（" + word.zh + "）" : ""}` };
       holder.scale.setScalar(0.001);
       root.add(holder);
       cards.push({ object: holder, group: gi });
