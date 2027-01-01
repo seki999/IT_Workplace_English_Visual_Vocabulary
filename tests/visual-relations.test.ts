@@ -49,17 +49,17 @@ it("provides Chinese meanings for every synonym and antonym in the three lists",
     for (const word of list.words) {
       const scene = word.scenes.find((s) => s.template === "relations");
       const step = word.steps.find((s) => s.kind === "relations")!;
-      const expected: string[][] = [];
+      const expected: (string | undefined)[][] = [];
       for (const type of ["synonym", "antonym"] as const) {
         const terms = scene?.groups.find((g) => g.type === type)?.words ?? [];
         expect(terms.map((term) => term.w)).toEqual(type === "synonym" ? word.synonyms : word.antonyms);
-        if (terms.length) expected.push(["zh", type === "synonym" ? "同义词" : "反义词"]);
-        for (const term of terms) {
-          expected.push(["en", term.w], ["zh", term.zh!]);
+        if (terms.length) expected.push(["zh", type === "synonym" ? "同义词" : "反义词", undefined]);
+        for (const [i, term] of terms.entries()) {
+          expected.push(["en", term.w, `${type}:${i}`], ["zh", term.zh, `${type}:${i}`]);
           expect(term.zh, word.word + " / " + term.w).toMatch(/\p{Script=Han}/u);
         }
       }
-      expect(step.spans?.map(({ lang, start, end }) => [lang, step.text.slice(start, end)])).toEqual(expected);
+      expect(step.spans?.map(({ lang, start, end, relationId }) => [lang, step.text.slice(start, end), relationId])).toEqual(expected);
     }
   }
 });

@@ -92,10 +92,10 @@ function autoScenes(list: List, word: Word, entry: RootEntry | undefined): { sce
 function relationsText(groups: RelationGroup[]) {
   const spans: NonNullable<VisualStep["spans"]> = [];
   let text = "";
-  function append(lang: "en" | "zh", value: string) {
+  function append(lang: "en" | "zh", value: string, relationId?: string) {
     const start = text.length;
     text += value;
-    spans.push({ lang, start, end: text.length });
+    spans.push({ lang, start, end: text.length, relationId });
   }
   for (const { type, words } of groups) {
     if (!words.length || (type !== "synonym" && type !== "antonym")) continue;
@@ -104,10 +104,11 @@ function relationsText(groups: RelationGroup[]) {
     text += "：";
     words.forEach(({ w, zh }, index) => {
       if (index) text += "；";
-      append("en", w);
+      const relationId = `${type}:${index}`;
+      append("en", w, relationId);
       if (zh) {
         text += " ";
-        append("zh", zh);
+        append("zh", zh, relationId);
       }
     });
     text += "。";

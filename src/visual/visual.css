@@ -273,6 +273,16 @@
   color: var(--learn-muted);
   font-size: 0.94em;
 }
+.v-relations p[aria-current="true"] {
+  background: #ffdf73;
+  color: #302000;
+  border-radius: 6px;
+  box-shadow: 0 0 0 3px #ffdf73;
+}
+.v-relations p[aria-current="true"] .zh {
+  color: inherit;
+  font-weight: 600;
+}
 .v-parts {
   display: flex;
   flex-wrap: wrap;
@@ -690,6 +700,8 @@
 .rel-node.rel-synonym rect { stroke: #2f9e5b; }
 .rel-node.rel-antonym rect { stroke: #c0392b; }
 .rel-node.rel-contrast rect { stroke: #e08a00; }
+.rel-node[aria-current="true"] rect { fill: #ffdf73; stroke: #915700; stroke-width: 3; }
+.rel-node[aria-current="true"] text { fill: #302000; }
 .rel-node text { font-size: 17px; font-weight: 600; }
 .rel-zh { font-size: 12px !important; font-weight: 400 !important; }
 .fb-model rect { fill: var(--learn-soft); stroke: var(--learn-line); }

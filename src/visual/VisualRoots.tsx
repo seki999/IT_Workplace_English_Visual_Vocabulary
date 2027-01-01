@@ -103,6 +103,9 @@ function VisualPlayerView({ list, words }: { list: List; words: VisualWord[] }) 
   const steps = useMemo(() => (prefs.speakExample ? word.steps : word.steps.filter((s) => s.kind !== "example")), [word, prefs.speakExample]);
   const step = steps[Math.min(snap.step, steps.length - 1)];
   const scene = word.scenes.find((s) => s.id === step.scene) ?? word.scenes[0];
+  const activeRelation = step.spans?.find(
+    ({ start, end }) => snap.char >= start && snap.char < end,
+  )?.relationId;
   const infoPanel = useRef<HTMLElement>(null);
   useEffect(() => {
     const panel = infoPanel.current;
@@ -114,6 +117,15 @@ function VisualPlayerView({ list, words }: { list: List; words: VisualWord[] }) 
       panel.scrollTop = 0;
     }
   }, [word.id, scene.template, step.kind]);
+  useEffect(() => {
+    const panel = infoPanel.current;
+    const active = panel?.querySelector('.v-relations [aria-current="true"]');
+    if (!active || !panel) return;
+    const row = active.getBoundingClientRect();
+    const bounds = panel.getBoundingClientRect();
+    if (row.bottom > bounds.bottom) panel.scrollTop += row.bottom - bounds.bottom + 8;
+    else if (row.top < bounds.top) panel.scrollTop += row.top - bounds.top - 8;
+  }, [activeRelation]);
   const playing = snap.state === "playing" || snap.state === "recall";
   const masked = (hide: boolean) => hide && !snap.revealed;
   const set = (patch: Partial<Prefs>) => setPrefs((p) => ({ ...p, ...patch }));
@@ -172,7 +184,7 @@ function VisualPlayerView({ list, words }: { list: List; words: VisualWord[] }) 
       </nav>
 
       <div className="v-center">
-        <Stage word={word} words={words} index={snap.word} scene={scene} beat={step.beat} playing={playing} auto={prefs.auto} view={prefs.view} onSelect={(i) => player.select(i)} />
+        <Stage activeRelation={activeRelation} word={word} words={words} index={snap.word} scene={scene} beat={step.beat} playing={playing} auto={prefs.auto} view={prefs.view} onSelect={(i) => player.select(i)} />
         {(snap.state === "recall" || quiz) && (
           <div className="v-quiz-layer">
             <Quiz word={word} words={words} left={snap.state === "recall" ? snap.recallLeft : 0} total={prefs.recallMs} revealed={snap.state === "recall" && snap.revealed} onAnswer={() => snap.state === "recall" && player.reveal()} />
@@ -219,8 +231,8 @@ function VisualPlayerView({ list, words }: { list: List; words: VisualWord[] }) 
           return (
             <section key={type} className="v-relations">
               <h3>{type === "synonym" ? "同义词" : "反义词"}</h3>
-              {words.map(({ w, zh }) => (
-                <p key={w}>
+              {words.map(({ w, zh }, i) => (
+                <p key={w} aria-current={activeRelation === `${type}:${i}`}>
                   <b className="en">{w}</b>
                   <span className="zh">{zh}</span>
                 </p>

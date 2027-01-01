@@ -6,6 +6,7 @@ import type { Beat3D, ModelSpec, SceneSpec, VisualWord } from "../types.ts";
 
 export interface Live3D {
   content: HostContent;
+  highlightRelation?(id?: string): void;
   /** Apply a beat; returns the model id to focus (null = overview, undefined = keep). */
   setBeat(beat: number): string | null | undefined;
 }
@@ -90,21 +91,30 @@ export function buildEntityScene(spec: Extract<SceneSpec, { template: "object3d"
 }
 
 /** Canvas texture with a word written on it, for pedestals and tree leaves. */
-function wordTexture(text: string, sub: string, color: string) {
-  const canvas = document.createElement("canvas");
-  canvas.width = 512;
-  canvas.height = 192;
+function drawCard(canvas: HTMLCanvasElement, text: string, sub: string, color: string, active = false) {
   const ctx = canvas.getContext("2d")!;
-  ctx.fillStyle = color;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = active ? "#ffdf73" : color;
   ctx.beginPath();
   ctx.roundRect(6, 6, 500, 180, 36);
   ctx.fill();
-  ctx.fillStyle = "#ffffff";
+  if (active) {
+    ctx.strokeStyle = "#915700";
+    ctx.lineWidth = 10;
+    ctx.stroke();
+  }
+  ctx.fillStyle = active ? "#302000" : "#ffffff";
   ctx.textAlign = "center";
   ctx.font = "bold 72px 'Segoe UI', sans-serif";
   ctx.fillText(text, 256, 92, 470);
   ctx.font = "40px 'Microsoft YaHei', sans-serif";
   ctx.fillText(sub, 256, 156, 470);
+}
+function wordTexture(text: string, sub: string, color: string) {
+  const canvas = document.createElement("canvas");
+  canvas.width = 512;
+  canvas.height = 192;
+  drawCard(canvas, text, sub, color);
   const texture = new THREE.CanvasTexture(canvas);
   texture.colorSpace = THREE.SRGBColorSpace;
   return texture;
@@ -302,6 +312,8 @@ export function buildRelations3D(spec: Extract<SceneSpec, { template: "relations
   // Reserve a separate bottom row for derivatives, even with four synonyms.
   const tallest = Math.max(3, ...groups.filter((g) => relationStyle[g.type]?.side).map((g) => g.words.length));
   const rowCenter = 1.35 + (tallest - 1) * 0.75;
+  const highlights = new Map<string, (active: boolean) => void>();
+  let current: string | undefined;
   const cards: { object: THREE.Group; group: number }[] = [];
   groups.forEach((g, gi) => {
     const style = relationStyle[g.type] ?? relationStyle.related;
@@ -313,6 +325,14 @@ export function buildRelations3D(spec: Extract<SceneSpec, { template: "relations
         : new THREE.Vector3(style.side * 4.6, rowCenter - spread, 0);
       const holder = new THREE.Group();
       const sprite = card(word.w, word.zh || style.zh, style.color, style.side ? 3.3 : 2.9);
+      const relationId = `${g.type}:${i}`;
+      highlights.set(relationId, (active) => {
+        const texture = sprite.material.map!;
+        drawCard(texture.image as HTMLCanvasElement, word.w, word.zh || style.zh, style.color, active);
+        texture.needsUpdate = true;
+        // Fast narration may reach a card before its entrance animation.
+        if (active) holder.scale.setScalar(1);
+      });
       sprite.position.copy(pos);
       const orb = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 12), new THREE.MeshStandardMaterial({ color: style.color, emissive: style.color, emissiveIntensity: 0.5 }));
       const end = pos.clone().add(new THREE.Vector3(-style.side * 1.7, 0, 0));
@@ -357,12 +377,18 @@ export function buildRelations3D(spec: Extract<SceneSpec, { template: "relations
         const elapsed = t - start;
         model?.update?.({ t, bt: elapsed, action: undefined, focused: false });
         cards.forEach((c, i) => {
-          const appear = elapsed > 0.4 + c.group * 1.6 + i * 0.15;
+          const appear = c.object.scale.x === 1 || elapsed > 0.4 + c.group * 1.6 + i * 0.15;
           const goal = appear ? 1 : 0.001;
           c.object.scale.setScalar(c.object.scale.x + (goal - c.object.scale.x) * Math.min(1, dt * 5));
           c.object.position.y = Math.sin(t * 1.4 + i) * 0.06;
         });
       },
+    },
+    highlightRelation(id) {
+      if (id === current) return;
+      if (current) highlights.get(current)?.(false);
+      if (id) highlights.get(id)?.(true);
+      current = id;
     },
     setBeat: () => null,
   };

@@ -9,7 +9,8 @@ import type { SceneSpec, VisualWord } from "./types.ts";
 export type StageView = "narration" | "palace";
 let webgl: boolean | undefined;
 
-export function Stage({ word, words, index, scene, beat, playing, auto, view, onSelect }: {
+export function Stage({ activeRelation, word, words, index, scene, beat, playing, auto, view, onSelect }: {
+  activeRelation?: string;
   word: VisualWord;
   words: VisualWord[];
   index: number;
@@ -73,6 +74,10 @@ export function Stage({ word, words, index, scene, beat, playing, auto, view, on
     if (focus !== undefined) host.current.focus(focus);
   }, [sceneKey, beat, index, useThree, view]);
 
+  useEffect(() => {
+    live.current?.highlightRelation?.(activeRelation);
+  }, [activeRelation, sceneKey, useThree]);
+
   useEffect(() => host.current?.setAuto(auto, playing || view === "palace"), [auto, playing, view, sceneKey]);
   useEffect(() => () => {
     host.current?.dispose();
@@ -94,7 +99,7 @@ export function Stage({ word, words, index, scene, beat, playing, auto, view, on
       {!useThree && view === "palace" && (
         <ol className="palace-fallback">{words.map((w, i) => <li key={w.id}><button className={i === index ? "on" : ""} onClick={() => onSelect(i)}>{w.word} · {w.meaning}</button></li>)}</ol>
       )}
-      {!useThree && view !== "palace" && Component && <Component key={word.id + scene.id} scene={scene} beat={beat} word={word} playing={playing} />}
+      {!useThree && view !== "palace" && Component && <Component activeRelation={activeRelation} key={word.id + scene.id} scene={scene} beat={beat} word={word} playing={playing} />}
       <span className="stage-chip">{entry.zh}{useThree && " · 拖动旋转 · 滚轮缩放 · 点击物体"}</span>
       {info && (
         <div className="stage-info" role="dialog" aria-label={info.title}>

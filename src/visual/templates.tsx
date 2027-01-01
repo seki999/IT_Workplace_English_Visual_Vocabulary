@@ -7,6 +7,7 @@ import type { SceneSpec, VisualWord } from "./types.ts";
 type Of<T extends SceneSpec["template"]> = Extract<SceneSpec, { template: T }>;
 export interface TemplateProps<T extends SceneSpec["template"]> {
   scene: Of<T>;
+  activeRelation?: string;
   beat: number;
   word: VisualWord;
   playing: boolean;
@@ -166,11 +167,11 @@ export function Homophone({ scene, beat }: TemplateProps<"homophone">) {
 }
 
 /** 6. Synonym / antonym / contrast graph laid out with d3-force. */
-export function Relations({ scene }: TemplateProps<"relations">) {
+export function Relations({ scene, activeRelation }: TemplateProps<"relations">) {
   const nodes = useMemo(() => {
     type N = SimulationNodeDatum & { id: string; w: string; zh?: string; type: string };
     const list: N[] = [{ id: "c", w: scene.center, zh: scene.zh, type: "center", fx: 400, fy: 210 }];
-    scene.groups.forEach((g, gi) => g.words.forEach((word, i) => list.push({ id: `${gi}-${i}`, w: word.w, zh: word.zh, type: g.type, x: 400 + Math.cos(gi * 2.1 + i) * 200, y: 210 + Math.sin(gi * 2.1 + i) * 120 })));
+    scene.groups.forEach((g, gi) => g.words.forEach((word, i) => list.push({ id: `${g.type}:${i}`, w: word.w, zh: word.zh, type: g.type, x: 400 + Math.cos(gi * 2.1 + i) * 200, y: 210 + Math.sin(gi * 2.1 + i) * 120 })));
     const links = list.slice(1).map((n) => ({ source: "c", target: n.id }));
     const side = (type: string) => (type === "antonym" || type === "contrast" ? 600 : type === "synonym" ? 200 : 400);
     const sim = forceSimulation(list)
@@ -197,7 +198,7 @@ export function Relations({ scene }: TemplateProps<"relations">) {
       {nodes.map((n, i) => (
         // The CSS entry animation animates transform, so position on an outer group.
         <g key={n.id} transform={`translate(${n.x},${n.y})`}>
-          <g className={"rel-node rel-" + n.type} style={{ animationDelay: i * 150 + "ms" }}>
+          <g className={"rel-node rel-" + n.type} aria-current={n.id === activeRelation} style={{ animationDelay: i * 150 + "ms" }}>
             <rect x={-78} y={n.zh ? -30 : -20} width={156} height={n.zh ? 60 : 40} rx={12} />
             <text y={n.zh ? -6 : 6} className="en">{n.w}</text>
             {n.zh && <text y={18} className="zh rel-zh">{n.zh.length > 12 ? n.zh.slice(0, 12) + "…" : n.zh}</text>}
